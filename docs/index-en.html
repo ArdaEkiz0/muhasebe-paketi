@@ -226,15 +226,16 @@
             <button type="button" data-sen="lisanssiz" aria-pressed="false">Unlicensed</button>
           </div>
         </div>
-        <div class="kabuk kabuk--yan" data-ui="kabuk" role="img" aria-label="Accounting Suite main window: side menu, four application cards and a licence strip; cards are open or locked depending on the state you pick">
+        <div class="kabuk kabuk--yan" data-ui="kabuk" aria-label="Accounting Suite main window: side menu, four application cards and a licence strip; cards are open or locked depending on the state you pick">
           <div class="kabuk__strip"></div>
           <div class="kabuk__titlebar">
             <span class="kabuk__app">Accounting Suite</span>
             <span class="kabuk__ver nums">v3.2.1</span>
           </div>
           <div class="kabuk__body">
-            <nav class="kabuk__nav" aria-hidden="true"><span class="kabuk__navit is-on">Home</span><span class="kabuk__navit">Modules</span><span class="kabuk__navit">Licence</span><span class="kabuk__navit">Calculator</span><span class="kabuk__navit">Help</span></nav>
+            <nav class="kabuk__nav" role="tablist" aria-label="Menu"><button type="button" class="kabuk__navit is-on" role="tab" data-sayfa="ana" aria-selected="true">Home</button><button type="button" class="kabuk__navit" role="tab" data-sayfa="moduller" aria-selected="false">Modules</button><button type="button" class="kabuk__navit" role="tab" data-sayfa="lisans" aria-selected="false">Licence</button><button type="button" class="kabuk__navit" role="tab" data-sayfa="hesap" aria-selected="false">Calculator</button><button type="button" class="kabuk__navit" role="tab" data-sayfa="yardim" aria-selected="false">Help</button></nav>
             <div class="kabuk__main">
+              <div class="kabuk__pane" data-pane="ana">
               <div class="kabuk__lic kabuk__lic--on"><b>Licence active</b> · four applications · until 3 November 2027</div>
               <div class="kabuk__lic kabuk__lic--off"><b>No licence key entered</b> · contact us to get your key</div>
               <p class="kabuk__intro kabuk__intro--on">Open your modules here; your licence is active.</p>
@@ -292,6 +293,56 @@
               <div class="kabuk__foot">
                 <span class="kabuk__cihaz">Entitlement is tied to this device</span>
                 <span class="kabuk__footbtns"><span>Purchase page</span><span>Renew licence</span></span>
+              </div>
+              </div>
+
+              <div class="kabuk__pane" data-pane="moduller" hidden>
+                <p class="kabuk__h">Modules</p>
+                <p class="kabuk__intro">Installed modules are looked up on this computer; each opens in its own window.</p>
+                <div class="kabuk__rows"><div class="kabuk__row"><div><p class="kabuk__name">Luca Mizan</p><p class="kabuk__desc">Trial balance and ledger check</p></div>
+<div class="kabuk__st kabuk__st--aktif"><span class="kabuk__badge kabuk__badge--ok">Active</span><span class="kabuk__btn kabuk__btn--navy">Open</span></div>
+<div class="kabuk__st kabuk__st--kilitli"><span class="kabuk__badge kabuk__badge--kilit">Locked</span><span class="kabuk__btn kabuk__btn--deneme">Contact us</span></div></div>
+<div class="kabuk__row"><div><p class="kabuk__name">KDV Cross-Check</p><p class="kabuk__desc">Invoice, ledger and return comparison</p></div>
+<div class="kabuk__st kabuk__st--aktif"><span class="kabuk__badge kabuk__badge--ok">Active</span><span class="kabuk__btn kabuk__btn--navy">Open</span></div>
+<div class="kabuk__st kabuk__st--kilitli"><span class="kabuk__badge kabuk__badge--kilit">Locked</span><span class="kabuk__btn kabuk__btn--deneme">Contact us</span></div></div>
+<div class="kabuk__row"><div><p class="kabuk__name">SGK E-Kesinti</p><p class="kabuk__desc">Withholding validation and TAKEP entry</p></div>
+<div class="kabuk__st kabuk__st--aktif"><span class="kabuk__badge kabuk__badge--ok">Active</span><span class="kabuk__btn kabuk__btn--navy">Open</span></div>
+<div class="kabuk__st kabuk__st--kilitli"><span class="kabuk__badge kabuk__badge--kilit">Locked</span><span class="kabuk__btn kabuk__btn--deneme">Contact us</span></div></div>
+<div class="kabuk__row"><div><p class="kabuk__name">Office Safe</p><p class="kabuk__desc">Encrypted password vault</p></div>
+<div class="kabuk__st kabuk__st--aktif"><span class="kabuk__badge kabuk__badge--ok">Active</span><span class="kabuk__btn kabuk__btn--navy">Open</span></div>
+<div class="kabuk__st kabuk__st--kilitli"><span class="kabuk__badge kabuk__badge--kilit">Locked</span><span class="kabuk__btn kabuk__btn--deneme">Contact us</span></div></div>
+</div>
+              </div>
+              <div class="kabuk__pane" data-pane="lisans" hidden>
+                <p class="kabuk__h">Licence</p>
+                <div class="kabuk__st kabuk__st--aktif kabuk__lisbox">
+                  <span class="kabuk__badge kabuk__badge--ok">Active</span>
+                  <p class="kabuk__satir">Four applications · until 3 November 2027. Entitlement is tied to this device.</p>
+                  <span class="kabuk__btn kabuk__btn--deneme">Renew licence</span>
+                </div>
+                <div class="kabuk__st kabuk__st--kilitli kabuk__lisbox">
+                  <span class="kabuk__badge kabuk__badge--kilit">No key</span>
+                  <p class="kabuk__satir">Enter the device code from the lock screen at lisans.muhasebepaketi.com.tr; your key binds to this device.</p>
+                  <span class="kabuk__btn kabuk__btn--deneme">Contact us</span>
+                </div>
+              </div>
+              <div class="kabuk__pane" data-pane="hesap" hidden>
+                <p class="kabuk__h">Financial Calculator</p>
+                <p class="kabuk__intro">Free for good; no key needed. A small example:</p>
+                <div class="kabuk__calc" data-calc>
+                  <label>Amount (TRY)<input type="text" inputmode="decimal" value="10.000,00" data-calc-tutar aria-label="Amount"></label>
+                  <label>VAT rate<select data-calc-oran aria-label="VAT rate"><option value="1">%1</option><option value="10">%10</option><option value="20" selected>%20</option></select></label>
+                  <p class="kabuk__calcout">VAT: <b data-calc-kdv>2.000,00</b> TL · Total: <b data-calc-top>12.000,00</b> TL</p>
+                </div>
+              </div>
+              <div class="kabuk__pane" data-pane="yardim" hidden>
+                <p class="kabuk__h">Help</p>
+                <ol class="kabuk__steps">
+                  <li>Download and run the installer; the download is free.</li>
+                  <li>Get your product key from us (WhatsApp or e-mail).</li>
+                  <li>Enter the device code from the lock screen on the licence site to bind the key.</li>
+                  <li>Open the application from the Modules page.</li>
+                </ol>
               </div>
             </div>
           </div>

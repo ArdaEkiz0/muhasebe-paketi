@@ -214,3 +214,46 @@
       });
     }
   });
+
+/* ana sayfa: pencere menüleri arasında gezinme + örnek hesaplayıcı (sunucu yok) */
+(function () {
+  var kabuk = document.querySelector('.kabuk--yan');
+  if (!kabuk) return;
+  var items = Array.prototype.slice.call(kabuk.querySelectorAll('.kabuk__navit'));
+  var panes = Array.prototype.slice.call(kabuk.querySelectorAll('.kabuk__pane'));
+  items.forEach(function (it) {
+    it.addEventListener('click', function () {
+      var k = it.getAttribute('data-sayfa');
+      items.forEach(function (o) {
+        var on = o === it;
+        o.classList.toggle('is-on', on);
+        o.setAttribute('aria-selected', String(on));
+      });
+      panes.forEach(function (p) { p.hidden = p.getAttribute('data-pane') !== k; });
+    });
+  });
+  var calc = kabuk.querySelector('[data-calc]');
+  if (calc) {
+    var tutar = calc.querySelector('[data-calc-tutar]');
+    var oran = calc.querySelector('[data-calc-oran]');
+    var kdv = calc.querySelector('[data-calc-kdv]');
+    var top = calc.querySelector('[data-calc-top]');
+    var fmt = function (n) { return n.toLocaleString('tr-TR', { minimumFractionDigits: 2, maximumFractionDigits: 2 }); };
+    var oku = function (s) {
+      s = String(s).trim().replace(/\s/g, '');
+      if (/^\d{1,3}(\.\d{3})*(,\d+)?$/.test(s)) return parseFloat(s.replace(/\./g, '').replace(',', '.'));
+      if (/^\d+(,\d+)?$/.test(s)) return parseFloat(s.replace(',', '.'));
+      return NaN;
+    };
+    var hesapla = function () {
+      var t = oku(tutar.value);
+      if (isNaN(t)) { kdv.textContent = '—'; top.textContent = '—'; return; }
+      var k = Math.round(t * Number(oran.value)) / 100;
+      kdv.textContent = fmt(k);
+      top.textContent = fmt(t + k);
+    };
+    tutar.addEventListener('input', hesapla);
+    oran.addEventListener('change', hesapla);
+    hesapla();
+  }
+})();
