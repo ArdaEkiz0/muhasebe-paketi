@@ -269,11 +269,29 @@ b, strong { font-weight: 600; }
 .kabuk__name { font-weight: 500; font-size: 13.5px; color: #0f172a; }
 .kabuk__desc { color: #5b6b85; font-size: 12px; min-height: 2.6em; }
 .kabuk__st { display: none; grid-template-rows: auto 1fr auto; gap: 7px; }
-[data-senaryo="tek"] .kabuk__card--kdv .kabuk__st--aktif,
-[data-senaryo="tek"] .kabuk__card--mizan .kabuk__st--kilitli,
-[data-senaryo="tek"] .kabuk__card--sgk .kabuk__st--kilitli,
-[data-senaryo="uc"] .kabuk__st--aktif,
-[data-senaryo="deneme"] .kabuk__st--deneme { display: grid; }
+[data-senaryo="lisansli"] .kabuk__st--aktif,
+[data-senaryo="lisanssiz"] .kabuk__st--kilitli { display: grid; }
+/* sol menülü yerleşim (kabuk v3.2): köşeli, lacivert menü + çalışma alanı */
+.kabuk__body { display: grid; grid-template-columns: 132px 1fr; }
+.kabuk__nav { background: #0d1b3e; padding: 10px 0; display: grid; align-content: start; gap: 2px; }
+.kabuk__navit { display: block; padding: 8px 14px; color: #b9c5de; font-size: 12.5px; border-left: 3px solid transparent; }
+.kabuk__navit.is-on { color: #ffffff; background: rgba(255, 255, 255, 0.08); border-left-color: #2563eb; }
+.kabuk__main { padding: 12px 16px 14px; min-width: 0; }
+.kabuk__lic { display: none; padding: 7px 10px; font-size: 12px; margin-bottom: 8px; }
+.kabuk__lic--on { background: #e7f7f0; color: #0d5f45; }
+.kabuk__lic--off { background: #fff4e0; color: #8a5300; }
+.kabuk__intro--on, .kabuk__intro--off { display: none; padding: 0 0 8px; }
+[data-senaryo="lisansli"] .kabuk__lic--on, [data-senaryo="lisansli"] .kabuk__intro--on,
+[data-senaryo="lisanssiz"] .kabuk__lic--off, [data-senaryo="lisanssiz"] .kabuk__intro--off { display: block; }
+.kabuk--yan .kabuk__cards { grid-template-columns: repeat(2, 1fr); padding: 0; }
+.kabuk--yan .kabuk__foot { padding: 10px 0 0; }
+@media (max-width: 47.99em) {
+  .kabuk__body { grid-template-columns: 1fr; }
+  .kabuk__nav { display: flex; overflow-x: auto; padding: 0; }
+  .kabuk__navit { white-space: nowrap; border-left: 0; border-bottom: 3px solid transparent; }
+  .kabuk__navit.is-on { border-bottom-color: #2563eb; }
+  .kabuk--yan .kabuk__cards { grid-template-columns: 1fr; }
+}
 .kabuk__badge {
   justify-self: start; display: inline-flex; align-items: center;
   height: 24px; padding: 0 10px; border-radius: 999px;
@@ -1189,8 +1207,26 @@ b, strong { font-weight: 600; }
 .zincir .head { text-align: center; margin: 0 auto; }
 .zincir__head { padding: clamp(2.5rem, 6vw, 4.5rem) 0 clamp(1.75rem, 2.5vw, 2.5rem); text-align: center; }
 .zincir__head .lead { margin: 1rem auto 0; }
-.zincir__grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.25rem; }
+.zincir__grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.25rem; }
 .zincir__item { background: var(--surface); border: 1px solid var(--rule); border-radius: var(--radius); padding: 1.5rem 1.5rem 1.75rem; }
 .zincir__mod { font-size: 1.15rem; line-height: 1.3; margin: 0 0 0.5rem; }
 .zincir__item p { margin: 0; font-size: var(--step-body); color: var(--muted); line-height: 1.5; }
 @media (max-width: 47.99em) { .zincir__grid { grid-template-columns: 1fr; gap: 0.9rem; } }
+/* kabuk gezinme: menü düğmeleri + sayfalar (canlı gösterim) */
+button.kabuk__navit { appearance: none; background: transparent; border: 0; border-left: 3px solid transparent; text-align: left; width: 100%; cursor: pointer; font: inherit; font-size: 12.5px; }
+button.kabuk__navit:hover { color: #ffffff; }
+button.kabuk__navit:focus-visible { outline: 2px solid #ffffff; outline-offset: -2px; }
+.kabuk__pane[hidden] { display: none; }
+.kabuk__h { font-weight: 500; font-size: 14px; color: #0f172a; margin: 0 0 6px; }
+.kabuk__rows { display: grid; gap: 8px; }
+.kabuk__row { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 12px; background: #ffffff; border: 1px solid #dbe2ef; padding: 10px 12px; }
+.kabuk__row .kabuk__st { grid-template-rows: none; grid-auto-flow: column; align-items: center; }
+.kabuk__row .kabuk__desc { min-height: 0; }
+.kabuk__lisbox { background: #ffffff; border: 1px solid #dbe2ef; padding: 12px; gap: 8px; grid-template-rows: none; }
+.kabuk__calc { background: #ffffff; border: 1px solid #dbe2ef; padding: 12px; display: grid; gap: 10px; }
+.kabuk__calc label { display: grid; gap: 4px; font-size: 12px; color: #5b6b85; }
+.kabuk__calc input, .kabuk__calc select { height: 32px; border: 1px solid #dbe2ef; padding: 0 8px; font: inherit; font-size: 13px; color: #0f172a; background: #fbfcfe; }
+.kabuk__calcout { font-size: 13px; color: #0f172a; }
+.kabuk__steps { margin: 6px 0 0; padding-left: 18px; display: grid; gap: 6px; color: #0f172a; }
+@media (max-width: 47.99em) { .kabuk__row { grid-template-columns: 1fr; } }
+.kabuk--yan .kabuk__main { min-height: 33rem; } /* sayfalar arası geçişte pencere boyu zıplamasın */

@@ -11,7 +11,7 @@
 <meta charset="utf-8">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; media-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'"><meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Accounting Suite · Three modules, one installer, one licence per module</title>
+<title>Accounting Suite · Four applications, one key</title>
 <meta name="description" content="KDV Cross-Check, Luca Trial Balance Check and SGK Withholding in one installer, plus Office Safe. Download is free; using the software requires a product key, which you purchase by contacting us (WhatsApp or e-mail). The module you buy unlocks, the others stay locked until their own licence. Annual per-device licence, prices exclude VAT.">
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -24,7 +24,7 @@
 <meta property="og:site_name" content="Muhasebe Paketi">
 <meta property="og:locale" content="en_US">
 <meta property="og:url" content="https://muhasebepaketi.com.tr/index-en.html">
-<meta property="og:title" content="Accounting Suite · Three modules, one installer">
+<meta property="og:title" content="Accounting Suite · Four applications, one key">
 <meta property="og:description" content="KDV Cross-Check, Luca Trial Balance Check and SGK Withholding in one installer, plus Office Safe. Download for free, contact us and your product key is assigned instantly.">
 <meta property="og:image" content="https://muhasebepaketi.com.tr/og-index-en.png">
 <meta property="og:image:width" content="1200">
@@ -210,7 +210,7 @@
           <span class="line"><span data-line style="--i:0">Minutes,</span></span>
           <span class="line"><span data-line style="--i:1">not hours.</span></span>
         </h1>
-        <p class="lead" data-rise style="--i:2">KDV Cross-Check screens invoices against the purchase ledger, Luca Trial Balance Check tests the balance sheet against 12 accounting rules, SGK Withholding runs the filing entry for you. All three ship together and open from one menu; the download is free, using a module requires a product key.</p>
+        <p class="lead" data-rise style="--i:2">KDV Cross-Check screens invoices against the purchase ledger, Luca Trial Balance Check tests the balance sheet against 12 accounting rules, SGK Withholding runs the filing entry for you, Office Safe protects the office passwords. All four open from one menu; the download is free, using a module requires a product key.</p>
         <div class="hero__actions" data-rise style="--i:3">
           <a class="button" href="https://indir.muhasebepaketi.com.tr/Muhasebe-Paketi-kurulum.exe" data-press>Download free</a>
           <a class="link" href="#fiyatlar">See prices</a>
@@ -218,307 +218,144 @@
         <p class="hero__price nums" data-rise style="--i:4">All four applications <b>23,900 TL</b> + VAT / year · 33,600 TL bought separately · list <s>34,900 TL</s></p>
         <p class="hero__meta small muted" data-rise style="--i:5">Runs on Windows 10 and 11 · Annual licence per device · No limit on client count · Prices exclude VAT</p>
       </div>
-      <div class="hero__launch" data-senaryo="tek">
+      <div class="hero__launch" data-senaryo="lisansli">
         <div class="hero__launch-top">
           <p class="hero__launch-note">Application window</p>
-          <div class="senaryo" role="group" aria-label="Choose a licence scenario">
-            <button type="button" data-sen="tek" aria-pressed="true">One module</button>
-            <button type="button" data-sen="uc" aria-pressed="false">Three modules</button>
-            <button type="button" data-sen="deneme" aria-pressed="false">Unlicensed</button>
+          <div class="senaryo" role="group" aria-label="Choose licence state">
+            <button type="button" data-sen="lisansli" aria-pressed="true">Licensed</button>
+            <button type="button" data-sen="lisanssiz" aria-pressed="false">Unlicensed</button>
           </div>
         </div>
-        <div class="kabuk" data-ui="kabuk" role="img" aria-label="Accounting Suite main window: three module cards showing the licence state of the chosen scenario">
+        <div class="kabuk kabuk--yan" data-ui="kabuk" aria-label="Accounting Suite main window: side menu, four application cards and a licence strip; cards are open or locked depending on the state you pick">
           <div class="kabuk__strip"></div>
           <div class="kabuk__titlebar">
             <span class="kabuk__app">Accounting Suite</span>
             <span class="kabuk__ver nums">v3.2.1</span>
           </div>
-          <div class="kabuk__head">
-            <p class="kabuk__intro">One installer, three modules. The product downloads for free; each module opens with its own product key. You buy the key from us over WhatsApp; modules without one stay locked.</p>
-          </div>
-          <div class="kabuk__cards">
-            <div class="kabuk__card kabuk__card--kdv">
-              <p class="kabuk__name">KDV Cross-Check</p>
-              <p class="kabuk__desc">Compares invoices, trial balance and declarations; lists the missing document.</p>
-              <div class="kabuk__st kabuk__st--aktif">
-                <span class="kabuk__badge kabuk__badge--ok">Active</span>
-                <p class="kabuk__satir">Licensed · until 3 Nov 2027</p>
-                <span class="kabuk__btn kabuk__btn--navy">Open</span>
-              </div>
-              <div class="kabuk__st kabuk__st--deneme">
-                <span class="kabuk__badge kabuk__badge--den">Locked</span>
-                <p class="kabuk__satir">Product key required</p>
-                <span class="kabuk__btn kabuk__btn--deneme">Contact Us</span>
-              </div>
-            </div>
+          <div class="kabuk__body">
+            <nav class="kabuk__nav" role="tablist" aria-label="Menu"><button type="button" class="kabuk__navit is-on" role="tab" data-sayfa="ana" aria-selected="true">Home</button><button type="button" class="kabuk__navit" role="tab" data-sayfa="moduller" aria-selected="false">Modules</button><button type="button" class="kabuk__navit" role="tab" data-sayfa="lisans" aria-selected="false">Licence</button><button type="button" class="kabuk__navit" role="tab" data-sayfa="hesap" aria-selected="false">Calculator</button><button type="button" class="kabuk__navit" role="tab" data-sayfa="yardim" aria-selected="false">Help</button></nav>
+            <div class="kabuk__main">
+              <div class="kabuk__pane" data-pane="ana">
+              <div class="kabuk__lic kabuk__lic--on"><b>Licence active</b> · four applications · until 3 November 2027</div>
+              <div class="kabuk__lic kabuk__lic--off"><b>No licence key entered</b> · contact us to get your key</div>
+              <p class="kabuk__intro kabuk__intro--on">Open your modules here; your licence is active.</p>
+              <p class="kabuk__intro kabuk__intro--off">Download is free; modules open once you enter the key.</p>
+              <div class="kabuk__cards">
             <div class="kabuk__card kabuk__card--mizan">
-              <p class="kabuk__name">Luca Trial Balance</p>
-              <p class="kabuk__desc">Pulls the trial balance and ledger from Luca, checks them, prepares the report.</p>
+              <p class="kabuk__name">Luca Mizan</p>
+              <p class="kabuk__desc">Pulls the trial balance and ledger from Luca, checks them and prepares the report.</p>
               <div class="kabuk__st kabuk__st--aktif">
                 <span class="kabuk__badge kabuk__badge--ok">Active</span>
-                <p class="kabuk__satir">Licensed · until 3 Nov 2027</p>
                 <span class="kabuk__btn kabuk__btn--navy">Open</span>
               </div>
               <div class="kabuk__st kabuk__st--kilitli">
                 <span class="kabuk__badge kabuk__badge--kilit">Locked</span>
-                <p class="kabuk__satir">Licence required</p>
-                <span class="kabuk__btn kabuk__btn--kilit">Buy</span>
+                <span class="kabuk__btn kabuk__btn--deneme">Contact us</span>
               </div>
-              <div class="kabuk__st kabuk__st--deneme">
-                <span class="kabuk__badge kabuk__badge--den">Locked</span>
-                <p class="kabuk__satir">Product key required</p>
-                <span class="kabuk__btn kabuk__btn--deneme">Contact Us</span>
+            </div>
+            <div class="kabuk__card kabuk__card--kdv">
+              <p class="kabuk__name">KDV Cross-Check</p>
+              <p class="kabuk__desc">Compares invoices, ledger and return; lists missing documents.</p>
+              <div class="kabuk__st kabuk__st--aktif">
+                <span class="kabuk__badge kabuk__badge--ok">Active</span>
+                <span class="kabuk__btn kabuk__btn--navy">Open</span>
+              </div>
+              <div class="kabuk__st kabuk__st--kilitli">
+                <span class="kabuk__badge kabuk__badge--kilit">Locked</span>
+                <span class="kabuk__btn kabuk__btn--deneme">Contact us</span>
               </div>
             </div>
             <div class="kabuk__card kabuk__card--sgk">
-              <p class="kabuk__name">SGK Withholding</p>
-              <p class="kabuk__desc">Validates the cooperative withholding file, flags invalid rows and enters them into TAKEP in bulk.</p>
+              <p class="kabuk__name">SGK E-Kesinti</p>
+              <p class="kabuk__desc">Validates the deduction file, shows faulty rows and enters them into TAKEP in bulk.</p>
               <div class="kabuk__st kabuk__st--aktif">
                 <span class="kabuk__badge kabuk__badge--ok">Active</span>
-                <p class="kabuk__satir">Licensed · until 3 Nov 2027</p>
                 <span class="kabuk__btn kabuk__btn--navy">Open</span>
               </div>
               <div class="kabuk__st kabuk__st--kilitli">
                 <span class="kabuk__badge kabuk__badge--kilit">Locked</span>
-                <p class="kabuk__satir">Licence required</p>
-                <span class="kabuk__btn kabuk__btn--kilit">Buy</span>
+                <span class="kabuk__btn kabuk__btn--deneme">Contact us</span>
               </div>
-              <div class="kabuk__st kabuk__st--deneme">
-                <span class="kabuk__badge kabuk__badge--den">Locked</span>
-                <p class="kabuk__satir">Product key required</p>
-                <span class="kabuk__btn kabuk__btn--deneme">Contact Us</span>
+            </div>
+            <div class="kabuk__card kabuk__card--kasa">
+              <p class="kabuk__name">Office Safe</p>
+              <p class="kabuk__desc">Keeps the office passwords in an encrypted vault; role-based access, copied passwords clear in 30 seconds.</p>
+              <div class="kabuk__st kabuk__st--aktif">
+                <span class="kabuk__badge kabuk__badge--ok">Active</span>
+                <span class="kabuk__btn kabuk__btn--navy">Open</span>
+              </div>
+              <div class="kabuk__st kabuk__st--kilitli">
+                <span class="kabuk__badge kabuk__badge--kilit">Locked</span>
+                <span class="kabuk__btn kabuk__btn--deneme">Contact us</span>
+              </div>
+            </div>
+              </div>
+              <div class="kabuk__foot">
+                <span class="kabuk__cihaz">Entitlement is tied to this device</span>
+                <span class="kabuk__footbtns"><span>Purchase page</span><span>Renew licence</span></span>
+              </div>
+              </div>
+
+              <div class="kabuk__pane" data-pane="moduller" hidden>
+                <p class="kabuk__h">Modules</p>
+                <p class="kabuk__intro">Installed modules are looked up on this computer; each opens in its own window.</p>
+                <div class="kabuk__rows"><div class="kabuk__row"><div><p class="kabuk__name">Luca Mizan</p><p class="kabuk__desc">Trial balance and ledger check</p></div>
+<div class="kabuk__st kabuk__st--aktif"><span class="kabuk__badge kabuk__badge--ok">Active</span><span class="kabuk__btn kabuk__btn--navy">Open</span></div>
+<div class="kabuk__st kabuk__st--kilitli"><span class="kabuk__badge kabuk__badge--kilit">Locked</span><span class="kabuk__btn kabuk__btn--deneme">Contact us</span></div></div>
+<div class="kabuk__row"><div><p class="kabuk__name">KDV Cross-Check</p><p class="kabuk__desc">Invoice, ledger and return comparison</p></div>
+<div class="kabuk__st kabuk__st--aktif"><span class="kabuk__badge kabuk__badge--ok">Active</span><span class="kabuk__btn kabuk__btn--navy">Open</span></div>
+<div class="kabuk__st kabuk__st--kilitli"><span class="kabuk__badge kabuk__badge--kilit">Locked</span><span class="kabuk__btn kabuk__btn--deneme">Contact us</span></div></div>
+<div class="kabuk__row"><div><p class="kabuk__name">SGK E-Kesinti</p><p class="kabuk__desc">Withholding validation and TAKEP entry</p></div>
+<div class="kabuk__st kabuk__st--aktif"><span class="kabuk__badge kabuk__badge--ok">Active</span><span class="kabuk__btn kabuk__btn--navy">Open</span></div>
+<div class="kabuk__st kabuk__st--kilitli"><span class="kabuk__badge kabuk__badge--kilit">Locked</span><span class="kabuk__btn kabuk__btn--deneme">Contact us</span></div></div>
+<div class="kabuk__row"><div><p class="kabuk__name">Office Safe</p><p class="kabuk__desc">Encrypted password vault</p></div>
+<div class="kabuk__st kabuk__st--aktif"><span class="kabuk__badge kabuk__badge--ok">Active</span><span class="kabuk__btn kabuk__btn--navy">Open</span></div>
+<div class="kabuk__st kabuk__st--kilitli"><span class="kabuk__badge kabuk__badge--kilit">Locked</span><span class="kabuk__btn kabuk__btn--deneme">Contact us</span></div></div>
+</div>
+              </div>
+              <div class="kabuk__pane" data-pane="lisans" hidden>
+                <p class="kabuk__h">Licence</p>
+                <div class="kabuk__st kabuk__st--aktif kabuk__lisbox">
+                  <span class="kabuk__badge kabuk__badge--ok">Active</span>
+                  <p class="kabuk__satir">Four applications · until 3 November 2027. Entitlement is tied to this device.</p>
+                  <span class="kabuk__btn kabuk__btn--deneme">Renew licence</span>
+                </div>
+                <div class="kabuk__st kabuk__st--kilitli kabuk__lisbox">
+                  <span class="kabuk__badge kabuk__badge--kilit">No key</span>
+                  <p class="kabuk__satir">Enter the device code from the lock screen at lisans.muhasebepaketi.com.tr; your key binds to this device.</p>
+                  <span class="kabuk__btn kabuk__btn--deneme">Contact us</span>
+                </div>
+              </div>
+              <div class="kabuk__pane" data-pane="hesap" hidden>
+                <p class="kabuk__h">Financial Calculator</p>
+                <p class="kabuk__intro">Free for good; no key needed. A small example:</p>
+                <div class="kabuk__calc" data-calc>
+                  <label>Amount (TRY)<input type="text" inputmode="decimal" value="10.000,00" data-calc-tutar aria-label="Amount"></label>
+                  <label>VAT rate<select data-calc-oran aria-label="VAT rate"><option value="1">%1</option><option value="10">%10</option><option value="20" selected>%20</option></select></label>
+                  <p class="kabuk__calcout">VAT: <b data-calc-kdv>2.000,00</b> TL · Total: <b data-calc-top>12.000,00</b> TL</p>
+                </div>
+              </div>
+              <div class="kabuk__pane" data-pane="yardim" hidden>
+                <p class="kabuk__h">Help</p>
+                <ol class="kabuk__steps">
+                  <li>Download and run the installer; the download is free.</li>
+                  <li>Get your product key from us (WhatsApp or e-mail).</li>
+                  <li>Enter the device code from the lock screen on the licence site to bind the key.</li>
+                  <li>Open the application from the Modules page.</li>
+                </ol>
               </div>
             </div>
           </div>
-          <div class="kabuk__foot">
-            <span class="kabuk__cihaz">Authorised to this device</span>
-            <span class="kabuk__footbtns"><span>Purchase page</span><span>Renew licence</span></span>
-          </div>
         </div>
       </div>
-    </div>
-  </section>
-
-  <section class="section wrap" id="moduller">
-    <div class="pricing__head">
-      <h2 class="head">Four tools.<br>One price list.</h2>
-      <div class="pricing__side">
-        <p class="lead">The modules are independent: if one fails the others keep working. Each one checks its own licence, so one can be unlocked while another stays locked. Office Safe is a separate app; the bundle key unlocks it too.</p>
-        <p class="tag">Licence per product · sold via WhatsApp or e-mail</p>
-      </div>
-    </div>
-
-    <div class="plans">
-      <article class="plan">
-        <div>
-          <h3 class="plan__name"><a class="link" href="kdv-en.html">KDV Cross-Check</a></h3>
-          <p class="plan__for">Matches your sales invoices against the ledger and lists missing, wrong and duplicate VAT entries with the reason.</p>
-          <p class="plan__price">
-            <span class="plan__figure">12,900</span>
-            <span class="plan__unit">TL + VAT / year</span>
-          </p>
-          <p class="plan__ref">List price <s>19,900 TL</s> + VAT</p>
-          <p class="plan__scope">1 computer · unlimited clients</p>
-          <ul class="plan__feats">
-            <li>e-Invoice, Excel and ledger comparison</li>
-            <li>Excel, PDF and Ba/Bs report</li>
-            <li>Same founder price on renewal</li>
-          </ul>
-        </div>
-        <div class="plan__foot">
-          <a class="button" href="kdv-en.html" data-press>See the KDV module</a>
-          <p class="plan__micro">Invoiced, bank transfer · 14-day refund</p>
-        </div>
-      </article>
-
-      <article class="plan">
-        <div>
-          <h3 class="plan__name"><a class="link" href="mizan-en.html">Luca Trial Balance Check</a></h3>
-          <p class="plan__for">Pulls the trial balance and ledger detail from Luca, checks them account by account and writes what it finds into a report.</p>
-          <p class="plan__price">
-            <span class="plan__figure">8,900</span>
-            <span class="plan__unit">TL + VAT / year</span>
-          </p>
-          <p class="plan__ref">List price <s>12,900 TL</s> + VAT</p>
-          <p class="plan__scope">1 computer · unlimited clients</p>
-          <ul class="plan__feats">
-            <li>Compares trial balance and ledger totals</li>
-            <li>Mismatch list per account</li>
-            <li>Report you can hand to the client</li>
-          </ul>
-        </div>
-        <div class="plan__foot">
-          <a class="button button--ghost" href="mizan-en.html" data-press>See the trial-balance module</a>
-          <p class="plan__micro">Invoiced, bank transfer · 14-day refund</p>
-        </div>
-      </article>
-
-      <article class="plan">
-        <div>
-          <h3 class="plan__name"><a class="link" href="sgk-en.html">SGK Withholding</a></h3>
-          <p class="plan__for">Reads agricultural withholding lines from Excel, validates them, flags invalid and duplicate rows and enters them into TAKEP in bulk.</p>
-          <p class="plan__price">
-            <span class="plan__figure">6,900</span>
-            <span class="plan__unit">TL + VAT / year</span>
-          </p>
-          <p class="plan__ref">List price <s>9,900 TL</s> + VAT</p>
-          <p class="plan__scope">1 computer · unlimited producers</p>
-          <ul class="plan__feats">
-            <li>Bulk entry from an Excel list</li>
-            <li>Withholding amount and base check</li>
-            <li>Entered / not entered report</li>
-          </ul>
-        </div>
-        <div class="plan__foot">
-          <a class="button button--ghost" href="sgk-en.html" data-press>See the withholding module</a>
-          <p class="plan__micro">Invoiced, bank transfer · 14-day refund</p>
-        </div>
-      </article>
-
-      <article class="plan">
-        <div>
-          <h3 class="plan__name"><a class="link" href="kasa-en.html">Office Safe</a></h3>
-          <p class="plan__for">Keeps your staff's GIB, SGK and Luca passwords in an encrypted safe on the office computer; the assistant uses a password but never sees it.</p>
-          <p class="plan__price">
-            <span class="plan__figure">4,900</span>
-            <span class="plan__unit">TL + VAT / year</span>
-          </p>
-          <p class="plan__ref">List price <s>6,900 TL</s> + VAT · included in the bundle licence</p>
-          <p class="plan__scope">1 computer · unlimited records and operators</p>
-          <ul class="plan__feats">
-            <li>Three roles: manager, officer, assistant</li>
-            <li>Auto-lock; a copied password is wiped after 30 s</li>
-            <li>Audit log + printable KVKK summary</li>
-          </ul>
-        </div>
-        <div class="plan__foot">
-          <a class="button button--ghost" href="kasa-en.html" data-press>See the safe</a>
-          <p class="plan__micro">Invoiced, bank transfer · 14-day refund</p>
-        </div>
-      </article>
-    </div>
-  </section>
-
-  <section class="section wrap" id="fiyatlar">
-    <div class="pricing__head">
-      <h2 class="head">Take all four,<br>save 9,700 TL.</h2>
-      <div class="pricing__side">
-        <p class="lead">23,900 TL instead of 33,600 TL bought separately. All four are full versions; there is no cut-down tier. Measured against the time manual checks would take, the licence pays for itself within the first months.</p>
-        <p class="tag">Three modules + Office Safe on one device · one invoice, one renewal date</p>
-      </div>
-    </div>
-
-    <div class="plans">
-      <article class="plan plan--lead">
-        <p class="plan__badge">Founder price · first 10 devices</p>
-        <div>
-          <h3 class="plan__name">All Four Applications</h3>
-          <p class="plan__for">KDV Cross-Check + Luca Trial Balance Check + SGK Withholding · Office Safe included</p>
-          <p class="plan__price">
-            <span class="plan__figure">23,900</span>
-            <span class="plan__unit">TL + VAT / year</span>
-          </p>
-          <p class="plan__ref">List <s>34,900 TL</s> + VAT · 33,600 TL separately</p>
-          <p class="plan__scope">1 computer · unlimited clients</p>
-          <ul class="plan__feats">
-            <li>Three modules, one installer; Office Safe included</li>
-            <li>One invoice, one renewal date</li>
-            <li>Same founder price on renewal</li>
-          </ul>
-        </div>
-        <div class="plan__foot">
-          <a class="button" href="https://indir.muhasebepaketi.com.tr/Muhasebe-Paketi-kurulum.exe" data-press>Download free</a>
-          <p class="plan__micro">No credit card · invoiced, bank transfer</p>
-        </div>
-      </article>
-
-      <article class="plan">
-        <div>
-          <h3 class="plan__name">Office · 3 Devices</h3>
-          <p class="plan__for">For small accounting offices working together, all four applications</p>
-          <p class="plan__price">
-            <span class="plan__figure">59,900</span>
-            <span class="plan__unit">TL + VAT / year</span>
-          </p>
-          <p class="plan__ref">One invoice, one renewal date</p>
-          <p class="plan__scope">3 computers · unlimited clients</p>
-          <ul class="plan__feats">
-            <li>All four applications on 3 computers</li>
-            <li>Discount per device</li>
-          </ul>
-        </div>
-        <div class="plan__foot">
-          <a class="button button--ghost" href="#iletisim" data-press>Request a quote</a>
-          <p class="plan__micro">Invoiced, bank transfer · 14-day refund</p>
-        </div>
-      </article>
-    </div>
-
-    <div class="tarife" data-reveal>
-      <table class="tarife__table">
-        <caption class="sr-only">Module prices: founder and list price, annual per device</caption>
-        <thead>
-          <tr>
-            <th scope="col">Module</th>
-            <th scope="col">What it does</th>
-            <th scope="col" class="num">Founder</th>
-            <th scope="col" class="num">List</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr class="is-lead">
-            <th scope="row">KDV Cross-Check <em>first 10 devices</em></th>
-            <td data-e="What it does">Invoice ↔ ledger matching</td>
-            <td data-e="Founder" class="num">12,900 TL + VAT</td>
-            <td data-e="List" class="num">19,900 TL + VAT</td>
-          </tr>
-          <tr>
-            <th scope="row">Luca Trial Balance Check <em>first 10 devices</em></th>
-            <td data-e="What it does">Trial balance and ledger check</td>
-            <td data-e="Founder" class="num">8,900 TL + VAT</td>
-            <td data-e="List" class="num">12,900 TL + VAT</td>
-          </tr>
-          <tr>
-            <th scope="row">SGK Withholding <em>first 10 devices</em></th>
-            <td data-e="What it does">Bulk entry into TAKEP</td>
-            <td data-e="Founder" class="num">6,900 TL + VAT</td>
-            <td data-e="List" class="num">9,900 TL + VAT</td>
-          </tr>
-          <tr>
-            <th scope="row">Office Safe <em>first 10 devices</em></th>
-            <td data-e="What it does">Encrypted staff password safe</td>
-            <td data-e="Founder" class="num">4,900 TL + VAT</td>
-            <td data-e="List" class="num">6,900 TL + VAT</td>
-          </tr>
-          <tr>
-            <th scope="row">All three modules <em>first 10 devices</em></th>
-            <td data-e="What it does">Everything incl. Office Safe</td>
-            <td data-e="Founder" class="num">23,900 TL + VAT</td>
-            <td data-e="List" class="num">34,900 TL + VAT</td>
-          </tr>
-          <tr>
-            <th scope="row">Office · 3 devices <em>all four apps</em></th>
-            <td data-e="What it does">Everything incl. Office Safe, 3 computers</td>
-            <td data-e="Founder" class="num">59,900 TL + VAT</td>
-            <td data-e="List" class="num">79,900 TL + VAT</td>
-          </tr>
-        </tbody>
-      </table>
-    </div>
-
-    <div class="trust" data-reveal>
-      <div><b><svg viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="4.5" width="14" height="12.5" rx="1.5"/><path d="M3 8.5h14M7 2.5V6M13 2.5V6M7 12.5l2 2 4-4.5"/></svg>Live demo on request</b><span>Over screen sharing, via WhatsApp</span></div>
-      <div><b><svg viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4.5 10a5.5 5.5 0 1 0 1.6-3.9"/><path d="M4.5 3.8v3.2h3.2"/></svg>14-day refund</b><span>No reason needed</span></div>
-      <div><b><svg viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="2.5" y="5.5" width="15" height="9" rx="1.5"/><circle cx="10" cy="10" r="2"/><path d="M5.5 10h.01M14.5 10h.01"/></svg>Bank transfer</b><span>Invoice issued after payment</span></div>
-      <div><b><svg viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3.5" y="3.5" width="13" height="5.5" rx="1.5"/><rect x="3.5" y="11" width="13" height="5.5" rx="1.5"/><path d="M6.5 6.2h.01M6.5 13.7h.01"/></svg>No key typing</b><span>Your licence is assigned to the device from the server</span></div>
     </div>
   </section>
 
   <!-- ================= ZINCIR: module summaries ================= -->
   <section class="section wrap" id="zincir">
     <div class="zincir__head">
-      <h2 class="head">Three modules,<br>one install.</h2>
-      <p class="lead muted">Buy one or all three; they all live in the same install.</p>
+      <h2 class="head">Four applications,<br>one key.</h2>
+      <p class="lead muted">Buy one or all four; KDV, Luca and SGK share one installer, Office Safe installs separately.</p>
     </div>
     <div class="zincir__grid">
       <div class="zincir__item">
@@ -532,6 +369,10 @@
       <div class="zincir__item">
         <h3 class="zincir__mod"><a class="link" href="sgk-en.html">SGK Withholding</a></h3>
         <p>Reads producer withholdings from Excel; enters them into TAKEP one by one.</p>
+      </div>
+      <div class="zincir__item">
+        <h3 class="zincir__mod"><a class="link" href="kasa-en.html">Office Safe</a></h3>
+        <p>Keeps the office's GİB, SGK and Luca passwords in an encrypted vault; role-based access.</p>
       </div>
     </div>
   </section>
@@ -562,7 +403,7 @@
 
   <section class="cta">
     <div class="cta__grid wrap">
-      <h2>Download the three,<br>contact us, get your key instantly.</h2>
+      <h2>Download all four,<br>contact us, get your key instantly.</h2>
       <div class="cta__side">
         <p>Install once, pick the module from the menu. The download is free; using a module requires a product key. <a class="link" href="https://wa.me/905462083854">Contact us</a> — on WhatsApp or <a class="link" href="mailto:info@muhasebepaketi.com.tr">info@muhasebepaketi.com.tr</a> — and your licence is assigned to your device; on request we first show a live demo over screen sharing. No credit card. Your documents never leave your machine; the app processes data locally.</p>
         <a class="button button--stage" href="https://indir.muhasebepaketi.com.tr/Muhasebe-Paketi-kurulum.exe" data-press>Download free</a>
