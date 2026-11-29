@@ -122,8 +122,8 @@
     <p>Uygulamanın içindeki her üçüncü parti bileşen (kütüphaneler ve yerel çalışma zamanları dahil) <a class="link" href="https://indir.muhasebepaketi.com.tr/SBOM.json">SBOM.json</a> listesinde yayımlanır. Liste CycloneDX 1.5 biçimindedir ve doğrudan paketin içinden çıkarılır: her bileşenin sürümü, lisansı ve bağımlılıkları; yerel çalışma zamanı dosyalarının SHA-256 özetleri.</p>
     <p>Dosyaları bağımsız güvenlik motorlarında da inceleyebilirsiniz; bağlantılar dosyanın kendi SHA-256 özetiyle VirusTotal’de açılır:</p>
     <ul class="legal__list">
-      <li><a class="link" href="https://www.virustotal.com/gui/file/cafea5f3f54742fe10740b8f3afde767be72c5cc318481347a8c28490f4e2d1a">Paket kurulum · VirusTotal</a></li>
-      <li><a class="link" href="https://www.virustotal.com/gui/file/f2bf9f7b74acab1980e4212544b2ae140a75ba72b606a7a3ced9a645c52cfa1e">Taşınabilir paket · VirusTotal</a></li>
+      <li><a class="link" href="https://www.virustotal.com/gui/file/07fbf1d77df5ddd3f8b9ea2bd3e1c4947e33e59b942b09945a718f72d6d4251a">Paket kurulum · VirusTotal</a></li>
+      <li><a class="link" href="https://www.virustotal.com/gui/file/9008b70c9b3b212cf31d64be0f3d5c7f0dc10b163fe32214a5f78edd15e7876c">Taşınabilir paket · VirusTotal</a></li>
     </ul>
     <p>VirusTotal yalnız kendisine yüklenen dosyaları tarar; sürüm yeni yayımlandıysa bağlantı <em>Item not found</em> diyebilir — bu bir tarama sonucu değildir, kaydın henüz oluşmadığı anlamına gelir. Bu arada dosyanın doğruluğunu kendiniz kontrol edebilirsiniz: PowerShell'de <code>Get-FileHash .\Muhasebe-Paketi-kurulum.exe -Algorithm SHA256</code> çıktısı, <a class="link" href="https://indir.muhasebepaketi.com.tr/SHA256SUMS.txt">SHA256SUMS.txt</a> içindeki değerle birebir aynı olmalı.</p>
 

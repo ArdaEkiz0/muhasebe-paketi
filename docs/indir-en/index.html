@@ -122,8 +122,8 @@
     <p>Every third-party component inside the application (libraries and native runtimes included) is published in the <a class="link" href="https://indir.muhasebepaketi.com.tr/SBOM.json">SBOM.json</a> list. The list is CycloneDX 1.5 and is extracted directly from the shipped package: each component’s version, licence and dependencies, plus the SHA-256 of the native runtime files.</p>
     <p>You can also inspect the files with independent security engines; the links open VirusTotal by the file’s own SHA-256:</p>
     <ul class="legal__list">
-      <li><a class="link" href="https://www.virustotal.com/gui/file/cafea5f3f54742fe10740b8f3afde767be72c5cc318481347a8c28490f4e2d1a">Package installer · VirusTotal</a></li>
-      <li><a class="link" href="https://www.virustotal.com/gui/file/f2bf9f7b74acab1980e4212544b2ae140a75ba72b606a7a3ced9a645c52cfa1e">Portable package · VirusTotal</a></li>
+      <li><a class="link" href="https://www.virustotal.com/gui/file/07fbf1d77df5ddd3f8b9ea2bd3e1c4947e33e59b942b09945a718f72d6d4251a">Package installer · VirusTotal</a></li>
+      <li><a class="link" href="https://www.virustotal.com/gui/file/9008b70c9b3b212cf31d64be0f3d5c7f0dc10b163fe32214a5f78edd15e7876c">Portable package · VirusTotal</a></li>
     </ul>
     <p>VirusTotal only scans files that are submitted to it; a freshly released version may show <em>Item not found</em> — that is not a scan result, it means the record does not exist yet. Meanwhile you can verify the file yourself: in PowerShell, <code>Get-FileHash .\Muhasebe-Paketi-kurulum.exe -Algorithm SHA256</code> must match the value in <a class="link" href="https://indir.muhasebepaketi.com.tr/SHA256SUMS.txt">SHA256SUMS.txt</a> exactly.</p>
 
