@@ -73,27 +73,92 @@
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
- "@type": "SoftwareApplication",
- "@id": "https://muhasebepaketi.com.tr/kasa.html#uygulama",
- "name": "Ofis Kasası",
- "applicationCategory": "BusinessApplication",
- "operatingSystem": "Windows 10 / 11",
- "url": "https://muhasebepaketi.com.tr/kasa.html",
- "image": "https://muhasebepaketi.com.tr/og-image-v6.png",
- "description": "GİB, SGK, Luca ve mükellef sistemlerinin personel şifreleri ofisin kendi bilgisayarındaki şifreli kasada durur. Rol bazlı kullanım: asistan şifreyi kullanır, göremez; kopyalanan şifre 30 saniyede panodan silinir; her işlem kimin yaptığıyla yazılır.",
- "inLanguage": "tr",
- "isPartOf": {
-  "@type": "SoftwareApplication",
-  "name": "Muhasebe Paketi"
- },
- "offers": {
-  "@type": "Offer",
-  "name": "Yıllık lisans",
-  "price": "4900",
-  "priceCurrency": "TRY",
-  "availability": "https://schema.org/InStock",
-  "url": "https://muhasebepaketi.com.tr/kasa.html"
- }
+ "@graph": [
+  {
+   "@type": "SoftwareApplication",
+   "@id": "https://muhasebepaketi.com.tr/kasa.html#uygulama",
+   "name": "Ofis Kasası",
+   "applicationCategory": "BusinessApplication",
+   "operatingSystem": "Windows 10 / 11",
+   "url": "https://muhasebepaketi.com.tr/kasa.html",
+   "image": "https://muhasebepaketi.com.tr/og-image-v6.png",
+   "description": "GİB, SGK, Luca ve mükellef sistemlerinin personel şifreleri ofisin kendi bilgisayarındaki şifreli kasada durur. Rol bazlı kullanım: asistan şifreyi kullanır, göremez; kopyalanan şifre 30 saniyede panodan silinir; her işlem kimin yaptığıyla yazılır.",
+   "inLanguage": "tr",
+   "isPartOf": {
+    "@type": "SoftwareApplication",
+    "name": "Muhasebe Paketi"
+   },
+   "offers": {
+    "@type": "Offer",
+    "name": "Yıllık lisans",
+    "price": "4900",
+    "priceCurrency": "TRY",
+    "availability": "https://schema.org/InStock",
+    "url": "https://muhasebepaketi.com.tr/kasa.html"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Kasa dosyası nerede tutulur, dışarı gider mi?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Hayır. Kasa, ofisin bilgisayarında tek bir şifreli dosyadır; sunucuya, buluta ya da başka bir makineye gitmez."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Asistan şifreyi görebilir mi?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Hayır. Asistan rolü şifreyi kullanır ama ekranında göremez; kopyalama düğmesi bile asistana görünmez."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Personel ayrılırsa kayıtlar ne olur?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Operatörü silersiniz, kasa ekip için çalışmaya devam eder; kayıtlar kaybolmaz."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Yedekleme nasıl çalışır?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Kasanın yedeğini alabilirsiniz; yedeğin parolası kasanın kendi parolasından ayrıdır."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Lisans süresi dolduğunda ne olur?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Süre bitince program kilitlenir, kayıtlarınız korunur. Yetki sunucudan bu cihaza tanımlanır; hiçbir ekranda anahtar girişi yoktur. Tam sürüm için iletişime geçin."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "İade nasıl işler?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Satın almadan sonraki 14 gün içinde koşulsuz iade; gerekçe belirtmeniz gerekmez. İade talebiniz için info@muhasebepaketi.com.tr adresine yazmanız yeterli. Ayrıntılar iade koşullarında."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Satın alma ve lisans nasıl işliyor?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Zaman sınırlı deneme yoktur; programı ücretsiz indirin, kullanmak için ürün anahtarı gerekir. Satın alma insan üzerinden yürür: WhatsApp veya telefonla yazın, ürün anahtarınız (lisansınız) cihazınıza sunucudan tanımlanır. İsterseniz ekran paylaşımlı canlı demo gösteriyoruz. Kredi kartı istemez."
+     }
+    }
+   ]
+  }
+ ]
 }
 </script>
 </head>
@@ -225,6 +290,43 @@
           <p class="plan__micro">Kişi başı değil, cihaz başına</p>
         </div>
       </article>
+    </div>
+  </section>
+
+  <!-- ================= SSS ================= -->
+  <section class="section faq wrap" id="sss">
+    <div class="faq__grid">
+      <h2>Sık sorulanlar</h2>
+      <div class="faq__list">
+        <details>
+          <summary>Kasa dosyası nerede tutulur, dışarı gider mi?<span class="plus" aria-hidden="true"></span></summary>
+          <div class="answer"><p>Hayır. Kasa, ofisin bilgisayarında tek bir şifreli dosyadır; sunucuya, buluta ya da başka bir makineye gitmez.</p></div>
+        </details>
+        <details>
+          <summary>Asistan şifreyi görebilir mi?<span class="plus" aria-hidden="true"></span></summary>
+          <div class="answer"><p>Hayır. Asistan rolü şifreyi kullanır ama ekranında göremez; kopyalama düğmesi bile asistana görünmez.</p></div>
+        </details>
+        <details>
+          <summary>Personel ayrılırsa kayıtlar ne olur?<span class="plus" aria-hidden="true"></span></summary>
+          <div class="answer"><p>Operatörü silersiniz, kasa ekip için çalışmaya devam eder; kayıtlar kaybolmaz.</p></div>
+        </details>
+        <details>
+          <summary>Yedekleme nasıl çalışır?<span class="plus" aria-hidden="true"></span></summary>
+          <div class="answer"><p>Kasanın yedeğini alabilirsiniz; yedeğin parolası kasanın kendi parolasından ayrıdır.</p></div>
+        </details>
+        <details>
+          <summary>Lisans süresi dolduğunda ne olur?<span class="plus" aria-hidden="true"></span></summary>
+          <div class="answer"><p>Süre bitince program kilitlenir, kayıtlarınız korunur. Yetki sunucudan bu cihaza tanımlanır; hiçbir ekranda anahtar girişi yoktur. Tam sürüm için iletişime geçin.</p></div>
+        </details>
+        <details>
+          <summary>İade nasıl işler?<span class="plus" aria-hidden="true"></span></summary>
+          <div class="answer"><p>Satın almadan sonraki 14 gün içinde koşulsuz iade; gerekçe belirtmeniz gerekmez. İade talebiniz için <a class="link" href="mailto:info@muhasebepaketi.com.tr">info@muhasebepaketi.com.tr</a> adresine yazmanız yeterli. Ayrıntılar <a class="link" href="iade.html">iade koşullarında</a>.</p></div>
+        </details>
+        <details>
+          <summary>Satın alma ve lisans nasıl işliyor?<span class="plus" aria-hidden="true"></span></summary>
+          <div class="answer"><p>Zaman sınırlı deneme yoktur; programı ücretsiz indirin, kullanmak için ürün anahtarı gerekir. Satın alma insan üzerinden yürür: WhatsApp veya telefonla yazın, ürün anahtarınız (lisansınız) cihazınıza sunucudan tanımlanır. İsterseniz ekran paylaşımlı canlı demo gösteriyoruz. Kredi kartı istemez.</p></div>
+        </details>
+      </div>
     </div>
   </section>
 

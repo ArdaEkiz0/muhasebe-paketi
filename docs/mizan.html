@@ -87,27 +87,92 @@
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
- "@type": "SoftwareApplication",
- "@id": "https://muhasebepaketi.com.tr/mizan.html#uygulama",
- "name": "Luca Mizan Kontrol",
- "applicationCategory": "BusinessApplication",
- "operatingSystem": "Windows 10 / 11",
- "url": "https://muhasebepaketi.com.tr/mizan.html",
- "image": "https://muhasebepaketi.com.tr/og-mizan.png",
- "description": "Luca'dan mükellef mizanını ve muavin dökümünü çeker; 100 kasa, 120 alıcılar, 320 satıcılar, 600 gelir gibi hesapları 12 muhasebe kuralıyla kontrol eder, HATA/UYARI listesi ve Excel raporu üretir. Windows masaüstü uygulaması.",
- "inLanguage": "tr",
- "isPartOf": {
-  "@type": "SoftwareApplication",
-  "name": "Muhasebe Paketi"
- },
- "offers": {
-  "@type": "Offer",
-  "name": "Yıllık lisans",
-  "price": "8900",
-  "priceCurrency": "TRY",
-  "availability": "https://schema.org/InStock",
-  "url": "https://muhasebepaketi.com.tr/mizan.html"
- }
+ "@graph": [
+  {
+   "@type": "SoftwareApplication",
+   "@id": "https://muhasebepaketi.com.tr/mizan.html#uygulama",
+   "name": "Luca Mizan Kontrol",
+   "applicationCategory": "BusinessApplication",
+   "operatingSystem": "Windows 10 / 11",
+   "url": "https://muhasebepaketi.com.tr/mizan.html",
+   "image": "https://muhasebepaketi.com.tr/og-mizan.png",
+   "description": "Luca'dan mükellef mizanını ve muavin dökümünü çeker; 100 kasa, 120 alıcılar, 320 satıcılar, 600 gelir gibi hesapları 12 muhasebe kuralıyla kontrol eder, HATA/UYARI listesi ve Excel raporu üretir. Windows masaüstü uygulaması.",
+   "inLanguage": "tr",
+   "isPartOf": {
+    "@type": "SoftwareApplication",
+    "name": "Muhasebe Paketi"
+   },
+   "offers": {
+    "@type": "Offer",
+    "name": "Yıllık lisans",
+    "price": "8900",
+    "priceCurrency": "TRY",
+    "availability": "https://schema.org/InStock",
+    "url": "https://muhasebepaketi.com.tr/mizan.html"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Verileriniz bilgisayar dışına çıkıyor mu?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Hayır. Luca kullanıcı bilgileriniz yalnızca bu bilgisayardaki bir dosyada durur; mizan ve muavin raporları da yerelde işlenir, hiçbir yere gönderilmez."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Mizan modülü Luca'nın yerine geçer mi?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Hayır. Luca muhasebe programı yerinde kalır; bu modül Luca'dan veriyi çekip mizan ile muavin dökümünü karşılaştırır ve raporu hazırlar. Luca lisansınız ayrıca gerekir."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Hangi raporları karşılaştırır?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Luca'dan çekilen mizan ve muavin dökümünü karşılaştırır; 12 muhasebe kuralıyla hesap bazında ihlal listesi çıkarır, sonucu Excel'e yazar."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Lisans süresi dolduğunda ne olur?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Süre bitince program kilitlenir, çalışmalarınız korunur. Yetki sunucudan bu cihaza tanımlanır; hiçbir ekranda anahtar girişi yoktur. Tam sürüm için iletişime geçin."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Fiyata KDV dahil mi, fatura nasıl alınır?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Fiyatlar KDV hariçtir; fatura KDV hariç tutar üzerinden düzenlenir. Ödeme havale/EFT ile yapılır, faturanız ödeme sonrası iletilir. Yıllık lisans bedeli 12 aylık kullanım içindir."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "İade nasıl işler?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Satın almadan sonraki 14 gün içinde koşulsuz iade; gerekçe belirtmeniz gerekmez. İade talebiniz için info@muhasebepaketi.com.tr adresine yazmanız yeterli. Ayrıntılar iade koşullarında."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Satın alma ve lisans nasıl işliyor?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Zaman sınırlı deneme yoktur; programı ücretsiz indirin, kullanmak için ürün anahtarı gerekir. Satın alma insan üzerinden yürür: WhatsApp veya telefonla yazın, ürün anahtarınız (lisansınız) cihazınıza sunucudan tanımlanır. İsterseniz ekran paylaşımlı canlı demo gösteriyoruz. Kredi kartı istemez."
+     }
+    }
+   ]
+  }
+ ]
 }
 </script>
 </head>
@@ -277,6 +342,43 @@
           <p class="plan__micro">Kişi başı değil, cihaz başına</p>
         </div>
       </article>
+    </div>
+  </section>
+
+  <!-- ================= SSS ================= -->
+  <section class="section faq wrap" id="sss">
+    <div class="faq__grid">
+      <h2>Sık sorulanlar</h2>
+      <div class="faq__list">
+        <details>
+          <summary>Verileriniz bilgisayar dışına çıkıyor mu?<span class="plus" aria-hidden="true"></span></summary>
+          <div class="answer"><p>Hayır. Luca kullanıcı bilgileriniz yalnızca bu bilgisayardaki bir dosyada durur; mizan ve muavin raporları da yerelde işlenir, hiçbir yere gönderilmez.</p></div>
+        </details>
+        <details>
+          <summary>Mizan modülü Luca'nın yerine geçer mi?<span class="plus" aria-hidden="true"></span></summary>
+          <div class="answer"><p>Hayır. Luca muhasebe programı yerinde kalır; bu modül Luca'dan veriyi çekip mizan ile muavin dökümünü karşılaştırır ve raporu hazırlar. Luca lisansınız ayrıca gerekir.</p></div>
+        </details>
+        <details>
+          <summary>Hangi raporları karşılaştırır?<span class="plus" aria-hidden="true"></span></summary>
+          <div class="answer"><p>Luca'dan çekilen mizan ve muavin dökümünü karşılaştırır; 12 muhasebe kuralıyla hesap bazında ihlal listesi çıkarır, sonucu Excel'e yazar.</p></div>
+        </details>
+        <details>
+          <summary>Lisans süresi dolduğunda ne olur?<span class="plus" aria-hidden="true"></span></summary>
+          <div class="answer"><p>Süre bitince program kilitlenir, çalışmalarınız korunur. Yetki sunucudan bu cihaza tanımlanır; hiçbir ekranda anahtar girişi yoktur. Tam sürüm için iletişime geçin.</p></div>
+        </details>
+        <details>
+          <summary>Fiyata KDV dahil mi, fatura nasıl alınır?<span class="plus" aria-hidden="true"></span></summary>
+          <div class="answer"><p>Fiyatlar KDV hariçtir; fatura KDV hariç tutar üzerinden düzenlenir. Ödeme havale/EFT ile yapılır, faturanız ödeme sonrası iletilir. Yıllık lisans bedeli 12 aylık kullanım içindir.</p></div>
+        </details>
+        <details>
+          <summary>İade nasıl işler?<span class="plus" aria-hidden="true"></span></summary>
+          <div class="answer"><p>Satın almadan sonraki 14 gün içinde koşulsuz iade; gerekçe belirtmeniz gerekmez. İade talebiniz için <a class="link" href="mailto:info@muhasebepaketi.com.tr">info@muhasebepaketi.com.tr</a> adresine yazmanız yeterli. Ayrıntılar <a class="link" href="iade.html">iade koşullarında</a>.</p></div>
+        </details>
+        <details>
+          <summary>Satın alma ve lisans nasıl işliyor?<span class="plus" aria-hidden="true"></span></summary>
+          <div class="answer"><p>Zaman sınırlı deneme yoktur; programı ücretsiz indirin, kullanmak için ürün anahtarı gerekir. Satın alma insan üzerinden yürür: WhatsApp veya telefonla yazın, ürün anahtarınız (lisansınız) cihazınıza sunucudan tanımlanır. İsterseniz ekran paylaşımlı canlı demo gösteriyoruz. Kredi kartı istemez.</p></div>
+        </details>
+      </div>
     </div>
   </section>
 

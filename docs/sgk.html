@@ -95,27 +95,92 @@
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
- "@type": "SoftwareApplication",
- "@id": "https://muhasebepaketi.com.tr/sgk.html#uygulama",
- "name": "SGK E-Kesinti",
- "applicationCategory": "BusinessApplication",
- "operatingSystem": "Windows 10 / 11",
- "url": "https://muhasebepaketi.com.tr/sgk.html",
- "image": "https://muhasebepaketi.com.tr/og-sgk.png",
- "description": "Tarımsal kesinti bildirimlerini Excel'den okur, SGK TAKEP ekranına üretici üretici girer, matrah ve Bağ-Kur tutarını kontrol eder; başarılı ve hatalı kayıtları raporlar. Windows masaüstü otomasyonu.",
- "inLanguage": "tr",
- "isPartOf": {
-  "@type": "SoftwareApplication",
-  "name": "Muhasebe Paketi"
- },
- "offers": {
-  "@type": "Offer",
-  "name": "Yıllık lisans",
-  "price": "6900",
-  "priceCurrency": "TRY",
-  "availability": "https://schema.org/InStock",
-  "url": "https://muhasebepaketi.com.tr/sgk.html"
- }
+ "@graph": [
+  {
+   "@type": "SoftwareApplication",
+   "@id": "https://muhasebepaketi.com.tr/sgk.html#uygulama",
+   "name": "SGK E-Kesinti",
+   "applicationCategory": "BusinessApplication",
+   "operatingSystem": "Windows 10 / 11",
+   "url": "https://muhasebepaketi.com.tr/sgk.html",
+   "image": "https://muhasebepaketi.com.tr/og-sgk.png",
+   "description": "Tarımsal kesinti bildirimlerini Excel'den okur, SGK TAKEP ekranına üretici üretici girer, matrah ve Bağ-Kur tutarını kontrol eder; başarılı ve hatalı kayıtları raporlar. Windows masaüstü otomasyonu.",
+   "inLanguage": "tr",
+   "isPartOf": {
+    "@type": "SoftwareApplication",
+    "name": "Muhasebe Paketi"
+   },
+   "offers": {
+    "@type": "Offer",
+    "name": "Yıllık lisans",
+    "price": "6900",
+    "priceCurrency": "TRY",
+    "availability": "https://schema.org/InStock",
+    "url": "https://muhasebepaketi.com.tr/sgk.html"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Verileriniz bilgisayar dışına çıkıyor mu?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Hayır. Program yerel çalışır; TC, matrah ve Bağ-Kur bilgileriniz bu bilgisayardan çıkmaz. SGK oturumunu siz açarsınız, program kullanıcı kodu ve şifrenizi saklamaz."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Kendi Excel şablonumu kullanabilir miyim?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Evet. Sütun adları ünvan, TC kimlik no, matrah, Bağ-Kur dörtlüsüne uysun yeter; mevcut dosyanıza program dokunmaz, üzerine yazmaz."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Hatalı kayıtlar ne olur?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "İş bitince kaç kaydın geçtiğini, hangi TC'nin hata aldığını listeler; isterseniz hatalı kayıtlar için bir tur daha deneyebilirsiniz."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Lisans süresi dolduğunda ne olur?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Süre bitince program kilitlenir, çalışmalarınız korunur. Yetki sunucudan bu cihaza tanımlanır; hiçbir ekranda anahtar girişi yoktur. Tam sürüm için iletişime geçin."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Fiyata KDV dahil mi, fatura nasıl alınır?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Fiyatlar KDV hariçtir; fatura KDV hariç tutar üzerinden düzenlenir. Ödeme havale/EFT ile yapılır, faturanız ödeme sonrası iletilir. Yıllık lisans bedeli 12 aylık kullanım içindir."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "İade nasıl işler?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Satın almadan sonraki 14 gün içinde koşulsuz iade; gerekçe belirtmeniz gerekmez. İade talebiniz için info@muhasebepaketi.com.tr adresine yazmanız yeterli. Ayrıntılar iade koşullarında."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Satın alma ve lisans nasıl işliyor?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Zaman sınırlı deneme yoktur; programı ücretsiz indirin, kullanmak için ürün anahtarı gerekir. Satın alma insan üzerinden yürür: WhatsApp veya telefonla yazın, ürün anahtarınız (lisansınız) cihazınıza sunucudan tanımlanır. İsterseniz ekran paylaşımlı canlı demo gösteriyoruz. Kredi kartı istemez."
+     }
+    }
+   ]
+  }
+ ]
 }
 </script>
 </head>
@@ -290,6 +355,43 @@
           <p class="plan__micro">Kişi başı değil, cihaz başına</p>
         </div>
       </article>
+    </div>
+  </section>
+
+  <!-- ================= SSS ================= -->
+  <section class="section faq wrap" id="sss">
+    <div class="faq__grid">
+      <h2>Sık sorulanlar</h2>
+      <div class="faq__list">
+        <details>
+          <summary>Verileriniz bilgisayar dışına çıkıyor mu?<span class="plus" aria-hidden="true"></span></summary>
+          <div class="answer"><p>Hayır. Program yerel çalışır; TC, matrah ve Bağ-Kur bilgileriniz bu bilgisayardan çıkmaz. SGK oturumunu siz açarsınız, program kullanıcı kodu ve şifrenizi saklamaz.</p></div>
+        </details>
+        <details>
+          <summary>Kendi Excel şablonumu kullanabilir miyim?<span class="plus" aria-hidden="true"></span></summary>
+          <div class="answer"><p>Evet. Sütun adları ünvan, TC kimlik no, matrah, Bağ-Kur dörtlüsüne uysun yeter; mevcut dosyanıza program dokunmaz, üzerine yazmaz.</p></div>
+        </details>
+        <details>
+          <summary>Hatalı kayıtlar ne olur?<span class="plus" aria-hidden="true"></span></summary>
+          <div class="answer"><p>İş bitince kaç kaydın geçtiğini, hangi TC'nin hata aldığını listeler; isterseniz hatalı kayıtlar için bir tur daha deneyebilirsiniz.</p></div>
+        </details>
+        <details>
+          <summary>Lisans süresi dolduğunda ne olur?<span class="plus" aria-hidden="true"></span></summary>
+          <div class="answer"><p>Süre bitince program kilitlenir, çalışmalarınız korunur. Yetki sunucudan bu cihaza tanımlanır; hiçbir ekranda anahtar girişi yoktur. Tam sürüm için iletişime geçin.</p></div>
+        </details>
+        <details>
+          <summary>Fiyata KDV dahil mi, fatura nasıl alınır?<span class="plus" aria-hidden="true"></span></summary>
+          <div class="answer"><p>Fiyatlar KDV hariçtir; fatura KDV hariç tutar üzerinden düzenlenir. Ödeme havale/EFT ile yapılır, faturanız ödeme sonrası iletilir. Yıllık lisans bedeli 12 aylık kullanım içindir.</p></div>
+        </details>
+        <details>
+          <summary>İade nasıl işler?<span class="plus" aria-hidden="true"></span></summary>
+          <div class="answer"><p>Satın almadan sonraki 14 gün içinde koşulsuz iade; gerekçe belirtmeniz gerekmez. İade talebiniz için <a class="link" href="mailto:info@muhasebepaketi.com.tr">info@muhasebepaketi.com.tr</a> adresine yazmanız yeterli. Ayrıntılar <a class="link" href="iade.html">iade koşullarında</a>.</p></div>
+        </details>
+        <details>
+          <summary>Satın alma ve lisans nasıl işliyor?<span class="plus" aria-hidden="true"></span></summary>
+          <div class="answer"><p>Zaman sınırlı deneme yoktur; programı ücretsiz indirin, kullanmak için ürün anahtarı gerekir. Satın alma insan üzerinden yürür: WhatsApp veya telefonla yazın, ürün anahtarınız (lisansınız) cihazınıza sunucudan tanımlanır. İsterseniz ekran paylaşımlı canlı demo gösteriyoruz. Kredi kartı istemez.</p></div>
+        </details>
+      </div>
     </div>
   </section>
 
