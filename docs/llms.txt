@@ -18,6 +18,7 @@
 - [KDV Çapraz Kontrolü Nasıl Yapılır? Adım Adım Rehber](https://muhasebepaketi.com.tr/rehber-kdv-capraz-kontrol.html)
 - [Mizan – Cüzdan Mutabakatı Nasıl Yapılır? Adım Adım Rehber](https://muhasebepaketi.com.tr/rehber-mizan-cuzdan-mutabakat.html)
 - [Tarımsal Kesinti Bildirimi TAKEP'e Nasıl Girilir? Adım Adım Rehber](https://muhasebepaketi.com.tr/rehber-sgk-takep-girisi.html)
+- [Muhasebe Ofisinde Şifre Yönetimi: Ortak Excel'den Rol Bazlı Kasaya Nasıl Geçilir?](https://muhasebepaketi.com.tr/rehber-ofis-sifre-yonetimi.html)
 
 ## Politika
 - [Lisans sözleşmesi](https://muhasebepaketi.com.tr/lisans.html)

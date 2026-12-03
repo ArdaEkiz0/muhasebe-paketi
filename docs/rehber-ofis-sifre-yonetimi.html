@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-YXSJMD8PM2"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-YXSJMD8PM2');
+</script>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://www.google-analytics.com https://www.googletagmanager.com; media-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'"><meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Muhasebe Ofisinde Şifre Yönetimi: Ortak Excel'den Rol Bazlı Kasaya Geçiş · Muhasebe Paketi</title>
+<meta name="description" content="GİB, SGK, Luca ve mükellef şifrelerini paylaşılan Excel veya kâğıttan rol bazlı bir kasaya taşımanın adım adım yolu: risk, geçiş, rol belirleme, personel ayrılışı.">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="canonical" href="https://muhasebepaketi.com.tr/rehber-ofis-sifre-yonetimi.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Muhasebe Paketi">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:url" content="https://muhasebepaketi.com.tr/rehber-ofis-sifre-yonetimi.html">
+<meta property="og:title" content="Muhasebe Ofisinde Şifre Yönetimi: Ortak Excel'den Rol Bazlı Kasaya Geçiş · Muhasebe Paketi">
+<meta property="og:description" content="GİB, SGK, Luca ve mükellef şifrelerini paylaşılan Excel veya kâğıttan rol bazlı bir kasaya taşımanın adım adım yolu: risk, geçiş, rol belirleme, personel ayrılışı.">
+<meta property="og:image" content="https://muhasebepaketi.com.tr/og-image-v6.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#2563eb">
+<link rel="preload" href="vendor/fonts/ClashGrotesk-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="vendor/fonts/ClashGrotesk-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css?v=20261117c">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://muhasebepaketi.com.tr/rehber-ofis-sifre-yonetimi.html#makale",
+   "headline": "Muhasebe Ofisinde Şifre Yönetimi: Ortak Excel'den Rol Bazlı Kasaya Nasıl Geçilir?",
+   "description": "GİB, SGK, Luca ve mükellef şifrelerini paylaşılan Excel veya kâğıttan rol bazlı bir kasaya taşımanın yolu: risk, geçiş adımları, rol belirleme, personel ayrılışı.",
+   "inLanguage": "tr",
+   "author": { "@id": "https://muhasebepaketi.com.tr/#kurulus" },
+   "publisher": { "@id": "https://muhasebepaketi.com.tr/#kurulus" },
+   "image": "https://muhasebepaketi.com.tr/og-image-v6.png",
+   "datePublished": "2026-12-03",
+   "dateModified": "2026-12-03"
+  },
+  {
+   "@type": "Organization",
+   "@id": "https://muhasebepaketi.com.tr/#kurulus",
+   "name": "Muhasebe Paketi",
+   "url": "https://muhasebepaketi.com.tr/"
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Excel'deki VKN/TC listesini doğrudan içe aktarabilir miyim?",
+     "acceptedAnswer": { "@type": "Answer", "text": "Evet. İçe aktarma sırasında VKN/TC sağlama basamağı denetlenir ve hatalı satırlar önce liste olarak gösterilir; geçerli kayıtlar aktarılır, mevcut kayıtların üzerine yazılmaz." }
+    },
+    {
+     "@type": "Question",
+     "name": "Asistan kopyaladığı şifreyi başka bir yere yapıştırabilir mi?",
+     "acceptedAnswer": { "@type": "Answer", "text": "Evet, kopyalama ile yapıştırma arasındaki 30 saniyelik pencerede yapıştırabilir; kasa bunu teknik olarak engellemez. Sağladığı şey, o süre dolduğunda panoda şifrenin iz bırakmamasıdır — rol kısıtı (asistanın şifreyi ekranda hiç görememesi) ile birlikte çalışır." }
+    },
+    {
+     "@type": "Question",
+     "name": "Aynı kasa birden fazla bilgisayarda kullanılabilir mi?",
+     "acceptedAnswer": { "@type": "Answer", "text": "Hayır. Kasa dosyası tek bilgisayarda tutulur ve oradan çıkmaz; ikinci bir bilgisayar için ayrı bir kasa ve ayrı bir lisans gerekir. Birden fazla cihaz için senkronize, tek bir bulut kasa yoktur." }
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body>
+
+<header class="wrap">
+  <nav class="nav" aria-label="Ana menü">
+    <a class="nav__mark link" href="index.html">Muhasebe Paketi</a>
+    <div class="nav__links">
+      <a class="link" href="kdv.html">KDV Çapraz Kontrol</a>
+      <a class="link" href="mizan.html">Luca Mizan</a>
+      <a class="link" href="sgk.html">SGK E-Kesinti</a>
+      <a class="link" href="kasa.html">Ofis Kasası</a>
+      <a class="link hide-phone" href="index.html#fiyatlar">Fiyatlar</a>
+      <a class="link" href="indir/">İndir</a>
+      <a class="link" href="index-en.html" lang="en">English</a>
+    </div>
+  </nav>
+</header>
+
+<main id="ust">
+
+  <section class="hero">
+    <div class="hero__inner wrap">
+      <div class="hero__copy">
+        <h1 class="display"><span class="line"><span data-line style="--i:0">Ortak Excel'den rol bazlı</span></span><span class="line"><span data-line style="--i:1">kasaya nasıl geçilir?</span></span></h1>
+        <p class="lead" data-rise style="--i:3">GİB, SGK, Luca ve mükellef sistemlerinin şifreleri çoğu büroda paylaşılan bir Excel'de veya not defterinde durur: kimin bildiği, kimin kullandığı, personel ayrılınca kimin değiştirdiği izlenmez. Bu rehber geçişi üç adımda anlatır: mevcut listeyi hazırlama, rol belirleme, ayrılan personel için kapatma.</p>
+        <div class="hero__actions" data-rise style="--i:4">
+          <a class="button" href="indir/" data-press>İndir</a>
+          <a class="link" href="#risk">Neden önemli?</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section wrap" id="risk">
+    <h2 class="head">Paylaşılan Excel'in göremediğiniz maliyeti</h2>
+    <p>Bir şifre Excel'de veya WhatsApp sohbetinde durduğunda üç soru cevapsız kalır: <b>kim gördü</b> (dosyayı açan herkes), <b>kim kullandı</b> (iz yok) ve <b>ayrılan personel yanında ne götürdü</b> (bilinmez — şifre değiştirilmediği sürece hâlâ geçerlidir). Dosya bir kez kopyalandığında (e-posta eki, USB, kişisel bulut) kontrol tamamen kaybolur. Rol bazlı bir kasa bu üç soruyu baştan cevaplı hale getirir: her kayıt kimin eklediğiyle, her kullanım kimin yaptığıyla kayıt geçer.</p>
+  </section>
+
+  <section class="section wrap" id="hazirlik">
+    <h2 class="head">1. Mevcut listeyi hazırlayın</h2>
+    <p>Elinizdeki dağınık listeyi (Excel, not defteri, kişisel şifre yöneticisi) dört sütuna indirin: <b>ünvan</b>, <b>VKN veya TC</b>, <b>kullanıcı kodu</b>, <b>parola</b>. İçe aktarma sırasında VKN/TC'nin sağlama basamağı denetlenir; hatalı satırlar önce ayrı listelenir, geçerli olanlar aktarılır — mevcut kayıtların üzerine yazılmaz. Listeyi temizlerken en sık karşılaşılan sorun aynı mükellef için birden fazla, güncelliği belirsiz satırdır; içe almadan önce tekilleştirmek geçişi hızlandırır.</p>
+  </section>
+
+  <section class="section wrap" id="roller">
+    <h2 class="head">2. Rolü belirleyin</h2>
+    <p>Üç rol vardır, her biri farklı bir soruya cevap verir:</p>
+    <ul>
+      <li><b>Yönetici:</b> operatörleri ekler, siler, tüm kayıtları yönetir. Genellikle büro sahibi.</li>
+      <li><b>Yetkili:</b> şifreyi ekranda görebilir ve kullanabilir. Dosya üzerinde doğrudan çalışan, deneyimli personel.</li>
+      <li><b>Asistan:</b> şifreyi kullanır ama hiçbir ekranda göremez; kopyalama düğmesi bile asistana görünmez. Stajyer, yeni başlayan veya dışarıdan geçici destek için.</li>
+    </ul>
+    <p>Kural basit: bir kişinin şifreyi <i>görmesi</i> gerekmiyorsa, asistan rolü yeterlidir. Görmesi gerçekten gerekiyorsa yetkili rolü verilir — "güvenli taraf" diye herkese yetkili rolü vermek, kasanın asıl faydasını götürür.</p>
+  </section>
+
+  <section class="section wrap" id="gunluk">
+    <h2 class="head">3. Günlük kullanım alışkanlığı</h2>
+    <p>Şifre tek tıkla kopyalanır; 30 saniye sonra panonun üstüne nötr bir satır yazılır, şifre orada kalmaz. Masadan kalkıldığında kasa kendiliğinden kilitlenmesi için boşta kalma süresi 5, 10 veya 30 dakika olarak ayarlanabilir — paylaşılan bir bilgisayarda kısa süre, kişisel bilgisayarda uzun süre mantıklıdır. Kim hangi kaydı ne zaman açtı, kim eklendi — hepsi denetim günlüğünde adla yazar; bu günlük KVKK talebi geldiğinde tek tıkla yazdırılabilir özet olarak çıkar.</p>
+  </section>
+
+  <section class="section wrap" id="ayrilma">
+    <h2 class="head">Personel ayrıldığında: dört adımlık kapanış</h2>
+    <ol>
+      <li><b>Operatörü silin.</b> Kasa diğer ekip için çalışmaya devam eder; geçmiş kayıtlar kaybolmaz.</li>
+      <li><b>Paylaştığı sistemleri listeleyin.</b> Denetim günlüğü o kişinin hangi kayıtları açtığını gösterir — şifre değişikliği önceliğini buradan çıkarın.</li>
+      <li><b>Kritik şifreleri değiştirin.</b> Kasa dışında da bilinen (ayrılan kişinin ezbere bildiği) şifreler için bu adım atlanamaz; kasa geçmişi bilmeyi engellemez, yalnız yeni erişimi keser.</li>
+      <li><b>Yedeği güncel tutun.</b> Operatör silme gibi değişikliklerden sonra yeni bir yedek almak, eski bir yedeğe dönüldüğünde ayrılan kişinin hâlâ operatör görünmesini önler.</li>
+    </ol>
+  </section>
+
+  <section class="section wrap" id="otomatik">
+    <h2 class="head">Kasanın kendisi: Ofis Kasası</h2>
+    <p>Yukarıdaki adımların tamamı <a class="link" href="kasa.html">Ofis Kasası</a> üzerinde çalışır — Excel veya kâğıdı tek bir şifreli dosyaya taşıyan, rolleri uygulayan ve denetim günlüğünü kendisi tutan uygulama bu. Kasa dosyası ofisin bilgisayarından çıkmaz, sunucuya hiçbir şey gitmez; isterseniz Chrome eklentisiyle seçtiğiniz kaydı tarayıcıya güvenle doldurabilirsiniz.</p>
+    <div class="hero__actions">
+      <a class="button" href="indir/" data-press>Muhasebe Paketini indir</a>
+      <a class="link" href="kasa.html">Ofis Kasası'nı incele</a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <nav aria-label="Alt menü">
+    <a class="link" href="index.html">Muhasebe Paketi</a>
+    <a class="link" href="kdv.html">KDV Çapraz Kontrol</a>
+    <a class="link" href="mizan.html">Luca Mizan</a>
+    <a class="link" href="sgk.html">SGK E-Kesinti</a>
+    <a class="link" href="kasa.html">Ofis Kasası</a>
+    <a class="link" href="indir/">İndir</a>
+    <a class="link" href="lisans.html">Lisans</a>
+    <a class="link" href="kvkk.html">KVKK</a>
+    <a class="link" href="mesafeli-satis.html">Mesafeli satış</a>
+    <a class="link" href="iade.html">İade</a>
+  </nav>
+  <span class="muted">© 2026 Arda Ekiz — Bu sitede yalnızca ziyaret sayısı için Google Analytics kullanılır; reklam/takip çerezi yok.</span>
+</footer>
+
+<script src="vendor/gsap.min.js" defer></script>
+<script src="vendor/ScrollTrigger.min.js" defer></script>
+<script src="scene.js" defer></script>
+<script src="app.js" defer></script>
+</body>
+</html>
