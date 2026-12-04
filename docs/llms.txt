@@ -8,7 +8,7 @@
 - [SGK E-Kesinti](https://muhasebepaketi.com.tr/sgk.html): Tarımsal kesinti bildirimlerini Excel'den okuyup SGK TAKEP ekranına üretici üretici girer. Yıllık 6.900 ₺.
 - [Ofis Kasası](https://muhasebepaketi.com.tr/kasa.html): GİB, SGK ve Luca personel şifrelerini ofisin bilgisayarındaki şifreli kasada tutar; rol bazlı erişim (yönetici/yetkili/asistan) ve denetim günlüğü içerir. Diğer üç uygulamadan ayrı kurulur. Yıllık 4.900 ₺.
 - [Mevzuat Radarı](https://muhasebepaketi.com.tr/radar.html): Resmî Gazete, SGK duyuruları ve mesleki haberleri toplar, konuya göre süzer; beyanname ve ödeme günlerini hatırlatır. Ayrı kurulur. Yıllık 3.900 ₺.
-- [Beş uygulama birlikte](https://muhasebepaketi.com.tr/index.html#fiyatlar): KDV + Mizan + SGK + Ofis Kasası + Mevzuat Radarı, tek anahtar, tek fatura. Finansal Hesaplayıcı dahil. Yıllık 23.900 ₺.
+- [Altı uygulama birlikte](https://muhasebepaketi.com.tr/index.html#fiyatlar): KDV + Mizan + SGK + Ofis Kasası + Mevzuat Radarı, tek anahtar, tek fatura. Finansal Hesaplayıcı hediye olarak dahil (toplam altı uygulama). Yıllık 23.900 ₺.
 
 ## Satın Alma ve İndirme
 - [Satın Al](https://muhasebepaketi.com.tr/satin-al.html)
