@@ -48,7 +48,7 @@
   background: var(--night); color: #fff;
   padding-top: clamp(2.5rem, 5vw, 4.5rem);
   margin-top: -1px;
-  overflow: hidden;
+  overflow: clip;
 }
 .h-hero::before { /* ızgara */
   content: ""; position: absolute; inset: 0; z-index: -2; pointer-events: none;
@@ -149,7 +149,7 @@
 .h-window .hero__launch-top { padding: 0 0.2rem 0 0.4rem; }
 .h-window .hero__launch-note { color: #c9d2e4; }
 .h-window .senaryo button { border-radius: 999px; min-height: 38px; }
-.h-window .kabuk { margin-top: 0.9rem; border-radius: 12px; overflow: hidden; box-shadow: none; }
+.h-window .kabuk { margin-top: 0.9rem; border-radius: 12px; overflow: clip; box-shadow: none; }
 @media (hover: hover) and (pointer: fine) {
   .h-hero__visual:hover .h-window.hero__launch { transform: rotateY(-3deg) rotateX(1deg); }
 }
@@ -180,7 +180,7 @@
 .h-marquee {
   border-top: 1px solid var(--line-dark);
   background: rgba(255,255,255,0.02);
-  overflow: hidden; padding-block: 1.1rem;
+  overflow: clip; padding-block: 1.1rem;
   -webkit-mask-image: linear-gradient(90deg, transparent, #000 10%, #000 90%, transparent);
   mask-image: linear-gradient(90deg, transparent, #000 10%, #000 90%, transparent);
 }
@@ -227,7 +227,7 @@
   grid-auto-rows: minmax(0, auto);
 }
 .h-tile {
-  position: relative; overflow: hidden;
+  position: relative; overflow: clip;
   display: flex; flex-direction: column;
   padding: clamp(1.4rem, 2.4vw, 2rem);
   border-radius: var(--r-lg);
@@ -251,7 +251,7 @@
 .h-go span { display: inline-block; transition: transform 200ms var(--ease-out); }
 .h-shot {
   display: block; margin: 1.4rem calc(-1 * clamp(1.4rem, 2.4vw, 2rem)) 0 0;
-  border-radius: 12px 0 0 0; overflow: hidden;
+  border-radius: 12px 0 0 0; overflow: clip;
   box-shadow: 0 0 0 1px rgba(15, 23, 42, 0.08), 0 18px 40px rgba(15, 23, 42, 0.14);
 }
 .h-shot img { display: block; width: 100%; height: auto; transition: transform 600ms var(--ease-out); }
@@ -308,7 +308,7 @@
 .h-art--radar i:nth-child(3) { left: 40%; top: 72%; }
 
 /* ---------- 3 adım ---------- */
-.h-steps-wrap { background: var(--night); color: #fff; position: relative; overflow: hidden; isolation: isolate; }
+.h-steps-wrap { background: var(--night); color: #fff; position: relative; overflow: clip; isolation: isolate; }
 .h-steps-wrap::before {
   content: ""; position: absolute; z-index: -1; left: 50%; top: -40%; width: 1200px; height: 800px; transform: translateX(-50%);
   background: radial-gradient(closest-side, rgba(37, 99, 235, 0.35), transparent 70%);
@@ -337,7 +337,7 @@
 /* ---------- fiyatlar ---------- */
 .h-pricing { display: grid; grid-template-columns: 1.55fr 1fr; gap: 1rem; align-items: stretch; }
 .h-deal {
-  position: relative; overflow: hidden; isolation: isolate;
+  position: relative; overflow: clip; isolation: isolate;
   padding: clamp(1.8rem, 3.4vw, 3rem); border-radius: var(--r-lg);
   background: linear-gradient(150deg, #1d4ed8 0%, #2563eb 45%, #3b82f6 100%); color: #fff;
   box-shadow: 0 30px 70px rgba(37, 99, 235, 0.35);
@@ -389,7 +389,7 @@
 
 /* ---------- kapanış ---------- */
 .h-final {
-  position: relative; overflow: hidden; isolation: isolate;
+  position: relative; overflow: clip; isolation: isolate;
   margin-inline: var(--margin); border-radius: 32px;
   background: linear-gradient(135deg, #1e40af 0%, #2563eb 50%, #0ea5e9 130%);
   color: #fff; text-align: center;
@@ -452,3 +452,13 @@
   .h-float--a { bottom: -1.6rem; }
 }
 html:has(.home) { scroll-padding-top: 80px; }
+
+/* altı uygulama: hediye hesaplayıcı lisanstan bağımsız hep açık */
+.kabuk__st--hep { display: grid; grid-template-rows: auto 1fr auto; gap: 7px; }
+.kabuk__row .kabuk__st--hep { grid-template-rows: none; grid-auto-flow: column; align-items: center; }
+@media (min-width: 64.01em) {
+  .h-window .kabuk--yan .kabuk__cards { grid-template-columns: repeat(3, 1fr); gap: 10px; }
+  .h-window .kabuk__card { padding: 12px; }
+  .h-window .kabuk__desc { font-size: 11.5px; }
+}
+.h-window .kabuk__row .kabuk__btn { padding: 0 16px; height: 32px; }
