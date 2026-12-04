@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-YXSJMD8PM2"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-YXSJMD8PM2');
+</script>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://www.google-analytics.com https://www.googletagmanager.com; media-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'"><meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Financial Calculator · 20 calculation modes, offline</title>
+<meta name="description" content="VAT, withholding tax, VAT withholding, stamp and property tax, loan instalments, compound interest: 20 calculation modes in one console. Offline; a free gift from the Accounting Suite.">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="canonical" href="https://muhasebepaketi.com.tr/finansal-hesaplayici-en.html">
+<link rel="alternate" hreflang="tr" href="https://muhasebepaketi.com.tr/finansal-hesaplayici.html">
+<link rel="alternate" hreflang="en" href="https://muhasebepaketi.com.tr/finansal-hesaplayici-en.html">
+<link rel="alternate" hreflang="x-default" href="https://muhasebepaketi.com.tr/finansal-hesaplayici.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Muhasebe Paketi">
+<meta property="og:locale" content="en_US">
+<meta property="og:url" content="https://muhasebepaketi.com.tr/finansal-hesaplayici-en.html">
+<meta property="og:title" content="Financial Calculator · 20 calculation modes, offline">
+<meta property="og:description" content="VAT, withholding tax, VAT withholding, stamp and property tax, loan instalments, compound interest: 20 calculation modes in one console. Offline; a free gift from the Accounting Suite.">
+<meta property="og:image" content="https://muhasebepaketi.com.tr/og-fh.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Financial Calculator interface: mode list, workspace and result panel">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:url" content="https://muhasebepaketi.com.tr/finansal-hesaplayici-en.html">
+<meta name="twitter:image" content="https://muhasebepaketi.com.tr/og-fh.png">
+<meta name="theme-color" content="#2563eb">
+<link rel="preload" href="vendor/fonts/ClashGrotesk-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="vendor/fonts/ClashGrotesk-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css?v=20261117c">
+<style>
+.hero--paket .hero__copy { grid-column: 1 / span 8; }
+.hero--paket .hero__aside {
+  grid-column: 9 / span 4; align-self: end;
+  background: var(--deep); color: #ffffff;
+  clip-path: polygon(0 44px, 44px 0, 100% 0, 100% 100%, 0 100%); /* sayfanın tek kesik köşe imzası (koyu çapa) */
+  padding: 2.2rem 1.6rem 1.6rem 2rem; position: relative;
+}
+.hero--paket .hero__aside::before {
+  content: ""; position: absolute; inset: 0; z-index: 0; pointer-events: none;
+  background: radial-gradient(26rem 15rem at 82% -18%, rgba(110, 150, 250, 0.30), rgba(15, 23, 42, 0) 62%), /* taste-skill-ignore */
+              radial-gradient(20rem 14rem at -10% 115%, rgba(125, 165, 255, 0.10), rgba(15, 23, 42, 0) 55%); /* taste-skill-ignore */
+}
+.hero--paket .hero__aside > * { position: relative; z-index: 1; }
+.hero--paket .hero__aside .name { font-size: var(--step-small); font-weight: 500; color: var(--accent-soft); }
+.hero--paket .hero__aside .figure {
+  font-family: var(--font-display); font-size: clamp(2.75rem, 4.4vw, 4.25rem);
+  line-height: 1; letter-spacing: -0.03em; margin-top: 0.5rem;
+  display: flex; align-items: baseline; gap: 0.4rem;
+}
+.hero--paket .hero__aside .figure small { font-family: var(--font-text); font-size: 0.875rem; color: var(--accent-soft); letter-spacing: 0; }
+.hero--paket .hero__aside .was { margin-top: 0.35rem; font-size: var(--step-small); color: rgba(255, 255, 255, 0.85); }
+.hero--paket .hero__aside .go { display: inline-flex; margin-top: 1rem; font-size: var(--step-small); color: #ffffff; }
+@media (max-width: 64em) {
+  .hero--paket .hero__copy { grid-column: 1 / -1; }
+  .hero--paket .hero__aside { grid-column: 1 / -1; margin-top: 2rem; }
+}
+.runin__col { grid-column: 1 / span 7; }
+.runin__gorsel { grid-column: 8 / span 5; align-self: start; }
+@media (max-width: 64em) {
+  .runin__col { grid-column: 1 / -1; }
+  .runin__gorsel { grid-column: 1 / -1; margin-top: 2rem; }
+}
+/* 20 mod listesi: adlar uygulamadakiyle birebir ayni */
+.modlar { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.6rem 1.4rem; margin-top: 1.75rem; padding: 0; list-style: none; }
+.modlar li { border-top: 1px solid var(--rule); padding: 0.7rem 0 0.15rem; font-size: var(--step-small); }
+.modlar li b { font-weight: 500; }
+@media (max-width: 64em) { .modlar { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 480px) { .modlar { grid-template-columns: 1fr; } }
+</style>
+<script src="js-baslat.js"></script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "SoftwareApplication",
+ "@id": "https://muhasebepaketi.com.tr/finansal-hesaplayici-en.html#uygulama",
+ "name": "Financial Calculator",
+ "applicationCategory": "BusinessApplication",
+ "operatingSystem": "Windows 10 / 11",
+ "url": "https://muhasebepaketi.com.tr/finansal-hesaplayici-en.html",
+ "image": "https://muhasebepaketi.com.tr/og-fh.png",
+ "description": "An offline desktop app for Turkish financial calculations: 20 calculation modes, period archive, account cards, tax calendar, e-invoice CSV import, secure backup and restore. A gift module of the Accounting Suite; free forever.",
+ "inLanguage": "en",
+ "isPartOf": {
+  "@type": "SoftwareApplication",
+  "name": "Muhasebe Paketi"
+ },
+ "offers": {
+  "@type": "Offer",
+  "name": "Free forever",
+  "price": "0",
+  "priceCurrency": "TRY",
+  "availability": "https://schema.org/InStock",
+  "url": "https://muhasebepaketi.com.tr/finansal-hesaplayici-en.html"
+ }
+}
+</script>
+</head>
+<body>
+
+<header class="wrap">
+  <nav class="nav" aria-label="Main menu">
+    <a class="nav__mark link" href="index-en.html">Accounting Suite</a>
+    <div class="nav__links">
+      <a class="link" href="kdv-en.html">KDV Cross-Check</a>
+      <a class="link" href="mizan-en.html">Luca Trial Balance Check</a>
+      <a class="link" href="sgk-en.html">SGK Withholding</a>
+      <a class="link" href="kasa-en.html">Office Safe</a>
+      <a class="link hide-phone" href="radar-en.html">Mevzuat Radar</a>
+      <a class="link" href="finansal-hesaplayici-en.html" aria-current="page">Financial Calculator</a>
+      <a class="link hide-phone" href="index-en.html#fiyatlar">Pricing</a>
+      <a class="link" href="indir-en/">Download</a>
+      <a class="link" href="finansal-hesaplayici-en.html">Türkçe</a>
+    </div>
+  </nav>
+</header>
+
+<main id="ust">
+
+  <!-- ================= BAŞLIK ================= -->
+  <section class="hero hero--paket">
+    <div class="hero__inner wrap">
+      <div class="hero__copy">
+        <p class="tag" data-rise style="--i:0">A free tool for instant VAT, withholding and interest calculations</p>
+        <h1 class="display lines">
+          <span class="line"><span data-line style="--i:1">Twenty modes,</span></span>
+          <span class="line"><span data-line style="--i:2">instant results.</span></span>
+        </h1>
+        <p class="lead" data-rise style="--i:4">VAT, withholding tax, VAT withholding, stamp and property tax, loan instalments, compound interest, period VAT... You see the result the moment you type the number. No internet connection needed; your calculations and data stay on your device.</p>
+        <div class="hero__actions" data-rise style="--i:5">
+          <a class="button" href="https://indir.muhasebepaketi.com.tr/Finansal-Hesaplayici-kurulum.exe" data-press>Download free</a>
+          <a class="link" href="index-en.html#fiyatlar">See the bundle</a>
+        </div>
+        <p class="hero__meta small muted" data-rise style="--i:6">SHA-256 verified install and updates · Windows 10 and 11 · The interface is in Turkish</p>
+      </div>
+      <aside class="hero__aside" data-rise style="--i:5">
+        <p class="name">Financial Calculator</p>
+        <p class="figure">0 <small>TL · free forever</small></p>
+        <p class="was">No gate, no trial period. Included as a gift module in the Accounting Suite; also installs on its own.</p>
+        <a class="link go" href="index-en.html#fiyatlar">Bundle and pricing</a>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ================= NASIL CALISIR ================= -->
+  <section class="section runin wrap" id="nasil">
+    <div class="runin__col">
+      <h2 class="head">Type the number, the result appears at once.</h2>
+      <p class="run" data-reveal><b>Pick a mode.</b> From the side menu or the Ctrl+K palette: VAT Calculation, Withholding Tax, VAT Withholding, Stamp Tax, Loan Instalment... Every mode comes with its fields ready; no formulas to fiddle with.</p>
+      <p class="run" data-reveal><b>Exact to the kuruş.</b> Money maths runs with decimal precision and proper rounding rules; the two decimal places are a promise, not an approximation.</p>
+      <p class="run" data-reveal><b>Nothing gets lost.</b> Every calculation goes into history; with the period archive and yearly summary your month-end is ready. Account cards, a tax calendar and e-invoice CSV import live in the same console.</p>
+      <p class="run" data-reveal><b>Works alongside you.</b> It can stay on screen as a small always-on-top widget, you print your output, and you back up and move your data to another device. Updates come in one click, SHA-256 verified.</p>
+      </div>
+      <aside class="runin__gorsel">
+        <figure class="shot">
+          <picture><source type="image/webp" srcset="ekran-fh.webp"><img src="ekran-fh.png" alt="Financial Calculator main screen: the 20 modes on the left, the VAT Calculation workspace in the middle, the result panel on the right — with sample values" width="1360" height="850" loading="eager" fetchpriority="high"></picture>
+          <figcaption class="caption small">Main screen: modes on the left, workspace in the middle, result and breakdown on the right; the screenshot is from the real app (Turkish interface).</figcaption>
+        </figure>
+      </aside>
+  </section>
+
+  <!-- ================= MODLAR ================= -->
+  <section class="section wrap" id="modlar">
+    <div class="pricing__head">
+      <h2 class="head">Twenty modes,<br>all in the install.</h2>
+      <div class="pricing__side">
+        <p class="lead muted">Mode names below are translated from the Turkish names in the app. New modes arrive with updates, and the app tells you when an update is available.</p>
+        <p class="tag">No paid add-ons — all of it is free</p>
+      </div>
+    </div>
+    <ul class="modlar">
+      <li><b>VAT Calculation</b></li>
+      <li><b>VAT Comparison</b></li>
+      <li><b>Period VAT</b></li>
+      <li><b>VAT Withholding</b></li>
+      <li><b>Withholding Tax</b></li>
+      <li><b>Net → Gross</b></li>
+      <li><b>Stamp Tax</b></li>
+      <li><b>Property Tax</b></li>
+      <li><b>Margin → Sale Price</b></li>
+      <li><b>Markup → Price</b></li>
+      <li><b>Percentage</b></li>
+      <li><b>Chained Discount</b></li>
+      <li><b>Price Label</b></li>
+      <li><b>Loan Instalment</b></li>
+      <li><b>Compound Interest</b></li>
+      <li><b>Simple Interest</b></li>
+      <li><b>Late Payment Interest</b></li>
+      <li><b>Depreciation</b></li>
+      <li><b>Currency Conversion</b></li>
+      <li><b>Batch Calculation</b></li>
+    </ul>
+  </section>
+
+  <!-- ================= HEDIYE ================= -->
+  <section class="section wrap" id="hediye">
+    <div class="pricing__head">
+      <h2 class="head">Free because it's a gift.</h2>
+      <div class="pricing__side">
+        <p class="lead muted">The Financial Calculator is a permanent gift from the Accounting Suite: we did not tie it to a gate, a credit card or a trial period. Use it as much as you like.</p>
+        <p class="tag">Installs on its own · the same gift comes with the bundle</p>
+      </div>
+    </div>
+    <p class="run" data-reveal><b>If you want to automate the work:</b> <a class="link" href="kdv-en.html">KDV Cross-Check</a> compares your invoices with the ledger, <a class="link" href="mizan-en.html">Luca Trial Balance Check</a> checks the trial balance account by account, and <a class="link" href="sgk-en.html">SGK Withholding</a> enters a hundred producers into TAKEP from a single Excel. All three share one installer and are licensed module by module.</p>
+  </section>
+
+  <!-- ================= CTA ================= -->
+  <section class="cta">
+    <div class="cta__grid wrap">
+      <h2>Get the console<br>for free.</h2>
+      <div class="cta__side">
+        <p>One installer, calculations that need no internet. If you don't like it, removing it is one click too.</p>
+        <a class="button button--stage" href="https://indir.muhasebepaketi.com.tr/Finansal-Hesaplayici-kurulum.exe" data-press>Download free</a>
+        <a class="link" href="#iletisim">Write to us with questions</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= ILETISIM ================= -->
+  <section class="contact wrap" id="iletisim">
+    <div class="contact__grid">
+      <div class="contact__col">
+        <p class="contact__prompt"><span>Like the calculator?</span><span class="soft">Write to us if you have a question.</span></p>
+        <form class="contact__form" novalidate data-subject="Financial Calculator: questions">
+          <div class="contact__field">
+            <label class="sr-only" for="eposta">Your e-mail address</label>
+            <input class="field" id="eposta" name="eposta" type="email" placeholder="Your e-mail address" required>
+            <button class="contact__send" type="submit" aria-label="Send">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </button>
+          </div>
+          <p class="contact__error small" role="alert" hidden></p>
+          <p class="contact__next small muted">Pressing Send opens your e-mail app.</p>
+        </form>
+      </div>
+      <dl class="contact__rows">
+        <div><dt>Phone</dt><dd><a class="link" href="tel:+905462083854">+90 546 208 38 54</a></dd></div>
+        <div><dt>E-mail</dt><dd><a class="link" href="mailto:info@muhasebepaketi.com.tr">info@muhasebepaketi.com.tr</a></dd></div>
+        <div><dt>Price</dt><dd class="nums">Free forever</dd></div>
+      </dl>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <nav aria-label="Footer menu">
+    <a class="link" href="index-en.html">Accounting Suite</a>
+    <a class="link" href="kdv-en.html">KDV Cross-Check</a>
+    <a class="link" href="mizan-en.html">Luca Trial Balance Check</a>
+    <a class="link" href="sgk-en.html">SGK Withholding</a>
+    <a class="link" href="kasa-en.html">Office Safe</a>
+    <a class="link" href="radar-en.html">Mevzuat Radar</a>
+    <a class="link" href="finansal-hesaplayici-en.html" aria-current="page">Financial Calculator</a>
+    <a class="link" href="indir-en/">Download</a>
+    <a class="link" href="#iletisim">Support</a>
+    <a class="link" href="index-en.html#fiyatlar">Pricing</a>
+    <a class="link" href="kvkk-en.html">KVKK</a>
+    <a class="link" href="mesafeli-satis-en.html">Distance sales</a>
+    <a class="link" href="iade-en.html">Refunds</a>
+    <a class="link" href="lisans-en.html">License agreement</a>
+    <a class="link" href="finansal-hesaplayici-en.html">Türkçe</a>
+  </nav>
+  <span class="muted">© 2026 Arda Ekiz · Only Google Analytics is used to count visits; no advertising or tracking cookies.</span>
+  <span class="end"><a class="link" href="https://indir.muhasebepaketi.com.tr/Finansal-Hesaplayici-kurulum.exe">Download</a></span>
+</footer>
+
+<script src="vendor/gsap.min.js" defer></script>
+<script src="vendor/ScrollTrigger.min.js" defer></script>
+<script src="app.js" defer></script>
+</body>
+</html>
