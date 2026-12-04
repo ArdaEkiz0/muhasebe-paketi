@@ -39,6 +39,7 @@
 <link rel="preload" href="vendor/fonts/ClashGrotesk-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="vendor/fonts/ClashGrotesk-600.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css?v=20261126a">
+<link rel="stylesheet" href="home.css?v=20261204a">
 <script src="js-baslat.js"></script>
 <script type="application/ld+json">
 {
@@ -198,62 +199,65 @@
 
 <style>.tanitim__video{width:100%;max-width:960px;height:auto;aspect-ratio:16/9;display:block;margin-top:1.75rem;border-radius:var(--radius);background:#0a0f1c}</style>
 </head>
-<body>
+<body class="home">
 
-<header class="wrap">
-  <nav class="nav" aria-label="Ana menü">
-    <a class="nav__mark link" href="index.html">Muhasebe Paketi</a>
+<a class="skip" href="#ust">İçeriğe geç</a>
+
+<header class="h-top">
+  <nav class="nav wrap" aria-label="Ana menü">
+    <a class="nav__mark link" href="index.html"><img src="favicon.svg" alt="" width="28" height="28"> Muhasebe Paketi</a>
     <div class="nav__links">
-      <a class="link" href="kdv.html">KDV Çapraz Kontrol</a>
-      <a class="link" href="mizan.html">Luca Mizan</a>
-      <a class="link" href="sgk.html">SGK E-Kesinti</a>
-      <a class="link" href="kasa.html">Ofis Kasası</a>
-      <a class="link" href="finansal-hesaplayici.html">Finansal Hesaplayıcı</a>
-      <a class="link" href="index.html#fiyatlar">Fiyatlar</a>
-      <a class="link" href="satin-al.html">Satın al</a>
-      <a class="link" href="indir/">İndir</a>
+      <a class="link hide-phone" href="kdv.html">KDV</a>
+      <a class="link hide-phone" href="mizan.html">Luca Mizan</a>
+      <a class="link hide-phone" href="sgk.html">SGK</a>
+      <a class="link hide-phone" href="kasa.html">Ofis Kasası</a>
+      <a class="link hide-phone" href="radar.html">Mevzuat Radarı</a>
+      <a class="link hide-phone" href="finansal-hesaplayici.html">Hesaplayıcı</a>
+      <a class="link" href="#fiyatlar">Fiyatlar</a>
+      <a class="link hide-phone" href="satin-al.html">Satın al</a>
       <a class="link" href="https://lisans.muhasebepaketi.com.tr" rel="noopener">Lisansım</a>
-      <a class="link" href="index-en.html" lang="en">English</a>
+      <a class="link" href="index-en.html" lang="en">EN</a>
+      <a class="h-pill" href="indir/">İndir</a>
     </div>
   </nav>
 </header>
 
 <main id="ust">
 
-  <!-- ================= BAŞLIK ================= -->
-  <section class="hero">
-    <div class="hero__inner wrap">
-      <div class="hero__copy">
-        <p class="tag" data-rise style="--i:0">Mali müşavir ofisi için beş masaüstü program</p>
-        <h1 class="display lines">
-          <span class="line"><span data-line style="--i:1">Beş program,</span></span>
-          <span class="line"><span data-line style="--i:2">saatler süren kontrolü bitirir.</span></span>
-        </h1>
-        <p class="lead" data-rise style="--i:3">Tek menüden açılır, her biri kendi işini yapar:</p>
-        <ul class="plan__feats" data-rise style="--i:4">
-          <li><span><b>KDV Çapraz Kontrol</b> — faturayı muavine karşı süzer</span></li>
-          <li><span><b>Luca Mizan Kontrol</b> — mizanı 12 kuralla test eder</span></li>
-          <li><span><b>SGK E-Kesinti</b> — bildirim girişini otomatik yürütür</span></li>
-          <li><span><b>Ofis Kasası</b> — ofisin şifrelerini korur</span></li>
-          <li><span><b>Mevzuat Radarı</b> — Resmî Gazete, SGK ve haberleri her sabah süzer</span></li>
+  <!-- ================= HERO ================= -->
+  <section class="h-hero">
+    <div class="h-hero__glow" aria-hidden="true"></div>
+    <div class="h-hero__grid wrap">
+      <div class="h-hero__copy">
+        <p class="h-eyebrow" data-rise style="--i:0"><span class="h-dot" aria-hidden="true"></span>Mali müşavir ofisleri için</p>
+        <h1 class="h-title" data-rise style="--i:1">Kontrolü program yapsın.<br><span class="h-grad">Siz rahat imzalayın.</span></h1>
+        <p class="h-sub" data-rise style="--i:2">KDV, mizan, SGK, şifreler ve mevzuat. <b>5 program, tek anahtar.</b></p>
+        <div class="h-actions" data-rise style="--i:3">
+          <a class="h-btn h-btn--main" href="https://indir.muhasebepaketi.com.tr/Muhasebe-Paketi-kurulum.exe" data-press>
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0 4.5-4.5M12 15l-4.5-4.5"/><path d="M5 19h14"/></svg>
+            Ücretsiz indir
+          </a>
+          <a class="h-btn h-btn--glass" href="https://wa.me/905462083854" rel="noopener" data-press>
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 18.8L4 20Z"/></svg>
+            Canlı demo iste
+          </a>
+        </div>
+        <ul class="h-ticks" data-rise style="--i:4">
+          <li>Windows 10 / 11</li>
+          <li>Veriniz bilgisayarınızda kalır</li>
+          <li>Sınırsız mükellef</li>
         </ul>
-        <p class="hero__meta small muted" data-rise style="--i:5">İndirme ücretsiz; kullanmak için ürün anahtarı gerekir.</p>
-        <div class="hero__actions" data-rise style="--i:6">
-          <a class="button" href="https://indir.muhasebepaketi.com.tr/Muhasebe-Paketi-kurulum.exe" data-press>Ücretsiz indir</a>
-          <a class="button button--ghost" href="satin-al.html" data-press>Satın al</a>
-          <a class="link" href="#fiyatlar">Fiyatlara bakın</a>
-        </div>
-        <p class="hero__price nums" data-rise style="--i:7">Beş uygulama birlikte <b>23.900 TL</b> + KDV / yıl · tek tek toplamı 37.500 TL · liste fiyatı <s>34.900 TL</s></p>
-        <p class="hero__meta small muted" data-rise style="--i:8">Windows 10 ve 11’de (64-bit) çalışır · Cihaz başına yıllık lisans · Mükellef sayısında sınır yok · Fiyatlar KDV hariç</p>
       </div>
-      <div class="hero__launch" data-senaryo="lisansli">
-        <div class="hero__launch-top">
-          <p class="hero__launch-note">Uygulama penceresi</p>
-          <div class="senaryo" role="group" aria-label="Lisans durumunu seçin">
-            <button type="button" data-sen="lisansli" aria-pressed="true">Lisanslı</button>
-            <button type="button" data-sen="lisanssiz" aria-pressed="false">Lisanssız</button>
+
+      <div class="h-hero__visual" data-rise style="--i:2">
+        <div class="hero__launch h-window" data-senaryo="lisansli">
+          <div class="hero__launch-top">
+            <p class="hero__launch-note">Uygulama penceresi · deneyin</p>
+            <div class="senaryo" role="group" aria-label="Lisans durumunu seçin">
+              <button type="button" data-sen="lisansli" aria-pressed="true">Lisanslı</button>
+              <button type="button" data-sen="lisanssiz" aria-pressed="false">Lisanssız</button>
+            </div>
           </div>
-        </div>
         <div class="kabuk kabuk--yan" data-ui="kabuk" aria-label="Muhasebe Paketi ana penceresi: sol menü, dört uygulama kartı ve lisans şeridi; seçtiğiniz duruma göre kartlar açık ya da kilitli">
           <div class="kabuk__strip"></div>
           <div class="kabuk__titlebar">
@@ -375,270 +379,245 @@
             </div>
           </div>
         </div>
+        </div>
+        <div class="h-float h-float--a" aria-hidden="true"><span class="h-float__ic">✓</span><span><b>KDV kontrolü bitti</b><small>Farklar listelendi</small></span></div>
+        <div class="h-float h-float--b" aria-hidden="true"><span class="h-float__ic h-float__ic--blue"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h7l4 4v14H7z"/><path d="M10 13h5M10 17h5"/></svg></span><span><b>Mizan raporu hazır</b><small>Excel + PDF</small></span></div>
+      </div>
+    </div>
+
+    <div class="h-marquee" aria-hidden="true">
+      <div class="h-marquee__track">
+        <span>KDV Çapraz Kontrol</span><i>✦</i><span>Luca Mizan Kontrol</span><i>✦</i><span>SGK E-Kesinti</span><i>✦</i><span>Ofis Kasası</span><i>✦</i><span>Mevzuat Radarı</span><i>✦</i><span>Finansal Hesaplayıcı hediye</span><i>✦</i>
+        <span>KDV Çapraz Kontrol</span><i>✦</i><span>Luca Mizan Kontrol</span><i>✦</i><span>SGK E-Kesinti</span><i>✦</i><span>Ofis Kasası</span><i>✦</i><span>Mevzuat Radarı</span><i>✦</i><span>Finansal Hesaplayıcı hediye</span><i>✦</i>
       </div>
     </div>
   </section>
 
-  <!-- ================= MODÜLLER ================= -->
-  <section class="section wrap" id="moduller">
-    <div class="pricing__head">
-      <h2 class="head">Beş ayrı iş,<br>tek fiyat listesi.</h2>
-      <div class="pricing__side">
-        <p class="lead">Modüller birbirine bağlı değil: biri çökse diğerleri çalışmaya devam eder. Lisans kapısı her modülün kendi içinde, o yüzden biri açıkken diğeri kilitli kalabilir. Ofis Kasası ve Mevzuat Radarı bu üç modülden ayrı uygulamalardır; paket anahtar ikisini de açar.</p>
-        <p class="tag">Lisans ürün başına · satın alma WhatsApp veya e-posta ile</p>
-      </div>
+  <!-- ================= GERÇEKLER ŞERİDİ ================= -->
+  <section class="h-facts wrap" aria-label="Kısaca">
+    <div class="h-fact" data-reveal><b class="nums">5</b><span>uygulama</span></div>
+    <div class="h-fact" data-reveal><b class="nums">1</b><span>anahtar</span></div>
+    <div class="h-fact" data-reveal><b>∞</b><span>mükellef</span></div>
+    <div class="h-fact" data-reveal><b class="nums">0</b><span>bulut, veri dışarı çıkmaz</span></div>
+  </section>
+
+  <!-- ================= MODÜLLER (bento) ================= -->
+  <section class="h-sec wrap" id="moduller">
+    <div class="h-head">
+      <p class="h-kicker">Ne yapar?</p>
+      <h2 class="h-h2">Her biri tek bir işi<br><span class="h-under">çok iyi</span> yapar.</h2>
     </div>
 
-    <div class="plans">
-      <article class="plan">
-        <div>
-          <h3 class="plan__name"><a class="link" href="kdv.html">KDV Çapraz Kontrol</a></h3>
-          <p class="plan__for">Satış faturalarınızı muavin defterinizle karşılaştırır; eksik, hatalı ve mükerrer KDV kayıtlarını sonucuyla listeler.</p>
-          <p class="plan__price">
-            <span class="plan__figure">12.900</span>
-            <span class="plan__unit">TL + KDV / yıl</span>
-          </p>
-          <p class="plan__ref">Liste fiyatı <s>19.900 TL</s> + KDV</p>
-          <p class="plan__scope">1 bilgisayar · sınırsız mükellef</p>
-          <ul class="plan__feats">
-            <li>e-Fatura, Excel ve muavin defteri karşılaştırması</li>
-            <li>Excel, PDF ve Ba/Bs raporu</li>
-            <li>Yenilemede aynı kurucu fiyat</li>
-          </ul>
+    <div class="h-bento">
+      <a class="h-tile h-tile--big h-tile--kdv" href="kdv.html" data-reveal>
+        <div class="h-tile__top">
+          <span class="h-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4M10 12l2 2 4-4M10 17h5"/></svg></span>
+          <span class="h-price nums">12.900 TL<small>/yıl</small></span>
         </div>
-        <div class="plan__foot">
-          <a class="button" href="kdv.html" data-press>KDV modülünü inceleyin</a>
-          <p class="plan__micro">Faturalı, havale/EFT · 14 gün koşulsuz iade</p>
-        </div>
-      </article>
+        <h3>KDV Çapraz Kontrol</h3>
+        <p>Faturayı muavine karşı süzer. Eksik, hatalı, mükerrer kayıt saniyede önünüzde.</p>
+        <picture class="h-shot"><source srcset="ekran-uygulama.webp" type="image/webp"><img src="ekran-uygulama.png" alt="KDV Çapraz Kontrol ekranı: fatura ve muavin karşılaştırma sonucu" width="1800" height="1000" loading="lazy" decoding="async"></picture>
+        <span class="h-go">İncele <span aria-hidden="true">→</span></span>
+      </a>
 
-      <article class="plan">
-        <div>
-          <h3 class="plan__name"><a class="link" href="mizan.html">Luca Mizan Kontrol</a></h3>
-          <p class="plan__for">Luca'dan mizanı ve muavin dökümünü çeker, hesap bazında kontrol eder, bulduğunu rapora yazar.</p>
-          <p class="plan__price">
-            <span class="plan__figure">8.900</span>
-            <span class="plan__unit">TL + KDV / yıl</span>
-          </p>
-          <p class="plan__ref">Liste fiyatı <s>12.900 TL</s> + KDV</p>
-          <p class="plan__scope">1 bilgisayar · sınırsız mükellef</p>
-          <ul class="plan__feats">
-            <li>Mizan ve muavin tutarlarını karşılaştırır</li>
-            <li>Hesap bazında uyuşmazlık listesi</li>
-            <li>Rapor çıktısı müşteriye verilebilir</li>
-          </ul>
+      <a class="h-tile h-tile--mizan" href="mizan.html" data-reveal>
+        <div class="h-tile__top">
+          <span class="h-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v16M5 8h14M5 8l-2.5 6a3 3 0 0 0 5 0L5 8Zm14 0-2.5 6a3 3 0 0 0 5 0L19 8ZM8 20h8"/></svg></span>
+          <span class="h-price nums">8.900 TL<small>/yıl</small></span>
         </div>
-        <div class="plan__foot">
-          <a class="button button--ghost" href="mizan.html" data-press>Mizan modülünü inceleyin</a>
-          <p class="plan__micro">Faturalı, havale/EFT · 14 gün koşulsuz iade</p>
-        </div>
-      </article>
+        <h3>Luca Mizan Kontrol</h3>
+        <p>Mizanı 12 kuralla test eder, raporu hazırlar.</p>
+        <picture class="h-shot"><source srcset="ekran-lucamizan-h.webp" type="image/webp"><img src="ekran-lucamizan.png" alt="Luca Mizan Kontrol ekranı" width="1280" height="920" loading="lazy" decoding="async"></picture>
+        <span class="h-go">İncele <span aria-hidden="true">→</span></span>
+      </a>
 
-      <article class="plan">
-        <div>
-          <h3 class="plan__name"><a class="link" href="sgk.html">SGK E-Kesinti</a></h3>
-          <p class="plan__for">Tarımsal kesinti bildirimlerini Excel'den okuyup doğrular, hatalı ve tekrarlı satırları gösterir ve TAKEP'e toplu girer.</p>
-          <p class="plan__price">
-            <span class="plan__figure">6.900</span>
-            <span class="plan__unit">TL + KDV / yıl</span>
-          </p>
-          <p class="plan__ref">Liste fiyatı <s>9.900 TL</s> + KDV</p>
-          <p class="plan__scope">1 bilgisayar · sınırsız üretici</p>
-          <ul class="plan__feats">
-            <li>Excel listesinden toplu giriş</li>
-            <li>Kesinti tutarı ve matrah kontrolü</li>
-            <li>Girilen/girilmeyen kayıt raporu</li>
-          </ul>
+      <a class="h-tile h-tile--sgk" href="sgk.html" data-reveal>
+        <div class="h-tile__top">
+          <span class="h-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21c-4-2-7-6-7-11V5l7-2 7 2v5c0 5-3 9-7 11Z"/><path d="m9 12 2 2 4-4"/></svg></span>
+          <span class="h-price nums">6.900 TL<small>/yıl</small></span>
         </div>
-        <div class="plan__foot">
-          <a class="button button--ghost" href="sgk.html" data-press>SGK modülünü inceleyin</a>
-          <p class="plan__micro">Faturalı, havale/EFT · 14 gün koşulsuz iade</p>
-        </div>
-      </article>
+        <h3>SGK E-Kesinti</h3>
+        <p>Excel'i okur, doğrular, TAKEP'e toplu girer.</p>
+        <picture class="h-shot"><source srcset="ekran-ekesinti-h.webp" type="image/webp"><img src="ekran-ekesinti.png" alt="SGK E-Kesinti ekranı" width="937" height="527" loading="lazy" decoding="async"></picture>
+        <span class="h-go">İncele <span aria-hidden="true">→</span></span>
+      </a>
 
-      <article class="plan">
-        <div>
-          <h3 class="plan__name"><a class="link" href="kasa.html">Ofis Kasası</a></h3>
-          <p class="plan__for">GİB, SGK ve Luca personel şifrelerini ofisin bilgisayarındaki şifreli kasada tutar; asistan şifreyi kullanır, göremez.</p>
-          <p class="plan__price">
-            <span class="plan__figure">4.900</span>
-            <span class="plan__unit">TL + KDV / yıl</span>
-          </p>
-          <p class="plan__ref">Liste fiyatı <s>6.900 TL</s> + KDV · paket lisansa dahil</p>
-          <p class="plan__scope">1 bilgisayar · sınırsız kayıt ve operatör</p>
-          <ul class="plan__feats">
-            <li>Üç rol: yönetici, yetkili, asistan</li>
-            <li>Otomatik kilit; panodaki şifre 30 sn'de silinir</li>
-            <li>Denetim günlüğü + yazdırılabilir KVKK özeti</li>
-          </ul>
+      <a class="h-tile h-tile--dark h-tile--kasa" href="kasa.html" data-reveal>
+        <div class="h-tile__top">
+          <span class="h-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3M12 14v3"/></svg></span>
+          <span class="h-price nums">4.900 TL<small>/yıl</small></span>
         </div>
-        <div class="plan__foot">
-          <a class="button button--ghost" href="kasa.html" data-press>Kasayı inceleyin</a>
-          <p class="plan__micro">Faturalı, havale/EFT · 14 gün koşulsuz iade</p>
+        <h3>Ofis Kasası</h3>
+        <p>GİB, SGK, Luca şifreleri şifreli kasada. Asistan kullanır, göremez.</p>
+        <div class="h-art h-art--kasa" aria-hidden="true"><span>••••••••</span><span>••••••</span><span>•••••••••</span></div>
+        <span class="h-go">İncele <span aria-hidden="true">→</span></span>
+      </a>
+
+      <a class="h-tile h-tile--dark h-tile--radar" href="radar.html" data-reveal>
+        <div class="h-tile__top">
+          <span class="h-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><path d="M12 12 18 6"/></svg></span>
+          <span class="h-price nums">3.900 TL<small>/yıl</small></span>
         </div>
-      </article>
+        <h3>Mevzuat Radarı</h3>
+        <p>Resmî Gazete, SGK ve haberleri her sabah süzer.</p>
+        <div class="h-art h-art--radar" aria-hidden="true"><i></i><i></i><i></i></div>
+        <span class="h-go">İncele <span aria-hidden="true">→</span></span>
+      </a>
+
+      <a class="h-tile h-tile--gift" href="finansal-hesaplayici.html" data-reveal>
+        <div class="h-tile__top">
+          <span class="h-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="9" width="18" height="12" rx="1.5"/><path d="M3 13h18M12 9v12M12 9S10.5 4 8 4.5 7 9 12 9Zm0 0s1.5-5 4-4.5S17 9 12 9Z"/></svg></span>
+          <span class="h-price">Hediye</span>
+        </div>
+        <h3>Finansal Hesaplayıcı</h3>
+        <p>Pakete hediye, kalıcı ücretsiz.</p>
+        <span class="h-go">İncele <span aria-hidden="true">→</span></span>
+      </a>
     </div>
   </section>
 
+  <!-- ================= 3 ADIM ================= -->
+  <section class="h-steps-wrap">
+    <div class="h-sec wrap">
+      <div class="h-head h-head--light">
+        <p class="h-kicker">Nasıl başlarım?</p>
+        <h2 class="h-h2">Üç adım. <span class="h-grad">Bu kadar.</span></h2>
+      </div>
+      <ol class="h-steps">
+        <li data-reveal>
+          <span class="h-step__n">1</span>
+          <h3>İndirin</h3>
+          <p>Kurulum dosyası ücretsiz.</p>
+        </li>
+        <li data-reveal>
+          <span class="h-step__n">2</span>
+          <h3>Bize yazın</h3>
+          <p>WhatsApp veya e-posta. İsterseniz önce canlı demo.</p>
+        </li>
+        <li data-reveal>
+          <span class="h-step__n">3</span>
+          <h3>Kullanmaya başlayın</h3>
+          <p>Anahtarınız cihazınıza tanımlanır, modüller açılır.</p>
+        </li>
+      </ol>
+      <div class="h-center">
+        <a class="h-btn h-btn--main" href="https://indir.muhasebepaketi.com.tr/Muhasebe-Paketi-kurulum.exe" data-press>Ücretsiz indir</a>
+      </div>
+    </div>
+  </section>
 
   <!-- ================= FİYATLAR ================= -->
-  <section class="section wrap" id="fiyatlar">
-    <div class="pricing__head">
-      <h2 class="head">Beşini alın,<br>13.600 TL tasarruf.</h2>
-      <div class="pricing__side">
-        <p class="lead">Tek tek toplam 37.500 TL yerine 23.900 TL. Beş uygulama da tam sürüm; kısıtlı paket yok. Elle kontrolün ayırdığı zamanla kıyaslandığında lisans, ilk birkaç ayda kendi bedelini çıkarır.</p>
-        <p class="tag">Aynı cihazda beş uygulama · tek fatura, tek yenileme tarihi</p>
-      </div>
+  <section class="h-sec wrap" id="fiyatlar">
+    <div class="h-head">
+      <p class="h-kicker">Fiyatlar</p>
+      <h2 class="h-h2">Beşini birden alın,<br><span class="h-under">13.600 TL</span> cebinizde kalsın.</h2>
     </div>
 
-    <div class="plans plans--ikili">
-      <article class="plan plan--lead">
-        <p class="plan__badge">Kurucu fiyatı · ilk 10 cihaz</p>
-        <div>
-          <h3 class="plan__name">Beş Uygulama Birlikte</h3>
-          <p class="plan__for">KDV Çapraz Kontrol + Luca Mizan Kontrol + SGK E-Kesinti · Ofis Kasası ve Mevzuat Radarı pakete dahil</p>
-          <p class="plan__price">
-            <span class="plan__figure">23.900</span>
-            <span class="plan__unit">TL + KDV / yıl</span>
-          </p>
-          <p class="plan__ref">Tek tek toplamı 37.500 TL · liste fiyatı <s>34.900 TL</s></p>
-          <p class="plan__scope">1 bilgisayar · sınırsız mükellef</p>
-          <ul class="plan__feats">
-            <li>Beş uygulama tek anahtarla açılır; Ofis Kasası ve Mevzuat Radarı ayrı kurulur</li>
-            <li>Tek fatura, tek yenileme tarihi</li>
-            <li>Yenilemede aynı kurucu fiyat</li>
-          </ul>
-        </div>
-        <div class="plan__foot">
-          <a class="button" href="https://indir.muhasebepaketi.com.tr/Muhasebe-Paketi-kurulum.exe" data-press>Ücretsiz indir</a>
-          <p class="plan__micro">Kredi kartı istenmez · faturalı, havale/EFT</p>
+    <div class="h-pricing">
+      <article class="h-deal" data-reveal>
+        <p class="h-badge">Kurucu fiyatı · ilk 10 cihaz</p>
+        <h3>Beş Uygulama Birlikte</h3>
+        <p class="h-deal__price nums"><span>23.900</span> TL + KDV / yıl</p>
+        <p class="h-deal__ref nums">Tek tek toplamı 37.500 TL · liste fiyatı <s>34.900 TL</s></p>
+        <ul class="h-checks">
+          <li>KDV · Mizan · SGK · Ofis Kasası · Mevzuat Radarı</li>
+          <li>1 bilgisayar, sınırsız mükellef</li>
+          <li>Tek fatura, tek yenileme tarihi</li>
+          <li>Yenilemede aynı kurucu fiyat</li>
+        </ul>
+        <div class="h-deal__cta">
+          <a class="h-btn h-btn--white" href="https://indir.muhasebepaketi.com.tr/Muhasebe-Paketi-kurulum.exe" data-press>Ücretsiz indir</a>
+          <a class="h-btn h-btn--glass" href="satin-al.html" data-press>Satın al</a>
         </div>
       </article>
 
-      <article class="plan">
-        <div>
-          <h3 class="plan__name">Ofis · 3 Cihaz</h3>
-          <p class="plan__for">Ortak iş yürüten küçük muhasebe ofisleri için; beş uygulama birlikte</p>
-          <p class="plan__price">
-            <span class="plan__figure">59.900</span>
-            <span class="plan__unit">TL + KDV / yıl</span>
-          </p>
-          <p class="plan__ref">Liste fiyatı <s>79.900 TL</s> + KDV · tek fatura, tek yenileme tarihi</p>
-          <p class="plan__scope">3 bilgisayar · sınırsız mükellef</p>
-          <ul class="plan__feats">
-            <li>Beş uygulamanın tamamı, 3 bilgisayara ayrı kurulum</li>
-            <li>Cihaz değişiminde yetki yeni cihaza taşınır</li>
-            <li>Cihaz başına indirimli</li>
-          </ul>
-        </div>
-        <div class="plan__foot">
-          <a class="button button--ghost" href="satin-al.html" data-press>Teklif alın</a>
-          <p class="plan__micro">Faturalı, havale/EFT · 14 gün koşulsuz iade</p>
-        </div>
+      <article class="h-office" data-reveal>
+        <h3>Ofis · 3 Cihaz</h3>
+        <p class="h-office__price nums"><span>59.900</span> TL + KDV / yıl</p>
+        <p class="h-office__ref nums">Liste fiyatı <s>79.900 TL</s> + KDV</p>
+        <ul class="h-checks h-checks--ink">
+          <li>Beş uygulama, 3 bilgisayar</li>
+          <li>Cihaz değişince yetki taşınır</li>
+          <li>Cihaz başına indirimli</li>
+        </ul>
+        <a class="h-btn h-btn--ink" href="satin-al.html" data-press>Teklif alın</a>
       </article>
     </div>
 
-    <div class="tarife" data-reveal>
-      <table class="tarife__table">
-        <caption class="sr-only">Modül fiyatları: kurucu ve liste bedeli, cihaz başına yıllık</caption>
-        <thead>
-          <tr>
-            <th scope="col">Modül</th>
-            <th scope="col">Ne yapar</th>
-            <th scope="col" class="num">Kurucu</th>
-            <th scope="col" class="num">Liste</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr class="is-lead">
-            <th scope="row">KDV Çapraz Kontrol <em>ilk 10 cihaz</em></th>
-            <td data-e="Ne yapar">Fatura ↔ muavin karşılaştırma</td>
-            <td data-e="Kurucu" class="num">12.900 TL + KDV</td>
-            <td data-e="Liste" class="num">19.900 TL + KDV</td>
-          </tr>
-          <tr>
-            <th scope="row">Luca Mizan Kontrol <em>ilk 10 cihaz</em></th>
-            <td data-e="Ne yapar">Mizan ve muavin kontrolü</td>
-            <td data-e="Kurucu" class="num">8.900 TL + KDV</td>
-            <td data-e="Liste" class="num">12.900 TL + KDV</td>
-          </tr>
-          <tr>
-            <th scope="row">SGK E-Kesinti <em>ilk 10 cihaz</em></th>
-            <td data-e="Ne yapar">TAKEP'e toplu kesinti girişi</td>
-            <td data-e="Kurucu" class="num">6.900 TL + KDV</td>
-            <td data-e="Liste" class="num">9.900 TL + KDV</td>
-          </tr>
-          <tr>
-            <th scope="row">Ofis Kasası <em>ilk 10 cihaz</em></th>
-            <td data-e="Ne yapar">Personel şifreleri şifreli kasada</td>
-            <td data-e="Kurucu" class="num">4.900 TL + KDV</td>
-            <td data-e="Liste" class="num">6.900 TL + KDV</td>
-          </tr>
-          <tr>
-            <th scope="row">Mevzuat Radarı <em>ilk 10 cihaz</em></th>
-            <td data-e="Ne yapar">Resmî Gazete, SGK ve haberleri süzer</td>
-            <td data-e="Kurucu" class="num">3.900 TL + KDV</td>
-            <td data-e="Liste" class="num">5.900 TL + KDV</td>
-          </tr>
-          <tr>
-            <th scope="row">Beş uygulama birlikte <em>ilk 10 cihaz</em></th>
-            <td data-e="Ne yapar">Üçünün tamamı + Ofis Kasası + Mevzuat Radarı</td>
-            <td data-e="Kurucu" class="num">23.900 TL + KDV</td>
-            <td data-e="Liste" class="num">34.900 TL + KDV</td>
-          </tr>
-          <tr>
-            <th scope="row">Ofis · 3 cihaz <em>5 uygulama</em></th>
-            <td data-e="Ne yapar">Beşinin tamamı, 3 bilgisayar</td>
-            <td data-e="Kurucu" class="num">59.900 TL + KDV</td>
-            <td data-e="Liste" class="num">79.900 TL + KDV</td>
-          </tr>
-        </tbody>
-      </table>
-    </div>
+    <details class="h-all">
+      <summary>Tüm fiyatları göster <span aria-hidden="true">+</span></summary>
+      <div class="tarife">
+        <table class="tarife__table">
+          <caption class="sr-only">Modül fiyatları: kurucu ve liste bedeli, cihaz başına yıllık</caption>
+          <thead>
+            <tr>
+              <th scope="col">Modül</th>
+              <th scope="col">Ne yapar</th>
+              <th scope="col" class="num">Kurucu</th>
+              <th scope="col" class="num">Liste</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="is-lead">
+              <th scope="row">KDV Çapraz Kontrol <em>ilk 10 cihaz</em></th>
+              <td data-e="Ne yapar">Fatura ↔ muavin karşılaştırma</td>
+              <td data-e="Kurucu" class="num">12.900 TL + KDV</td>
+              <td data-e="Liste" class="num">19.900 TL + KDV</td>
+            </tr>
+            <tr>
+              <th scope="row">Luca Mizan Kontrol <em>ilk 10 cihaz</em></th>
+              <td data-e="Ne yapar">Mizan ve muavin kontrolü</td>
+              <td data-e="Kurucu" class="num">8.900 TL + KDV</td>
+              <td data-e="Liste" class="num">12.900 TL + KDV</td>
+            </tr>
+            <tr>
+              <th scope="row">SGK E-Kesinti <em>ilk 10 cihaz</em></th>
+              <td data-e="Ne yapar">TAKEP'e toplu kesinti girişi</td>
+              <td data-e="Kurucu" class="num">6.900 TL + KDV</td>
+              <td data-e="Liste" class="num">9.900 TL + KDV</td>
+            </tr>
+            <tr>
+              <th scope="row">Ofis Kasası <em>ilk 10 cihaz</em></th>
+              <td data-e="Ne yapar">Personel şifreleri şifreli kasada</td>
+              <td data-e="Kurucu" class="num">4.900 TL + KDV</td>
+              <td data-e="Liste" class="num">6.900 TL + KDV</td>
+            </tr>
+            <tr>
+              <th scope="row">Mevzuat Radarı <em>ilk 10 cihaz</em></th>
+              <td data-e="Ne yapar">Resmî Gazete, SGK ve haberleri süzer</td>
+              <td data-e="Kurucu" class="num">3.900 TL + KDV</td>
+              <td data-e="Liste" class="num">5.900 TL + KDV</td>
+            </tr>
+            <tr>
+              <th scope="row">Beş uygulama birlikte <em>ilk 10 cihaz</em></th>
+              <td data-e="Ne yapar">Üçünün tamamı + Ofis Kasası + Mevzuat Radarı</td>
+              <td data-e="Kurucu" class="num">23.900 TL + KDV</td>
+              <td data-e="Liste" class="num">34.900 TL + KDV</td>
+            </tr>
+            <tr>
+              <th scope="row">Ofis · 3 cihaz <em>5 uygulama</em></th>
+              <td data-e="Ne yapar">Beşinin tamamı, 3 bilgisayar</td>
+              <td data-e="Kurucu" class="num">59.900 TL + KDV</td>
+              <td data-e="Liste" class="num">79.900 TL + KDV</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="small muted h-note">Cihaz başına yıllık lisans · fiyatlar KDV hariç · faturalı, havale/EFT · kredi kartı istenmez. KDV, Mizan ve SGK aynı kurulumda; Ofis Kasası ve Mevzuat Radarı ayrı kurulur, paket anahtar hepsini açar.</p>
+    </details>
 
-    <div class="trust" data-reveal>
-      <div><b><svg viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="4.5" width="14" height="12.5" rx="1.5"/><path d="M3 8.5h14M7 2.5V6M13 2.5V6M7 12.5l2 2 4-4.5"/></svg>Canlı demo gösteriyoruz</b><span>İsteyene ekran paylaşımıyla, WhatsApp üzerinden</span></div>
-      <div><b><svg viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4.5 10a5.5 5.5 0 1 0 1.6-3.9"/><path d="M4.5 3.8v3.2h3.2"/></svg>14 gün koşulsuz iade</b><span>Gerekçe belirtmeniz gerekmez</span></div>
-      <div><b><svg viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="2.5" y="5.5" width="15" height="9" rx="1.5"/><circle cx="10" cy="10" r="2"/><path d="M5.5 10h.01M14.5 10h.01"/></svg>Havale/EFT ile ödeme</b><span>Faturanız ödeme sonrası düzenlenir</span></div>
-      <div><b><svg viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3.5" y="3.5" width="13" height="5.5" rx="1.5"/><rect x="3.5" y="11" width="13" height="5.5" rx="1.5"/><path d="M6.5 6.2h.01M6.5 13.7h.01"/></svg>Anahtar girişi istemez</b><span>Lisansınız cihazınıza sunucudan tanımlanır</span></div>
-    </div>
-  </section>
-
-  <!-- ================= ZINCIR: modül özetleri ================= -->
-  <section class="section wrap" id="zincir">
-    <div class="zincir__head">
-      <h2 class="head">Beş uygulama,<br>tek anahtar.</h2>
-      <p class="lead muted">Birini de alabilirsiniz, beşini de; KDV, Luca ve SGK aynı kurulumda durur, Ofis Kasası ve Mevzuat Radarı ayrı kurulur.</p>
-    </div>
-    <div class="zincir__grid">
-      <div class="zincir__item">
-        <h3 class="zincir__mod"><a class="link" href="kdv.html">KDV Çapraz Kontrol</a></h3>
-        <p>Faturaları muavin defteriyle karşılaştırır; eksik, hatalı ve mükerrer kayıtları listeler.</p>
-      </div>
-      <div class="zincir__item">
-        <h3 class="zincir__mod"><a class="link" href="mizan.html">Luca Mizan</a></h3>
-        <p>Luca'dan mizan ve muavin dökümünü çeker; tutmazlık raporunu hazırlar.</p>
-      </div>
-      <div class="zincir__item">
-        <h3 class="zincir__mod"><a class="link" href="sgk.html">SGK E-Kesinti</a></h3>
-        <p>Üretici kesintilerini Excel'den okur, TAKEP'e tek tek girer.</p>
-      </div>
-      <div class="zincir__item">
-        <h3 class="zincir__mod"><a class="link" href="kasa.html">Ofis Kasası</a></h3>
-        <p>Ofisin GİB, SGK ve Luca şifrelerini şifreli kasada tutar; rol bazlı kullanım.</p>
-      </div>
-      <div class="zincir__item">
-        <h3 class="zincir__mod"><a class="link" href="radar.html">Mevzuat Radarı</a></h3>
-        <p>Resmî Gazete, SGK duyuruları ve mesleki haberleri toplar; beyanname günlerini hatırlatır.</p>
-      </div>
+    <div class="h-trust">
+      <div data-reveal><svg viewBox="0 0 20 20" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4.5" width="14" height="12.5" rx="1.5"/><path d="M3 8.5h14M7 2.5V6M13 2.5V6M7 12.5l2 2 4-4.5"/></svg><b>Canlı demo</b><span>Ekran paylaşımıyla</span></div>
+      <div data-reveal><svg viewBox="0 0 20 20" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 10a5.5 5.5 0 1 0 1.6-3.9"/><path d="M4.5 3.8v3.2h3.2"/></svg><b>14 gün koşulsuz iade</b><span>Gerekçe sorulmaz</span></div>
+      <div data-reveal><svg viewBox="0 0 20 20" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="5.5" width="15" height="9" rx="1.5"/><circle cx="10" cy="10" r="2"/></svg><b>Havale/EFT</b><span>Faturalı ödeme</span></div>
+      <div data-reveal><svg viewBox="0 0 20 20" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="8.5" width="12" height="8.5" rx="1.5"/><path d="M6.5 8.5V6a3.5 3.5 0 0 1 7 0v2.5"/></svg><b>Veriniz sizde</b><span>Her şey yerelde işlenir</span></div>
     </div>
   </section>
 
-
-
-  <section class="section faq wrap" id="sss">
+  <!-- ================= SSS ================= -->
+  <section class="h-sec wrap faq" id="sss">
     <div class="faq__grid">
-      <h2>Kısa cevaplar</h2>
+      <h2 class="h-h2">Kısa cevaplar</h2>
       <div class="faq__list">
         <details open>
           <summary>Tek modül alabilir miyim?<span class="plus" aria-hidden="true"></span></summary>
@@ -660,14 +639,14 @@
     </div>
   </section>
 
-  <!-- ================= CTA ================= -->
-  <section class="cta">
-    <div class="cta__grid wrap">
-      <h2>Uygulamaları indirin,<br>bize ulaşın, anahtarınız anında açılsın.</h2>
-      <div class="cta__side">
-        <p>Kurulumu indirin, menüden uygulamayı seçin. İndirme ücretsiz; kullanmak için ürün anahtarı gerekir. <a class="link" href="https://wa.me/905462083854">Bize ulaşın</a> — WhatsApp veya <a class="link" href="mailto:info@muhasebepaketi.com.tr">info@muhasebepaketi.com.tr</a> — lisansınız cihazınıza tanımlansın; isterseniz önce ekran paylaşımlı canlı demo gösterelim. Kredi kartı istemez. Belgeleriniz bilgisayarınızdan çıkmaz; uygulama verilerinizi yerelde işler.</p>
-        <a class="button button--stage" href="https://indir.muhasebepaketi.com.tr/Muhasebe-Paketi-kurulum.exe" data-press>Ücretsiz indir</a>
-        <a class="link" href="satin-al.html">Lisans ve sorular için yazın</a>
+  <!-- ================= KAPANIŞ ================= -->
+  <section class="h-final">
+    <div class="h-final__in wrap">
+      <h2>Bu ayın kontrolünü<br><span>programa bırakın.</span></h2>
+      <p>İndirme ücretsiz. Anahtar için bize yazın, lisansınız cihazınıza tanımlansın.</p>
+      <div class="h-actions h-actions--center">
+        <a class="h-btn h-btn--white" href="https://indir.muhasebepaketi.com.tr/Muhasebe-Paketi-kurulum.exe" data-press>Ücretsiz indir</a>
+        <a class="h-btn h-btn--glass" href="https://wa.me/905462083854" rel="noopener" data-press>WhatsApp'tan yazın</a>
       </div>
     </div>
   </section>
@@ -692,6 +671,7 @@
       </div>
       <dl class="contact__rows">
         <div><dt>Telefon</dt><dd><a class="link" href="tel:+905462083854">0546 208 38 54</a></dd></div>
+        <div><dt>WhatsApp</dt><dd><a class="link" href="https://wa.me/905462083854" rel="noopener">Hemen yazın</a></dd></div>
         <div><dt>E-posta</dt><dd><a class="link" href="mailto:info@muhasebepaketi.com.tr">info@muhasebepaketi.com.tr</a></dd></div>
         <div><dt>Sürüm</dt><dd class="nums">v3.2.3</dd></div>
       </dl>
@@ -699,6 +679,8 @@
   </section>
 
 </main>
+
+<a class="h-sticky" href="https://indir.muhasebepaketi.com.tr/Muhasebe-Paketi-kurulum.exe" data-press>Ücretsiz indir</a>
 
 <footer class="foot">
   <nav aria-label="Alt menü">
