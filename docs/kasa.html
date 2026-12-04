@@ -1,8 +1,15 @@
 <!doctype html>
 <html lang="tr">
 <head>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-YXSJMD8PM2"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-YXSJMD8PM2');
+</script>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; media-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'"><meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://www.google-analytics.com https://www.googletagmanager.com; media-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'"><meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ofis Kasası · Personel şifreleri ofisin şifreli kasasında</title>
 <meta name="description" content="GİB, SGK, Luca ve mükellef sistemlerinin personel şifreleri ofisin şifreli kasasında durur. Rol bazlı kullanım; kopyalanan şifre 30 saniyede silinir. Windows.">
@@ -73,27 +80,92 @@
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
- "@type": "SoftwareApplication",
- "@id": "https://muhasebepaketi.com.tr/kasa.html#uygulama",
- "name": "Ofis Kasası",
- "applicationCategory": "BusinessApplication",
- "operatingSystem": "Windows 10 / 11",
- "url": "https://muhasebepaketi.com.tr/kasa.html",
- "image": "https://muhasebepaketi.com.tr/og-image-v6.png",
- "description": "GİB, SGK, Luca ve mükellef sistemlerinin personel şifreleri ofisin kendi bilgisayarındaki şifreli kasada durur. Rol bazlı kullanım: asistan şifreyi kullanır, göremez; kopyalanan şifre 30 saniyede panodan silinir; her işlem kimin yaptığıyla yazılır.",
- "inLanguage": "tr",
- "isPartOf": {
-  "@type": "SoftwareApplication",
-  "name": "Muhasebe Paketi"
- },
- "offers": {
-  "@type": "Offer",
-  "name": "Yıllık lisans",
-  "price": "4900",
-  "priceCurrency": "TRY",
-  "availability": "https://schema.org/InStock",
-  "url": "https://muhasebepaketi.com.tr/kasa.html"
- }
+ "@graph": [
+  {
+   "@type": "SoftwareApplication",
+   "@id": "https://muhasebepaketi.com.tr/kasa.html#uygulama",
+   "name": "Ofis Kasası",
+   "applicationCategory": "BusinessApplication",
+   "operatingSystem": "Windows 10/11 (64-bit)",
+   "url": "https://muhasebepaketi.com.tr/kasa.html",
+   "image": "https://muhasebepaketi.com.tr/og-image-v6.png",
+   "description": "GİB, SGK, Luca ve mükellef sistemlerinin personel şifreleri ofisin kendi bilgisayarındaki şifreli kasada durur. Rol bazlı kullanım: asistan şifreyi kullanır, göremez; kopyalanan şifre 30 saniyede panodan silinir; her işlem kimin yaptığıyla yazılır.",
+   "inLanguage": "tr",
+   "isPartOf": {
+    "@type": "SoftwareApplication",
+    "name": "Muhasebe Paketi"
+   },
+   "offers": {
+    "@type": "Offer",
+    "name": "Yıllık lisans",
+    "price": "4900",
+    "priceCurrency": "TRY",
+    "availability": "https://schema.org/InStock",
+    "url": "https://muhasebepaketi.com.tr/kasa.html"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Kasa dosyası nerede tutulur, dışarı gider mi?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Hayır. Kasa, ofisin bilgisayarında tek bir şifreli dosyadır; sunucuya, buluta ya da başka bir makineye gitmez."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Asistan şifreyi görebilir mi?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Hayır. Asistan rolü şifreyi kullanır ama ekranında göremez; kopyalama düğmesi bile asistana görünmez."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Personel ayrılırsa kayıtlar ne olur?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Operatörü silersiniz, kasa ekip için çalışmaya devam eder; kayıtlar kaybolmaz."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Yedekleme nasıl çalışır?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Kasanın yedeğini alabilirsiniz; yedeğin parolası kasanın kendi parolasından ayrıdır."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Lisans süresi dolduğunda ne olur?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Süre bitince program kilitlenir, kayıtlarınız korunur. Yetki sunucudan bu cihaza tanımlanır; hiçbir ekranda anahtar girişi yoktur. Tam sürüm için iletişime geçin."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "İade nasıl işler?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Satın almadan sonraki 14 gün içinde koşulsuz iade; gerekçe belirtmeniz gerekmez. İade talebiniz için info@muhasebepaketi.com.tr adresine yazmanız yeterli. Ayrıntılar iade koşullarında."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Satın alma ve lisans nasıl işliyor?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Zaman sınırlı deneme yoktur; programı ücretsiz indirin, kullanmak için ürün anahtarı gerekir. Satın alma insan üzerinden yürür: WhatsApp veya telefonla yazın, ürün anahtarınız (lisansınız) cihazınıza sunucudan tanımlanır. İsterseniz ekran paylaşımlı canlı demo gösteriyoruz. Kredi kartı istemez."
+     }
+    }
+   ]
+  }
+ ]
 }
 </script>
 </head>
@@ -131,7 +203,7 @@
           <a class="button" href="https://indir.muhasebepaketi.com.tr/Ofis-Kasasi-kurulum.exe" data-press>Ücretsiz indir</a>
           <a class="link" href="index.html#fiyatlar">Fiyatlara bakın</a>
         </div>
-        <p class="hero__meta small muted" data-rise style="--i:6">Kasa dosyası ofisin bilgisayarından çıkmaz · sunucuya hiçbir şey gitmez · Windows 10 ve 11 · Cihaz başına yıllık lisans</p>
+        <p class="hero__meta small muted" data-rise style="--i:6">Kasa dosyası ofisin bilgisayarından çıkmaz · sunucuya hiçbir şey gitmez · Windows 10 ve 11 (64-bit) · Cihaz başına yıllık lisans</p>
       </div>
       <aside class="hero__aside" data-rise style="--i:5" data-ui="fiyat-karti">
         <p class="name">Ofis Kasası</p>
@@ -151,6 +223,7 @@
       <p class="run" data-reveal><b>Rolü siz verin.</b> Yönetici operatörleri yönetir; yetkili şifreyi görür ve kullanır; asistan şifreyi kullanır ama hiçbir yerde göremez — kopyalama düğmesi bile ekranına gelmez. Parola süresi dolduysa kayıt satırında "şifre süresi geldi" çipi yanar.</p>
       <p class="run" data-reveal><b>Günlük işiniz.</b> Şifreyi tek tıkla kopyalarsınız; 30 saniye sonra panonun üstüne nötr bir satır yazılır, kimse sonradan bulamaz. Beş, on ya da otuz dakika boşta kalırsa kasa kendiliğinden kilitlenir. Kim hangi kaydı açtı, kimi eklediniz — hepsi denetim günlüğünde adınızla yazar; yönetici tek tıkla yazdırılabilir KVKK özeti alır.</p>
       <p class="run" data-reveal><b>İsterseniz tarayıcıya bağlayın.</b> İsteğe bağlı Chrome eklentisiyle seçtiğiniz kayıt tarayıcıya güvenle doldurulabilir: köprü yalnız kendi bilgisayarınızda dinler, doldurma her seferinde sizin onayınızla olur ve tek seferliktir. Eklenti kurulmadığı sürece hiçbir şey dolmaz.</p>
+      <p class="run" data-reveal><b>Derinleşin.</b> Ortak Excel'den rol bazlı kasaya geçiş, rol belirleme ve personel ayrılınca yapılacaklar: <a class="link" href="rehber-ofis-sifre-yonetimi.html">muhasebe ofisinde şifre yönetimi nasıl kurulur?</a></p>
       </div>
   </section>
 
@@ -228,6 +301,43 @@
     </div>
   </section>
 
+  <!-- ================= SSS ================= -->
+  <section class="section faq wrap" id="sss">
+    <div class="faq__grid">
+      <h2>Sık sorulanlar</h2>
+      <div class="faq__list">
+        <details>
+          <summary>Kasa dosyası nerede tutulur, dışarı gider mi?<span class="plus" aria-hidden="true"></span></summary>
+          <div class="answer"><p>Hayır. Kasa, ofisin bilgisayarında tek bir şifreli dosyadır; sunucuya, buluta ya da başka bir makineye gitmez.</p></div>
+        </details>
+        <details>
+          <summary>Asistan şifreyi görebilir mi?<span class="plus" aria-hidden="true"></span></summary>
+          <div class="answer"><p>Hayır. Asistan rolü şifreyi kullanır ama ekranında göremez; kopyalama düğmesi bile asistana görünmez.</p></div>
+        </details>
+        <details>
+          <summary>Personel ayrılırsa kayıtlar ne olur?<span class="plus" aria-hidden="true"></span></summary>
+          <div class="answer"><p>Operatörü silersiniz, kasa ekip için çalışmaya devam eder; kayıtlar kaybolmaz.</p></div>
+        </details>
+        <details>
+          <summary>Yedekleme nasıl çalışır?<span class="plus" aria-hidden="true"></span></summary>
+          <div class="answer"><p>Kasanın yedeğini alabilirsiniz; yedeğin parolası kasanın kendi parolasından ayrıdır.</p></div>
+        </details>
+        <details>
+          <summary>Lisans süresi dolduğunda ne olur?<span class="plus" aria-hidden="true"></span></summary>
+          <div class="answer"><p>Süre bitince program kilitlenir, kayıtlarınız korunur. Yetki sunucudan bu cihaza tanımlanır; hiçbir ekranda anahtar girişi yoktur. Tam sürüm için iletişime geçin.</p></div>
+        </details>
+        <details>
+          <summary>İade nasıl işler?<span class="plus" aria-hidden="true"></span></summary>
+          <div class="answer"><p>Satın almadan sonraki 14 gün içinde koşulsuz iade; gerekçe belirtmeniz gerekmez. İade talebiniz için <a class="link" href="mailto:info@muhasebepaketi.com.tr">info@muhasebepaketi.com.tr</a> adresine yazmanız yeterli. Ayrıntılar <a class="link" href="iade.html">iade koşullarında</a>.</p></div>
+        </details>
+        <details>
+          <summary>Satın alma ve lisans nasıl işliyor?<span class="plus" aria-hidden="true"></span></summary>
+          <div class="answer"><p>Zaman sınırlı deneme yoktur; programı ücretsiz indirin, kullanmak için ürün anahtarı gerekir. Satın alma insan üzerinden yürür: WhatsApp veya telefonla yazın, ürün anahtarınız (lisansınız) cihazınıza sunucudan tanımlanır. İsterseniz ekran paylaşımlı canlı demo gösteriyoruz. Kredi kartı istemez.</p></div>
+        </details>
+      </div>
+    </div>
+  </section>
+
   <!-- ================= CTA ================= -->
   <section class="cta">
     <div class="cta__grid wrap">
@@ -283,7 +393,7 @@
     <a class="link" href="lisans.html">Lisans sözleşmesi</a>
     <a class="link" href="kasa-en.html" lang="en">English</a>
   </nav>
-  <span class="muted">© 2026 Arda Ekiz · Bu sitede çerez, analitik veya takip betiği yok.</span>
+  <span class="muted">© 2026 Arda Ekiz · Bu sitede yalnızca ziyaret sayısı için Google Analytics kullanılır; reklam/takip çerezi yok.</span>
   <span class="end"><a class="link" href="https://indir.muhasebepaketi.com.tr/Ofis-Kasasi-kurulum.exe">İndir · v0.3.1</a></span>
 </footer>
 

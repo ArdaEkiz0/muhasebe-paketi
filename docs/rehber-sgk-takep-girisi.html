@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-YXSJMD8PM2"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-YXSJMD8PM2');
+</script>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://www.google-analytics.com https://www.googletagmanager.com; media-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'"><meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tarımsal Kesinti Bildirimi TAKEP'e Nasıl Girilir? · Muhasebe Paketi</title>
+<meta name="description" content="Tarımsal kesinti bildirimini SGK TAKEP ekranına elle girmenin adım adım yolu: hazırlanacak Excel, matrah/Bağ-Kur girişi, 1.000.000 TL üstü kayıtlar ve sık hatalar.">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="canonical" href="https://muhasebepaketi.com.tr/rehber-sgk-takep-girisi.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Muhasebe Paketi">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:url" content="https://muhasebepaketi.com.tr/rehber-sgk-takep-girisi.html">
+<meta property="og:title" content="Tarımsal Kesinti Bildirimi TAKEP'e Nasıl Girilir? · Muhasebe Paketi">
+<meta property="og:description" content="Tarımsal kesinti bildirimini SGK TAKEP ekranına elle girmenin adım adım yolu: hazırlanacak Excel, matrah/Bağ-Kur girişi, 1.000.000 TL üstü kayıtlar ve sık hatalar.">
+<meta property="og:image" content="https://muhasebepaketi.com.tr/og-sgk.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#2563eb">
+<link rel="preload" href="vendor/fonts/ClashGrotesk-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="vendor/fonts/ClashGrotesk-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css?v=20261117c">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://muhasebepaketi.com.tr/rehber-sgk-takep-girisi.html#makale",
+   "headline": "Tarımsal Kesinti Bildirimi TAKEP'e Nasıl Girilir? Adım Adım Rehber",
+   "description": "Tarımsal kesinti bildirimini SGK TAKEP ekranına elle girmenin yolu: Excel hazırlığı, matrah/Bağ-Kur girişi, büyük tutarların bölünmesi ve sık yapılan hatalar.",
+   "inLanguage": "tr",
+   "author": { "@id": "https://muhasebepaketi.com.tr/#kurulus" },
+   "publisher": { "@id": "https://muhasebepaketi.com.tr/#kurulus" },
+   "image": "https://muhasebepaketi.com.tr/og-sgk.png",
+   "datePublished": "2026-12-03",
+   "dateModified": "2026-12-03"
+  },
+  {
+   "@type": "Organization",
+   "@id": "https://muhasebepaketi.com.tr/#kurulus",
+   "name": "Muhasebe Paketi",
+   "url": "https://muhasebepaketi.com.tr/"
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "TAKEP'e girişi muhasebeci mi yapar, üretici mi?",
+     "acceptedAnswer": { "@type": "Answer", "text": "Bildirimi tarımsal ürünü satın alan taraf (kooperatif, tüccar veya bu işi yürüten muhasebe bürosu) yapar. SGK oturumunu açan kişi işlemden sorumludur; kullanıcı kodu ve şifre üçüncü bir programda saklanmamalıdır." }
+    },
+    {
+     "@type": "Question",
+     "name": "1.000.000 TL üzerindeki bir bildirimi nasıl girerim?",
+     "acceptedAnswer": { "@type": "Answer", "text": "TAKEP ekranı tek satırda bu sınırın üzerindeki bir matrahı kabul etmez; kaydı iki satıra bölüp aynı üretici için ayrı ayrı girmek gerekir. Elle çalışırken bu satırları unutmamak için üreticiyi işaretleyip ikinci satırı hemen ardından girmek en güvenlisidir." }
+    },
+    {
+     "@type": "Question",
+     "name": "Girişte TC hatası alırsam ne yapmalım?",
+     "acceptedAnswer": { "@type": "Answer", "text": "Önce TC'nin Excel'de doğru kopyalandığını (baştaki sıfır düşmüş mü, boşluk var mı) kontrol edin. TC doğruysa üreticinin SGK sisteminde o dönem için kaydı olmayabilir; bu durumda bildirim o üretici için geçici olarak atlanır ve ayrı listelenir." }
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body>
+
+<header class="wrap">
+  <nav class="nav" aria-label="Ana menü">
+    <a class="nav__mark link" href="index.html">Muhasebe Paketi</a>
+    <div class="nav__links">
+      <a class="link" href="kdv.html">KDV Çapraz Kontrol</a>
+      <a class="link" href="mizan.html">Luca Mizan</a>
+      <a class="link" href="sgk.html">SGK E-Kesinti</a>
+      <a class="link" href="kasa.html">Ofis Kasası</a>
+      <a class="link hide-phone" href="index.html#fiyatlar">Fiyatlar</a>
+      <a class="link" href="indir/">İndir</a>
+      <a class="link" href="index-en.html" lang="en">English</a>
+    </div>
+  </nav>
+</header>
+
+<main id="ust">
+
+  <section class="hero">
+    <div class="hero__inner wrap">
+      <div class="hero__copy">
+        <h1 class="display"><span class="line"><span data-line style="--i:0">Tarımsal kesinti bildirimi</span></span><span class="line"><span data-line style="--i:1">TAKEP'e nasıl girilir?</span></span></h1>
+        <p class="lead" data-rise style="--i:3">Kooperatif veya tüccarın üreticiye yaptığı ödemeden kesilen Bağ-Kur primini SGK'ya bildirme ekranı TAKEP. Elle girişte her üretici tek tek açılır, TC sorgulanır, matrah ve kesinti yazılır. Bu rehber adımları, 1.000.000 TL üzerindeki kayıtların neden bölünmesi gerektiğini ve işi dakikaya indiren otomatik yolu anlatır.</p>
+        <div class="hero__actions" data-rise style="--i:4">
+          <a class="button" href="indir/" data-press>İndir</a>
+          <a class="link" href="#nedir">TAKEP nedir?</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section wrap" id="nedir">
+    <h2 class="head">TAKEP nedir, kim bildirir?</h2>
+    <p>Tarımsal ürün alımı yapan kooperatif, tüccar veya bu işlemleri yürüten muhasebe bürosu, üreticiye ödediği bedelden kestiği Bağ-Kur primini SGK'nın TAKEP ekranı üzerinden bildirir. Bildirim üretici bazında yapılır: her üretici için ayrı satır, ayrı matrah, ayrı kesinti tutarı girilir. Sezon içinde onlarca veya yüzlerce üretici varsa bu girişlerin tamamı elle, tek tek yapılır — TAKEP toplu dosya yükleme sunmaz.</p>
+  </section>
+
+  <section class="section wrap" id="hazirlik">
+    <h2 class="head">Önce Excel'i hazırlayın</h2>
+    <p>Girişten önce dört sütunluk bir liste yeterli:</p>
+    <ul>
+      <li><b>Ünvan:</b> üreticinin adı soyadı, TAKEP'teki kayıtla aynı yazımda.</li>
+      <li><b>TC Kimlik No:</b> 11 haneli; başındaki sıfırın Excel tarafından düşürülmediğinden emin olun (hücre biçimi metin olmalı).</li>
+      <li><b>Matrah:</b> üreticiye ödenen brüt tutar.</li>
+      <li><b>Bağ-Kur:</b> matrahtan kesilen prim tutarı.</li>
+    </ul>
+    <p>Liste ne kadar temizse elle giriş o kadar hızlı ilerler; TAKEP ekranında düzeltme yapmak, girişten önce Excel'de düzeltmekten daha uzun sürer.</p>
+  </section>
+
+  <section class="section wrap" id="adimlar">
+    <h2 class="head">Adım adım giriş</h2>
+    <ol>
+      <li><b>TAKEP'e oturum açın.</b> Kullanıcı kodu ve şifreniz size özeldir; bu bilgiyi hiçbir programa veya üçüncü kişiye kaydettirmeyin.</li>
+      <li><b>Üreticiyi TC ile sorgulayın.</b> Sistem ünvanı getirir; Excel'deki ünvanla karşılaştırıp aynı kişi olduğunu doğrulayın.</li>
+      <li><b>Matrahı ve Bağ-Kur tutarını yazın.</b> İki alan ayrı ayrı girilir, biri diğerinden otomatik hesaplanmaz — kuruş farkı burada doğar.</li>
+      <li><b>Kaydedin ve makbuz numarasını not edin.</b> Her başarılı girişin bir makbuz numarası vardır; sonradan kontrol için bu numarayı Excel'inize geri yazın.</li>
+      <li><b>Bir sonraki üreticiye geçin.</b> Oturum uzun sürdüğünde SGK tarafı düşebilir; düşerse yeniden giriş yapıp kalınan yerden sürdürün.</li>
+    </ol>
+  </section>
+
+  <section class="section wrap" id="buyuk-tutar">
+    <h2 class="head">1.000.000 TL üzerindeki kayıtlar</h2>
+    <p>TAKEP ekranı tek satırda belirli bir üst sınırın üzerindeki matrahı kabul etmez. Matrahı 1.000.000 TL ve üzerinde olan bir üretici varsa, kaydı aynı üretici için iki satıra bölüp girmek gerekir — toplam matrah ve toplam kesinti değişmez, sadece iki ayrı satırda bildirilir. Elle çalışırken bu satırlardan birini unutmak en sık rastlanan hatalardan biridir; ikinci satırı girmeden bir sonraki üreticiye geçmemek en güvenli yoldur.</p>
+  </section>
+
+  <section class="section wrap" id="hatalar">
+    <h2 class="head">Sık yapılan dört hata</h2>
+    <ul>
+      <li><b>TC'nin baştaki sıfırının düşmesi:</b> Excel hücresi sayı biçimindeyse 11 haneli TC'nin baş sıfırı silinir; sorgulama "bulunamadı" döner.</li>
+      <li><b>Matrah ile kesintinin ters girilmesi:</b> iki alan yan yana olduğu için elle girişte sık karışır; kaydettikten sonra fark edilirse düzeltme yeni bir satır gerektirir.</li>
+      <li><b>Büyük tutarın bölünmemesi:</b> yukarıdaki 1.000.000 TL sınırı atlanırsa bildirim reddedilir, üretici o turda hiç girilmemiş olur.</li>
+      <li><b>Oturum düşmesinin fark edilmemesi:</b> SGK tarafı sessizce oturumu düşürdüğünde ekranda hata görünmeyebilir; arada bir önceki girişin makbuz numarasını kontrol etmek bu kaybı erken yakalar.</li>
+    </ul>
+  </section>
+
+  <section class="section wrap" id="otomatik">
+    <h2 class="head">Otomatik yol: Excel'den TAKEP'e</h2>
+    <p>Yukarıdaki adımların tamamı tekrarlanan, hataya açık bir elle iş. <a class="link" href="sgk.html">SGK E-Kesinti</a> modülü aynı dört sütunlu Excel'i okur, TAKEP oturumunu siz açtıktan sonra her üretici için TC sorgusundan kayda kadar sırayla ilerler; 1.000.000 TL ve üzeri matrahı kendisi iki satıra böler. İş bitince kaç kaydın geçtiğini, hangi TC'nin hata aldığını listeler — hatalı kayıtlar için elle giriş yalnızca o satırlara kalır.</p>
+    <div class="hero__actions">
+      <a class="button" href="indir/" data-press>Muhasebe Paketini indir</a>
+      <a class="link" href="sgk.html">Modülü incele</a>
+    </div>
+  </section>
+
+  <section class="section wrap" id="rutin">
+    <h2 class="head">Sezon rutini</h2>
+    <p>Üretici sayısı arttıkça sıralama şu şekilde işler: Excel listesinin temizlenmesi (TC biçimi, ünvan yazımı) → büyük tutarların işaretlenmesi → giriş (elle veya otomatik) → makbuz numaralarının arşivlenmesi → hatalı kayıtların ikinci turu. Listeyi girişten önce temizlemek, TAKEP ekranında geri dönüp düzeltmekten her zaman daha kısa sürer.</p>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <nav aria-label="Alt menü">
+    <a class="link" href="index.html">Muhasebe Paketi</a>
+    <a class="link" href="kdv.html">KDV Çapraz Kontrol</a>
+    <a class="link" href="mizan.html">Luca Mizan</a>
+    <a class="link" href="sgk.html">SGK E-Kesinti</a>
+    <a class="link" href="kasa.html">Ofis Kasası</a>
+    <a class="link" href="indir/">İndir</a>
+    <a class="link" href="lisans.html">Lisans</a>
+    <a class="link" href="kvkk.html">KVKK</a>
+    <a class="link" href="mesafeli-satis.html">Mesafeli satış</a>
+    <a class="link" href="iade.html">İade</a>
+  </nav>
+  <span class="muted">© 2026 Arda Ekiz — Bu sitede yalnızca ziyaret sayısı için Google Analytics kullanılır; reklam/takip çerezi yok.</span>
+</footer>
+
+<script src="vendor/gsap.min.js" defer></script>
+<script src="vendor/ScrollTrigger.min.js" defer></script>
+<script src="scene.js" defer></script>
+<script src="app.js" defer></script>
+</body>
+</html>

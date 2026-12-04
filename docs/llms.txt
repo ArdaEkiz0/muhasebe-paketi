@@ -1,12 +1,13 @@
 # Muhasebe Paketi
 
-> Muhasebe Paketi, muhasebeciler ve SMMM büroları için Windows masaüstü kontrol/uyum araçlarıdır: KDV Çapraz Kontrol, Luca Mizan Kontrol ve SGK E-Kesinti tek kurulumda sunulur. Her modül cihaz başına yıllık lisans anahtarıyla (key) açılır; deneme süresi yoktur, fiyatlar KDV hariç Türk Lirasıdır. Finansal Hesaplayıcı pakete hediye olarak dahildir ve kalıcı ücretsizdir. Yazılım yerelde çalışır; veri bilgisayardan dışarı gönderilmez.
+> Muhasebe Paketi, muhasebeciler ve SMMM büroları için Windows masaüstü kontrol/uyum araçlarıdır: KDV Çapraz Kontrol, Luca Mizan Kontrol, SGK E-Kesinti ve Ofis Kasası tek kurulumda sunulur. Her uygulama cihaz başına yıllık lisans anahtarıyla (key) açılır; deneme süresi yoktur, fiyatlar KDV hariç Türk Lirasıdır. Finansal Hesaplayıcı pakete hediye olarak dahildir ve kalıcı ücretsizdir. Yazılım yerelde çalışır; veri bilgisayardan dışarı gönderilmez.
 
 ## Ürünler
 - [KDV Çapraz Kontrol](https://muhasebepaketi.com.tr/kdv.html): Satış faturalarını muavin defteriyle karşılaştırır, beş fark türünü raporlar. Yıllık 12.900 ₺.
 - [Luca Mizan Kontrol](https://muhasebepaketi.com.tr/mizan.html): Luca'dan mizan ve muavin dökümünü çekip karşılaştırır, mutabakat raporunu hazırlar. Yıllık 8.900 ₺. Luca'nın yerine geçmez, onunla birlikte çalışır.
-- [SGK E-Kesinti](https://muhasebepaketi.com.tr/sgk.html): SGK e-kesinti belgelerini toplu listeler ve arşivler. Yıllık 6.900 ₺.
-- [Paket](https://muhasebepaketi.com.tr/paket.html): Üç modül tek kurulumda, Finansal Hesaplayıcı dahil. Yıllık 23.900 ₺.
+- [SGK E-Kesinti](https://muhasebepaketi.com.tr/sgk.html): Tarımsal kesinti bildirimlerini Excel'den okuyup SGK TAKEP ekranına üretici üretici girer. Yıllık 6.900 ₺.
+- [Ofis Kasası](https://muhasebepaketi.com.tr/kasa.html): GİB, SGK ve Luca personel şifrelerini ofisin bilgisayarındaki şifreli kasada tutar; rol bazlı erişim (yönetici/yetkili/asistan) ve denetim günlüğü içerir. Diğer üç uygulamadan ayrı kurulur. Yıllık 4.900 ₺.
+- [Dört uygulama birlikte](https://muhasebepaketi.com.tr/index.html#fiyatlar): KDV + Mizan + SGK + Ofis Kasası, tek anahtar, tek fatura. Finansal Hesaplayıcı dahil. Yıllık 23.900 ₺.
 
 ## Satın Alma ve İndirme
 - [Satın Al](https://muhasebepaketi.com.tr/satin-al.html)
@@ -16,6 +17,8 @@
 ## Rehberler (ücretsiz, kayıt gerekmez)
 - [KDV Çapraz Kontrolü Nasıl Yapılır? Adım Adım Rehber](https://muhasebepaketi.com.tr/rehber-kdv-capraz-kontrol.html)
 - [Mizan – Cüzdan Mutabakatı Nasıl Yapılır? Adım Adım Rehber](https://muhasebepaketi.com.tr/rehber-mizan-cuzdan-mutabakat.html)
+- [Tarımsal Kesinti Bildirimi TAKEP'e Nasıl Girilir? Adım Adım Rehber](https://muhasebepaketi.com.tr/rehber-sgk-takep-girisi.html)
+- [Muhasebe Ofisinde Şifre Yönetimi: Ortak Excel'den Rol Bazlı Kasaya Nasıl Geçilir?](https://muhasebepaketi.com.tr/rehber-ofis-sifre-yonetimi.html)
 
 ## Politika
 - [Lisans sözleşmesi](https://muhasebepaketi.com.tr/lisans.html)
