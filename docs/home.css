@@ -168,7 +168,7 @@
   background: #e7f7f0; color: #0d8a5f; font-weight: 700;
 }
 .h-float__ic--blue { background: #e4ecff; color: var(--blue); }
-.h-float--a { left: -2.2rem; bottom: 18%; }
+.h-float--a { left: -2.2rem; bottom: -1.9rem; } /* pencerenin altında: panoları kapatmasın */
 .h-float--b { right: -1.2rem; bottom: -1.6rem; }
 @media (prefers-reduced-motion: no-preference) {
   .h-float--a { animation: h-bob 5s ease-in-out infinite; }
