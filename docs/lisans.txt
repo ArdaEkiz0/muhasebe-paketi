@@ -1,9 +1,18 @@
-﻿KDV ÇAPRAZ KONTROL - SON KULLANICI LİSANS SÖZLEŞMESİ (EULA)
-Sürüm 1.2 - 26 Kasım 2026
+﻿MUHASEBE PAKETİ - SON KULLANICI LİSANS SÖZLEŞMESİ (EULA)
+Sürüm 1.3 - 6 Aralık 2026
 
-Bu sözleşme, KDV Çapraz Kontrol yazılımını kurarken ve kullanırken uymanız gereken
-koşulları belirler. Kuruluma devam ederek bu metni okuduğunuzu ve kabul ettiğinizi
-beyan etmiş olursunuz.
+Bu sözleşme, Muhasebe Paketi yazılımını kurarken ve kullanırken uymanız gereken
+koşulları belirler. Muhasebe Paketi altı uygulamadan oluşur:
+
+   - KDV Çapraz Kontrol      (bu kurulumla gelir)
+   - Luca Mizan Kontrol      (bu kurulumla gelir)
+   - SGK E-Kesinti           (bu kurulumla gelir)
+   - Ofis Kasası             (ayrı kurulur, paket anahtarı açar)
+   - Mevzuat Radarı          (ayrı kurulur, paket anahtarı açar)
+   - Finansal Hesaplayıcı    (pakete hediye, anahtar istemez)
+
+Bu sözleşme altı uygulamanın hepsi için geçerlidir. Kuruluma devam ederek bu
+metni okuduğunuzu ve kabul ettiğinizi beyan etmiş olursunuz.
 
 1. TARAFLAR
    Lisans veren : Arda Mehmet Ekiz | info@muhasebepaketi.com.tr | 0546 208 38 54
@@ -11,10 +20,13 @@ beyan etmiş olursunuz.
    Lisans alan  : Yazılımı kuran ve kullanan gerçek veya tüzel kişi.
 
 2. VERİLEN LİSANS
-   Lisans veren, KDV Çapraz Kontrol yazılımını TEK BİR BİLGİSAYARDA, sözleşme
+   Lisans veren, satın aldığınız uygulamaları TEK BİR BİLGİSAYARDA, sözleşme
    süresi boyunca kullanmanız için münhasır olmayan, devredilemez bir kullanım
-   hakkı verir. Lisans, satın alma sonrası anahtarla (key) etkinleşir: anahtar
-   sunucudan cihazınıza tanımlanır ve açılıştaki kilit ekranına girilir.
+   hakkı verir (ofis paketinde lisansta yazılı bilgisayar sayısı kadar). Paket
+   anahtarı beş lisanslı uygulamanın hepsini açar; tek uygulama anahtarı yalnız
+   o uygulamayı açar. Finansal Hesaplayıcı ücretsizdir ve anahtar istemez.
+   Lisans, satın alma sonrası anahtarla (key) etkinleşir: anahtar sunucudan
+   cihazınıza tanımlanır ve açılıştaki kilit ekranına girilir.
 
    ANAHTAR (KEY): Yazılım, satın alınan yıllık lisansın anahtarıyla
    çalışır. Anahtar satın alma sonrası sunucudan cihazınıza tanımlanır;
@@ -59,12 +71,14 @@ beyan etmiş olursunuz.
 8. SORUMLULUK SINIRI
    Lisans veren, yazılımın kullanımından doğan dolaylı zararlardan, veri kaybından
    veya kâr kaybından sorumlu tutulamaz. Toplam sorumluluk, ödenen lisans bedeliyle
-   sınırlıdır.
+   sınırlıdır. Tüketici işlemlerinde 6502 sayılı Kanun'dan doğan haklar
+   saklıdır.
 
 9. SÜRE VE FESİH
    Lisans, satın alma sırasında belirtilen süre boyunca geçerlidir (yıllık). Bu
    sözleşmenin ihlali hâlinde lisans veren, lisansı bildirimle sona erdirebilir.
    Süre sonunda yazılım çalışmaz; yeni dönem için ayrıca lisans alınması gerekir.
+   Bilgisayarınızdaki fatura, muavin ve rapor dosyaları silinmez.
 
 10. UYGULANACAK HUKUK
    Bu sözleşmeye Türkiye Cumhuriyeti hukuku uygulanır. Tüketici işlemlerinde Ön
