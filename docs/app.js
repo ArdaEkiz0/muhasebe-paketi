@@ -257,3 +257,44 @@
     hesapla();
   }
 })();
+
+/* ana sayfa: ekranda görünmeyen sürekli animasyonları durdur (boşta işlemci yemesin) */
+(function () {
+  if (!('IntersectionObserver' in window)) return;
+  var hedefler = document.querySelectorAll('.h-hero, .h-art--radar');
+  if (!hedefler.length) return;
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) { e.target.classList.toggle('is-durgun', !e.isIntersecting); });
+  });
+  Array.prototype.forEach.call(hedefler, function (el) { io.observe(el); });
+})();
+
+/* ana sayfa penceresi: uygulamadaki gibi saate göre selam, uzun tarih, kalan gün */
+(function () {
+  var k = document.querySelector('.kabuk--vitrin');
+  if (!k) return;
+  var en = (document.documentElement.lang || '').indexOf('en') === 0;
+  var an = new Date();
+  var s = an.getHours();
+  var selam = en
+    ? (s >= 5 && s < 12 ? 'Good morning' : s < 18 && s >= 12 ? 'Good afternoon' : s >= 18 && s < 23 ? 'Good evening' : 'Good night')
+    : (s >= 5 && s < 12 ? 'Günaydın' : s < 18 && s >= 12 ? 'İyi günler' : s >= 18 && s < 23 ? 'İyi akşamlar' : 'İyi geceler');
+  var el = k.querySelector('[data-selam]');
+  if (el) el.textContent = selam;
+  var t = k.querySelector('[data-tarih]');
+  if (t) {
+    var G = en ? ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday']
+               : ['Pazar', 'Pazartesi', 'Salı', 'Çarşamba', 'Perşembe', 'Cuma', 'Cumartesi'];
+    var A = en ? ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December']
+               : ['Ocak', 'Şubat', 'Mart', 'Nisan', 'Mayıs', 'Haziran', 'Temmuz', 'Ağustos', 'Eylül', 'Ekim', 'Kasım', 'Aralık'];
+    t.textContent = G[an.getDay()] + ', ' + an.getDate() + ' ' + A[an.getMonth()] + ' ' + an.getFullYear();
+  }
+  var kal = k.querySelector('[data-kalan]');
+  if (kal) {
+    var p = kal.getAttribute('data-kalan').split('-');
+    var bit = new Date(+p[0], +p[1] - 1, +p[2]);
+    var gun = Math.ceil((bit - new Date(an.getFullYear(), an.getMonth(), an.getDate())) / 864e5);
+    var tarih = p[2] + '.' + p[1] + '.' + p[0];
+    if (gun > 0) kal.textContent = (en ? gun + ' days left · ' : gun + ' gün kaldı · ') + tarih;
+  }
+})();

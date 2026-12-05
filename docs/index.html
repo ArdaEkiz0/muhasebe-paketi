@@ -9,7 +9,7 @@
   gtag('config', 'G-YXSJMD8PM2');
 </script>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://www.google-analytics.com https://www.googletagmanager.com; media-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'"><meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://*.google-analytics.com https://*.googletagmanager.com; font-src 'self'; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; media-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'"><meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Muhasebe Paketi — 6 uygulama, tek anahtar</title>
 <meta name="description" content="KDV Çapraz Kontrol, Luca Mizan Kontrol ve SGK E-Kesinti tek kurulumda; Ofis Kasası ve Mevzuat Radarı ayrı kurulur, Finansal Hesaplayıcı hediye. İndirme ücretsiz, kullanım için ürün anahtarı gerekir.">
@@ -39,7 +39,7 @@
 <link rel="preload" href="vendor/fonts/ClashGrotesk-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="vendor/fonts/ClashGrotesk-600.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css?v=20261126a">
-<link rel="stylesheet" href="home.css?v=20261204a">
+<link rel="stylesheet" href="home.css?v=20261205b">
 <script src="js-baslat.js"></script>
 <script type="application/ld+json">
 {
@@ -258,151 +258,97 @@
               <button type="button" data-sen="lisanssiz" aria-pressed="false">Lisanssız</button>
             </div>
           </div>
-        <div class="kabuk kabuk--yan" data-ui="kabuk" aria-label="Muhasebe Paketi ana penceresi: sol menü, altı uygulama kartı ve lisans şeridi; seçtiğiniz duruma göre kartlar açık ya da kilitli">
-          <div class="kabuk__strip"></div>
-          <div class="kabuk__titlebar">
-            <span class="kabuk__app">Muhasebe Paketi</span>
-            <span class="kabuk__ver nums">v3.2.3</span>
+        <div class="kabuk kabuk--yan kabuk--vitrin" data-ui="kabuk" aria-label="Muhasebe Paketi ana penceresi: üstte sekmeler, renkli panolarda üç lisanslı uygulama, altta üç karo; seçtiğiniz duruma göre lisans etkin ya da anahtar bekliyor">
+          <div class="kv-top">
+            <span class="kv-brand"><img src="favicon.svg" alt="" width="20" height="20"> Muhasebe Paketi</span>
+            <nav class="kv-tabs" role="tablist" aria-label="Menü"><button type="button" class="kabuk__navit is-on" role="tab" data-sayfa="ana" aria-selected="true">Uygulamalar</button><button type="button" class="kabuk__navit" role="tab" data-sayfa="moduller" aria-selected="false">Modüller</button><button type="button" class="kabuk__navit" role="tab" data-sayfa="lisans" aria-selected="false">Lisans<i class="kv-dot" aria-hidden="true"></i></button><button type="button" class="kabuk__navit" role="tab" data-sayfa="hesap" aria-selected="false">Hesaplayıcı</button><button type="button" class="kabuk__navit" role="tab" data-sayfa="yardim" aria-selected="false">Yardım</button></nav>
+            <span class="kv-right">
+              <span class="kv-chip kv-chip--on kv-on"><i></i>Lisans etkin</span><span class="kv-chip kv-chip--off kv-off"><i></i>Lisans etkin değil</span>
+              <span class="kv-mini">Koyu</span><span class="kv-mini">EN</span>
+            </span>
           </div>
-          <div class="kabuk__body">
-            <nav class="kabuk__nav" role="tablist" aria-label="Menü"><button type="button" class="kabuk__navit is-on" role="tab" data-sayfa="ana" aria-selected="true">Ana ekran</button><button type="button" class="kabuk__navit" role="tab" data-sayfa="moduller" aria-selected="false">Modüller</button><button type="button" class="kabuk__navit" role="tab" data-sayfa="lisans" aria-selected="false">Lisans</button><button type="button" class="kabuk__navit" role="tab" data-sayfa="hesap" aria-selected="false">Hesaplayıcı</button><button type="button" class="kabuk__navit" role="tab" data-sayfa="yardim" aria-selected="false">Yardım</button></nav>
-            <div class="kabuk__main">
-              <div class="kabuk__pane" data-pane="ana">
-              <div class="kabuk__lic kabuk__lic--on"><b>Lisans etkin</b> · beş uygulama + hediye hesaplayıcı · 3 Kasım 2027 tarihine kadar</div>
-              <div class="kabuk__lic kabuk__lic--off"><b>Lisans anahtarı girilmedi</b> · anahtarınızı almak için bize ulaşın</div>
-              <p class="kabuk__intro kabuk__intro--on">Modüllerinizi buradan açın; lisansınız etkin.</p>
-              <p class="kabuk__intro kabuk__intro--off">Ürünü ücretsiz indirin; modüller anahtarı girince açılır.</p>
-              <div class="kabuk__cards">
-            <div class="kabuk__card kabuk__card--mizan">
-              <p class="kabuk__name">Luca Mizan</p>
-              <p class="kabuk__desc">Luca'dan mizan ve muavin çeker, kontrol eder, raporu hazırlar.</p>
-              <div class="kabuk__st kabuk__st--aktif">
-                <span class="kabuk__badge kabuk__badge--ok">Aktif</span>
-                <span class="kabuk__btn kabuk__btn--navy">Aç</span>
+          <div class="kabuk__main kv-main">
+            <div class="kabuk__pane" data-pane="ana">
+              <div class="kv-greet">
+                <b data-selam>Günaydın</b>
+                <span class="kv-greet__r"><span class="kv-on nums" data-kalan="2027-11-03">03.11.2027</span><span class="kv-date" data-tarih></span><span class="kv-mini kv-on">Lisansı yenile</span></span>
               </div>
-              <div class="kabuk__st kabuk__st--kilitli">
-                <span class="kabuk__badge kabuk__badge--kilit">Kilitli</span>
-                <span class="kabuk__btn kabuk__btn--deneme">Bize ulaşın</span>
+              <div class="kv-key kv-off">
+                <span class="kv-key__t"><b>Lisans etkin değil</b><small>MP- ile başlayan anahtarı yapıştırın</small></span>
+                <span class="kv-key__in nums">MP-XXXX-XXXX-XXXX-XXXX</span>
+                <span class="kv-key__btn">Etkinleştir</span>
+                <span class="kv-key__link">Satın al</span>
               </div>
-            </div>
-            <div class="kabuk__card kabuk__card--kdv">
-              <p class="kabuk__name">KDV Çapraz Kontrol</p>
-              <p class="kabuk__desc">Fatura, mizan ve beyannameyi karşılaştırır, eksik belgeyi çıkarır.</p>
-              <div class="kabuk__st kabuk__st--aktif">
-                <span class="kabuk__badge kabuk__badge--ok">Aktif</span>
-                <span class="kabuk__btn kabuk__btn--navy">Aç</span>
-              </div>
-              <div class="kabuk__st kabuk__st--kilitli">
-                <span class="kabuk__badge kabuk__badge--kilit">Kilitli</span>
-                <span class="kabuk__btn kabuk__btn--deneme">Bize ulaşın</span>
-              </div>
-            </div>
-            <div class="kabuk__card kabuk__card--sgk">
-              <p class="kabuk__name">SGK E-Kesinti</p>
-              <p class="kabuk__desc">Kesinti dosyasını doğrular, hatalı satırları gösterir ve TAKEP'e toplu girer.</p>
-              <div class="kabuk__st kabuk__st--aktif">
-                <span class="kabuk__badge kabuk__badge--ok">Aktif</span>
-                <span class="kabuk__btn kabuk__btn--navy">Aç</span>
-              </div>
-              <div class="kabuk__st kabuk__st--kilitli">
-                <span class="kabuk__badge kabuk__badge--kilit">Kilitli</span>
-                <span class="kabuk__btn kabuk__btn--deneme">Bize ulaşın</span>
-              </div>
-            </div>
-            <div class="kabuk__card kabuk__card--kasa">
-              <p class="kabuk__name">Ofis Kasası</p>
-              <p class="kabuk__desc">Ofisin şifrelerini şifreli kasada tutar; rol bazlı kullanım, kopyalanan şifre 30 saniyede silinir.</p>
-              <div class="kabuk__st kabuk__st--aktif">
-                <span class="kabuk__badge kabuk__badge--ok">Aktif</span>
-                <span class="kabuk__btn kabuk__btn--navy">Aç</span>
-              </div>
-              <div class="kabuk__st kabuk__st--kilitli">
-                <span class="kabuk__badge kabuk__badge--kilit">Kilitli</span>
-                <span class="kabuk__btn kabuk__btn--deneme">Bize ulaşın</span>
-              </div>
-            </div>
-            <div class="kabuk__card kabuk__card--radar">
-              <p class="kabuk__name">Mevzuat Radarı</p>
-              <p class="kabuk__desc">Resmî Gazete, SGK ve mesleki haberleri her sabah süzer; beyanname günlerini hatırlatır.</p>
-              <div class="kabuk__st kabuk__st--aktif">
-                <span class="kabuk__badge kabuk__badge--ok">Aktif</span>
-                <span class="kabuk__btn kabuk__btn--navy">Aç</span>
-              </div>
-              <div class="kabuk__st kabuk__st--kilitli">
-                <span class="kabuk__badge kabuk__badge--kilit">Kilitli</span>
-                <span class="kabuk__btn kabuk__btn--deneme">Bize ulaşın</span>
-              </div>
-            </div>
-            <div class="kabuk__card kabuk__card--hesap">
-              <p class="kabuk__name">Finansal Hesaplayıcı</p>
-              <p class="kabuk__desc">KDV, faiz ve kur hesapları. Hediye; anahtar gerekmez.</p>
-              <div class="kabuk__st kabuk__st--hep">
-                <span class="kabuk__badge kabuk__badge--den">Hediye</span>
-                <span class="kabuk__btn kabuk__btn--navy">Aç</span>
-              </div>
-            </div>
-              </div>
-              <div class="kabuk__foot">
-                <span class="kabuk__cihaz">Yetki bu cihaza tanımlanır</span>
-                <span class="kabuk__footbtns"><span>Satın alma sayfası</span><span>Lisansı yenile</span></span>
-              </div>
-              </div>
-
-              <div class="kabuk__pane" data-pane="moduller" hidden>
-                <p class="kabuk__h">Modüller</p>
-                <p class="kabuk__intro">Kurulu modüller bu bilgisayarda aranır; her biri kendi penceresinde açılır.</p>
-                <div class="kabuk__rows"><div class="kabuk__row"><div><p class="kabuk__name">Luca Mizan</p><p class="kabuk__desc">Mizan ve muavin kontrolü</p></div>
-<div class="kabuk__st kabuk__st--aktif"><span class="kabuk__badge kabuk__badge--ok">Aktif</span><span class="kabuk__btn kabuk__btn--navy">Aç</span></div>
-<div class="kabuk__st kabuk__st--kilitli"><span class="kabuk__badge kabuk__badge--kilit">Kilitli</span><span class="kabuk__btn kabuk__btn--deneme">Bize ulaşın</span></div></div>
-<div class="kabuk__row"><div><p class="kabuk__name">KDV Çapraz Kontrol</p><p class="kabuk__desc">Fatura, mizan, beyanname karşılaştırma</p></div>
-<div class="kabuk__st kabuk__st--aktif"><span class="kabuk__badge kabuk__badge--ok">Aktif</span><span class="kabuk__btn kabuk__btn--navy">Aç</span></div>
-<div class="kabuk__st kabuk__st--kilitli"><span class="kabuk__badge kabuk__badge--kilit">Kilitli</span><span class="kabuk__btn kabuk__btn--deneme">Bize ulaşın</span></div></div>
-<div class="kabuk__row"><div><p class="kabuk__name">SGK E-Kesinti</p><p class="kabuk__desc">Kesinti doğrulama ve TAKEP girişi</p></div>
-<div class="kabuk__st kabuk__st--aktif"><span class="kabuk__badge kabuk__badge--ok">Aktif</span><span class="kabuk__btn kabuk__btn--navy">Aç</span></div>
-<div class="kabuk__st kabuk__st--kilitli"><span class="kabuk__badge kabuk__badge--kilit">Kilitli</span><span class="kabuk__btn kabuk__btn--deneme">Bize ulaşın</span></div></div>
-<div class="kabuk__row"><div><p class="kabuk__name">Ofis Kasası</p><p class="kabuk__desc">Şifreli şifre kasası</p></div>
-<div class="kabuk__st kabuk__st--aktif"><span class="kabuk__badge kabuk__badge--ok">Aktif</span><span class="kabuk__btn kabuk__btn--navy">Aç</span></div>
-<div class="kabuk__st kabuk__st--kilitli"><span class="kabuk__badge kabuk__badge--kilit">Kilitli</span><span class="kabuk__btn kabuk__btn--deneme">Bize ulaşın</span></div></div>
-<div class="kabuk__row"><div><p class="kabuk__name">Mevzuat Radarı</p><p class="kabuk__desc">Resmî Gazete, SGK ve haber süzgeci</p></div>
-<div class="kabuk__st kabuk__st--aktif"><span class="kabuk__badge kabuk__badge--ok">Aktif</span><span class="kabuk__btn kabuk__btn--navy">Aç</span></div>
-<div class="kabuk__st kabuk__st--kilitli"><span class="kabuk__badge kabuk__badge--kilit">Kilitli</span><span class="kabuk__btn kabuk__btn--deneme">Bize ulaşın</span></div></div>
-<div class="kabuk__row"><div><p class="kabuk__name">Finansal Hesaplayıcı</p><p class="kabuk__desc">Hediye, anahtar gerekmez</p></div>
-<div class="kabuk__st kabuk__st--hep"><span class="kabuk__badge kabuk__badge--den">Hediye</span><span class="kabuk__btn kabuk__btn--navy">Aç</span></div></div>
-</div>
-              </div>
-              <div class="kabuk__pane" data-pane="lisans" hidden>
-                <p class="kabuk__h">Lisans</p>
-                <div class="kabuk__st kabuk__st--aktif kabuk__lisbox">
-                  <span class="kabuk__badge kabuk__badge--ok">Etkin</span>
-                  <p class="kabuk__satir">Beş uygulama + hediye hesaplayıcı · 3 Kasım 2027 tarihine kadar. Yetki bu cihaza tanımlanır.</p>
-                  <span class="kabuk__btn kabuk__btn--deneme">Lisansı yenile</span>
+              <div class="kv-panos">
+                <div class="kv-pano kv-pano--mizan">
+                  <span class="kv-arrows" aria-hidden="true">‹ ›</span>
+                  <img class="kv-pano__ic" src="ikon/luca.png" alt="" width="48" height="48" loading="lazy">
+                  <p class="kv-pano__ad">Luca Mizan</p>
+                  <p class="kv-pano__ac">Luca'dan mizan ve muavin çeker, kontrol eder, raporu hazırlar.</p>
+                  <div class="kv-pano__meta"><span><small>Sürüm</small><b class="nums">1.0.39</b></span><span class="kv-on"><small>Lisans bitişi</small><b class="nums">03.11.2027</b></span><span class="kv-off"><small>Lisans</small><b>Anahtar gerekli</b></span></div>
+                  <span class="kv-pano__btn kv-on">Aç</span><span class="kv-pano__btn kv-pano__btn--bos kv-off">Satın al</span>
                 </div>
-                <div class="kabuk__st kabuk__st--kilitli kabuk__lisbox">
-                  <span class="kabuk__badge kabuk__badge--kilit">Anahtar yok</span>
-                  <p class="kabuk__satir">Kilit ekranındaki cihaz kodunu lisans.muhasebepaketi.com.tr adresine girin; anahtarınız bu cihaza bağlanır.</p>
-                  <span class="kabuk__btn kabuk__btn--deneme">Bize ulaşın</span>
+                <div class="kv-pano kv-pano--kdv">
+                  <span class="kv-arrows" aria-hidden="true">‹ ›</span>
+                  <img class="kv-pano__ic" src="ikon/kdv.png" alt="" width="48" height="48" loading="lazy">
+                  <p class="kv-pano__ad">KDV Çapraz Kontrol</p>
+                  <p class="kv-pano__ac">Fatura, mizan ve beyannameyi karşılaştırır, eksik belgeyi çıkarır.</p>
+                  <div class="kv-pano__meta"><span><small>Sürüm</small><b class="nums">3.2.4</b></span><span class="kv-on"><small>Lisans bitişi</small><b class="nums">03.11.2027</b></span><span class="kv-off"><small>Lisans</small><b>Anahtar gerekli</b></span></div>
+                  <p class="kv-ornek kv-off">▸ Örnek veriyle dene</p><span class="kv-pano__btn kv-on">Aç</span><span class="kv-pano__btn kv-pano__btn--bos kv-off">Satın al</span>
+                </div>
+                <div class="kv-pano kv-pano--sgk">
+                  <span class="kv-arrows" aria-hidden="true">‹ ›</span>
+                  <img class="kv-pano__ic" src="ikon/ekesinti.png" alt="" width="48" height="48" loading="lazy">
+                  <p class="kv-pano__ad">SGK E-Kesinti</p>
+                  <p class="kv-pano__ac">Kesinti dosyasını doğrular, hatalı satırları gösterir ve TAKEP'e toplu girer.</p>
+                  <div class="kv-pano__meta"><span><small>Sürüm</small><b class="nums">2.2.6</b></span><span class="kv-on"><small>Lisans bitişi</small><b class="nums">03.11.2027</b></span><span class="kv-off"><small>Lisans</small><b>Anahtar gerekli</b></span></div>
+                  <span class="kv-pano__btn kv-on">Aç</span><span class="kv-pano__btn kv-pano__btn--bos kv-off">Satın al</span>
                 </div>
               </div>
-              <div class="kabuk__pane" data-pane="hesap" hidden>
-                <p class="kabuk__h">Finansal Hesaplayıcı</p>
-                <p class="kabuk__intro">Kalıcı ücretsiz; anahtar gerekmez. Küçük bir örnek:</p>
-                <div class="kabuk__calc" data-calc>
-                  <label>Tutar (TL)<input type="text" inputmode="decimal" value="10.000,00" data-calc-tutar aria-label="Tutar"></label>
-                  <label>KDV oranı<select data-calc-oran aria-label="KDV oranı"><option value="1">%1</option><option value="10">%10</option><option value="20" selected>%20</option></select></label>
-                  <p class="kabuk__calcout">KDV: <b data-calc-kdv>2.000,00</b> TL · Toplam: <b data-calc-top>12.000,00</b> TL</p>
-                </div>
+              <div class="kv-karolar">
+                <div class="kv-karo kv-karo--finans"><img src="ikon/fh.png" alt="" width="34" height="34" loading="lazy"><span><b>Finansal Hesaplayıcı</b><small>Paketle hediye</small></span><span class="kv-karo__btn">Aç</span></div>
+                <div class="kv-karo kv-karo--kasa"><img src="ikon/kasa.png" alt="" width="34" height="34" loading="lazy"><span><b>Ofis Kasası</b><small>Şifreler şifreli kasada</small></span><span class="kv-karo__btn">Aç</span></div>
+                <div class="kv-karo kv-karo--radar"><img src="ikon/radar.png" alt="" width="34" height="34" loading="lazy"><span><b>Mevzuat Radarı</b><small>Yeni mevzuatı izler</small></span><span class="kv-karo__btn">Aç</span></div>
               </div>
-              <div class="kabuk__pane" data-pane="yardim" hidden>
-                <p class="kabuk__h">Yardım</p>
-                <ol class="kabuk__steps">
-                  <li>Kurulumu indirin ve çalıştırın; indirme ücretsizdir.</li>
-                  <li>Ürün anahtarınızı bize ulaşarak alın (WhatsApp veya e-posta).</li>
-                  <li>Kilit ekranındaki cihaz kodunu lisans sitesine girip anahtarı bağlayın.</li>
-                  <li>Modüller sayfasından uygulamayı açın.</li>
-                </ol>
+            </div>
+            <div class="kabuk__pane" data-pane="moduller" hidden>
+              <p class="kabuk__h">Modüller</p>
+              <p class="kabuk__intro">Kurulu ve kurulabilir tüm modüller, sürümleri ve lisans durumları.</p>
+              <div class="kv-tablo">
+                <div class="kv-tr kv-th"><span>Modül</span><span>Sürüm</span><span>Lisans</span><span></span></div>
+                <div class="kv-tr"><span class="kv-tmod"><img src="ikon/luca.png" alt="" width="22" height="22" loading="lazy">Luca Mizan</span><span class="nums">1.0.39</span><span><span class="kv-b kv-b--ok kv-on">Etkin</span><span class="kv-b kv-b--warn kv-off">Anahtar gerekli</span></span><span class="kv-tbtn">Aç</span></div>
+                <div class="kv-tr"><span class="kv-tmod"><img src="ikon/kdv.png" alt="" width="22" height="22" loading="lazy">KDV Çapraz Kontrol</span><span class="nums">3.2.4</span><span><span class="kv-b kv-b--ok kv-on">Etkin</span><span class="kv-b kv-b--warn kv-off">Anahtar gerekli</span></span><span class="kv-tbtn">Aç</span></div>
+                <div class="kv-tr"><span class="kv-tmod"><img src="ikon/ekesinti.png" alt="" width="22" height="22" loading="lazy">SGK E-Kesinti</span><span class="nums">2.2.6</span><span><span class="kv-b kv-b--ok kv-on">Etkin</span><span class="kv-b kv-b--warn kv-off">Anahtar gerekli</span></span><span class="kv-tbtn">Aç</span></div>
+                <div class="kv-tr"><span class="kv-tmod"><img src="ikon/fh.png" alt="" width="22" height="22" loading="lazy">Finansal Hesaplayıcı</span><span class="nums">5.7.9</span><span><span class="kv-b">Gerekmez</span></span><span class="kv-tbtn">Aç</span></div>
+                <div class="kv-tr"><span class="kv-tmod"><img src="ikon/kasa.png" alt="" width="22" height="22" loading="lazy">Ofis Kasası</span><span class="nums">0.3.1</span><span><span class="kv-b">Uygulamada</span></span><span class="kv-tbtn">Aç</span></div>
+                <div class="kv-tr"><span class="kv-tmod"><img src="ikon/radar.png" alt="" width="22" height="22" loading="lazy">Mevzuat Radarı</span><span class="nums">0.20.1</span><span><span class="kv-b">Uygulamada</span></span><span class="kv-tbtn">Aç</span></div>
               </div>
+            </div>
+            <div class="kabuk__pane" data-pane="lisans" hidden>
+              <p class="kabuk__h">Lisans</p>
+              <div class="kv-kutu kv-on"><span class="kv-b kv-b--ok">Etkin</span><p>Altı uygulama · 3 Kasım 2027 tarihine kadar. Yetki bu cihaza tanımlanır.</p><span class="kv-mini">Lisansı yenile</span></div>
+              <div class="kv-kutu kv-off"><span class="kv-b kv-b--warn">Anahtar yok</span><p>MP- ile başlayan ürün anahtarını yapıştırıp Etkinleştir'e basın; anahtar bu cihaza bağlanır.</p><span class="kv-mini">Bize ulaşın</span></div>
+            </div>
+            <div class="kabuk__pane" data-pane="hesap" hidden>
+              <p class="kabuk__h">Finansal Hesaplayıcı</p>
+              <p class="kabuk__intro">Paketle hediye; anahtar gerekmez. Küçük bir örnek:</p>
+              <div class="kabuk__calc" data-calc>
+                <label>Tutar (TL)<input type="text" inputmode="decimal" value="10.000,00" data-calc-tutar aria-label="Tutar (TL)"></label>
+                <label>KDV oranı<select data-calc-oran aria-label="KDV oranı"><option value="1">%1</option><option value="10">%10</option><option value="20" selected>%20</option></select></label>
+                <p class="kabuk__calcout">KDV: <b data-calc-kdv>2.000,00</b> TL · Toplam: <b data-calc-top>12.000,00</b> TL</p>
+              </div>
+            </div>
+            <div class="kabuk__pane" data-pane="yardim" hidden>
+              <p class="kabuk__h">Yardım</p>
+              <ol class="kabuk__steps">
+                <li>Kurulumu indirin ve çalıştırın; indirme ücretsizdir.</li>
+                <li>Ürün anahtarınızı bize ulaşarak alın (WhatsApp veya e-posta).</li>
+                <li>Uygulamalar ekranındaki şeride MP- ile başlayan anahtarı yapıştırıp Etkinleştir'e basın.</li>
+                <li>Panodaki Aç düğmesiyle uygulamayı açın.</li>
+              </ol>
             </div>
           </div>
+          <div class="kv-status"><span class="nums">Sürüm 3.2.4</span><span class="kv-status__cihaz nums">Cihaz kodu KDV-0000-0000-0000-0000</span><span class="kv-status__r">Veriler bu bilgisayarda kalır</span></div>
         </div>
         </div>
         <div class="h-float h-float--a" aria-hidden="true"><span class="h-float__ic">✓</span><span><b>KDV kontrolü bitti</b><small>Farklar listelendi</small></span></div>
@@ -699,7 +645,7 @@
         <div><dt>Telefon</dt><dd><a class="link" href="tel:+905462083854">0546 208 38 54</a></dd></div>
         <div><dt>WhatsApp</dt><dd><a class="link" href="https://wa.me/905462083854" rel="noopener">Hemen yazın</a></dd></div>
         <div><dt>E-posta</dt><dd><a class="link" href="mailto:info@muhasebepaketi.com.tr">info@muhasebepaketi.com.tr</a></dd></div>
-        <div><dt>Sürüm</dt><dd class="nums">v3.2.3</dd></div>
+        <div><dt>Sürüm</dt><dd class="nums">v3.2.4</dd></div>
       </dl>
     </div>
   </section>
@@ -728,11 +674,9 @@
     <a class="link" href="index-en.html" lang="en">English</a>
   </nav>
   <span class="muted">© 2026 Arda Ekiz · Bu sitede yalnızca ziyaret sayısı için Google Analytics kullanılır; reklam/takip çerezi yok.</span>
-  <span class="end"><a class="link" href="indir/">İndir · v3.2.3</a></span>
+  <span class="end"><a class="link" href="indir/">İndir · v3.2.4</a></span>
 </footer>
 
-<script src="vendor/gsap.min.js" defer></script>
-<script src="vendor/ScrollTrigger.min.js" defer></script>
-<script src="app.js?v=20261126a" defer></script>
+<script src="app.js?v=20261205b" defer></script>
 </body>
 </html>
