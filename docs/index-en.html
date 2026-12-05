@@ -37,7 +37,7 @@
 <link rel="preload" href="vendor/fonts/ClashGrotesk-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="vendor/fonts/ClashGrotesk-600.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css?v=20261126a">
-<link rel="stylesheet" href="home.css?v=20261204a">
+<link rel="stylesheet" href="home.css?v=20261205a">
 <script src="js-baslat.js"></script>
 <script type="application/ld+json">
 {
@@ -254,151 +254,97 @@
               <button type="button" data-sen="lisanssiz" aria-pressed="false">Unlicensed</button>
             </div>
           </div>
-        <div class="kabuk kabuk--yan" data-ui="kabuk" aria-label="Accounting Suite main window: side menu, six application cards and a licence strip; cards are open or locked depending on the state you pick">
-          <div class="kabuk__strip"></div>
-          <div class="kabuk__titlebar">
-            <span class="kabuk__app">Accounting Suite</span>
-            <span class="kabuk__ver nums">v3.2.4</span>
+        <div class="kabuk kabuk--yan kabuk--vitrin" data-ui="kabuk" aria-label="Accounting Suite main window: tabs on top, three licensed applications on coloured panels, three tiles below; depending on the state you pick the licence is active or waiting for a key">
+          <div class="kv-top">
+            <span class="kv-brand"><img src="favicon.svg" alt="" width="20" height="20"> Accounting Suite</span>
+            <nav class="kv-tabs" role="tablist" aria-label="Menu"><button type="button" class="kabuk__navit is-on" role="tab" data-sayfa="ana" aria-selected="true">Apps</button><button type="button" class="kabuk__navit" role="tab" data-sayfa="moduller" aria-selected="false">Modules</button><button type="button" class="kabuk__navit" role="tab" data-sayfa="lisans" aria-selected="false">Licence<i class="kv-dot" aria-hidden="true"></i></button><button type="button" class="kabuk__navit" role="tab" data-sayfa="hesap" aria-selected="false">Calculator</button><button type="button" class="kabuk__navit" role="tab" data-sayfa="yardim" aria-selected="false">Help</button></nav>
+            <span class="kv-right">
+              <span class="kv-chip kv-chip--on kv-on"><i></i>Licence active</span><span class="kv-chip kv-chip--off kv-off"><i></i>Licence not active</span>
+              <span class="kv-mini">Dark</span><span class="kv-mini">TR</span>
+            </span>
           </div>
-          <div class="kabuk__body">
-            <nav class="kabuk__nav" role="tablist" aria-label="Menu"><button type="button" class="kabuk__navit is-on" role="tab" data-sayfa="ana" aria-selected="true">Home</button><button type="button" class="kabuk__navit" role="tab" data-sayfa="moduller" aria-selected="false">Modules</button><button type="button" class="kabuk__navit" role="tab" data-sayfa="lisans" aria-selected="false">Licence</button><button type="button" class="kabuk__navit" role="tab" data-sayfa="hesap" aria-selected="false">Calculator</button><button type="button" class="kabuk__navit" role="tab" data-sayfa="yardim" aria-selected="false">Help</button></nav>
-            <div class="kabuk__main">
-              <div class="kabuk__pane" data-pane="ana">
-              <div class="kabuk__lic kabuk__lic--on"><b>Licence active</b> · five applications + gift calculator · until 3 November 2027</div>
-              <div class="kabuk__lic kabuk__lic--off"><b>No product key entered</b> · contact us to get your key</div>
-              <p class="kabuk__intro kabuk__intro--on">Open your modules here; your licence is active.</p>
-              <p class="kabuk__intro kabuk__intro--off">Download for free; modules unlock once the key is entered.</p>
-              <div class="kabuk__cards">
-            <div class="kabuk__card kabuk__card--mizan">
-              <p class="kabuk__name">Luca Trial Balance</p>
-              <p class="kabuk__desc">Pulls trial balance and ledger from Luca, checks them, prepares the report.</p>
-              <div class="kabuk__st kabuk__st--aktif">
-                <span class="kabuk__badge kabuk__badge--ok">Active</span>
-                <span class="kabuk__btn kabuk__btn--navy">Open</span>
+          <div class="kabuk__main kv-main">
+            <div class="kabuk__pane" data-pane="ana">
+              <div class="kv-greet">
+                <b data-selam>Good morning</b>
+                <span class="kv-greet__r"><span class="kv-on nums" data-kalan="2027-11-03">03.11.2027</span><span class="kv-date" data-tarih></span><span class="kv-mini kv-on">Refresh licence</span></span>
               </div>
-              <div class="kabuk__st kabuk__st--kilitli">
-                <span class="kabuk__badge kabuk__badge--kilit">Locked</span>
-                <span class="kabuk__btn kabuk__btn--deneme">Contact us</span>
+              <div class="kv-key kv-off">
+                <span class="kv-key__t"><b>Licence not active</b><small>Paste the key that starts with MP-</small></span>
+                <span class="kv-key__in nums">MP-XXXX-XXXX-XXXX-XXXX</span>
+                <span class="kv-key__btn">Activate</span>
+                <span class="kv-key__link">Buy</span>
               </div>
-            </div>
-            <div class="kabuk__card kabuk__card--kdv">
-              <p class="kabuk__name">KDV Cross-Check</p>
-              <p class="kabuk__desc">Compares invoices, trial balance and return; flags missing documents.</p>
-              <div class="kabuk__st kabuk__st--aktif">
-                <span class="kabuk__badge kabuk__badge--ok">Active</span>
-                <span class="kabuk__btn kabuk__btn--navy">Open</span>
-              </div>
-              <div class="kabuk__st kabuk__st--kilitli">
-                <span class="kabuk__badge kabuk__badge--kilit">Locked</span>
-                <span class="kabuk__btn kabuk__btn--deneme">Contact us</span>
-              </div>
-            </div>
-            <div class="kabuk__card kabuk__card--sgk">
-              <p class="kabuk__name">SGK Withholding</p>
-              <p class="kabuk__desc">Validates the withholding file, shows faulty rows and bulk-enters them into TAKEP.</p>
-              <div class="kabuk__st kabuk__st--aktif">
-                <span class="kabuk__badge kabuk__badge--ok">Active</span>
-                <span class="kabuk__btn kabuk__btn--navy">Open</span>
-              </div>
-              <div class="kabuk__st kabuk__st--kilitli">
-                <span class="kabuk__badge kabuk__badge--kilit">Locked</span>
-                <span class="kabuk__btn kabuk__btn--deneme">Contact us</span>
-              </div>
-            </div>
-            <div class="kabuk__card kabuk__card--kasa">
-              <p class="kabuk__name">Office Safe</p>
-              <p class="kabuk__desc">Keeps office passwords in an encrypted safe; role-based use, copied passwords clear in 30 seconds.</p>
-              <div class="kabuk__st kabuk__st--aktif">
-                <span class="kabuk__badge kabuk__badge--ok">Active</span>
-                <span class="kabuk__btn kabuk__btn--navy">Open</span>
-              </div>
-              <div class="kabuk__st kabuk__st--kilitli">
-                <span class="kabuk__badge kabuk__badge--kilit">Locked</span>
-                <span class="kabuk__btn kabuk__btn--deneme">Contact us</span>
-              </div>
-            </div>
-            <div class="kabuk__card kabuk__card--radar">
-              <p class="kabuk__name">Mevzuat Radar</p>
-              <p class="kabuk__desc">Filters the Official Gazette, SGK and professional news every morning; reminds you of filing dates.</p>
-              <div class="kabuk__st kabuk__st--aktif">
-                <span class="kabuk__badge kabuk__badge--ok">Active</span>
-                <span class="kabuk__btn kabuk__btn--navy">Open</span>
-              </div>
-              <div class="kabuk__st kabuk__st--kilitli">
-                <span class="kabuk__badge kabuk__badge--kilit">Locked</span>
-                <span class="kabuk__btn kabuk__btn--deneme">Contact us</span>
-              </div>
-            </div>
-            <div class="kabuk__card kabuk__card--hesap">
-              <p class="kabuk__name">Financial Calculator</p>
-              <p class="kabuk__desc">VAT, interest and FX calculations. A gift; no key needed.</p>
-              <div class="kabuk__st kabuk__st--hep">
-                <span class="kabuk__badge kabuk__badge--den">Gift</span>
-                <span class="kabuk__btn kabuk__btn--navy">Open</span>
-              </div>
-            </div>
-              </div>
-              <div class="kabuk__foot">
-                <span class="kabuk__cihaz">Entitlement is tied to this device</span>
-                <span class="kabuk__footbtns"><span>Purchase page</span><span>Renew licence</span></span>
-              </div>
-              </div>
-
-              <div class="kabuk__pane" data-pane="moduller" hidden>
-                <p class="kabuk__h">Modules</p>
-                <p class="kabuk__intro">Installed modules are found on this computer; each opens in its own window.</p>
-                <div class="kabuk__rows"><div class="kabuk__row"><div><p class="kabuk__name">Luca Trial Balance</p><p class="kabuk__desc">Trial balance and ledger check</p></div>
-<div class="kabuk__st kabuk__st--aktif"><span class="kabuk__badge kabuk__badge--ok">Active</span><span class="kabuk__btn kabuk__btn--navy">Open</span></div>
-<div class="kabuk__st kabuk__st--kilitli"><span class="kabuk__badge kabuk__badge--kilit">Locked</span><span class="kabuk__btn kabuk__btn--deneme">Contact us</span></div></div>
-<div class="kabuk__row"><div><p class="kabuk__name">KDV Cross-Check</p><p class="kabuk__desc">Invoice, trial balance, return comparison</p></div>
-<div class="kabuk__st kabuk__st--aktif"><span class="kabuk__badge kabuk__badge--ok">Active</span><span class="kabuk__btn kabuk__btn--navy">Open</span></div>
-<div class="kabuk__st kabuk__st--kilitli"><span class="kabuk__badge kabuk__badge--kilit">Locked</span><span class="kabuk__btn kabuk__btn--deneme">Contact us</span></div></div>
-<div class="kabuk__row"><div><p class="kabuk__name">SGK Withholding</p><p class="kabuk__desc">Withholding validation and TAKEP entry</p></div>
-<div class="kabuk__st kabuk__st--aktif"><span class="kabuk__badge kabuk__badge--ok">Active</span><span class="kabuk__btn kabuk__btn--navy">Open</span></div>
-<div class="kabuk__st kabuk__st--kilitli"><span class="kabuk__badge kabuk__badge--kilit">Locked</span><span class="kabuk__btn kabuk__btn--deneme">Contact us</span></div></div>
-<div class="kabuk__row"><div><p class="kabuk__name">Office Safe</p><p class="kabuk__desc">Encrypted password safe</p></div>
-<div class="kabuk__st kabuk__st--aktif"><span class="kabuk__badge kabuk__badge--ok">Active</span><span class="kabuk__btn kabuk__btn--navy">Open</span></div>
-<div class="kabuk__st kabuk__st--kilitli"><span class="kabuk__badge kabuk__badge--kilit">Locked</span><span class="kabuk__btn kabuk__btn--deneme">Contact us</span></div></div>
-<div class="kabuk__row"><div><p class="kabuk__name">Mevzuat Radar</p><p class="kabuk__desc">Official Gazette, SGK and news filter</p></div>
-<div class="kabuk__st kabuk__st--aktif"><span class="kabuk__badge kabuk__badge--ok">Active</span><span class="kabuk__btn kabuk__btn--navy">Open</span></div>
-<div class="kabuk__st kabuk__st--kilitli"><span class="kabuk__badge kabuk__badge--kilit">Locked</span><span class="kabuk__btn kabuk__btn--deneme">Contact us</span></div></div>
-<div class="kabuk__row"><div><p class="kabuk__name">Financial Calculator</p><p class="kabuk__desc">Gift, no key needed</p></div>
-<div class="kabuk__st kabuk__st--hep"><span class="kabuk__badge kabuk__badge--den">Gift</span><span class="kabuk__btn kabuk__btn--navy">Open</span></div></div>
-</div>
-              </div>
-              <div class="kabuk__pane" data-pane="lisans" hidden>
-                <p class="kabuk__h">Licence</p>
-                <div class="kabuk__st kabuk__st--aktif kabuk__lisbox">
-                  <span class="kabuk__badge kabuk__badge--ok">Active</span>
-                  <p class="kabuk__satir">Five applications + gift calculator · until 3 November 2027. Entitlement is tied to this device.</p>
-                  <span class="kabuk__btn kabuk__btn--deneme">Renew licence</span>
+              <div class="kv-panos">
+                <div class="kv-pano kv-pano--mizan">
+                  <span class="kv-arrows" aria-hidden="true">‹ ›</span>
+                  <img class="kv-pano__ic" src="ikon/luca.png" alt="" width="48" height="48" loading="lazy">
+                  <p class="kv-pano__ad">Luca Trial Balance</p>
+                  <p class="kv-pano__ac">Pulls trial balance and ledger from Luca, checks them, prepares the report.</p>
+                  <div class="kv-pano__meta"><span><small>Version</small><b class="nums">1.0.39</b></span><span class="kv-on"><small>Licence end</small><b class="nums">03.11.2027</b></span><span class="kv-off"><small>Licence</small><b>Key required</b></span></div>
+                  <span class="kv-pano__btn kv-on">Open</span><span class="kv-pano__btn kv-pano__btn--bos kv-off">Buy</span>
                 </div>
-                <div class="kabuk__st kabuk__st--kilitli kabuk__lisbox">
-                  <span class="kabuk__badge kabuk__badge--kilit">No key</span>
-                  <p class="kabuk__satir">Enter the device code from the lock screen at lisans.muhasebepaketi.com.tr; your key is bound to this device.</p>
-                  <span class="kabuk__btn kabuk__btn--deneme">Contact us</span>
+                <div class="kv-pano kv-pano--kdv">
+                  <span class="kv-arrows" aria-hidden="true">‹ ›</span>
+                  <img class="kv-pano__ic" src="ikon/kdv.png" alt="" width="48" height="48" loading="lazy">
+                  <p class="kv-pano__ad">KDV Cross-Check</p>
+                  <p class="kv-pano__ac">Compares invoices, trial balance and return; flags missing documents.</p>
+                  <div class="kv-pano__meta"><span><small>Version</small><b class="nums">3.2.4</b></span><span class="kv-on"><small>Licence end</small><b class="nums">03.11.2027</b></span><span class="kv-off"><small>Licence</small><b>Key required</b></span></div>
+                  <p class="kv-ornek kv-off">▸ Try with sample data</p><span class="kv-pano__btn kv-on">Open</span><span class="kv-pano__btn kv-pano__btn--bos kv-off">Buy</span>
+                </div>
+                <div class="kv-pano kv-pano--sgk">
+                  <span class="kv-arrows" aria-hidden="true">‹ ›</span>
+                  <img class="kv-pano__ic" src="ikon/ekesinti.png" alt="" width="48" height="48" loading="lazy">
+                  <p class="kv-pano__ad">SGK Withholding</p>
+                  <p class="kv-pano__ac">Validates the withholding file, shows faulty rows and bulk-enters them into TAKEP.</p>
+                  <div class="kv-pano__meta"><span><small>Version</small><b class="nums">2.2.6</b></span><span class="kv-on"><small>Licence end</small><b class="nums">03.11.2027</b></span><span class="kv-off"><small>Licence</small><b>Key required</b></span></div>
+                  <span class="kv-pano__btn kv-on">Open</span><span class="kv-pano__btn kv-pano__btn--bos kv-off">Buy</span>
                 </div>
               </div>
-              <div class="kabuk__pane" data-pane="hesap" hidden>
-                <p class="kabuk__h">Financial Calculator</p>
-                <p class="kabuk__intro">Free forever; no key needed. A small example:</p>
-                <div class="kabuk__calc" data-calc>
-                  <label>Amount (TL)<input type="text" inputmode="decimal" value="10.000,00" data-calc-tutar aria-label="Amount"></label>
-                  <label>VAT rate<select data-calc-oran aria-label="VAT rate"><option value="1">%1</option><option value="10">%10</option><option value="20" selected>%20</option></select></label>
-                  <p class="kabuk__calcout">VAT: <b data-calc-kdv>2.000,00</b> TL · Total: <b data-calc-top>12.000,00</b> TL</p>
-                </div>
+              <div class="kv-karolar">
+                <div class="kv-karo kv-karo--finans"><img src="ikon/fh.png" alt="" width="34" height="34" loading="lazy"><span><b>Financial Calculator</b><small>Free with the suite</small></span><span class="kv-karo__btn">Open</span></div>
+                <div class="kv-karo kv-karo--kasa"><img src="ikon/kasa.png" alt="" width="34" height="34" loading="lazy"><span><b>Office Safe</b><small>Passwords in an encrypted safe</small></span><span class="kv-karo__btn">Open</span></div>
+                <div class="kv-karo kv-karo--radar"><img src="ikon/radar.png" alt="" width="34" height="34" loading="lazy"><span><b>Mevzuat Radar</b><small>Tracks new regulations</small></span><span class="kv-karo__btn">Open</span></div>
               </div>
-              <div class="kabuk__pane" data-pane="yardim" hidden>
-                <p class="kabuk__h">Help</p>
-                <ol class="kabuk__steps">
-                  <li>Download and run the installer; the download is free.</li>
-                  <li>Get your product key by contacting us (WhatsApp or e-mail).</li>
-                  <li>Enter the lock-screen device code on the licence site to bind the key.</li>
-                  <li>Open the app from the Modules page.</li>
-                </ol>
+            </div>
+            <div class="kabuk__pane" data-pane="moduller" hidden>
+              <p class="kabuk__h">Modules</p>
+              <p class="kabuk__intro">All installed and installable modules, their versions and licence status.</p>
+              <div class="kv-tablo">
+                <div class="kv-tr kv-th"><span>Module</span><span>Version</span><span>Licence</span><span></span></div>
+                <div class="kv-tr"><span class="kv-tmod"><img src="ikon/luca.png" alt="" width="22" height="22" loading="lazy">Luca Trial Balance</span><span class="nums">1.0.39</span><span><span class="kv-b kv-b--ok kv-on">Active</span><span class="kv-b kv-b--warn kv-off">Key required</span></span><span class="kv-tbtn">Open</span></div>
+                <div class="kv-tr"><span class="kv-tmod"><img src="ikon/kdv.png" alt="" width="22" height="22" loading="lazy">KDV Cross-Check</span><span class="nums">3.2.4</span><span><span class="kv-b kv-b--ok kv-on">Active</span><span class="kv-b kv-b--warn kv-off">Key required</span></span><span class="kv-tbtn">Open</span></div>
+                <div class="kv-tr"><span class="kv-tmod"><img src="ikon/ekesinti.png" alt="" width="22" height="22" loading="lazy">SGK Withholding</span><span class="nums">2.2.6</span><span><span class="kv-b kv-b--ok kv-on">Active</span><span class="kv-b kv-b--warn kv-off">Key required</span></span><span class="kv-tbtn">Open</span></div>
+                <div class="kv-tr"><span class="kv-tmod"><img src="ikon/fh.png" alt="" width="22" height="22" loading="lazy">Financial Calculator</span><span class="nums">5.7.9</span><span><span class="kv-b">Not needed</span></span><span class="kv-tbtn">Open</span></div>
+                <div class="kv-tr"><span class="kv-tmod"><img src="ikon/kasa.png" alt="" width="22" height="22" loading="lazy">Office Safe</span><span class="nums">0.3.1</span><span><span class="kv-b">In the app</span></span><span class="kv-tbtn">Open</span></div>
+                <div class="kv-tr"><span class="kv-tmod"><img src="ikon/radar.png" alt="" width="22" height="22" loading="lazy">Mevzuat Radar</span><span class="nums">0.20.1</span><span><span class="kv-b">In the app</span></span><span class="kv-tbtn">Open</span></div>
               </div>
+            </div>
+            <div class="kabuk__pane" data-pane="lisans" hidden>
+              <p class="kabuk__h">Licence</p>
+              <div class="kv-kutu kv-on"><span class="kv-b kv-b--ok">Active</span><p>Six applications · until 3 November 2027. Entitlement is tied to this device.</p><span class="kv-mini">Refresh licence</span></div>
+              <div class="kv-kutu kv-off"><span class="kv-b kv-b--warn">No key</span><p>Paste the product key that starts with MP- and press Activate; the key is bound to this device.</p><span class="kv-mini">Contact us</span></div>
+            </div>
+            <div class="kabuk__pane" data-pane="hesap" hidden>
+              <p class="kabuk__h">Financial Calculator</p>
+              <p class="kabuk__intro">Free with the suite; no key needed. A small example:</p>
+              <div class="kabuk__calc" data-calc>
+                <label>Amount (TL)<input type="text" inputmode="decimal" value="10.000,00" data-calc-tutar aria-label="Amount (TL)"></label>
+                <label>VAT rate<select data-calc-oran aria-label="VAT rate"><option value="1">%1</option><option value="10">%10</option><option value="20" selected>%20</option></select></label>
+                <p class="kabuk__calcout">VAT: <b data-calc-kdv>2.000,00</b> TL · Total: <b data-calc-top>12.000,00</b> TL</p>
+              </div>
+            </div>
+            <div class="kabuk__pane" data-pane="yardim" hidden>
+              <p class="kabuk__h">Help</p>
+              <ol class="kabuk__steps">
+                <li>Download and run the installer; the download is free.</li>
+                <li>Get your product key by contacting us (WhatsApp or e-mail).</li>
+                <li>Paste the key that starts with MP- into the strip on the Apps screen and press Activate.</li>
+                <li>Open an application with the Open button on its panel.</li>
+              </ol>
             </div>
           </div>
+          <div class="kv-status"><span class="nums">Version 3.2.4</span><span class="kv-status__cihaz nums">Device code KDV-0000-0000-0000-0000</span><span class="kv-status__r">Your data stays on this computer</span></div>
         </div>
         </div>
         <div class="h-float h-float--a" aria-hidden="true"><span class="h-float__ic">✓</span><span><b>VAT check done</b><small>Differences listed</small></span></div>
@@ -728,6 +674,6 @@
 
 <script src="vendor/gsap.min.js" defer></script>
 <script src="vendor/ScrollTrigger.min.js" defer></script>
-<script src="app.js?v=20261126a" defer></script>
+<script src="app.js?v=20261205a" defer></script>
 </body>
 </html>
