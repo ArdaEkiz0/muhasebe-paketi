@@ -258,6 +258,17 @@
   }
 })();
 
+/* ana sayfa: ekranda görünmeyen sürekli animasyonları durdur (boşta işlemci yemesin) */
+(function () {
+  if (!('IntersectionObserver' in window)) return;
+  var hedefler = document.querySelectorAll('.h-hero, .h-art--radar');
+  if (!hedefler.length) return;
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) { e.target.classList.toggle('is-durgun', !e.isIntersecting); });
+  });
+  Array.prototype.forEach.call(hedefler, function (el) { io.observe(el); });
+})();
+
 /* ana sayfa penceresi: uygulamadaki gibi saate göre selam, uzun tarih, kalan gün */
 (function () {
   var k = document.querySelector('.kabuk--vitrin');

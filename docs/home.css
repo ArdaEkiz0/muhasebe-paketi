@@ -22,9 +22,7 @@
 /* ---------- üst menü (hero üstünde, koyu) ---------- */
 .h-top {
   position: sticky; top: 0; z-index: 50;
-  background: rgba(7, 11, 24, 0.9);
-  -webkit-backdrop-filter: saturate(160%) blur(14px);
-  backdrop-filter: saturate(160%) blur(14px);
+  background: rgba(7, 11, 24, 0.97); /* blur yok: kaydırırken her karede yeniden çizim yapıyordu */
   border-bottom: 1px solid var(--line-dark);
   color: #e6ebf5;
 }
@@ -65,7 +63,6 @@
   background:
     radial-gradient(closest-side, rgba(37, 99, 235, 0.55), transparent 70%),
     radial-gradient(closest-side at 30% 70%, rgba(125, 211, 252, 0.22), transparent 70%);
-  filter: blur(10px);
 }
 .h-hero__glow::after {
   content: ""; position: absolute; left: -900px; top: 700px; width: 800px; height: 600px;
@@ -82,11 +79,13 @@
   padding: 0.4rem 0.9rem 0.4rem 0.7rem; border-radius: 999px;
   border: 1px solid var(--line-dark); background: rgba(255,255,255,0.04);
 }
-.h-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--mint); box-shadow: 0 0 0 4px rgba(52, 211, 153, 0.18); }
+.h-dot { position: relative; width: 8px; height: 8px; border-radius: 50%; background: var(--mint); box-shadow: 0 0 0 4px rgba(52, 211, 153, 0.18); }
+/* nabız: gölge yerine ayrı halka büyür (transform/opacity, ekran kartında döner, sayfayı yeniden çizdirmez) */
+.h-dot::after { content: ""; position: absolute; inset: -4px; border-radius: 50%; background: rgba(52, 211, 153, 0.35); opacity: 0; }
 @media (prefers-reduced-motion: no-preference) {
-  .h-dot { animation: h-pulse 2.2s ease-in-out infinite; }
+  .h-dot::after { animation: h-pulse 2.2s ease-in-out infinite; }
 }
-@keyframes h-pulse { 50% { box-shadow: 0 0 0 8px rgba(52, 211, 153, 0); } }
+@keyframes h-pulse { 0% { transform: scale(0.6); opacity: 0.9; } 100% { transform: scale(2); opacity: 0; } }
 
 .h-title {
   margin: 1.4rem 0 0;
@@ -190,6 +189,11 @@
   .h-marquee__track { animation: h-slide 38s linear infinite; }
 }
 @keyframes h-slide { to { transform: translateX(-50%); } }
+
+/* sürekli dönen hareketler yalnız ekrandayken çalışsın (app.js .is-durgun ekler) */
+.h-float, .h-marquee__track, .h-art--radar::before { will-change: transform; }
+.is-durgun .h-dot::after, .is-durgun .h-float, .is-durgun .h-marquee__track,
+.h-art--radar.is-durgun::before { animation-play-state: paused; }
 
 /* ---------- gerçekler şeridi ---------- */
 .h-facts {
