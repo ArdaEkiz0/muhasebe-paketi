@@ -1,30 +1,26 @@
-# KDV Çapraz Kontrol — İndirme & Tanıtım
+# Muhasebe Paketi — web sitesi
 
-Bu depo, **KDV Çapraz Kontrol** programının tanıtım sitesini ve indirilebilir
-sürüm dosyalarını barındırır. Programın **kaynak kodu bu depoda değildir**.
+Bu depo **muhasebepaketi.com.tr** sitesinin kaynağıdır (GitHub Pages, `docs/`
+klasörü, alan adı `CNAME`). Uygulamaların kaynak kodu bu depoda değildir.
 
-- **Web sitesi:** https://ardaekiz0.github.io/kdv-indir/
-- **Son sürüm (indirme):** https://github.com/ArdaEkiz0/kdv-indir/releases/latest
-- **English site:** https://ardaekiz0.github.io/kdv-indir/index-en.html
+## İçerik
 
-## Ne yapar?
+- `docs/index.html` ana sayfa; `kdv`, `mizan`, `sgk`, `kasa`, `radar`,
+  `finansal-hesaplayici` ürün sayfaları; `satin-al` fiyat ve sipariş;
+  `indir/` indirme sayfası. Her sayfanın `-en` İngilizce karşılığı vardır.
+- Hukuki metinler: `lisans`, `kvkk`, `mesafeli-satis`, `iade` (+ `lisans.txt`).
+- Tasarım kuralları: `DESIGN.md`. Çalışma kuralları: `AGENTS.md`.
+  Pazarlama bağlamı: `.agents/product-marketing.md`.
 
-e-Fatura, MAHSUP fişi ve Excel faturalarını KDV kontrol cetveli ile saniyeler
-içinde karşılaştırır; farkları, eksikleri ve hataları otomatik bulur.
+## Satış modeli (özet)
 
-## Lisans
+- Cihaz başına yıllık lisans; ürün anahtarı (`MP-XXXX-XXXX-XXXX`) ile etkinleşir.
+- Zaman sınırlı deneme yoktur (25 Kasım 2026'da kalktı). Sitede deneme vaadi yazılmaz.
+- Fiyatların tek doğru listesi `docs/satin-al.html`; diğer sayfalar onunla aynı kalmalıdır.
 
-Program **15 gün ücretsiz** denenebilir. Sonrasında **yıllık lisans**
-(1 bilgisayar) gerekir. Kurulum sonrası, süre dolduğunda uygulama yenileme
-uyarısı verir.
+## İletişim
 
-- E-posta: ardaekiz72@gmail.com
-- Telefon: 0546 208 38 54
-
-## İndirme
-
-Kurulum paketi ve taşınabilir (portable) sürüm için
-[Releases](https://github.com/ArdaEkiz0/kdv-indir/releases) sayfasına bakın.
+info@muhasebepaketi.com.tr · 0546 208 38 54
 
 ---
 
