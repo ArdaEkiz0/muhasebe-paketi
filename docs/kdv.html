@@ -42,7 +42,7 @@
 <link rel="preload" href="vendor/fonts/ClashGrotesk-600.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css?v=20261211b">
 <link rel="stylesheet" href="driver-hints.1.14.0.css">
-<link rel="stylesheet" href="ortak.css?v=20261212b">
+<link rel="stylesheet" href="ortak.css?v=20261212c">
 <style>
 /* Fiyat bölümünde iki kart var (modül + altı uygulama birlikte); varsayılan
    3 sütun grid üçüncü sütunu boş bırakıyordu. */
@@ -69,7 +69,7 @@
    "@id": "https://muhasebepaketi.com.tr/kdv.html#uygulama",
    "name": "KDV Çapraz Kontrol",
    "applicationCategory": "BusinessApplication",
-   "operatingSystem": "Windows 10/11 (64-bit)",
+   "operatingSystem": "Windows",
    "url": "https://muhasebepaketi.com.tr/kdv.html",
    "image": "https://muhasebepaketi.com.tr/og-kdv.png",
    "description": "e-Fatura, MAHSUP fişi ve Excel faturalarınızı muavin defterinizle (KDV kontrol cetveliyle) karşılaştırır; eksik, hatalı ve mükerrer KDV kayıtlarını sonucuyla birlikte listeleyen Windows masaüstü uygulaması.",
@@ -143,7 +143,7 @@
      "name": "İade nasıl işler?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Satın almadan sonraki 14 gün içinde koşulsuz iade; gerekçe belirtmeniz gerekmez. İade talebiniz için info@muhasebepaketi.com.tr adresine yazmanız yeterli. Ayrıntılar iade koşullarında ."
+      "text": "Satın almadan sonraki 14 gün içinde koşulsuz iade; gerekçe belirtmeniz gerekmez. İade talebiniz için info@muhasebepaketi.com.tr adresine yazmanız yeterli. Ayrıntılar iade koşullarında."
      }
     },
     {
@@ -164,7 +164,7 @@
 
 <header class="h-top">
   <nav class="nav wrap" aria-label="Ana menü">
-    <a class="nav__mark" href="index.html"><img src="favicon.svg" alt="" width="28" height="28"> Muhasebe Paketi</a>
+    <a class="nav__mark" href="/"><img src="favicon.svg" alt="Muhasebe Paketi" width="28" height="28"> Muhasebe Paketi</a>
     <a class="h-top__wa" href="https://wa.me/905462083854" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 18.8L4 20Z"/></svg><span>WhatsApp</span></a>
     <button class="h-top__menu" type="button" aria-expanded="false" aria-controls="ana-menu" aria-label="Menüyü aç"><span aria-hidden="true">☰</span></button>
     <div class="nav__links" id="ana-menu">
@@ -174,7 +174,7 @@
       <a href="kasa.html">Ofis Kasası</a>
       <a href="radar.html">Mevzuat Radarı</a>
       <a href="finansal-hesaplayici.html">Hesaplayıcı</a>
-      <a href="index.html#fiyatlar">Fiyatlar</a>
+      <a href="/#fiyatlar">Fiyatlar</a>
       <a href="satin-al.html">Satın al</a>
       <a href="https://lisans.muhasebepaketi.com.tr" rel="noopener">Lisansım</a>
       <a href="kdv-en.html" lang="en">EN</a>
@@ -191,6 +191,7 @@
       <div class="hero__copy">
         <p class="tag" data-rise style="--i:0">Fatura ile muavini karşılaştıran KDV modülü</p>
         <h1 class="display lines">
+          <span class="line h1-mod"><span data-line style="--i:0">KDV Çapraz Kontrol:</span></span>
           <span class="line"><span data-line style="--i:1">KDV’de</span></span>
           <span class="line"><span data-line style="--i:2">fark kalmasın.</span></span>
         </h1>
@@ -401,7 +402,7 @@
       <div class="pricing__side">
         <p class="lead muted">Cihaz başına yıllık lisans; mükellef sayısında sınır yok. Fiyatlar KDV hariçtir. Hesabı kendiniz yapın: elle kontrolün bir aylık mesaisi, lisansın bir yıllık bedelinden çoğu ofiste daha pahalıdır.</p>
         <p class="tag">Satın alma WhatsApp veya e-posta ile · kredi kartı istenmez</p>
-        <p class="tag">Bu modül tek başına satılır. Luca Mizan ve SGK E-Kesinti aynı kurulumda gelir; Ofis Kasası ile Mevzuat Radarı ayrı kurulur, Finansal Hesaplayıcı pakete hediye: <a class="link" href="mizan.html">Luca Mizan</a> · <a class="link" href="sgk.html">SGK E-Kesinti</a> · <a class="link" href="kasa.html">Ofis Kasası</a> · <a class="link" href="radar.html">Mevzuat Radarı</a> · <a class="link" href="index.html#fiyatlar">altısı birlikte</a></p>
+        <p class="tag">Bu modül tek başına satılır. Luca Mizan ve SGK E-Kesinti aynı kurulumda gelir; Ofis Kasası ile Mevzuat Radarı ayrı kurulur, Finansal Hesaplayıcı pakete hediye: <a class="link" href="mizan.html">Luca Mizan</a> · <a class="link" href="sgk.html">SGK E-Kesinti</a> · <a class="link" href="kasa.html">Ofis Kasası</a> · <a class="link" href="radar.html">Mevzuat Radarı</a> · <a class="link" href="/#fiyatlar">altısı birlikte</a></p>
       </div>
     </div>
 
@@ -449,7 +450,7 @@
         </div>
         <div class="plan__foot">
           <a class="button satin" href="https://wa.me/905462083854?text=Merhaba%2C%20Alt%C4%B1%20Uygulama%20Birlikte%20paketini%20almak%20istiyorum." rel="noopener" data-press>Satın al · WhatsApp'tan yazın</a>
-          <a class="button button--ghost" href="index.html#fiyatlar" data-press>Fiyat tablosu</a>
+          <a class="button button--ghost" href="/#fiyatlar" data-press>Fiyat tablosu</a>
           <p class="plan__micro">Kişi başı değil, cihaz başına</p>
         </div>
       </article>
@@ -581,7 +582,7 @@
 
 <footer class="foot">
   <nav aria-label="Alt menü">
-    <a class="link" href="index.html">Muhasebe Paketi</a>
+    <a class="link" href="/">Muhasebe Paketi</a>
     <a class="link" href="kdv.html">KDV Çapraz Kontrol</a>
     <a class="link" href="mizan.html">Luca Mizan</a>
     <a class="link" href="sgk.html">SGK E-Kesinti</a>
@@ -590,6 +591,10 @@
     <a class="link" href="finansal-hesaplayici.html">Finansal Hesaplayıcı</a>
     <a class="link" href="indir/">İndir</a>
     <a class="link" href="#iletisim">Destek</a>
+    <a class="link" href="rehber-kdv-capraz-kontrol.html">KDV kontrol rehberi</a>
+    <a class="link" href="rehber-mizan-cuzdan-mutabakat.html">Mizan mutabakatı rehberi</a>
+    <a class="link" href="rehber-sgk-takep-girisi.html">TAKEP giriş rehberi</a>
+    <a class="link" href="rehber-ofis-sifre-yonetimi.html">Şifre yönetimi rehberi</a>
     <a class="link" href="kvkk.html">KVKK</a>
     <a class="link" href="mesafeli-satis.html">Mesafeli satış</a>
     <a class="link" href="iade.html">İade</a>

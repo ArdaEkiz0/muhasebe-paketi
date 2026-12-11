@@ -22,13 +22,13 @@
 <meta property="og:url" content="https://muhasebepaketi.com.tr/rehber-ofis-sifre-yonetimi.html">
 <meta property="og:title" content="Muhasebe Ofisinde Şifre Yönetimi: Ortak Excel'den Rol Bazlı Kasaya Geçiş · Muhasebe Paketi">
 <meta property="og:description" content="GİB, SGK, Luca ve mükellef şifrelerini paylaşılan Excel veya kâğıttan rol bazlı bir kasaya taşımanın adım adım yolu: risk, geçiş, rol belirleme, personel ayrılışı.">
-<meta property="og:image" content="https://muhasebepaketi.com.tr/og-image-v6.png">
+<meta property="og:image" content="https://muhasebepaketi.com.tr/og-kasa.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#2563eb">
 <link rel="preload" href="vendor/fonts/ClashGrotesk-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="vendor/fonts/ClashGrotesk-600.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css?v=20261117c">
-<link rel="stylesheet" href="ortak.css?v=20261212b">
+<link rel="stylesheet" href="ortak.css?v=20261212c">
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -39,9 +39,9 @@
    "headline": "Muhasebe Ofisinde Şifre Yönetimi: Ortak Excel'den Rol Bazlı Kasaya Nasıl Geçilir?",
    "description": "GİB, SGK, Luca ve mükellef şifrelerini paylaşılan Excel veya kâğıttan rol bazlı bir kasaya taşımanın yolu: risk, geçiş adımları, rol belirleme, personel ayrılışı.",
    "inLanguage": "tr",
-   "author": { "@id": "https://muhasebepaketi.com.tr/#kurulus" },
+   "author": { "@type": "Person", "name": "Arda Ekiz" },
    "publisher": { "@id": "https://muhasebepaketi.com.tr/#kurulus" },
-   "image": "https://muhasebepaketi.com.tr/og-image-v6.png",
+   "image": "https://muhasebepaketi.com.tr/og-kasa.png",
    "datePublished": "2026-12-03",
    "dateModified": "2026-12-03"
   },
@@ -79,7 +79,7 @@
 
 <header class="h-top">
   <nav class="nav wrap" aria-label="Ana menü">
-    <a class="nav__mark" href="index.html"><img src="favicon.svg" alt="" width="28" height="28"> Muhasebe Paketi</a>
+    <a class="nav__mark" href="/"><img src="favicon.svg" alt="Muhasebe Paketi" width="28" height="28"> Muhasebe Paketi</a>
     <a class="h-top__wa" href="https://wa.me/905462083854" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 18.8L4 20Z"/></svg><span>WhatsApp</span></a>
     <button class="h-top__menu" type="button" aria-expanded="false" aria-controls="ana-menu" aria-label="Menüyü aç"><span aria-hidden="true">☰</span></button>
     <div class="nav__links" id="ana-menu">
@@ -89,7 +89,7 @@
       <a href="kasa.html">Ofis Kasası</a>
       <a href="radar.html">Mevzuat Radarı</a>
       <a href="finansal-hesaplayici.html">Hesaplayıcı</a>
-      <a href="index.html#fiyatlar">Fiyatlar</a>
+      <a href="/#fiyatlar">Fiyatlar</a>
       <a href="satin-al.html">Satın al</a>
       <a href="https://lisans.muhasebepaketi.com.tr" rel="noopener">Lisansım</a>
       <a href="index-en.html" lang="en">EN</a>
@@ -103,7 +103,8 @@
   <section class="hero">
     <div class="hero__inner wrap">
       <div class="hero__copy">
-        <h1 class="display"><span class="line"><span data-line style="--i:0">Ortak Excel'den rol bazlı</span></span><span class="line"><span data-line style="--i:1">kasaya nasıl geçilir?</span></span></h1>
+        <h1 class="display lines"><span class="line"><span data-line style="--i:0">Ortak Excel'den rol bazlı</span></span> <span class="line"><span data-line style="--i:1">kasaya nasıl geçilir?</span></span></h1>
+        <p class="tag rehber-imza" data-rise style="--i:2">Yazar: Arda Ekiz · Yayın: <time datetime="2026-12-03">3 Aralık 2026</time> · Güncelleme: <time datetime="2026-12-03">3 Aralık 2026</time></p>
         <p class="lead" data-rise style="--i:3">GİB, SGK, Luca ve mükellef sistemlerinin şifreleri çoğu büroda paylaşılan bir Excel'de veya not defterinde durur: kimin bildiği, kimin kullandığı, personel ayrılınca kimin değiştirdiği izlenmez. Bu rehber geçişi üç adımda anlatır: mevcut listeyi hazırlama, rol belirleme, ayrılan personel için kapatma.</p>
         <div class="hero__actions" data-rise style="--i:4">
           <a class="button" href="indir/" data-press>İndir</a>
@@ -158,6 +159,26 @@
     </div>
   </section>
 
+  <section class="section faq wrap" id="sss">
+    <div class="faq__grid">
+      <h2>Sık sorulanlar</h2>
+      <div class="faq__list">
+        <details>
+          <summary>Excel'deki VKN/TC listesini doğrudan içe aktarabilir miyim?<span class="plus" aria-hidden="true"></span></summary>
+          <div class="answer"><p>Evet. İçe aktarma sırasında VKN/TC sağlama basamağı denetlenir ve hatalı satırlar önce liste olarak gösterilir; geçerli kayıtlar aktarılır, mevcut kayıtların üzerine yazılmaz.</p></div>
+        </details>
+        <details>
+          <summary>Asistan kopyaladığı şifreyi başka bir yere yapıştırabilir mi?<span class="plus" aria-hidden="true"></span></summary>
+          <div class="answer"><p>Evet, kopyalama ile yapıştırma arasındaki 30 saniyelik pencerede yapıştırabilir; kasa bunu teknik olarak engellemez. Sağladığı şey, o süre dolduğunda panoda şifrenin iz bırakmamasıdır — rol kısıtı (asistanın şifreyi ekranda hiç görememesi) ile birlikte çalışır.</p></div>
+        </details>
+        <details>
+          <summary>Aynı kasa birden fazla bilgisayarda kullanılabilir mi?<span class="plus" aria-hidden="true"></span></summary>
+          <div class="answer"><p>Hayır. Kasa dosyası tek bilgisayarda tutulur ve oradan çıkmaz; ikinci bir bilgisayar için ayrı bir kasa ve ayrı bir lisans gerekir. Birden fazla cihaz için senkronize, tek bir bulut kasa yoktur.</p></div>
+        </details>
+      </div>
+    </div>
+  </section>
+
 </main>
 
 <div class="alt-bar" role="region" aria-label="Hızlı iletişim"><a class="alt-bar__wa" href="https://wa.me/905462083854" rel="noopener">WhatsApp&#39;tan yazın</a><a class="alt-bar__ara" href="tel:+905462083854">Ara</a></div>
@@ -165,7 +186,7 @@
 
 <footer class="foot">
   <nav aria-label="Alt menü">
-    <a class="link" href="index.html">Muhasebe Paketi</a>
+    <a class="link" href="/">Muhasebe Paketi</a>
     <a class="link" href="kdv.html">KDV Çapraz Kontrol</a>
     <a class="link" href="mizan.html">Luca Mizan</a>
     <a class="link" href="sgk.html">SGK E-Kesinti</a>
@@ -174,6 +195,10 @@
     <a class="link" href="finansal-hesaplayici.html">Finansal Hesaplayıcı</a>
     <a class="link" href="indir/">İndir</a>
     <a class="link" href="lisans.html">Lisans</a>
+    <a class="link" href="rehber-kdv-capraz-kontrol.html">KDV kontrol rehberi</a>
+    <a class="link" href="rehber-mizan-cuzdan-mutabakat.html">Mizan mutabakatı rehberi</a>
+    <a class="link" href="rehber-sgk-takep-girisi.html">TAKEP giriş rehberi</a>
+    <a class="link" href="rehber-ofis-sifre-yonetimi.html">Şifre yönetimi rehberi</a>
     <a class="link" href="kvkk.html">KVKK</a>
     <a class="link" href="mesafeli-satis.html">Mesafeli satış</a>
     <a class="link" href="iade.html">İade</a>
