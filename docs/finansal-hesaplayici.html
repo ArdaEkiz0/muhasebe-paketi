@@ -37,6 +37,7 @@
 <link rel="preload" href="vendor/fonts/ClashGrotesk-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="vendor/fonts/ClashGrotesk-600.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css?v=20261211b">
+<link rel="stylesheet" href="ortak.css?v=20261212a">
 <style>
 .hero--paket .hero__copy { grid-column: 1 / span 8; }
 .hero--paket .hero__aside {
@@ -107,19 +108,23 @@
 </head>
 <body>
 
-<header class="wrap">
-  <nav class="nav" aria-label="Ana menü">
-    <a class="nav__mark link" href="index.html">Muhasebe Paketi</a>
-    <div class="nav__links">
-      <a class="link" href="kdv.html">KDV Çapraz Kontrol</a>
-      <a class="link" href="mizan.html">Luca Mizan</a>
-      <a class="link" href="sgk.html">SGK E-Kesinti</a>
-      <a class="link" href="kasa.html">Ofis Kasası</a>
-      <a class="link hide-phone" href="radar.html">Mevzuat Radarı</a>
-      <a class="link" href="finansal-hesaplayici.html" aria-current="page">Finansal Hesaplayıcı</a>
-      <a class="link hide-phone" href="index.html#fiyatlar">Fiyatlar</a>
-      <a class="link" href="indir/">İndir</a>
-      <a class="link" href="finansal-hesaplayici-en.html" lang="en">English</a>
+<header class="h-top">
+  <nav class="nav wrap" aria-label="Ana menü">
+    <a class="nav__mark" href="index.html"><img src="favicon.svg" alt="" width="28" height="28"> Muhasebe Paketi</a>
+    <a class="h-top__wa" href="https://wa.me/905462083854" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 18.8L4 20Z"/></svg><span>WhatsApp</span></a>
+    <button class="h-top__menu" type="button" aria-expanded="false" aria-controls="ana-menu" aria-label="Menüyü aç"><span aria-hidden="true">☰</span></button>
+    <div class="nav__links" id="ana-menu">
+      <a href="kdv.html">KDV</a>
+      <a href="mizan.html">Luca Mizan</a>
+      <a href="sgk.html">SGK</a>
+      <a href="kasa.html">Ofis Kasası</a>
+      <a href="radar.html">Mevzuat Radarı</a>
+      <a href="finansal-hesaplayici.html" aria-current="page">Hesaplayıcı</a>
+      <a href="index.html#fiyatlar">Fiyatlar</a>
+      <a href="satin-al.html">Satın al</a>
+      <a href="https://lisans.muhasebepaketi.com.tr" rel="noopener">Lisansım</a>
+      <a href="finansal-hesaplayici-en.html" lang="en">EN</a>
+      <a class="h-pill" href="indir/">İndir</a>
     </div>
   </nav>
 </header>
@@ -137,7 +142,9 @@
         </h1>
         <p class="lead" data-rise style="--i:4">KDV, stopaj, tevkifat, damga ve emlak vergisi, kredi taksiti, bileşik faiz, dönem KDV... Sayıyı yazdığınız anda sonucu görürsünüz. İnternet bağlantısı istemez; hesap da veriniz de cihazınızda kalır.</p>
         <div class="hero__actions" data-rise style="--i:5">
-          <a class="button" href="https://indir.muhasebepaketi.com.tr/Finansal-Hesaplayici-kurulum.exe" data-press>Ücretsiz indirin</a>
+          <a class="button wa yalniz-tel" href="https://wa.me/905462083854?text=Merhaba%2C%20Finansal%20Hesaplay%C4%B1c%C4%B1%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." rel="noopener">WhatsApp'tan sorun</a>
+          <a class="button dl" href="https://indir.muhasebepaketi.com.tr/Finansal-Hesaplayici-kurulum.exe" data-press>Ücretsiz indirin</a>
+          <span class="dl-not">Windows bilgisayar içindir</span>
           <a class="link" href="index.html#fiyatlar">Pakete bakın</a>
         </div>
         <p class="hero__meta small muted" data-rise style="--i:6">Kurulum ve güncelleme SHA-256 doğrulamalı · Windows 10 ve 11 · Arayüz tamamen Türkçe</p>
@@ -228,7 +235,7 @@
       <h2>Konsolu<br>bedavaya alın.</h2>
       <div class="cta__side">
         <p>Tek kurulum dosyası, internet gerektirmeyen hesaplar. Beğenmezseniz kaldırması da tek tık.</p>
-        <a class="button button--stage" href="https://indir.muhasebepaketi.com.tr/Finansal-Hesaplayici-kurulum.exe" data-press>Ücretsiz indirin</a>
+        <a class="button button--stage dl" href="https://indir.muhasebepaketi.com.tr/Finansal-Hesaplayici-kurulum.exe" data-press>Ücretsiz indirin</a>
         <a class="link" href="#iletisim">Sorular için yazın</a>
       </div>
     </div>
@@ -239,17 +246,7 @@
     <div class="contact__grid">
       <div class="contact__col">
         <p class="contact__prompt"><span>Hesabı beğendiniz mi?</span><span class="soft">Sorulacak bir şey olursa yazın.</span></p>
-        <form class="contact__form" novalidate data-subject="Finansal Hesaplayıcı: sorular">
-          <div class="contact__field">
-            <label class="sr-only" for="eposta">E-posta adresiniz</label>
-            <input class="field" id="eposta" name="eposta" type="email" placeholder="E-posta adresiniz" required>
-            <button class="contact__send" type="submit" aria-label="Gönder">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-            </button>
-          </div>
-          <p class="contact__error small" role="alert" hidden></p>
-          <p class="contact__next small muted">Gönder’e bastığınızda e-posta uygulamanız açılır.</p>
-        </form>
+        <p class="contact__wa"><a class="button wa" href="https://wa.me/905462083854" rel="noopener">WhatsApp&#39;tan yazın</a><a class="button button--ghost" href="tel:+905462083854">Ara: 0546 208 38 54</a></p>
       </div>
       <dl class="contact__rows">
         <div><dt>Telefon</dt><dd><a class="link" href="tel:+905462083854">0546 208 38 54</a></dd></div>
@@ -260,6 +257,9 @@
   </section>
 
 </main>
+
+<div class="alt-bar" role="region" aria-label="Hızlı iletişim"><a class="alt-bar__wa" href="https://wa.me/905462083854" rel="noopener">WhatsApp&#39;tan yazın</a><a class="alt-bar__ara" href="tel:+905462083854">Ara</a></div>
+
 
 <footer class="foot">
   <nav aria-label="Alt menü">
@@ -285,6 +285,7 @@
 
 <script src="vendor/gsap.min.js" defer></script>
 <script src="vendor/ScrollTrigger.min.js" defer></script>
-<script src="app.js" defer></script>
+<script src="app.js?v=20261212a" defer></script>
+<script src="ortak.js?v=20261212a" defer></script>
 </body>
 </html>

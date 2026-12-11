@@ -40,6 +40,7 @@
 <link rel="preload" href="vendor/fonts/ClashGrotesk-600.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css?v=20261211a">
 <link rel="stylesheet" href="home.css?v=20261211a">
+<link rel="stylesheet" href="ortak.css?v=20261212a">
 <script src="js-baslat.js"></script>
 <script type="application/ld+json">
 {
@@ -205,18 +206,20 @@
 
 <header class="h-top">
   <nav class="nav wrap" aria-label="Ana menü">
-    <a class="nav__mark link" href="index.html"><img src="favicon.svg" alt="" width="28" height="28"> Muhasebe Paketi</a>
-    <div class="nav__links">
-      <a class="link hide-phone" href="kdv.html">KDV</a>
-      <a class="link hide-phone" href="mizan.html">Luca Mizan</a>
-      <a class="link hide-phone" href="sgk.html">SGK</a>
-      <a class="link hide-phone" href="kasa.html">Ofis Kasası</a>
-      <a class="link hide-phone" href="radar.html">Mevzuat Radarı</a>
-      <a class="link hide-phone" href="finansal-hesaplayici.html">Hesaplayıcı</a>
-      <a class="link" href="#fiyatlar">Fiyatlar</a>
-      <a class="link hide-phone" href="satin-al.html">Satın al</a>
-      <a class="link" href="https://lisans.muhasebepaketi.com.tr" rel="noopener">Lisansım</a>
-      <a class="link" href="index-en.html" lang="en">EN</a>
+    <a class="nav__mark" href="index.html"><img src="favicon.svg" alt="" width="28" height="28"> Muhasebe Paketi</a>
+    <a class="h-top__wa" href="https://wa.me/905462083854" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 18.8L4 20Z"/></svg><span>WhatsApp</span></a>
+    <button class="h-top__menu" type="button" aria-expanded="false" aria-controls="ana-menu" aria-label="Menüyü aç"><span aria-hidden="true">☰</span></button>
+    <div class="nav__links" id="ana-menu">
+      <a href="kdv.html">KDV</a>
+      <a href="mizan.html">Luca Mizan</a>
+      <a href="sgk.html">SGK</a>
+      <a href="kasa.html">Ofis Kasası</a>
+      <a href="radar.html">Mevzuat Radarı</a>
+      <a href="finansal-hesaplayici.html">Hesaplayıcı</a>
+      <a href="#fiyatlar">Fiyatlar</a>
+      <a href="satin-al.html">Satın al</a>
+      <a href="https://lisans.muhasebepaketi.com.tr" rel="noopener">Lisansım</a>
+      <a href="index-en.html" lang="en">EN</a>
       <a class="h-pill" href="indir/">İndir</a>
     </div>
   </nav>
@@ -233,14 +236,15 @@
         <h1 class="h-title" data-rise style="--i:1">Kontrolü program yapsın.<br><span class="h-grad">Siz rahat imzalayın.</span></h1>
         <p class="h-sub" data-rise style="--i:2">KDV, mizan, SGK, şifreler, mevzuat ve hediye hesaplayıcı. <b>6 uygulama, tek paket.</b></p>
         <div class="h-actions" data-rise style="--i:3">
-          <a class="h-btn h-btn--main" href="https://indir.muhasebepaketi.com.tr/Muhasebe-Paketi-kurulum.exe" data-press>
+          <a class="h-btn h-btn--main dl" href="https://indir.muhasebepaketi.com.tr/Muhasebe-Paketi-kurulum.exe" data-press>
             <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0 4.5-4.5M12 15l-4.5-4.5"/><path d="M5 19h14"/></svg>
             Kurulumu indir
           </a>
-          <a class="h-btn h-btn--glass" href="https://wa.me/905462083854" rel="noopener" data-press>
+          <a class="h-btn h-btn--glass demo-tel" href="https://wa.me/905462083854?text=Merhaba%2C%20Muhasebe%20Paketi%20i%C3%A7in%20canl%C4%B1%20demo%20istiyorum." rel="noopener" data-press>
             <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 18.8L4 20Z"/></svg>
-            Canlı demo iste
+            Canlı demo iste / WhatsApp
           </a>
+          <span class="dl-not">Windows bilgisayar içindir · 265 MB</span>
         </div>
         <ul class="h-ticks" data-rise style="--i:4">
           <li>Windows 10 / 11</li>
@@ -387,7 +391,7 @@
         </div>
         <h3>KDV Çapraz Kontrol</h3>
         <p>Faturayı muavine karşı süzer. Eksik, hatalı, mükerrer kayıt saniyede önünüzde.</p>
-        <picture class="h-shot"><source srcset="ekran-uygulama.webp" type="image/webp"><img src="ekran-uygulama.png" alt="KDV Çapraz Kontrol ekranı: fatura ve muavin karşılaştırma sonucu" width="1800" height="1000" loading="lazy" decoding="async"></picture>
+        <picture class="h-shot"><source media="(max-width: 47.99em)" type="image/webp" srcset="ekran-uygulama-tel.webp"><source srcset="ekran-uygulama.webp" type="image/webp"><img src="ekran-uygulama.png" data-tam="ekran-uygulama.webp" alt="KDV Çapraz Kontrol ekranı: fatura ve muavin karşılaştırma sonucu" width="1800" height="1000" loading="lazy" decoding="async"></picture>
         <span class="h-go">İncele <span aria-hidden="true">→</span></span>
       </a>
 
@@ -398,7 +402,7 @@
         </div>
         <h3>Luca Mizan Kontrol</h3>
         <p>Mizanı 12 kuralla test eder, raporu hazırlar.</p>
-        <picture class="h-shot"><source srcset="ekran-lucamizan-h.webp" type="image/webp"><img src="ekran-lucamizan.png" alt="Luca Mizan Kontrol ekranı" width="1280" height="920" loading="lazy" decoding="async"></picture>
+        <picture class="h-shot"><source media="(max-width: 47.99em)" type="image/webp" srcset="ekran-lucamizan-tel.webp"><source srcset="ekran-lucamizan-h.webp" type="image/webp"><img src="ekran-lucamizan.png" data-tam="ekran-lucamizan.webp" alt="Luca Mizan Kontrol ekranı" width="1280" height="920" loading="lazy" decoding="async"></picture>
         <span class="h-go">İncele <span aria-hidden="true">→</span></span>
       </a>
 
@@ -409,7 +413,7 @@
         </div>
         <h3>SGK E-Kesinti</h3>
         <p>Excel'i okur, doğrular, TAKEP'e toplu girer.</p>
-        <picture class="h-shot"><source srcset="ekran-ekesinti-h.webp" type="image/webp"><img src="ekran-ekesinti.png" alt="SGK E-Kesinti ekranı" width="937" height="527" loading="lazy" decoding="async"></picture>
+        <picture class="h-shot"><source media="(max-width: 47.99em)" type="image/webp" srcset="ekran-ekesinti-tel.webp"><source srcset="ekran-ekesinti-h.webp" type="image/webp"><img src="ekran-ekesinti.png" data-tam="ekran-ekesinti.webp" alt="SGK E-Kesinti ekranı" width="937" height="527" loading="lazy" decoding="async"></picture>
         <span class="h-go">İncele <span aria-hidden="true">→</span></span>
       </a>
 
@@ -495,7 +499,7 @@
         </li>
       </ol>
       <div class="h-center">
-        <a class="h-btn h-btn--main" href="https://indir.muhasebepaketi.com.tr/Muhasebe-Paketi-kurulum.exe" data-press>Kurulumu indir</a>
+        <a class="h-btn h-btn--main dl" href="https://indir.muhasebepaketi.com.tr/Muhasebe-Paketi-kurulum.exe" data-press>Kurulumu indir</a>
       </div>
     </div>
   </section>
@@ -521,8 +525,8 @@
           <li>Yenilemede aynı kurucu fiyat</li>
         </ul>
         <div class="h-deal__cta">
-          <a class="h-btn h-btn--white" href="https://indir.muhasebepaketi.com.tr/Muhasebe-Paketi-kurulum.exe" data-press>Kurulumu indir</a>
-          <a class="h-btn h-btn--glass" href="satin-al.html" data-press>Satın al</a>
+          <a class="h-btn h-btn--white satin" href="https://wa.me/905462083854?text=Merhaba%2C%20Alt%C4%B1%20Uygulama%20Birlikte%20paketini%20almak%20istiyorum." rel="noopener" data-press>Satın al · WhatsApp'tan yazın</a>
+          <a class="h-btn h-btn--glass dl" href="https://indir.muhasebepaketi.com.tr/Muhasebe-Paketi-kurulum.exe" data-press>Kurulumu indir</a>
         </div>
       </article>
 
@@ -535,13 +539,13 @@
           <li>Cihaz değişince yetki taşınır</li>
           <li>Cihaz başına indirimli</li>
         </ul>
-        <a class="h-btn h-btn--ink" href="satin-al.html" data-press>Teklif alın</a>
+        <a class="h-btn h-btn--ink satin" href="https://wa.me/905462083854?text=Merhaba%2C%20Ofis%20%C2%B7%203%20Cihaz%20paketi%20i%C3%A7in%20teklif%20almak%20istiyorum." rel="noopener" data-press>Teklif alın · WhatsApp</a>
       </article>
     </div>
 
     <details class="h-all">
       <summary>Tüm fiyatları göster <span aria-hidden="true">+</span></summary>
-      <div class="tarife">
+      <div class="tarife tarife--kart">
         <table class="tarife__table">
           <caption class="sr-only">Modül fiyatları: kurucu ve liste bedeli, cihaz başına yıllık</caption>
           <thead>
@@ -640,7 +644,7 @@
       <h2>Bu ayın kontrolünü<br><span>programa bırakın.</span></h2>
       <p>Kurulum dosyası ücretsiz, kullanım için lisans gerekir. Bize yazın, MP- ile başlayan ürün anahtarınızı gönderelim.</p>
       <div class="h-actions h-actions--center">
-        <a class="h-btn h-btn--white" href="https://indir.muhasebepaketi.com.tr/Muhasebe-Paketi-kurulum.exe" data-press>Kurulumu indir</a>
+        <a class="h-btn h-btn--white dl" href="https://indir.muhasebepaketi.com.tr/Muhasebe-Paketi-kurulum.exe" data-press>Kurulumu indir</a>
         <a class="h-btn h-btn--glass" href="https://wa.me/905462083854" rel="noopener" data-press>WhatsApp'tan yazın</a>
       </div>
     </div>
@@ -652,17 +656,7 @@
       <div class="contact__col">
         <h2 class="head">Hangi modül size uygun?</h2>
         <p class="contact__prompt"><span class="soft">Yazın, birlikte bakalım.</span></p>
-        <form class="contact__form" novalidate data-subject="Muhasebe Paketi: lisans ve sorular">
-          <div class="contact__field">
-            <label class="sr-only" for="eposta">E-posta adresiniz</label>
-            <input class="field" id="eposta" name="eposta" type="email" placeholder="E-posta adresiniz" required>
-            <button class="contact__send" type="submit" aria-label="Gönder">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-            </button>
-          </div>
-          <p class="contact__error small" role="alert" hidden></p>
-          <p class="contact__next small muted">Gönder’e bastığınızda e-posta uygulamanız açılır.</p>
-        </form>
+        <p class="contact__wa"><a class="button wa" href="https://wa.me/905462083854" rel="noopener">WhatsApp&#39;tan yazın</a><a class="button button--ghost" href="tel:+905462083854">Ara: 0546 208 38 54</a></p>
       </div>
       <dl class="contact__rows">
         <div><dt>Telefon</dt><dd><a class="link" href="tel:+905462083854">0546 208 38 54</a></dd></div>
@@ -675,7 +669,9 @@
 
 </main>
 
-<a class="h-sticky" href="https://indir.muhasebepaketi.com.tr/Muhasebe-Paketi-kurulum.exe" data-press>Kurulumu indir</a>
+<div class="alt-bar" role="region" aria-label="Hızlı iletişim"><a class="alt-bar__wa" href="https://wa.me/905462083854" rel="noopener">WhatsApp&#39;tan yazın</a><a class="alt-bar__ara" href="tel:+905462083854">Ara</a></div>
+
+
 
 <footer class="foot">
   <nav aria-label="Alt menü">
@@ -700,6 +696,7 @@
   <span class="end"><a class="link" href="indir/">İndir · v3.2.14</a></span>
 </footer>
 
-<script src="app.js?v=20261205b" defer></script>
+<script src="app.js?v=20261212a" defer></script>
+<script src="ortak.js?v=20261212a" defer></script>
 </body>
 </html>
