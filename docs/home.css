@@ -87,6 +87,9 @@
 }
 @keyframes h-pulse { 0% { transform: scale(0.6); opacity: 0.9; } 100% { transform: scale(2); opacity: 0; } }
 
+/* H1 = küçük eyebrow satırı + slogan; görünüm eski p.h-eyebrow + h1.h-title ile aynı */
+.h-h1 { margin: 0; font-weight: 400; }
+.h-h1 .h-title { display: block; }
 .h-title {
   margin: 1.4rem 0 0;
   font-weight: 600;
@@ -415,6 +418,10 @@
 /* ---------- mobil yapışkan buton ---------- */
 .h-sticky { display: none; }
 
+/* ---------- rehberler ---------- */
+.h-rehber { display: grid; gap: 1rem; grid-template-columns: repeat(4, 1fr); }
+.h-rehber .h-tile h3 { margin-top: 0; font-size: clamp(1.25rem, 1.7vw, 1.55rem); }
+
 /* ---------- duyarlı ---------- */
 @media (max-width: 64em) {
   .h-hero__grid { grid-template-columns: 1fr; }
@@ -422,6 +429,7 @@
   .h-float--a { left: 0.5rem; bottom: -1.2rem; }
   .h-float--b { right: 0.5rem; }
   .h-bento { grid-template-columns: repeat(2, 1fr); }
+  .h-rehber { grid-template-columns: repeat(2, 1fr); }
   .h-tile--big { grid-column: span 2; grid-row: auto; }
   .h-tile--mizan, .h-tile--sgk, .h-tile--kasa, .h-tile--radar, .h-tile--gift { grid-column: span 1; }
   .h-pricing { grid-template-columns: 1fr; }
@@ -432,6 +440,7 @@
   .h-actions .h-btn { flex: 1 1 100%; }
   .h-facts { grid-template-columns: repeat(2, 1fr); row-gap: 2rem; }
   .h-bento { grid-template-columns: 1fr; }
+  .h-rehber { grid-template-columns: 1fr; }
   .h-tile--mizan, .h-tile--sgk, .h-tile--kasa, .h-tile--radar, .h-tile--gift, .h-tile--big { grid-column: auto; }
   .h-steps { grid-template-columns: 1fr; }
   .h-steps li:not(:last-child)::after { content: "↓"; right: 50%; top: auto; bottom: -1.4rem; transform: translateX(50%); }

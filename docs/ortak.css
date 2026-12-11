@@ -277,3 +277,9 @@ main code { overflow-wrap: anywhere; }
   .compare__row .lab { display: flex; align-items: center; padding-block: 0.6rem; }
   .compare__row .us::before, .compare__row .lab::before { content: none; display: none; }
 }
+
+/* SEO: modül sayfası H1'inde modül adı (küçük üst satır), slogan aynı boyutta kalır */
+.display .h1-mod { display: block; font-size: 0.36em; line-height: 1.2; letter-spacing: -0.01em; color: var(--accent); margin-bottom: 0.35em; }
+.js .lines .line.h1-mod { margin-bottom: 0.35em; padding-bottom: 0.08em; }
+/* rehber: görünür yazar ve tarih satırı */
+.rehber-imza { margin-top: 1rem; }

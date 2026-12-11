@@ -28,7 +28,7 @@
 <link rel="preload" href="vendor/fonts/ClashGrotesk-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="vendor/fonts/ClashGrotesk-600.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css?v=20261117c">
-<link rel="stylesheet" href="ortak.css?v=20261212b">
+<link rel="stylesheet" href="ortak.css?v=20261212c">
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -39,7 +39,7 @@
    "headline": "Mizan – Cüzdan Mutabakatı Nasıl Yapılır? Adım Adım Rehber",
    "description": "Dönem sonlarında mizan ile cüzdan hareketlerinin karşılaştırması: mutabakat gerektiren hesaplar, sapma nedenleri ve rutin kurma.",
    "inLanguage": "tr",
-   "author": { "@id": "https://muhasebepaketi.com.tr/#kurulus" },
+   "author": { "@type": "Person", "name": "Arda Ekiz" },
    "publisher": { "@id": "https://muhasebepaketi.com.tr/#kurulus" },
    "image": "https://muhasebepaketi.com.tr/og-mizan.png",
    "datePublished": "2026-11-22",
@@ -79,7 +79,7 @@
 
 <header class="h-top">
   <nav class="nav wrap" aria-label="Ana menü">
-    <a class="nav__mark" href="index.html"><img src="favicon.svg" alt="" width="28" height="28"> Muhasebe Paketi</a>
+    <a class="nav__mark" href="/"><img src="favicon.svg" alt="Muhasebe Paketi" width="28" height="28"> Muhasebe Paketi</a>
     <a class="h-top__wa" href="https://wa.me/905462083854" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 18.8L4 20Z"/></svg><span>WhatsApp</span></a>
     <button class="h-top__menu" type="button" aria-expanded="false" aria-controls="ana-menu" aria-label="Menüyü aç"><span aria-hidden="true">☰</span></button>
     <div class="nav__links" id="ana-menu">
@@ -89,7 +89,7 @@
       <a href="kasa.html">Ofis Kasası</a>
       <a href="radar.html">Mevzuat Radarı</a>
       <a href="finansal-hesaplayici.html">Hesaplayıcı</a>
-      <a href="index.html#fiyatlar">Fiyatlar</a>
+      <a href="/#fiyatlar">Fiyatlar</a>
       <a href="satin-al.html">Satın al</a>
       <a href="https://lisans.muhasebepaketi.com.tr" rel="noopener">Lisansım</a>
       <a href="index-en.html" lang="en">EN</a>
@@ -103,7 +103,8 @@
   <section class="hero">
     <div class="hero__inner wrap">
       <div class="hero__copy">
-        <h1 class="display"><span class="line"><span data-line style="--i:0">Mizan – cüzdan</span></span><span class="line"><span data-line style="--i:1">mutabakatı nasıl yapılır?</span></span></h1>
+        <h1 class="display lines"><span class="line"><span data-line style="--i:0">Mizan – cüzdan</span></span> <span class="line"><span data-line style="--i:1">mutabakatı nasıl yapılır?</span></span></h1>
+        <p class="tag rehber-imza" data-rise style="--i:2">Yazar: Arda Ekiz · Yayın: <time datetime="2026-11-22">22 Kasım 2026</time> · Güncelleme: <time datetime="2026-11-23">23 Kasım 2026</time></p>
         <p class="lead" data-rise style="--i:3">Dönem kapanışının sessiz kahramanı: mizandaki bakiyeler ile cüzdan/muavin hareketlerinin birebir örtüştüğünü kanıtlamak. Bu rehber hangi hesapta neyin karşılaştırılacağını, sapma bulunursa nasıl izleneceğini ve işi dakikaya indiren otomatik kontrolü anlatır.</p>
         <div class="hero__actions" data-rise style="--i:4">
           <a class="button" href="indir/" data-press>İndir</a>
@@ -167,6 +168,26 @@
     <p>Geçici vergi ve beyan dönemlerinde sıralama şu şekilde işler: kural taraması (otomatik, hızlı) → mantık hatalarının temizlenmesi → üçüncü kişi hesaplarında ekstre mutabakatı (elle) → sapan hesaplar için fiş avı → tutanak ve kapanış. Otomatik ilk eleme, elle mutabakatın yalnız gerçek şüphelilere harcanmasını sağlar.</p>
   </section>
 
+  <section class="section faq wrap" id="sss">
+    <div class="faq__grid">
+      <h2>Sık sorulanlar</h2>
+      <div class="faq__list">
+        <details>
+          <summary>Mutabakat her hesap için şart mı?<span class="plus" aria-hidden="true"></span></summary>
+          <div class="answer"><p>Hayır. Asgari mutabakat seti üçüncü kişilere ait hesaplardır: 120-121 alıcılar, 320-321 satıcılar, 126-326 diğer hesaplar ve ortak grup hesapları. 100-102 kasa/banka hesapları kendi kayıtlarınızla (ekstre, sayım tutanağı) mutabakata girer; gelir-gider hesaplarının mutabakatı yerine dönem sonu kapanış kontrolleri yapılır.</p></div>
+        </details>
+        <details>
+          <summary>Mizan doğru ama cüzdan farklı ise hangi taraf yanlıştır?<span class="plus" aria-hidden="true"></span></summary>
+          <div class="answer"><p>Mizan, cüzdan hareketlerinin toplamı olduğu için teknik olarak cüzdan asıldır; toplam farkı genellikle filtre farkıdır: rapor tarih aralığı, silinmiş fişlerin mizana yansımaması, iptal edilen fişlerin bir tarafta kalması veya alt hesap toplamlarının yuvarlaması. Önce iki raporun aynı kesim tarihinden alındığı doğrulanmalı.</p></div>
+        </details>
+        <details>
+          <summary>Mutabakat zinciri bozuksa ne yapılır?<span class="plus" aria-hidden="true"></span></summary>
+          <div class="answer"><p>Fark tek bir fişte görülmüyorsa dönem ikiye bölünerek (tarih aralığı daraltılarak) sapmanın doğduğu aya inilir; o ayın fiş listesi cüzdanla satır satır karşılaştırılır. Sapma genellikle o ay içindeki tek bir elle fiş, aktarım hatası veya sil-fiş döngüsüdür.</p></div>
+        </details>
+      </div>
+    </div>
+  </section>
+
 </main>
 
 <div class="alt-bar" role="region" aria-label="Hızlı iletişim"><a class="alt-bar__wa" href="https://wa.me/905462083854" rel="noopener">WhatsApp&#39;tan yazın</a><a class="alt-bar__ara" href="tel:+905462083854">Ara</a></div>
@@ -174,7 +195,7 @@
 
 <footer class="foot">
   <nav aria-label="Alt menü">
-    <a class="link" href="index.html">Muhasebe Paketi</a>
+    <a class="link" href="/">Muhasebe Paketi</a>
     <a class="link" href="kdv.html">KDV Çapraz Kontrol</a>
     <a class="link" href="mizan.html">Luca Mizan</a>
     <a class="link" href="sgk.html">SGK E-Kesinti</a>
@@ -183,6 +204,10 @@
     <a class="link" href="finansal-hesaplayici.html">Finansal Hesaplayıcı</a>
     <a class="link" href="indir/">İndir</a>
     <a class="link" href="lisans.html">Lisans</a>
+    <a class="link" href="rehber-kdv-capraz-kontrol.html">KDV kontrol rehberi</a>
+    <a class="link" href="rehber-mizan-cuzdan-mutabakat.html">Mizan mutabakatı rehberi</a>
+    <a class="link" href="rehber-sgk-takep-girisi.html">TAKEP giriş rehberi</a>
+    <a class="link" href="rehber-ofis-sifre-yonetimi.html">Şifre yönetimi rehberi</a>
     <a class="link" href="kvkk.html">KVKK</a>
     <a class="link" href="mesafeli-satis.html">Mesafeli satış</a>
     <a class="link" href="iade.html">İade</a>
