@@ -246,3 +246,34 @@ main code { overflow-wrap: anywhere; }
 @media (max-width: 47.99em) {
   .h-hero .h-actions .demo-tel { white-space: normal; min-width: 0; max-width: 100%; padding-inline: 1rem; }
 }
+
+/* ---------- öne çıkan fiyat kartı: kurucu fiyatı rozeti kartın en üstünde ---------- */
+.plan--lead > .plan__badge {
+  grid-column: 1 / -1; grid-row: 1; justify-self: start;
+  display: inline-block; margin-bottom: 1rem; padding: 0.35rem 0.85rem;
+  border-radius: 999px; background: rgba(255, 255, 255, 0.16);
+  font-size: 0.88rem; font-weight: 500; color: #fff;
+}
+.plan--lead > .plan__badge ~ div:first-of-type { grid-row: 2; }
+@media (min-width: 48em) { .plan--lead > .plan__badge ~ .plan__foot { grid-row: 2; } }
+
+/* ---------- karşılaştırma: telefonda 3 sütunlu kompakt tablo ---------- */
+@media (max-width: 40em) {
+  .compare__head {
+    display: grid; grid-template-columns: 0.85fr 1fr 1fr; column-gap: 0.5rem; row-gap: 0.9rem;
+    align-items: end; padding-bottom: 0.55rem;
+  }
+  .compare__head h2 { grid-column: 1 / -1; }
+  .compare__head::after { content: "Konu"; grid-column: 1; grid-row: 2; }
+  html[lang="en"] .compare__head::after { content: "Topic"; }
+  .compare__col, .compare__head::after { display: block; font-size: 0.78rem; font-weight: 600; line-height: 1.25; color: var(--muted); }
+  .compare__col--us { color: var(--accent); }
+  .compare__row {
+    grid-template-columns: 0.85fr 1fr 1fr; gap: 0 0.5rem; min-height: 0; padding: 0;
+    font-size: 0.86rem; line-height: 1.3; border-top: 1px solid var(--rule);
+  }
+  .compare__row .name { font-size: 0.86rem; font-weight: 600; padding-block: 0.6rem; align-self: center; }
+  .compare__row .us { display: flex; align-items: center; padding: 0.6rem 0.55rem; border-radius: 0; }
+  .compare__row .lab { display: flex; align-items: center; padding-block: 0.6rem; }
+  .compare__row .us::before, .compare__row .lab::before { content: none; display: none; }
+}
