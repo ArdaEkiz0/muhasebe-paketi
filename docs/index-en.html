@@ -38,6 +38,7 @@
 <link rel="preload" href="vendor/fonts/ClashGrotesk-600.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css?v=20261211a">
 <link rel="stylesheet" href="home.css?v=20261211a">
+<link rel="stylesheet" href="ortak.css?v=20261212a">
 <script src="js-baslat.js"></script>
 <script type="application/ld+json">
 {
@@ -201,18 +202,20 @@
 
 <header class="h-top">
   <nav class="nav wrap" aria-label="Main menu">
-    <a class="nav__mark link" href="index-en.html"><img src="favicon.svg" alt="" width="28" height="28"> Accounting Suite</a>
-    <div class="nav__links">
-      <a class="link hide-phone" href="kdv-en.html">KDV</a>
-      <a class="link hide-phone" href="mizan-en.html">Luca Trial Balance</a>
-      <a class="link hide-phone" href="sgk-en.html">SGK</a>
-      <a class="link hide-phone" href="kasa-en.html">Office Safe</a>
-      <a class="link hide-phone" href="radar-en.html">Mevzuat Radar</a>
-      <a class="link hide-phone" href="finansal-hesaplayici-en.html">Calculator</a>
-      <a class="link" href="#fiyatlar">Prices</a>
-      <a class="link hide-phone" href="satin-al-en.html">Buy</a>
-      <a class="link" href="https://lisans.muhasebepaketi.com.tr" rel="noopener">My licence</a>
-      <a class="link" href="index.html" lang="tr">TR</a>
+    <a class="nav__mark" href="index-en.html"><img src="favicon.svg" alt="" width="28" height="28"> Accounting Suite</a>
+    <a class="h-top__wa" href="https://wa.me/905462083854" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 18.8L4 20Z"/></svg><span>WhatsApp</span></a>
+    <button class="h-top__menu" type="button" aria-expanded="false" aria-controls="ana-menu" aria-label="Open menu"><span aria-hidden="true">☰</span></button>
+    <div class="nav__links" id="ana-menu">
+      <a href="kdv-en.html">KDV</a>
+      <a href="mizan-en.html">Luca Trial Balance</a>
+      <a href="sgk-en.html">SGK</a>
+      <a href="kasa-en.html">Office Safe</a>
+      <a href="radar-en.html">Mevzuat Radar</a>
+      <a href="finansal-hesaplayici-en.html">Calculator</a>
+      <a href="#fiyatlar">Prices</a>
+      <a href="satin-al-en.html">Buy</a>
+      <a href="https://lisans.muhasebepaketi.com.tr" rel="noopener">My licence</a>
+      <a href="index.html" lang="tr">TR</a>
       <a class="h-pill" href="indir-en/">Download</a>
     </div>
   </nav>
@@ -229,14 +232,15 @@
         <h1 class="h-title" data-rise style="--i:1">Let the software check.<br><span class="h-grad">You sign with confidence.</span></h1>
         <p class="h-sub" data-rise style="--i:2">VAT, trial balance, SGK, passwords, regulations and a gift calculator. <b>6 apps, one bundle.</b></p>
         <div class="h-actions" data-rise style="--i:3">
-          <a class="h-btn h-btn--main" href="https://indir.muhasebepaketi.com.tr/Muhasebe-Paketi-kurulum.exe" data-press>
+          <a class="h-btn h-btn--main dl" href="https://indir.muhasebepaketi.com.tr/Muhasebe-Paketi-kurulum.exe" data-press>
             <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0 4.5-4.5M12 15l-4.5-4.5"/><path d="M5 19h14"/></svg>
             Download installer
           </a>
-          <a class="h-btn h-btn--glass" href="https://wa.me/905462083854" rel="noopener" data-press>
+          <a class="h-btn h-btn--glass demo-tel" href="https://wa.me/905462083854?text=Hello%2C%20I%20would%20like%20a%20live%20demo%20of%20Muhasebe%20Paketi." rel="noopener" data-press>
             <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 18.8L4 20Z"/></svg>
-            Ask for a live demo
+            Ask for a live demo / WhatsApp
           </a>
+          <span class="dl-not">For Windows PCs · 265 MB</span>
         </div>
         <ul class="h-ticks" data-rise style="--i:4">
           <li>Windows 10 / 11</li>
@@ -383,7 +387,7 @@
         </div>
         <h3>KDV Cross-Check</h3>
         <p>Screens invoices against the ledger. Missing, wrong and duplicate entries in seconds.</p>
-        <picture class="h-shot"><source srcset="ekran-uygulama.webp" type="image/webp"><img src="ekran-uygulama.png" alt="KDV Cross-Check screen: invoice vs ledger comparison result" width="1800" height="1000" loading="lazy" decoding="async"></picture>
+        <picture class="h-shot"><source media="(max-width: 47.99em)" type="image/webp" srcset="ekran-uygulama-tel.webp"><source srcset="ekran-uygulama.webp" type="image/webp"><img src="ekran-uygulama.png" data-tam="ekran-uygulama.webp" alt="KDV Cross-Check screen: invoice vs ledger comparison result" width="1800" height="1000" loading="lazy" decoding="async"></picture>
         <span class="h-go">Explore <span aria-hidden="true">→</span></span>
       </a>
 
@@ -394,7 +398,7 @@
         </div>
         <h3>Luca Trial Balance Check</h3>
         <p>Tests the trial balance against 12 rules, prepares the report.</p>
-        <picture class="h-shot"><source srcset="ekran-lucamizan-h.webp" type="image/webp"><img src="ekran-lucamizan.png" alt="Luca Trial Balance Check screen" width="1280" height="920" loading="lazy" decoding="async"></picture>
+        <picture class="h-shot"><source media="(max-width: 47.99em)" type="image/webp" srcset="ekran-lucamizan-tel.webp"><source srcset="ekran-lucamizan-h.webp" type="image/webp"><img src="ekran-lucamizan.png" data-tam="ekran-lucamizan.webp" alt="Luca Trial Balance Check screen" width="1280" height="920" loading="lazy" decoding="async"></picture>
         <span class="h-go">Explore <span aria-hidden="true">→</span></span>
       </a>
 
@@ -405,7 +409,7 @@
         </div>
         <h3>SGK Withholding</h3>
         <p>Reads the Excel, validates it, bulk-enters into TAKEP.</p>
-        <picture class="h-shot"><source srcset="ekran-ekesinti-h.webp" type="image/webp"><img src="ekran-ekesinti.png" alt="SGK Withholding screen" width="937" height="527" loading="lazy" decoding="async"></picture>
+        <picture class="h-shot"><source media="(max-width: 47.99em)" type="image/webp" srcset="ekran-ekesinti-tel.webp"><source srcset="ekran-ekesinti-h.webp" type="image/webp"><img src="ekran-ekesinti.png" data-tam="ekran-ekesinti.webp" alt="SGK Withholding screen" width="937" height="527" loading="lazy" decoding="async"></picture>
         <span class="h-go">Explore <span aria-hidden="true">→</span></span>
       </a>
 
@@ -491,7 +495,7 @@
         </li>
       </ol>
       <div class="h-center">
-        <a class="h-btn h-btn--main" href="https://indir.muhasebepaketi.com.tr/Muhasebe-Paketi-kurulum.exe" data-press>Download installer</a>
+        <a class="h-btn h-btn--main dl" href="https://indir.muhasebepaketi.com.tr/Muhasebe-Paketi-kurulum.exe" data-press>Download installer</a>
       </div>
     </div>
   </section>
@@ -517,8 +521,8 @@
           <li>Same founder price on renewal</li>
         </ul>
         <div class="h-deal__cta">
-          <a class="h-btn h-btn--white" href="https://indir.muhasebepaketi.com.tr/Muhasebe-Paketi-kurulum.exe" data-press>Download installer</a>
-          <a class="h-btn h-btn--glass" href="satin-al-en.html" data-press>Buy</a>
+          <a class="h-btn h-btn--white satin" href="https://wa.me/905462083854?text=Hello%2C%20I%20would%20like%20to%20buy%20the%20Six%20Apps%20Together%20package." rel="noopener" data-press>Buy · message on WhatsApp</a>
+          <a class="h-btn h-btn--glass dl" href="https://indir.muhasebepaketi.com.tr/Muhasebe-Paketi-kurulum.exe" data-press>Download installer</a>
         </div>
       </article>
 
@@ -531,13 +535,13 @@
           <li>Entitlement moves when the device changes</li>
           <li>Discounted per device</li>
         </ul>
-        <a class="h-btn h-btn--ink" href="satin-al-en.html" data-press>Get a quote</a>
+        <a class="h-btn h-btn--ink satin" href="https://wa.me/905462083854?text=Hello%2C%20I%20would%20like%20a%20quote%20for%20the%20Office%20%C2%B7%203%20devices%20package." rel="noopener" data-press>Get a quote · WhatsApp</a>
       </article>
     </div>
 
     <details class="h-all">
       <summary>Show all prices <span aria-hidden="true">+</span></summary>
-      <div class="tarife">
+      <div class="tarife tarife--kart">
         <table class="tarife__table">
           <caption class="sr-only">Module prices: founder and list, per device per year</caption>
           <thead>
@@ -636,7 +640,7 @@
       <h2>Hand this month's checks<br><span>to the software.</span></h2>
       <p>The installer is free; using it requires a licence. Write to us and we send your MP- product key.</p>
       <div class="h-actions h-actions--center">
-        <a class="h-btn h-btn--white" href="https://indir.muhasebepaketi.com.tr/Muhasebe-Paketi-kurulum.exe" data-press>Download installer</a>
+        <a class="h-btn h-btn--white dl" href="https://indir.muhasebepaketi.com.tr/Muhasebe-Paketi-kurulum.exe" data-press>Download installer</a>
         <a class="h-btn h-btn--glass" href="https://wa.me/905462083854" rel="noopener" data-press>Write on WhatsApp</a>
       </div>
     </div>
@@ -648,17 +652,7 @@
       <div class="contact__col">
         <h2 class="head">Which module fits your work?</h2>
         <p class="contact__prompt"><span class="soft">Write to us, we'll look together.</span></p>
-        <form class="contact__form" novalidate data-subject="Accounting Suite: licensing and questions">
-          <div class="contact__field">
-            <label class="sr-only" for="eposta">Your e-mail address</label>
-            <input class="field" id="eposta" name="eposta" type="email" placeholder="Your e-mail address" required>
-            <button class="contact__send" type="submit" aria-label="Send">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-            </button>
-          </div>
-          <p class="contact__error small" role="alert" hidden></p>
-          <p class="contact__next small muted">Pressing Send opens your e-mail app.</p>
-        </form>
+        <p class="contact__wa"><a class="button wa" href="https://wa.me/905462083854" rel="noopener">Message on WhatsApp</a><a class="button button--ghost" href="tel:+905462083854">Call: 0546 208 38 54</a></p>
       </div>
       <dl class="contact__rows">
         <div><dt>Phone</dt><dd><a class="link" href="tel:+905462083854">+90 546 208 38 54</a></dd></div>
@@ -671,7 +665,9 @@
 
 </main>
 
-<a class="h-sticky" href="https://indir.muhasebepaketi.com.tr/Muhasebe-Paketi-kurulum.exe" data-press>Download installer</a>
+<div class="alt-bar" role="region" aria-label="Quick contact"><a class="alt-bar__wa" href="https://wa.me/905462083854" rel="noopener">Message on WhatsApp</a><a class="alt-bar__ara" href="tel:+905462083854">Call</a></div>
+
+
 
 <footer class="foot">
   <nav aria-label="Footer">
@@ -695,6 +691,7 @@
   <span class="end"><a class="link" href="indir-en/">Download · Version 3.2.14</a></span>
 </footer>
 
-<script src="app.js?v=20261205b" defer></script>
+<script src="app.js?v=20261212a" defer></script>
+<script src="ortak.js?v=20261212a" defer></script>
 </body>
 </html>

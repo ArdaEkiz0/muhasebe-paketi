@@ -38,25 +38,28 @@
 <meta name="theme-color" content="#2563eb">
 <meta name="robots" content="index,follow">
 <link rel="stylesheet" href="style.css?v=20261211a">
+<link rel="stylesheet" href="ortak.css?v=20261212a">
 <script src="js-baslat.js"></script>
 </head>
 <body>
 
-<header class="wrap">
-  <nav class="nav" aria-label="Ana menü">
-    <a class="nav__mark link" href="index.html">KDV Çapraz Kontrol</a>
-    <div class="nav__links">
-      <a class="link" href="kdv.html">KDV Çapraz Kontrol</a>
-      <a class="link" href="mizan.html">Luca Mizan</a>
-      <a class="link" href="sgk.html">SGK E-Kesinti</a>
-      <a class="link" href="kasa.html">Ofis Kasası</a>
-      <a class="link hide-phone" href="radar.html">Mevzuat Radarı</a>
-      <a class="link hide-phone" href="finansal-hesaplayici.html">Finansal Hesaplayıcı</a>
-      <a class="link" href="index.html#fiyatlar">Fiyatlar</a>
-      <a class="link" href="indir/">İndir</a>
-      <a class="link" href="satin-al.html" aria-current="page">Satın al</a>
-      <a class="link" href="https://lisans.muhasebepaketi.com.tr" rel="noopener">Lisansım</a>
-      <a class="link" href="satin-al-en.html" lang="en">English</a>
+<header class="h-top">
+  <nav class="nav wrap" aria-label="Ana menü">
+    <a class="nav__mark" href="index.html"><img src="favicon.svg" alt="" width="28" height="28"> Muhasebe Paketi</a>
+    <a class="h-top__wa" href="https://wa.me/905462083854" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 18.8L4 20Z"/></svg><span>WhatsApp</span></a>
+    <button class="h-top__menu" type="button" aria-expanded="false" aria-controls="ana-menu" aria-label="Menüyü aç"><span aria-hidden="true">☰</span></button>
+    <div class="nav__links" id="ana-menu">
+      <a href="kdv.html">KDV</a>
+      <a href="mizan.html">Luca Mizan</a>
+      <a href="sgk.html">SGK</a>
+      <a href="kasa.html">Ofis Kasası</a>
+      <a href="radar.html">Mevzuat Radarı</a>
+      <a href="finansal-hesaplayici.html">Hesaplayıcı</a>
+      <a href="index.html#fiyatlar">Fiyatlar</a>
+      <a href="satin-al.html" aria-current="page">Satın al</a>
+      <a href="https://lisans.muhasebepaketi.com.tr" rel="noopener">Lisansım</a>
+      <a href="satin-al-en.html" lang="en">EN</a>
+      <a class="h-pill" href="indir/">İndir</a>
     </div>
   </nav>
 </header>
@@ -69,6 +72,10 @@
       <span class="line"><span data-line style="--i:0">Satın al /</span></span>
       <span class="line"><span data-line style="--i:1">lisans satın alma.</span></span>
     </h1>
+    <div class="siparis">
+      <a class="button wa" href="https://wa.me/905462083854?text=Merhaba%2C%20sipari%C5%9F%20vermek%20istiyorum." rel="noopener">WhatsApp&#39;tan sipariş ver</a>
+      <a class="button button--ghost" href="tel:+905462083854">Ara: 0546 208 38 54</a>
+    </div>
     <p class="lead">Kredi kartı gerekmez. Paketinizi seçin, siparişi WhatsApp'tan ya da telefon/e-postayla iletin, havale/EFT ile ödeyin; MP- ile başlayan ürün anahtarınızı gönderelim; programın açılış ekranına bir kez yapıştırırsınız, anahtar bu bilgisayara bağlanır. İsteyene ekran paylaşımlı canlı demo gösteriyoruz.</p>
     <p class="small muted">Fiyatlar KDV hariç, cihaz başına yıllıktır · Kurulum dosyası ücretsiz, kullanım için lisans gerekir · Sürüm v3.2.14</p>
   </section>
@@ -78,7 +85,7 @@
     <h2 id="paketler">1. Paket ve fiyat seçimi</h2>
     <p>Aşağıdaki tutarlar <a class="link" href="index.html#fiyatlar">ana sayfadaki Fiyatlar bölümü</a> ile aynıdır; listede "kurucu" olarak geçen fiyatlar ilk 10 cihaz içindir. Fatura ödeme sonrası düzenlenir.</p>
 
-    <div class="tarife" data-reveal>
+    <div class="tarife tarife--kart">
       <table class="tarife__table">
         <caption class="sr-only">Lisans fiyatları: kurucu ve liste bedeli, cihaz başına yıllık, KDV hariç</caption>
         <thead>
@@ -166,6 +173,9 @@
 
 </main>
 
+<div class="alt-bar" role="region" aria-label="Hızlı iletişim"><a class="alt-bar__wa" href="https://wa.me/905462083854" rel="noopener">WhatsApp&#39;tan yazın</a><a class="alt-bar__ara" href="tel:+905462083854">Ara</a></div>
+
+
 <footer class="foot">
   <nav aria-label="Alt menü">
     <a class="link" href="index.html">Muhasebe Paketi</a>
@@ -189,6 +199,7 @@
 
 <script src="vendor/gsap.min.js" defer></script>
 <script src="vendor/ScrollTrigger.min.js" defer></script>
-<script src="app.js?v=20261126a" defer></script>
+<script src="app.js?v=20261212a" defer></script>
+<script src="ortak.js?v=20261212a" defer></script>
 </body>
 </html>
