@@ -36,7 +36,7 @@
 <meta name="theme-color" content="#2563eb">
 <link rel="preload" href="vendor/fonts/ClashGrotesk-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="vendor/fonts/ClashGrotesk-600.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=20261126a">
+<link rel="stylesheet" href="style.css?v=20261211a">
 <style>
 .hero--paket .hero__copy { grid-column: 1 / span 8; }
 .hero--paket .hero__aside {
@@ -69,13 +69,15 @@
 }
 /* rules list: account code left, rule right; rows are separated by space and
    the code's ink colour, not by a rule line */
-.kurallar { display: grid; gap: 1.75rem; margin-top: 1.75rem; }
+.kurallar { display: grid; gap: 1.1rem 3rem; margin-top: 1.75rem; }
 .kurallar div {
-  display: grid; grid-template-columns: 9rem 1fr; gap: 1.5rem;
+  display: grid; grid-template-columns: 10.5rem 1fr; gap: 1.5rem;
   align-content: start;
 }
 .kurallar dt { font-variant-numeric: tabular-nums; font-weight: 500; white-space: nowrap; color: var(--deep); }
 .kurallar dd { color: var(--muted); font-size: var(--step-small); margin: 0; }
+@media (min-width: 64rem) { .kurallar { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 40rem) { .kurallar div { grid-template-columns: 1fr; gap: 0.25rem; } }
 .runin__col { grid-column: 1 / span 7; }
 .runin__gorsel { grid-column: 8 / span 5; align-self: start; }
 @media (max-width: 64em) {
@@ -148,7 +150,7 @@
         </h1>
         <p class="lead" data-rise style="--i:3">It pulls the client trial balance and the ledger detail from Luca and checks accounts 100 cash, 120 receivables, 320 payables and 600 revenue against 12 accounting rules. What it finds is listed with the account code as an ERROR or a WARNING, and handed over as an Excel report.</p>
         <div class="hero__actions" data-rise style="--i:4">
-          <a class="button" href="https://indir.muhasebepaketi.com.tr/Muhasebe-Paketi-kurulum.exe" data-press>Download free</a>
+          <a class="button" href="https://indir.muhasebepaketi.com.tr/Muhasebe-Paketi-kurulum.exe" data-press>Download installer</a>
           <a class="link" href="index-en.html#fiyatlar">See prices</a>
         </div>
         <p class="hero__meta small muted" data-rise style="--i:5">Your Luca licence is required separately · Windows 10 and 11 · Annual licence per device · No limit on client count</p>
@@ -165,7 +167,7 @@
   <section class="section runin wrap" id="nasil">
     <div class="runin__col">
       <h2 class="head">Connect, pull, check.</h2>
-      <p class="run" data-reveal><b>Connect.</b> You enter your Luca member number, user name and password once; they stay in a file on your own computer and go nowhere. When the browser opens you fill in the user-name field yourself; the program does not type your password.</p>
+      <p class="run" data-reveal><b>Connect.</b> You enter your Luca member number, user name and password once; the password is stored only on this computer, encrypted by Windows, is never sent anywhere, and the program types these details into the Luca sign-in screen itself at each sign-in.</p>
       <p class="run" data-reveal><b>Pick the client.</b> The client list comes with a year and class filter and a search box. Choose a single client, give a date range (leave it blank for the full year), or take reports for every filtered client one after another.</p>
       <p class="run" data-reveal><b>Check.</b> The downloaded trial balances are scanned against the rule list. Every breach is listed with the account code, account name and rule number; the OK, ERROR and WARNING counters sit on top. The same breach is not written twice.</p>
       <p class="run" data-reveal><b>Take the report.</b> The result is written to Excel with a per-rule summary showing how many accounts each rule fired on. You can hand the report to the client as it is.</p>
@@ -212,11 +214,18 @@
       </div>
     </div>
     <dl class="kurallar">
-      <div><dt>100 · 101 · 103</dt><dd>Cash and bank accounts must not carry a reversed balance; 100 cash may not exceed 3,000,000 TL debit.</dd></div>
-      <div><dt>120 · 320</dt><dd>120 receivables must not carry a credit balance and 320 payables must not carry a debit balance.</dd></div>
-      <div><dt>300 · 360 · 361</dt><dd>Bank loans and tax accounts must not carry a reversed balance.</dd></div>
-      <div><dt>600 · 760 · 770 · 780</dt><dd>The debit of 600 revenue accounts and the credit of 760/770/780 expense accounts must be zero.</dd></div>
-      <div><dt>191 · 391</dt><dd>Input and output VAT accounts must not carry a balance at period end.</dd></div>
+      <div><dt>K1 · 100</dt><dd>Cash must not show a credit balance.</dd></div>
+      <div><dt>K2 · 100</dt><dd>Cash debit balance must not exceed 3,000,000 TL.</dd></div>
+      <div><dt>K3 · 103</dt><dd>Cheques issued must not show a debit balance.</dd></div>
+      <div><dt>K4 · 101</dt><dd>Cheques received must not show a credit balance.</dd></div>
+      <div><dt>K5 · 300</dt><dd>Bank loans must not show a debit balance.</dd></div>
+      <div><dt>K6 · 120</dt><dd>Receivables must not show a credit balance.</dd></div>
+      <div><dt>K7 · 320</dt><dd>Payables must not show a debit balance.</dd></div>
+      <div><dt>K8 · 360</dt><dd>Taxes and funds payable must not show a debit balance.</dd></div>
+      <div><dt>K9 · 361</dt><dd>Social security deductions payable must not show a debit balance.</dd></div>
+      <div><dt>K10 · 600</dt><dd>Sales accounts starting with 600 must have no debit movement in the period.</dd></div>
+      <div><dt>K11 · 760 · 770 · 780</dt><dd>Expense accounts must have no credit movement in the period (WARNING).</dd></div>
+      <div><dt>K12 · 191 · 391</dt><dd>Deductible and calculated VAT accounts must carry no balance at period end.</dd></div>
     </dl>
     <div class="trust">
       <div><b><svg viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5.5 2.5h5.5L15 6.5V17a.5.5 0 0 1-.5.5h-9A.5.5 0 0 1 5 17V3a.5.5 0 0 1 .5-.5Z"/><path d="M11 2.5V7h4"/><path d="M7.5 12.5l1.8 1.8 3.4-3.8"/></svg>Rule-based summary</b><span>Statistics per rule</span></div>
@@ -253,14 +262,14 @@
           </ul>
         </div>
         <div class="plan__foot">
-          <a class="button" href="https://indir.muhasebepaketi.com.tr/Muhasebe-Paketi-kurulum.exe" data-press>Download free</a>
+          <a class="button" href="https://indir.muhasebepaketi.com.tr/Muhasebe-Paketi-kurulum.exe" data-press>Download installer</a>
           <p class="plan__micro">No credit card · invoice, bank transfer</p>
         </div>
       </article>
 
       <article class="plan">
         <div>
-          <h3 class="plan__name">All six applications</h3>
+          <h3 class="plan__name">All six applications <span class="plan__not">(one is a gift)</span></h3>
           <p class="plan__for">KDV Cross-Check + Luca Trial Balance Check + SGK Withholding + Office Safe + Mevzuat Radar — one key opens all five apps, plus the Financial Calculator as a gift</p>
           <p class="plan__price">
             <span class="plan__figure">23,900</span>
@@ -286,8 +295,8 @@
     <div class="cta__grid wrap">
       <h2>Start checking<br>today.</h2>
       <div class="cta__side">
-        <p>Download the installer, pick Luca Trial Balance in the menu. The download is free; using the module requires a product key. <a class="link" href="https://wa.me/905462083854">Contact us</a> — on WhatsApp or <a class="link" href="mailto:info@muhasebepaketi.com.tr">info@muhasebepaketi.com.tr</a> — and your licence is assigned to your device; on request we give a live demo over screen sharing. No credit card.</p>
-        <a class="button button--stage" href="https://indir.muhasebepaketi.com.tr/Muhasebe-Paketi-kurulum.exe" data-press>Download free</a>
+        <p>Download the installer, pick Luca Trial Balance in the menu. The installer is free; using it requires a licence. <a class="link" href="https://wa.me/905462083854">Contact us</a> — on WhatsApp or <a class="link" href="mailto:info@muhasebepaketi.com.tr">info@muhasebepaketi.com.tr</a> — and we send your product key; on request we give a live demo over screen sharing. No credit card.</p>
+        <a class="button button--stage" href="https://indir.muhasebepaketi.com.tr/Muhasebe-Paketi-kurulum.exe" data-press>Download installer</a>
         <a class="link" href="#iletisim">Write to us about licences</a>
       </div>
     </div>
@@ -312,7 +321,7 @@
       <dl class="contact__rows">
         <div><dt>Phone</dt><dd><a class="link" href="tel:+905462083854">+90 546 208 38 54</a></dd></div>
         <div><dt>E-mail</dt><dd><a class="link" href="mailto:info@muhasebepaketi.com.tr">info@muhasebepaketi.com.tr</a></dd></div>
-        <div><dt>Version</dt><dd class="nums">v3.2.14</dd></div>
+        <div><dt>Version</dt><dd class="nums">Luca Trial Balance 1.0.40 · part of Muhasebe Paketi v3.2.14</dd></div>
       </dl>
     </div>
   </section>
