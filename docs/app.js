@@ -8,26 +8,22 @@
   root.classList.add('js');
 
   var calm = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  /* telefonda giriş animasyonu yok: içerik hep görünür, kaydırınca boş ekran kalmaz */
+  var dar = window.matchMedia('(max-width: 767px)').matches;
 
   /* ---------- girişler: bölüm parçaları sırayla yükselir ---------- */
   var revealEls = Array.prototype.slice.call(document.querySelectorAll('[data-reveal]'));
-  if (calm || !('IntersectionObserver' in window)) {
+  if (calm || dar || !('IntersectionObserver' in window)) {
     revealEls.forEach(function (el) { el.classList.add('is-in'); });
   } else {
     var io = new IntersectionObserver(function (entries) {
       entries.forEach(function (entry) {
         if (!entry.isIntersecting) return;
         var el = entry.target;
-        var group = el.parentElement ? el.parentElement.querySelectorAll('[data-reveal]') : [el];
-        var idx = Array.prototype.indexOf.call(group, el);
-        var delay = Math.max(0, idx) * 70 + 'ms';
-        el.style.transitionDelay = delay;
-        var kids = el.querySelectorAll('img, .ui');
-        for (var k = 0; k < kids.length; k++) kids[k].style.transitionDelay = delay;
         el.classList.add('is-in');
         io.unobserve(el);
       });
-    }, { rootMargin: '0px 0px -12% 0px', threshold: 0.15 });
+    }, { rootMargin: '0px 0px 30% 0px', threshold: 0 });
     revealEls.forEach(function (el) { io.observe(el); });
   }
 
@@ -108,7 +104,7 @@
   }
 
   /* ---------- hareket katmanı (GSAP) ---------- */
-  if (calm || typeof window.gsap === 'undefined') return;
+  if (calm || dar || typeof window.gsap === 'undefined') return;
   var gsap = window.gsap;
   var ST = window.ScrollTrigger;
   if (ST) gsap.registerPlugin(ST);

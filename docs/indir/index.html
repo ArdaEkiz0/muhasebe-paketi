@@ -37,19 +37,27 @@
 <meta name="twitter:image" content="https://muhasebepaketi.com.tr/og-image.png">
 <meta name="robots" content="index,follow">
 <link rel="stylesheet" href="../style.css?v=20261117a">
+<link rel="stylesheet" href="../ortak.css?v=20261212a">
 </head>
 <body>
 
-<header class="wrap">
-  <nav class="nav" aria-label="Ana menü">
-    <a class="nav__mark link" href="../index.html">Muhasebe Paketi</a>
-    <div class="nav__links">
-      <a class="link" href="../kdv.html#nasil">Nasıl çalışır</a>
-      <a class="link" href="../lisans.html">Lisans</a>
-      <a class="link" href="../kvkk.html">KVKK</a>
-      <a class="link" href="../iade.html">İade</a>
-    <a class="link" href="../lisans.html">Lisans sözleşmesi</a>
-      <a class="link" href="../indir-en/" lang="en">English</a>
+<header class="h-top">
+  <nav class="nav wrap" aria-label="Ana menü">
+    <a class="nav__mark" href="../index.html"><img src="../favicon.svg" alt="" width="28" height="28"> Muhasebe Paketi</a>
+    <a class="h-top__wa" href="https://wa.me/905462083854" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 18.8L4 20Z"/></svg><span>WhatsApp</span></a>
+    <button class="h-top__menu" type="button" aria-expanded="false" aria-controls="ana-menu" aria-label="Menüyü aç"><span aria-hidden="true">☰</span></button>
+    <div class="nav__links" id="ana-menu">
+      <a href="../kdv.html">KDV</a>
+      <a href="../mizan.html">Luca Mizan</a>
+      <a href="../sgk.html">SGK</a>
+      <a href="../kasa.html">Ofis Kasası</a>
+      <a href="../radar.html">Mevzuat Radarı</a>
+      <a href="../finansal-hesaplayici.html">Hesaplayıcı</a>
+      <a href="../index.html#fiyatlar">Fiyatlar</a>
+      <a href="../satin-al.html">Satın al</a>
+      <a href="https://lisans.muhasebepaketi.com.tr" rel="noopener">Lisansım</a>
+      <a href="../indir-en/" lang="en">EN</a>
+      <a class="h-pill" href="../indir/" aria-current="page">İndir</a>
     </div>
   </nav>
 </header>
@@ -63,14 +71,16 @@
           <span class="line"><span data-line style="--i:0">İndirin,</span></span>
           <span class="line"><span data-line style="--i:1">anahtarınızı alın.</span></span>
         </h1>
-        <p class="lead" data-rise style="--i:2">Tek kurulum KDV Çapraz Kontrol, Luca Mizan Kontrol ve SGK E-Kesinti’nin üçünü de açar. Kurulum dosyası ücretsiz, kullanım için lisans gerekir. Satın alma insan üzerinden yürür: <a class="link" href="https://wa.me/905462083854">WhatsApp'tan yazın</a>, ürün anahtarınızı gönderelim; isterseniz ekran paylaşımlı canlı demo gösteriyoruz.</p>
+        <p class="lead" data-rise style="--i:2">Tek kurulum KDV Çapraz Kontrol, Luca Mizan Kontrol ve SGK E-Kesinti’yi birlikte açar; Ofis Kasası, Mevzuat Radarı ve hediye Finansal Hesaplayıcı aşağıda ayrı kurulur. Kurulum dosyası ücretsiz, kullanım için lisans gerekir. Satın alma insan üzerinden yürür: <a class="link" href="https://wa.me/905462083854">WhatsApp'tan yazın</a>, ürün anahtarınızı gönderelim; isterseniz ekran paylaşımlı canlı demo gösteriyoruz.</p>
         <p class="hero__meta small muted" data-rise style="--i:4">Sürüm v3.2.14 · 11 Aralık 2026 · Windows 10 ve 11 (64 bit)</p>
       </div>
       <aside class="hero__aside" data-rise style="--i:3" data-ui="indirme-karti">
         <h2>Muhasebe Paketi · tek kurulum</h2>
         <p class="hero__aside-size nums">265,0 MB · .exe</p>
-        <p class="hero__aside-note">Tek kurulum üç modülü birden açar: KDV Çapraz Kontrol, Luca Mizan Kontrol, SGK E-Kesinti. Önerilen sürüm.</p>
-        <p class="hero__aside-go"><a class="button" href="https://indir.muhasebepaketi.com.tr/Muhasebe-Paketi-kurulum.exe" data-press>Kurulumu indir</a></p>
+        <p class="hero__aside-note">Tek kurulumda KDV Çapraz Kontrol, Luca Mizan Kontrol ve SGK E-Kesinti birlikte gelir. Diğer üç uygulama aşağıda ayrı kurulur.</p>
+        <p class="hero__aside-go"><a class="button wa yalniz-tel" href="https://wa.me/905462083854?text=Merhaba%2C%20Muhasebe%20Paketi%20i%C3%A7in%20canl%C4%B1%20demo%20istiyorum." rel="noopener">Canlı demo iste / WhatsApp</a>
+          <a class="button dl" href="https://indir.muhasebepaketi.com.tr/Muhasebe-Paketi-kurulum.exe" data-press>Kurulumu indir</a>
+          <span class="dl-not">Windows bilgisayar içindir · 265 MB</span></p>
         <p class="hero__aside-alt">Kurulum istemiyorsanız <a class="link" href="#iki-secenek">taşınabilir sürüm</a> yalnız KDV modülü içindir.</p>
       </aside>
     </div>
@@ -83,16 +93,16 @@
       <div class="dl-card">
         <p class="small muted">Önerilir · 265,0 MB · Muhasebe-Paketi-kurulum.exe</p>
         <h3>Muhasebe Paketi · Tek kurulum</h3>
-        <p class="small">Tek kurulum üç modülü birden yükler: KDV Çapraz Kontrol, Luca Mizan Kontrol ve SGK E-Kesinti. Başlat menüsünden açılır, program kendini günceller.</p>
+        <p class="small">Tek kurulum KDV Çapraz Kontrol, Luca Mizan Kontrol ve SGK E-Kesinti’yi birlikte yükler. Başlat menüsünden açılır, program kendini günceller.</p>
         <p class="dl-card__meta">Kurulum yönetici izni istemez; uygulama kullanıcı klasörünüze kurulur.</p>
-        <p><a class="button" href="https://indir.muhasebepaketi.com.tr/Muhasebe-Paketi-kurulum.exe" data-press>Kurulumu indir</a></p>
+        <p><a class="button dl" href="https://indir.muhasebepaketi.com.tr/Muhasebe-Paketi-kurulum.exe" data-press>Kurulumu indir</a></p>
       </div>
       <div class="dl-card">
         <p class="small muted">Kurulum gerektirmez · yalnız KDV modülü</p>
         <h3>Taşınabilir</h3>
-        <p class="small">Zip’i açıp “KDV Kontrol.exe” dosyasını çalıştırın. USB bellekte de çalışır. Not: taşınabilir sürüm yalnız KDV modülünü içerir; üç modülün tamamı için yukarıdaki Muhasebe Paketi kurulumunu kullanın.</p>
+        <p class="small">Zip’i açıp “KDV Kontrol.exe” dosyasını çalıştırın. USB bellekte de çalışır. Not: taşınabilir sürüm yalnız KDV modülünü içerir; KDV, Luca Mizan ve SGK’nın üçü için yukarıdaki Muhasebe Paketi kurulumunu kullanın.</p>
         <p class="dl-card__meta">181,4 MB · KDV-Capraz-Kontrol-portable.zip</p>
-        <p><a class="button" href="https://indir.muhasebepaketi.com.tr/KDV-Capraz-Kontrol-portable.zip" data-press>Taşınabilir indir</a></p>
+        <p><a class="button dl" href="https://indir.muhasebepaketi.com.tr/KDV-Capraz-Kontrol-portable.zip" data-press>Taşınabilir indir</a></p>
       </div>
     </div>
 
@@ -106,28 +116,28 @@
         <h3>Luca Mizan Kontrol</h3>
         <p class="small">Mizanı ve muavin dökümünü hesap hesap kontrol eder; bulduğunu HATA/UYARI olarak yazar, Excel raporu üretir.</p>
         <p class="dl-card__meta">Sürüm v3.2.14 · Windows 10 ve 11 · Luca lisansınız ayrıca gerekir</p>
-        <p><a class="button" href="https://indir.muhasebepaketi.com.tr/Muhasebe-Paketi-kurulum.exe" data-press>Luca Mizan'ı indir</a></p>
+        <p><a class="button dl" href="https://indir.muhasebepaketi.com.tr/Muhasebe-Paketi-kurulum.exe" data-press>Luca Mizan'ı indir</a></p>
       </div>
       <div class="dl-card">
         <p class="small muted">Ayrı kurulum · Finansal-Hesaplayici-kurulum.exe · hediye, anahtar gerekmez</p>
         <h3>Finansal Hesaplayıcı</h3>
         <p class="small">KDV, faiz ve döviz dahil mali hesaplamalar; çevrimdışı çalışır.</p>
         <p class="dl-card__meta">Windows 10 ve 11 · Pakete de dahildir · <a class="link" href="../finansal-hesaplayici.html">Ayrıntılar</a></p>
-        <p><a class="button" href="https://indir.muhasebepaketi.com.tr/Finansal-Hesaplayici-kurulum.exe" data-press>Finansal Hesaplayıcı'yı indir</a></p>
+        <p><a class="button dl" href="https://indir.muhasebepaketi.com.tr/Finansal-Hesaplayici-kurulum.exe" data-press>Finansal Hesaplayıcı'yı indir</a></p>
       </div>
       <div class="dl-card">
         <p class="small muted">Ayrı kurulum · Ofis-Kasasi-kurulum.exe</p>
         <h3>Ofis Kasası</h3>
         <p class="small">GİB, SGK ve Luca şifrelerini şifreli kasada tutar; asistan şifreyi kullanır, göremez.</p>
         <p class="dl-card__meta">Windows 10 ve 11 · <a class="link" href="../kasa.html">Ayrıntılar</a></p>
-        <p><a class="button" href="https://indir.muhasebepaketi.com.tr/Ofis-Kasasi-kurulum.exe" data-press>Ofis Kasası'nı indir</a></p>
+        <p><a class="button dl" href="https://indir.muhasebepaketi.com.tr/Ofis-Kasasi-kurulum.exe" data-press>Ofis Kasası'nı indir</a></p>
       </div>
       <div class="dl-card">
         <p class="small muted">Ayrı kurulum · Mevzuat-Radari-kurulum.exe</p>
         <h3>Mevzuat Radarı</h3>
         <p class="small">Resmî Gazete, SGK duyuruları ve mesleki haberleri her sabah süzer; beyanname günlerini hatırlatır.</p>
         <p class="dl-card__meta">Windows 10 ve 11 · <a class="link" href="../radar.html">Ayrıntılar</a></p>
-        <p><a class="button" href="https://indir.muhasebepaketi.com.tr/Mevzuat-Radari-kurulum.exe" data-press>Mevzuat Radarı'nı indir</a></p>
+        <p><a class="button dl" href="https://indir.muhasebepaketi.com.tr/Mevzuat-Radari-kurulum.exe" data-press>Mevzuat Radarı'nı indir</a></p>
       </div>
     </div>
 
@@ -151,7 +161,7 @@
     <h2 id="kurulum">Kurulum</h2>
     <ol class="legal__list legal__list--num">
       <li>Yukarıdaki kurulum dosyasını indirip çalıştırın.</li>
-      <li>Sihirbazı izleyin. Paket üç modülü tek klasöre kurar (<code>%LOCALAPPDATA%\Programs\Muhasebe Paketi</code>); yönetici izni gerekmez.</li>
+      <li>Sihirbazı izleyin. Paket KDV, Luca Mizan ve SGK modüllerini tek klasöre kurar (<code>%LOCALAPPDATA%\Programs\Muhasebe Paketi</code>); yönetici izni gerekmez.</li>
       <li>Program ilk açılışta ürün anahtarı (lisans) ister; satın alma insan üzerinden yürür. Paketinizi <a class="link" href="mailto:info@muhasebepaketi.com.tr">info@muhasebepaketi.com.tr</a> veya <a class="link" href="tel:+905462083854">0546 208 38 54</a> üzerinden belirtin; size MP- ile başlayan ürün anahtarı gönderilir; açılış ekranına bir kez yapıştırırsınız, anahtar bu bilgisayara bağlanır.</li>
     </ol>
 
@@ -202,6 +212,9 @@
   </section>
 </main>
 
+<div class="alt-bar" role="region" aria-label="Hızlı iletişim"><a class="alt-bar__wa" href="https://wa.me/905462083854" rel="noopener">WhatsApp&#39;tan yazın</a><a class="alt-bar__ara" href="tel:+905462083854">Ara</a></div>
+
+
 <footer class="foot">
   <nav aria-label="Alt menü">
     <a class="link" href="../index.html">Ana sayfa</a>
@@ -211,12 +224,13 @@
     <a class="link" href="../indir-en/" lang="en">English</a>
   </nav>
   <span class="muted">© 2026 Arda Ekiz</span>
-  <span class="end"><a class="link" href="https://indir.muhasebepaketi.com.tr/Muhasebe-Paketi-kurulum.exe">İndir · v3.2.14</a></span>
+  <span class="end"><a class="link dl" href="https://indir.muhasebepaketi.com.tr/Muhasebe-Paketi-kurulum.exe">İndir · v3.2.14</a></span>
 </footer>
 
 <script src="../js-baslat.js"></script>
 <script src="../vendor/gsap.min.js"></script>
 <script src="../vendor/ScrollTrigger.min.js"></script>
-<script src="../app.js"></script>
+<script src="../app.js?v=20261212a"></script>
+<script src="../ortak.js?v=20261212a" defer></script>
 </body>
 </html>

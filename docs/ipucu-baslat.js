@@ -5,6 +5,8 @@
   "use strict";
   if (!window.driverHints || !window.driverHints.hints) return;
   if (!document.getElementById("hero-indir")) return;
+  // telefonda kurulum ikincil eylem; ipucu WhatsApp butonunun üstüne binmesin
+  if (window.matchMedia("(max-width: 767px)").matches) return;
 
   var en = /^en\b/i.test(document.documentElement.lang || "");
   var m = en

@@ -37,6 +37,7 @@
 <link rel="preload" href="vendor/fonts/ClashGrotesk-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="vendor/fonts/ClashGrotesk-600.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css?v=20261211a">
+<link rel="stylesheet" href="ortak.css?v=20261212a">
 <style>
 .hero--paket .hero__copy { grid-column: 1 / span 8; }
 .hero--paket .hero__aside {
@@ -106,20 +107,23 @@
 </head>
 <body>
 
-<header class="wrap">
-  <nav class="nav" aria-label="Main menu">
-    <a class="nav__mark link" href="index-en.html">Accounting Suite</a>
-    <div class="nav__links">
-      <a class="link" href="kdv-en.html">KDV Cross-Check</a>
-      <a class="link" href="mizan-en.html">Luca Trial Balance Check</a>
-      <a class="link" href="sgk-en.html">SGK Withholding</a>
-      <a class="link" href="kasa-en.html" aria-current="page">Office Safe</a>
-      <a class="link hide-phone" href="radar-en.html">Mevzuat Radar</a>
-      <a class="link hide-phone" href="finansal-hesaplayici-en.html">Financial Calculator</a>
-      <a class="link hide-phone" href="index-en.html#fiyatlar">Pricing</a>
-      <a class="link" href="https://lisans.muhasebepaketi.com.tr" rel="noopener">My license</a>
-      <a class="link" href="indir-en/">Download</a>
-      <a class="link" href="kasa.html" lang="tr">Türkçe</a>
+<header class="h-top">
+  <nav class="nav wrap" aria-label="Main menu">
+    <a class="nav__mark" href="index-en.html"><img src="favicon.svg" alt="" width="28" height="28"> Accounting Suite</a>
+    <a class="h-top__wa" href="https://wa.me/905462083854" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 18.8L4 20Z"/></svg><span>WhatsApp</span></a>
+    <button class="h-top__menu" type="button" aria-expanded="false" aria-controls="ana-menu" aria-label="Open menu"><span aria-hidden="true">☰</span></button>
+    <div class="nav__links" id="ana-menu">
+      <a href="kdv-en.html">KDV</a>
+      <a href="mizan-en.html">Luca Trial Balance</a>
+      <a href="sgk-en.html">SGK</a>
+      <a href="kasa-en.html" aria-current="page">Office Safe</a>
+      <a href="radar-en.html">Mevzuat Radar</a>
+      <a href="finansal-hesaplayici-en.html">Calculator</a>
+      <a href="index-en.html#fiyatlar">Prices</a>
+      <a href="satin-al-en.html">Buy</a>
+      <a href="https://lisans.muhasebepaketi.com.tr" rel="noopener">My licence</a>
+      <a href="kasa.html" lang="tr">TR</a>
+      <a class="h-pill" href="indir-en/">Download</a>
     </div>
   </nav>
 </header>
@@ -136,7 +140,9 @@
         </h1>
         <p class="lead" data-rise style="--i:3">Staff passwords for the GIB tax portal, SGK, Luca and client systems don't live on a paper in the drawer — they live in an encrypted safe on your own office computer. You decide who sees what: the assistant uses a password but never sees it on screen; thirty seconds after you copy it, a neutral line replaces it on the clipboard; every action is recorded with a name.</p>
         <div class="hero__actions" data-rise style="--i:4">
-          <a class="button" href="https://indir.muhasebepaketi.com.tr/Ofis-Kasasi-kurulum.exe" data-press>Download installer</a>
+          <a class="button wa yalniz-tel" href="https://wa.me/905462083854?text=Hello%2C%20I%20would%20like%20a%20live%20demo%20of%20Muhasebe%20Paketi." rel="noopener">Ask for a live demo / WhatsApp</a>
+          <a class="button dl" href="https://indir.muhasebepaketi.com.tr/Ofis-Kasasi-kurulum.exe" data-press>Download installer</a>
+          <span class="dl-not">For Windows PCs</span>
           <a class="link" href="index-en.html#fiyatlar">See pricing</a>
         </div>
         <p class="hero__meta small muted" data-rise style="--i:5">The safe file never leaves your computer · nothing goes to a server · Windows 10 and 11 · annual license per device</p>
@@ -185,7 +191,7 @@
       <h2 class="head">One app, one price.</h2>
       <div class="pricing__side">
         <p class="lead muted">You can buy Office Safe on its own; it installs and runs separately from the Accounting Suite. An office with a package license also opens the Safe — no extra payment.</p>
-        <p class="tag">Purchase by e-mail or phone · no credit card needed</p>
+        <p class="tag">Purchase via WhatsApp, e-mail or phone · no credit card needed</p>
       </div>
     </div>
     <div class="plans plans--ikili">
@@ -207,7 +213,8 @@
           </ul>
         </div>
         <div class="plan__foot">
-          <a class="button" href="https://indir.muhasebepaketi.com.tr/Ofis-Kasasi-kurulum.exe" data-press>Download installer</a>
+          <a class="button satin" href="https://wa.me/905462083854?text=Hello%2C%20I%20would%20like%20to%20buy%20a%20Office%20Safe%20licence." rel="noopener" data-press>Buy · message on WhatsApp</a>
+          <a class="button button--ghost dl" href="https://indir.muhasebepaketi.com.tr/Ofis-Kasasi-kurulum.exe" data-press>Download installer</a>
           <p class="plan__micro">No credit card · invoiced, bank transfer</p>
         </div>
       </article>
@@ -229,6 +236,7 @@
           </ul>
         </div>
         <div class="plan__foot">
+          <a class="button satin" href="https://wa.me/905462083854?text=Hello%2C%20I%20would%20like%20to%20buy%20the%20Six%20Apps%20Together%20package." rel="noopener" data-press>Buy · message on WhatsApp</a>
           <a class="button button--ghost" href="index-en.html#fiyatlar" data-press>Pricing table</a>
           <p class="plan__micro">Per device, not per person</p>
         </div>
@@ -242,7 +250,7 @@
       <h2>Let's set up<br>the safe together.</h2>
       <div class="cta__side">
         <p>The installer is free; using it requires a licence. <a class="link" href="https://wa.me/905462083854">Contact us</a> — WhatsApp or <a class="link" href="mailto:info@muhasebepaketi.com.tr">info@muhasebepaketi.com.tr</a> — and we send your product key; if you like, we'll show you a live demo with screen sharing. No credit card.</p>
-        <a class="button button--stage" href="https://indir.muhasebepaketi.com.tr/Ofis-Kasasi-kurulum.exe" data-press>Download installer</a>
+        <a class="button button--stage dl" href="https://indir.muhasebepaketi.com.tr/Ofis-Kasasi-kurulum.exe" data-press>Download installer</a>
         <a class="link" href="#iletisim">Write to us about licensing and questions</a>
       </div>
     </div>
@@ -253,17 +261,7 @@
     <div class="contact__grid">
       <div class="contact__col">
         <p class="contact__prompt"><span>Where do your passwords live right now?</span><span class="soft">Write to us, let's look together.</span></p>
-        <form class="contact__form" novalidate data-subject="Office Safe: licensing and questions">
-          <div class="contact__field">
-            <label class="sr-only" for="eposta">Your e-mail address</label>
-            <input class="field" id="eposta" name="eposta" type="email" placeholder="Your e-mail address" required>
-            <button class="contact__send" type="submit" aria-label="Send">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-            </button>
-          </div>
-          <p class="contact__error small" role="alert" hidden></p>
-          <p class="contact__next small muted">Pressing Send opens your e-mail app.</p>
-        </form>
+        <p class="contact__wa"><a class="button wa" href="https://wa.me/905462083854" rel="noopener">Message on WhatsApp</a><a class="button button--ghost" href="tel:+905462083854">Call: 0546 208 38 54</a></p>
       </div>
       <dl class="contact__rows">
         <div><dt>Phone</dt><dd><a class="link" href="tel:+905462083854">+90 546 208 38 54</a></dd></div>
@@ -274,6 +272,9 @@
   </section>
 
 </main>
+
+<div class="alt-bar" role="region" aria-label="Quick contact"><a class="alt-bar__wa" href="https://wa.me/905462083854" rel="noopener">Message on WhatsApp</a><a class="alt-bar__ara" href="tel:+905462083854">Call</a></div>
+
 
 <footer class="foot">
   <nav aria-label="Footer menu">
@@ -294,11 +295,12 @@
     <a class="link" href="kasa.html" lang="tr">Türkçe</a>
   </nav>
   <span class="muted">© 2026 Arda Ekiz · Only Google Analytics is used to count visits; no advertising or tracking cookies.</span>
-  <span class="end"><a class="link" href="https://indir.muhasebepaketi.com.tr/Ofis-Kasasi-kurulum.exe">Download · v0.3.1</a></span>
+  <span class="end"><a class="link dl" href="https://indir.muhasebepaketi.com.tr/Ofis-Kasasi-kurulum.exe">Download · v0.3.1</a></span>
 </footer>
 
 <script src="vendor/gsap.min.js" defer></script>
 <script src="vendor/ScrollTrigger.min.js" defer></script>
-<script src="app.js?v=20261126a" defer></script>
+<script src="app.js?v=20261212a" defer></script>
+<script src="ortak.js?v=20261212a" defer></script>
 </body>
 </html>
