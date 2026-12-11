@@ -40,10 +40,10 @@
 <meta name="theme-color" content="#2563eb">
 <link rel="preload" href="vendor/fonts/ClashGrotesk-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="vendor/fonts/ClashGrotesk-600.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=20261126a">
+<link rel="stylesheet" href="style.css?v=20261211a">
 <link rel="stylesheet" href="driver-hints.1.14.0.css">
 <style>
-/* Fiyat bölümünde iki kart var (modül + üç modül birlikte); varsayılan
+/* Fiyat bölümünde iki kart var (modül + altı uygulama birlikte); varsayılan
    3 sütun grid üçüncü sütunu boş bırakıyordu. */
 @media (min-width: 64.01em) { .plans--ikili { grid-template-columns: 1.16fr 1fr; } }
 @media (max-width: 64em) {
@@ -118,7 +118,7 @@
      "name": "Lisans süresi dolduğunda ne olur?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Süre bitince program kilitlenir, çalışmalarınız korunur. Yetki sunucudan bu cihaza tanımlanır; hiçbir ekranda anahtar girişi yoktur. Tam sürüm için iletişime geçin."
+      "text": "Süre bitince program kilitlenir, çalışmalarınız korunur. Lisansı yenilediğinizde aynı anahtarla açılır; anahtarı yeniden girmeniz gerekmez."
      }
     },
     {
@@ -126,7 +126,7 @@
      "name": "Lisans anahtarı girmem gerekiyor mu?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Hayır. Yetki sunucudan bu cihaza tanımlanır; hiçbir ekranda anahtar girişi yoktur."
+      "text": "Yalnızca bir kez. Satın aldığınızda MP- ile başlayan bir ürün anahtarı gönderilir; programın açılış ekranına yapıştırıp Etkinleştir'e basarsınız, anahtar bu bilgisayara bağlanır ve bir daha sorulmaz. İsterseniz aynı ekrandaki cihaz kodunu bize iletin, anahtarı biz bağlayalım; program kendiliğinden açılır."
      }
     },
     {
@@ -150,7 +150,7 @@
      "name": "Satın alma ve lisans nasıl işliyor?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Zaman sınırlı deneme yoktur; programı ücretsiz indirin, kullanmak için ürün anahtarı gerekir. Satın alma insan üzerinden yürür: WhatsApp veya telefonla yazın, ürün anahtarınız (lisansınız) cihazınıza sunucudan tanımlanır. İsterseniz ekran paylaşımlı canlı demo gösteriyoruz. Kredi kartı istemez."
+      "text": "Zaman sınırlı deneme yoktur. Kurulum dosyası ücretsiz, kullanım için lisans gerekir. Satın alma insan üzerinden yürür: WhatsApp veya telefonla yazın, MP- ile başlayan ürün anahtarınız gönderilir; programın açılış ekranına bir kez yapıştırırsınız, anahtar bu bilgisayara bağlanır. İsterseniz ekran paylaşımlı canlı demo gösteriyoruz. Kredi kartı istemez."
      }
     }
    ]
@@ -192,10 +192,10 @@
         </h1>
         <p class="lead" data-rise style="--i:4">Satış faturalarınızı (e-Fatura, MAHSUP fişi, Excel) muavin defterinizle karşılaştırır; eksik, hatalı ve mükerrer KDV kayıtlarını listeler. Muavinde eksik bir kayıt, eksik bir beyan demektir; düzeltilmezse vergi, ceza ve faiz olarak geri döner.</p>
         <div class="hero__actions" data-rise style="--i:5">
-          <a id="hero-indir" class="button" href="https://indir.muhasebepaketi.com.tr/Muhasebe-Paketi-kurulum.exe" data-press>Ücretsiz indir</a>
+          <a id="hero-indir" class="button" href="https://indir.muhasebepaketi.com.tr/Muhasebe-Paketi-kurulum.exe" data-press>Kurulumu indir</a>
           <a class="link" href="#nasil">Nasıl çalışır?</a>
         </div>
-        <p class="hero__meta small muted" data-rise style="--i:6">Windows 10 ve 11’de (64-bit) çalışır · Kurulumlu veya taşınabilir · İndirme ücretsiz, kullanmak için ürün anahtarı gerekir</p>
+        <p class="hero__meta small muted" data-rise style="--i:6">Windows 10 ve 11’de (64-bit) çalışır · Kurulumlu veya taşınabilir · Kurulum dosyası ücretsiz, kullanım için lisans gerekir</p>
       </div>
     </div>
     <div class="hero__stage" data-scene data-fragment="ledger" aria-label="KDV Çapraz Kontrol sonuç ekranı">
@@ -250,6 +250,16 @@
       </div>
       <p class="run" data-reveal><b>Kaydedin.</b> Excel raporu, PDF raporu, Ba/Bs formu ve muhasebeci paketini tek tıkla alın. Her kontrol bir önceki kontrolle otomatik karşılaştırılır; yeni eksik ve çözülen belgeler özet şeridinde işaretlenir.</p>
       <p class="run" data-reveal><b>Derinleşin.</b> Elle (Excel) yöntem, fark türlerinin düzeltme yolları ve beyan öncesi rutin: <a class="link" href="rehber-kdv-capraz-kontrol.html">KDV çapraz kontrolü nasıl yapılır?</a></p>
+    </div>
+  </section>
+
+  <!-- ================= AKTARIMIN ATLADIĞI FATURALAR ================= -->
+  <section class="section runin wrap" id="atlanan">
+    <div class="runin__col">
+      <h2 class="head">Aktarım atladıysa,<br>beyandan önce görün.</h2>
+      <p class="run" data-reveal><b>Eksik aktarım.</b> e-Fatura aktarım aracı her faturayı muhasebe programına geçirmeyebilir; bir belge geç düşer, biri elle atlanır. Program faturalarınızı muavinle tek tek eşler ve muavine hiç işlenmemiş her belgeyi <b>muavinde yok</b> olarak listeler.</p>
+      <p class="run" data-reveal><b>Çift ve hatalı aktarım.</b> Aynı fatura iki kez işlendiyse <b>mükerrer</b>, tutarı ya da KDV’si farklı işlendiyse <b>tutar farkı</b> olarak işaretlenir. Faturası olmayan muavin kaydı da <b>faturalarda yok</b> olarak ayrı görünür.</p>
+      <p class="run" data-reveal><b>Beyandan önce.</b> Kontrolü KDV beyannamesini vermeden önce çalıştırın; atlanan fatura beyana girmeden kayda alınır. Bir sonraki kontrolde yeni eksik ve çözülen belgeler özet şeridinde ayrıca gösterilir.</p>
     </div>
   </section>
 
@@ -400,14 +410,14 @@
           </ul>
         </div>
         <div class="plan__foot">
-          <a class="button" href="https://indir.muhasebepaketi.com.tr/Muhasebe-Paketi-kurulum.exe" data-press>Ücretsiz indir</a>
+          <a class="button" href="https://indir.muhasebepaketi.com.tr/Muhasebe-Paketi-kurulum.exe" data-press>Kurulumu indir</a>
           <p class="plan__micro">Kredi kartı istenmez · faturalı, havale/EFT</p>
         </div>
       </article>
 
       <article class="plan">
         <div>
-          <h3 class="plan__name">Altı uygulama birlikte</h3>
+          <h3 class="plan__name">Altı uygulama birlikte <span class="plan__not">(biri hediye)</span></h3>
           <p class="plan__for">KDV Çapraz Kontrol + Luca Mizan Kontrol + SGK E-Kesinti + Ofis Kasası + Mevzuat Radarı — tek anahtar beş uygulamayı da açar, Finansal Hesaplayıcı hediye</p>
           <p class="plan__price">
             <span class="plan__figure">23.900</span>
@@ -447,13 +457,13 @@
             <td data-e="Yıllık bedel" class="num">12.900 TL + KDV</td>
           </tr>
           <tr>
-            <th scope="row">Üç modül birlikte <em>1 bilgisayar</em></th>
+            <th scope="row">Altı uygulama birlikte <em>1 bilgisayar · biri hediye</em></th>
             <td data-e="Cihaz">1</td>
             <td data-e="Mükellef">Sınırsız</td>
             <td data-e="Yıllık bedel" class="num">23.900 TL + KDV</td>
           </tr>
           <tr>
-            <th scope="row">Ofis · 3 cihaz <em>üç modül</em></th>
+            <th scope="row">Ofis · 3 cihaz <em>altı uygulama</em></th>
             <td data-e="Cihaz">3</td>
             <td data-e="Mükellef">Sınırsız</td>
             <td data-e="Yıllık bedel" class="num">59.900 TL + KDV</td>
@@ -466,11 +476,11 @@
       <div><b><svg viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="4.5" width="14" height="12.5" rx="1.5"/><path d="M3 8.5h14M7 2.5V6M13 2.5V6M7 12.5l2 2 4-4.5"/></svg>Canlı demo gösteriyoruz</b><span>İsteyene ekran paylaşımıyla, WhatsApp üzerinden</span></div>
       <div><b><svg viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4.5 10a5.5 5.5 0 1 0 1.6-3.9"/><path d="M4.5 3.8v3.2h3.2"/></svg>14 gün koşulsuz iade</b><span>Gerekçe belirtmeniz gerekmez</span></div>
       <div><b><svg viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="2.5" y="5.5" width="15" height="9" rx="1.5"/><circle cx="10" cy="10" r="2"/><path d="M5.5 10h.01M14.5 10h.01"/></svg>Havale/EFT ile ödeme</b><span>Faturanız ödeme sonrası düzenlenir</span></div>
-      <div><b><svg viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3.5" y="3.5" width="13" height="5.5" rx="1.5"/><rect x="3.5" y="11" width="13" height="5.5" rx="1.5"/><path d="M6.5 6.2h.01M6.5 13.7h.01"/></svg>Anahtar girişi istemez</b><span>Lisansınız cihazınıza sunucudan tanımlanır</span></div>
+      <div><b><svg viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3.5" y="3.5" width="13" height="5.5" rx="1.5"/><rect x="3.5" y="11" width="13" height="5.5" rx="1.5"/><path d="M6.5 6.2h.01M6.5 13.7h.01"/></svg>Tek seferlik anahtar</b><span>MP- anahtarını bir kez yapıştırırsınız, bu cihaza bağlanır</span></div>
     </div>
 
     <p class="teklif-row">
-      <span>10 cihaz üzeri, şube, kurum faturası veya 150+ mükellefli portföy için:</span>
+      <span>10 cihaz üzeri, şube veya kurum faturası için:</span>
       <a class="link" href="#iletisim">teklif alın</a>
       <span class="muted">·</span>
       <a class="link" href="tel:+905462083854">0546 208 38 54</a>
@@ -498,11 +508,11 @@
         </details>
         <details>
           <summary>Lisans süresi dolduğunda ne olur?<span class="plus" aria-hidden="true"></span></summary>
-          <div class="answer"><p>Süre bitince program kilitlenir, çalışmalarınız korunur. Yetki sunucudan bu cihaza tanımlanır; hiçbir ekranda anahtar girişi yoktur. Tam sürüm için iletişime geçin.</p></div>
+          <div class="answer"><p>Süre bitince program kilitlenir, çalışmalarınız korunur. Lisansı yenilediğinizde aynı anahtarla açılır; anahtarı yeniden girmeniz gerekmez.</p></div>
         </details>
         <details>
           <summary>Lisans anahtarı girmem gerekiyor mu?<span class="plus" aria-hidden="true"></span></summary>
-          <div class="answer"><p>Hayır. Yetki sunucudan bu cihaza tanımlanır; hiçbir ekranda anahtar girişi yoktur.</p></div>
+          <div class="answer"><p>Yalnızca bir kez. Satın aldığınızda MP- ile başlayan bir ürün anahtarı gönderilir; programın açılış ekranına yapıştırıp Etkinleştir'e basarsınız, anahtar bu bilgisayara bağlanır ve bir daha sorulmaz. İsterseniz aynı ekrandaki cihaz kodunu bize iletin, anahtarı biz bağlayalım; program kendiliğinden açılır.</p></div>
         </details>
         <details>
           <summary>Fiyata KDV dahil mi, fatura nasıl alınır?<span class="plus" aria-hidden="true"></span></summary>
@@ -514,7 +524,7 @@
         </details>
         <details>
           <summary>Satın alma ve lisans nasıl işliyor?<span class="plus" aria-hidden="true"></span></summary>
-          <div class="answer"><p>Zaman sınırlı deneme yoktur; programı ücretsiz indirin, kullanmak için ürün anahtarı gerekir. Satın alma insan üzerinden yürür: WhatsApp veya telefonla yazın, ürün anahtarınız (lisansınız) cihazınıza sunucudan tanımlanır. İsterseniz ekran paylaşımlı canlı demo gösteriyoruz. Kredi kartı istemez.</p></div>
+          <div class="answer"><p>Zaman sınırlı deneme yoktur. Kurulum dosyası ücretsiz, kullanım için lisans gerekir. Satın alma insan üzerinden yürür: WhatsApp veya telefonla yazın, MP- ile başlayan ürün anahtarınız gönderilir; programın açılış ekranına bir kez yapıştırırsınız, anahtar bu bilgisayara bağlanır. İsterseniz ekran paylaşımlı canlı demo gösteriyoruz. Kredi kartı istemez.</p></div>
         </details>
       </div>
     </div>
@@ -525,8 +535,8 @@
     <div class="cta__grid wrap">
       <h2>İlk kontrolünüzü bugün yapın.</h2>
       <div class="cta__side">
-        <p>Programı ücretsiz indirin; kullanmak için ürün anahtarı gerekir. <a class="link" href="https://wa.me/905462083854">Bize ulaşın</a> — WhatsApp veya <a class="link" href="mailto:info@muhasebepaketi.com.tr">info@muhasebepaketi.com.tr</a> — lisansınız cihazınıza tanımlansın; isterseniz önce ekran paylaşımlı canlı demo gösterelim. Belgeleriniz bilgisayarınızdan çıkmaz — kontrol de rapor da yerelde üretilir.</p>
-        <a class="button button--stage" href="https://indir.muhasebepaketi.com.tr/Muhasebe-Paketi-kurulum.exe" data-press>Ücretsiz indir</a>
+        <p>Kurulum dosyası ücretsiz, kullanım için lisans gerekir. <a class="link" href="https://wa.me/905462083854">Bize ulaşın</a> — WhatsApp veya <a class="link" href="mailto:info@muhasebepaketi.com.tr">info@muhasebepaketi.com.tr</a> — ürün anahtarınızı gönderelim; isterseniz önce ekran paylaşımlı canlı demo gösterelim. Belgeleriniz bilgisayarınızdan çıkmaz — kontrol de rapor da yerelde üretilir.</p>
+        <a class="button button--stage" href="https://indir.muhasebepaketi.com.tr/Muhasebe-Paketi-kurulum.exe" data-press>Kurulumu indir</a>
         <a class="link" href="#iletisim">Lisans ve sorular için yazın</a>
       </div>
     </div>
@@ -552,7 +562,7 @@
       <dl class="contact__rows">
         <div><dt>Telefon</dt><dd><a class="link" href="tel:+905462083854">0546 208 38 54</a></dd></div>
         <div><dt>E-posta</dt><dd><a class="link" href="mailto:info@muhasebepaketi.com.tr">info@muhasebepaketi.com.tr</a></dd></div>
-        <div><dt>Sürüm</dt><dd class="nums">v3.2.11</dd></div>
+        <div><dt>Sürüm</dt><dd class="nums">v3.2.14</dd></div>
       </dl>
     </div>
   </section>
@@ -578,7 +588,7 @@
     <a class="link" href="kdv-en.html" lang="en">English</a>
   </nav>
   <span class="muted">© 2026 Arda Ekiz · Bu sitede yalnızca ziyaret sayısı için Google Analytics kullanılır; reklam/takip çerezi yok.</span>
-  <span class="end"><a class="link" href="indir/">İndir · v3.2.11</a></span>
+  <span class="end"><a class="link" href="indir/">İndir · v3.2.14</a></span>
 </footer>
 
 <script src="vendor/gsap.min.js" defer></script>

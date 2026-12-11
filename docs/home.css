@@ -352,6 +352,7 @@
 }
 .h-badge { display: inline-block; padding: 0.35rem 0.85rem; border-radius: 999px; background: rgba(255,255,255,0.16); font-size: 0.88rem; font-weight: 500; }
 .h-deal h3, .h-office h3 { margin: 1rem 0 0; font-size: clamp(1.5rem, 2.4vw, 2rem); font-weight: 600; letter-spacing: -0.02em; }
+.h-deal__not { font-size: 0.6em; font-weight: 400; opacity: 0.75; white-space: nowrap; letter-spacing: 0; }
 .h-deal__price, .h-office__price { margin-top: 0.6rem; font-size: 1.05rem; }
 .h-deal__price span, .h-office__price span { font-size: clamp(3.4rem, 7vw, 5.5rem); font-weight: 600; letter-spacing: -0.045em; line-height: 1; margin-right: 0.3rem; }
 .h-office__price span { font-size: clamp(2.8rem, 5vw, 4rem); }

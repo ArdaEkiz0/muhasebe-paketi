@@ -40,7 +40,7 @@
 <meta name="theme-color" content="#2563eb">
 <link rel="preload" href="vendor/fonts/ClashGrotesk-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="vendor/fonts/ClashGrotesk-600.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=20261126a">
+<link rel="stylesheet" href="style.css?v=20261211a">
 <link rel="stylesheet" href="driver-hints.1.14.0.css">
 <style>
 /* Fiyat bölümünde iki kart var (modül + üç modül birlikte); varsayılan
@@ -118,7 +118,7 @@
      "name": "What happens when the licence period ends?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "The program locks; your work stays safe. The licence is granted to this device from the server; there is no key entry on any screen. Get in touch for the full version."
+      "text": "The program locks; your work stays safe. Once you renew, it opens with the same key; you do not need to enter the key again."
      }
     },
     {
@@ -126,7 +126,7 @@
      "name": "Do I need to enter a licence key?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "No. The licence is granted to this device from the server; there is no key entry."
+      "text": "Only once. When you buy, you receive a product key starting with MP-; paste it on the program's start screen and press Activate, the key is bound to this computer and is not asked again. If you prefer, send us the device code shown on the same screen and we bind the key for you; the program then opens by itself."
      }
     },
     {
@@ -150,7 +150,7 @@
      "name": "How do buying and licensing work?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "There is no time-limited trial. Download the program for free; using it requires a product key. Buying runs through a person: message us on WhatsApp or call, and your product key (licence) is assigned to your device from the server. On request we give a live demo over screen sharing. No credit card."
+      "text": "There is no time-limited trial. The installer is free; using it requires a licence. Buying runs through a person: message us on WhatsApp or call, and you receive a product key starting with MP-; paste it once on the program's start screen and the key is bound to this computer. On request we give a live demo over screen sharing. No credit card."
      }
     }
    ]
@@ -191,10 +191,10 @@
         </h1>
         <p class="lead" data-rise style="--i:3">Checks e-Invoices, VAT offset slips and Excel invoices against your VAT ledger; lists what's missing, wrong or duplicated. A record missing from the ledger is a sale left undeclared — left alone, it returns as tax, penalty and interest.</p>
         <div class="hero__actions" data-rise style="--i:4">
-          <a id="hero-indir" class="button" href="https://indir.muhasebepaketi.com.tr/Muhasebe-Paketi-kurulum.exe" data-press>Download for free</a>
+          <a id="hero-indir" class="button" href="https://indir.muhasebepaketi.com.tr/Muhasebe-Paketi-kurulum.exe" data-press>Download installer</a>
           <a class="link" href="#how">How it works?</a>
         </div>
-        <p class="hero__meta small muted" data-rise style="--i:5">Runs on Windows 10 and 11 · Installer or portable · Free download, a product key is required to use it</p>
+        <p class="hero__meta small muted" data-rise style="--i:5">Runs on Windows 10 and 11 · Installer or portable · The installer is free, using it requires a licence</p>
       </div>
     </div>
     <div class="hero__stage" data-scene data-fragment="ledger" aria-label="KDV Çapraz Kontrol result screen">
@@ -248,6 +248,16 @@
         </figure>
       </div>
       <p class="run" data-reveal><b>Save.</b> Get your Excel report, PDF report, Ba/Bs form and accountant package in one click. Each run is compared against the previous one; newly missing and resolved documents are flagged in the summary strip.</p>
+    </div>
+  </section>
+
+  <!-- ================= INVOICES THE TRANSFER MISSED ================= -->
+  <section class="section runin wrap" id="missed">
+    <div class="runin__col">
+      <h2 class="head">If the transfer missed one,<br>see it before you file.</h2>
+      <p class="run" data-reveal><b>Missing transfers.</b> An e-invoice transfer tool may not carry every invoice into your accounting software; one arrives late, another is skipped by hand. The program matches your invoices to the ledger one by one and lists every document that never reached the ledger as <b>not in ledger</b>.</p>
+      <p class="run" data-reveal><b>Double and wrong transfers.</b> An invoice booked twice is flagged as <b>duplicate</b>; one booked with a different amount or VAT is flagged as <b>amount difference</b>. A ledger entry with no invoice behind it shows separately as <b>not in invoices</b>.</p>
+      <p class="run" data-reveal><b>Before you file.</b> Run the check before you submit the VAT return, so a skipped invoice is booked before the return goes in. On the next check, newly missing and resolved documents are shown separately in the summary strip.</p>
     </div>
   </section>
 
@@ -398,14 +408,14 @@
           </ul>
         </div>
         <div class="plan__foot">
-          <a class="button" href="https://indir.muhasebepaketi.com.tr/Muhasebe-Paketi-kurulum.exe" data-press>Download for free</a>
+          <a class="button" href="https://indir.muhasebepaketi.com.tr/Muhasebe-Paketi-kurulum.exe" data-press>Download installer</a>
           <p class="plan__micro">No credit card · invoice, bank transfer</p>
         </div>
       </article>
 
       <article class="plan">
         <div>
-          <h3 class="plan__name">All six applications</h3>
+          <h3 class="plan__name">All six applications <span class="plan__not">(one is a gift)</span></h3>
           <p class="plan__for">KDV Cross-Check + Luca Trial Balance Check + SGK Withholding + Office Safe + Mevzuat Radar — one key opens all five apps, plus the Financial Calculator as a gift</p>
           <p class="plan__price">
             <span class="plan__figure">23,900</span>
@@ -445,13 +455,13 @@
             <td data-e="Yearly price" class="num">12,900 TL + VAT</td>
           </tr>
           <tr>
-            <th scope="row">All three modules <em>1 computer</em></th>
+            <th scope="row">All six applications <em>1 computer · one is a gift</em></th>
             <td data-e="Computers">1</td>
             <td data-e="Clients">Unlimited</td>
             <td data-e="Yearly price" class="num">23,900 TL + VAT</td>
           </tr>
           <tr>
-            <th scope="row">Office · 3 computers <em>all three modules</em></th>
+            <th scope="row">Office · 3 computers <em>all six applications</em></th>
             <td data-e="Computers">3</td>
             <td data-e="Clients">Unlimited</td>
             <td data-e="Yearly price" class="num">59,900 TL + VAT</td>
@@ -464,11 +474,11 @@
       <div><b><svg viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="4.5" width="14" height="12.5" rx="1.5"/><path d="M3 8.5h14M7 2.5V6M13 2.5V6M7 12.5l2 2 4-4.5"/></svg>Live demo on request</b><span>Over screen sharing, via WhatsApp</span></div>
       <div><b><svg viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4.5 10a5.5 5.5 0 1 0 1.6-3.9"/><path d="M4.5 3.8v3.2h3.2"/></svg>14-day refund</b><span>No reason needed</span></div>
       <div><b><svg viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="2.5" y="5.5" width="15" height="9" rx="1.5"/><circle cx="10" cy="10" r="2"/><path d="M5.5 10h.01M14.5 10h.01"/></svg>Payment by bank transfer</b><span>Invoice issued after payment</span></div>
-      <div><b><svg viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3.5" y="3.5" width="13" height="5.5" rx="1.5"/><rect x="3.5" y="11" width="13" height="5.5" rx="1.5"/><path d="M6.5 6.2h.01M6.5 13.7h.01"/></svg>No key typing</b><span>Your licence is assigned to this device from the server</span></div>
+      <div><b><svg viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3.5" y="3.5" width="13" height="5.5" rx="1.5"/><rect x="3.5" y="11" width="13" height="5.5" rx="1.5"/><path d="M6.5 6.2h.01M6.5 13.7h.01"/></svg>One-time key</b><span>Paste the MP- key once; it is bound to this device</span></div>
     </div>
 
     <p class="teklif-row">
-      <span>More than 10 computers, branches, corporate invoicing or a portfolio of 150+ clients:</span>
+      <span>More than 10 computers, branches or corporate invoicing:</span>
       <a class="link" href="#contact">get a quote</a>
       <span class="muted">·</span>
       <a class="link" href="tel:+905462083854">+90 546 208 38 54</a>
@@ -496,11 +506,11 @@
         </details>
         <details>
           <summary>What happens when the licence period ends?<span class="plus" aria-hidden="true"></span></summary>
-          <div class="answer"><p>The program locks; your work stays safe. The licence is granted to this device from the server; there is no key entry on any screen. Get in touch for the full version.</p></div>
+          <div class="answer"><p>The program locks; your work stays safe. Once you renew, it opens with the same key; you do not need to enter the key again.</p></div>
         </details>
         <details>
           <summary>Do I need to enter a licence key?<span class="plus" aria-hidden="true"></span></summary>
-          <div class="answer"><p>No. The licence is granted to this device from the server; there is no key entry.</p></div>
+          <div class="answer"><p>Only once. When you buy, you receive a product key starting with MP-; paste it on the program's start screen and press Activate, the key is bound to this computer and is not asked again. If you prefer, send us the device code shown on the same screen and we bind the key for you; the program then opens by itself.</p></div>
         </details>
         <details>
           <summary>Is VAT included, and how do I get an invoice?<span class="plus" aria-hidden="true"></span></summary>
@@ -512,7 +522,7 @@
         </details>
         <details>
           <summary>How do buying and licensing work?<span class="plus" aria-hidden="true"></span></summary>
-          <div class="answer"><p>There is no time-limited trial. Download the program for free; using it requires a product key. Buying runs through a person: message us on WhatsApp or call, and your product key (licence) is assigned to your device from the server. On request we give a live demo over screen sharing. No credit card.</p></div>
+          <div class="answer"><p>There is no time-limited trial. The installer is free; using it requires a licence. Buying runs through a person: message us on WhatsApp or call, and you receive a product key starting with MP-; paste it once on the program's start screen and the key is bound to this computer. On request we give a live demo over screen sharing. No credit card.</p></div>
         </details>
       </div>
     </div>
@@ -523,8 +533,8 @@
     <div class="cta__grid wrap">
       <h2>Start your first check today.</h2>
       <div class="cta__side">
-        <p>Download the program for free; using it requires a product key. <a class="link" href="https://wa.me/905462083854">Contact us</a> — on WhatsApp or <a class="link" href="mailto:info@muhasebepaketi.com.tr">info@muhasebepaketi.com.tr</a> — and your licence is assigned to your device; on request we first show a live demo over screen sharing. Your documents never leave your machine — both the check and the reports run locally.</p>
-        <a class="button button--stage" href="https://indir.muhasebepaketi.com.tr/Muhasebe-Paketi-kurulum.exe" data-press>Download for free</a>
+        <p>The installer is free; using it requires a licence. <a class="link" href="https://wa.me/905462083854">Contact us</a> — on WhatsApp or <a class="link" href="mailto:info@muhasebepaketi.com.tr">info@muhasebepaketi.com.tr</a> — and we send your product key; on request we first show a live demo over screen sharing. Your documents never leave your machine — both the check and the reports run locally.</p>
+        <a class="button button--stage" href="https://indir.muhasebepaketi.com.tr/Muhasebe-Paketi-kurulum.exe" data-press>Download installer</a>
         <a class="link" href="#contact">Write for licence and questions</a>
       </div>
     </div>
@@ -550,7 +560,7 @@
       <dl class="contact__rows">
         <div><dt>Phone</dt><dd><a class="link" href="tel:+905462083854">0546 208 38 54</a></dd></div>
         <div><dt>E-mail</dt><dd><a class="link" href="mailto:info@muhasebepaketi.com.tr">info@muhasebepaketi.com.tr</a></dd></div>
-        <div><dt>Version</dt><dd class="nums">v3.2.11</dd></div>
+        <div><dt>Version</dt><dd class="nums">v3.2.14</dd></div>
       </dl>
     </div>
   </section>
@@ -576,7 +586,7 @@
     <a class="link" href="kdv.html" lang="tr">Türkçe</a>
   </nav>
   <span class="muted">© 2026 Arda Ekiz · Only Google Analytics is used to count visits; no advertising or tracking cookies.</span>
-  <span class="end"><a class="link" href="indir-en/">Download · v3.2.11</a></span>
+  <span class="end"><a class="link" href="indir-en/">Download · v3.2.14</a></span>
 </footer>
 
 <script src="vendor/gsap.min.js" defer></script>
