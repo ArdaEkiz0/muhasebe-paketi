@@ -9,7 +9,7 @@
   gtag('config', 'G-YXSJMD8PM2');
 </script>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://*.google-analytics.com https://*.googletagmanager.com; font-src 'self'; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; media-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'"><meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://*.google-analytics.com https://*.googletagmanager.com; font-src 'self'; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; media-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'"><meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>KDV Cross-Check · Compare your sales invoices against your VAT ledger</title>
 <meta name="description" content="Compares your sales invoices (e-Invoice, VAT offset slips, Excel) against your VAT ledger (KDV control list) and lists missing, incorrect and duplicated VAT entries with their results; a Windows desktop application.">
@@ -40,7 +40,7 @@
 <meta name="theme-color" content="#2563eb">
 <link rel="preload" href="vendor/fonts/ClashGrotesk-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="vendor/fonts/ClashGrotesk-600.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=20261211a">
+<link rel="stylesheet" href="style.css?v=20261211b">
 <link rel="stylesheet" href="driver-hints.1.14.0.css">
 <style>
 /* Fiyat bölümünde iki kart var (modül + üç modül birlikte); varsayılan
@@ -259,6 +259,15 @@
       <p class="run" data-reveal><b>Double and wrong transfers.</b> An invoice booked twice is flagged as <b>duplicate</b>; one booked with a different amount or VAT is flagged as <b>amount difference</b>. A ledger entry with no invoice behind it shows separately as <b>not in invoices</b>.</p>
       <p class="run" data-reveal><b>Before you file.</b> Run the check before you submit the VAT return, so a skipped invoice is booked before the return goes in. On the next check, newly missing and resolved documents are shown separately in the summary strip.</p>
     </div>
+  </section>
+
+  <section class="section wrap pvideo" aria-label="KDV Cross-Check: finding invoices missing from the ledger, 60-second screen video">
+    <figure class="pvideo__fig" data-reveal>
+      <video controls playsinline preload="none" width="1280" height="720" poster="video/eksik-fatura-poster-en.webp" aria-label="KDV Cross-Check: finding invoices missing from the ledger, 60-second screen video">
+        <source src="video/eksik-fatura-en.mp4" type="video/mp4">
+      </video>
+      <figcaption>60 seconds · a real screen recording of the program (Turkish interface) with sample July data</figcaption>
+    </figure>
   </section>
 
   <!-- ================= PRODUCT SCENE (three.js) ================= -->

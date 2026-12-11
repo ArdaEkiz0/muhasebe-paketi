@@ -1231,3 +1231,10 @@ button.kabuk__navit:focus-visible { outline: 2px solid #ffffff; outline-offset: 
 .kabuk__steps { margin: 6px 0 0; padding-left: 18px; display: grid; gap: 6px; color: #0f172a; }
 @media (max-width: 47.99em) { .kabuk__row { grid-template-columns: 1fr; } }
 .kabuk--yan .kabuk__main { min-height: 33rem; } /* sayfalar arası geçişte pencere boyu zıplamasın */
+
+/* ===== Ürün sayfası videosu (Aralık 2026) ===== */
+.pvideo { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--gutter); }
+.pvideo__fig { grid-column: 4 / span 8; margin: 0; }
+.pvideo__fig video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; background: #0b1220; border-radius: var(--radius); box-shadow: 0 24px 60px rgba(15, 23, 42, 0.18); }
+.pvideo__fig figcaption { margin-top: 0.7rem; color: var(--muted); font-size: 0.875rem; }
+@media (max-width: 63.99em) { .pvideo__fig { grid-column: 1 / -1; } }
