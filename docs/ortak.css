@@ -332,3 +332,30 @@ main code { overflow-wrap: anywhere; }
 @media (max-width: 22em) {
   .foot--duzen .foot__sutunlar { grid-template-columns: 1fr; }
 }
+
+/* ---------- çerez onay bandı (cerez.js) ---------- */
+.cerez {
+  position: fixed; z-index: 80; left: 16px; right: 16px; bottom: 16px;
+  max-width: 44rem; margin: 0 auto; padding: 18px 20px;
+  display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px;
+  background: #fff; color: var(--ink, #14161a);
+  border: 1px solid rgba(15, 23, 42, 0.14); border-radius: 14px;
+  box-shadow: 0 16px 40px rgba(15, 23, 42, 0.18);
+  font-size: 0.95rem; line-height: 1.5;
+}
+.cerez[hidden] { display: none; }
+.cerez__yazi { flex: 1 1 22rem; margin: 0; }
+.cerez__dugmeler { display: flex; gap: 10px; flex: 0 0 auto; }
+.cerez__dugme {
+  min-width: 7.5rem; min-height: 44px; padding: 0 18px;
+  font: inherit; font-weight: 600; cursor: pointer;
+  color: #fff; background: var(--deep, #0f172a);
+  border: 0; border-radius: 999px;
+}
+.cerez__dugme:hover { background: var(--accent-deep, #1d4ed8); }
+.cerez__dugme:focus-visible { outline: 3px solid var(--accent, #2563eb); outline-offset: 2px; }
+@media (max-width: 47.99em) {
+  .cerez { left: 10px; right: 10px; bottom: calc(76px + env(safe-area-inset-bottom)); padding: 14px 16px; }
+  .cerez__dugmeler { flex: 1 1 100%; }
+  .cerez__dugme { flex: 1 1 0; min-width: 0; }
+}
