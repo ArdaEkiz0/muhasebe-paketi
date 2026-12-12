@@ -32,7 +32,7 @@
 
 ## İletişim
 - E-posta: info@muhasebepaketi.com.tr
-- Web sitesi yalnız GA4 istatistik çerezini kullanır (`_ga`); reklam veya takip çerezi yoktur.
+- Web sitesi, yalnız ziyaretçi çerez bandında onay verirse GA4 istatistik çerezini (`_ga`) kullanır; reklam veya takip çerezi yoktur.
 
 ## Dil
 - Birincil dil Türkçedir. İngilizce sayfalar aynı adın `-en` ekli hâlidir (ör. kdv-en.html).
