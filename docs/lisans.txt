@@ -1,5 +1,5 @@
 ﻿MUHASEBE PAKETİ - SON KULLANICI LİSANS SÖZLEŞMESİ (EULA)
-Sürüm 1.3 - 6 Aralık 2026
+Sürüm 1.4 - 13 Aralık 2026
 
 Bu sözleşme, Muhasebe Paketi yazılımını kurarken ve kullanırken uymanız gereken
 koşulları belirler. Muhasebe Paketi altı uygulamadan oluşur:
@@ -52,10 +52,10 @@ metni okuduğunuzu ve kabul ettiğinizi beyan etmiş olursunuz.
    sözleşme size mülkiyet hakkı devretmez, yalnızca kullanım hakkı verir.
 
 5. LİSANS DOĞRULAMA VE KİŞİSEL VERİLER
-   Yazılım, lisansı doğrulamak için donanım kimliği ve teknik bilgileri sunucuya
-   gönderir. Bu verilerin işlenmesi KVKK Aydınlatma Metni'nde açıklanmıştır. İlk
-   açılışta yurt dışı aktarım için açık rızanız alınır; onay vermezseniz yazılım
-   açılmaz.
+   Yazılım, lisansı doğrulamak için cihaz kodu ve teknik bilgileri sunucuya
+   gönderir. Bu verilerin işlenmesi KVKK Aydınlatma Metni'nde açıklanmıştır ve
+   ilk açılışta özet olarak gösterilir. Yazılımı kullanmak, kişisel verilerin
+   işlenmesine açık rıza vermenize bağlı değildir.
    Tam metin: https://muhasebepaketi.com.tr/kvkk.html
 
 6. GÜNCELLEMELER
