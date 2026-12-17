@@ -7,8 +7,8 @@ koşulları belirler. Muhasebe Paketi altı uygulamadan oluşur:
    - KDV Çapraz Kontrol      (bu kurulumla gelir)
    - Luca Mizan Kontrol      (bu kurulumla gelir)
    - SGK E-Kesinti           (bu kurulumla gelir)
-   - Ofis Kasası             (ayrı kurulur, paket anahtarı açar)
-   - Mevzuat Radarı          (ayrı kurulur, paket anahtarı açar)
+   - Ofis Kasası             (bu kurulumla gelir, paket anahtarı açar)
+   - Mevzuat Radarı          (bu kurulumla gelir, paket anahtarı açar)
    - Finansal Hesaplayıcı    (pakete hediye, anahtar istemez)
 
 Bu sözleşme altı uygulamanın hepsi için geçerlidir. Kuruluma devam ederek bu
