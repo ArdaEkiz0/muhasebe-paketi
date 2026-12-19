@@ -217,6 +217,18 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://muhasebepaketi.com.tr/rehber.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://muhasebepaketi.com.tr/rehber-ba-bs-formu.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://muhasebepaketi.com.tr/rehber-kdv-capraz-kontrol.html</loc>
     <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
