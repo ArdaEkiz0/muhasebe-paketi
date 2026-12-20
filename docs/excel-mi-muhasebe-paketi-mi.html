@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://*.google-analytics.com https://*.googletagmanager.com; font-src 'self'; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; media-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'"><meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Excel ile mi, Muhasebe Paketi ile mi? Aynı işin iki yolu · Muhasebe Paketi</title>
+<meta name="description" content="Mali müşavir ofisindeki altı rutin işi elle Excel ile ve Muhasebe Paketi ile yan yana: KDV kontrolü, mizan denetimi, SGK kesinti bildirimi, şifre saklama, mevzuat takibi ve hesaplamalar.">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="canonical" href="https://muhasebepaketi.com.tr/excel-mi-muhasebe-paketi-mi.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Muhasebe Paketi">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:url" content="https://muhasebepaketi.com.tr/excel-mi-muhasebe-paketi-mi.html">
+<meta property="og:title" content="Excel ile mi, Muhasebe Paketi ile mi? Aynı işin iki yolu · Muhasebe Paketi">
+<meta property="og:description" content="Mali müşavir ofisindeki altı rutin işi elle Excel ile ve Muhasebe Paketi ile yan yana: KDV kontrolü, mizan denetimi, SGK kesinti bildirimi, şifre saklama, mevzuat takibi ve hesaplamalar.">
+<meta property="og:image" content="https://muhasebepaketi.com.tr/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#2563eb">
+<link rel="preload" href="vendor/fonts/ClashGrotesk-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="vendor/fonts/ClashGrotesk-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css?v=20261117c">
+<link rel="stylesheet" href="ortak.css?v=20261213a">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://muhasebepaketi.com.tr/excel-mi-muhasebe-paketi-mi.html#makale",
+   "headline": "Excel ile mi, Muhasebe Paketi ile mi? Aynı işin iki yolu",
+   "description": "Mali müşavir ofisindeki altı rutin işi elle Excel ile ve Muhasebe Paketi ile yan yana: KDV kontrolü, mizan denetimi, SGK kesinti bildirimi, şifre saklama, mevzuat takibi ve hesaplamalar.",
+   "inLanguage": "tr",
+   "author": {
+    "@type": "Person",
+    "name": "Arda Ekiz"
+   },
+   "publisher": {
+    "@id": "https://muhasebepaketi.com.tr/#kurulus"
+   },
+   "image": "https://muhasebepaketi.com.tr/og-image.png",
+   "datePublished": "2026-12-20",
+   "dateModified": "2026-12-20"
+  },
+  {
+   "@type": "Organization",
+   "@id": "https://muhasebepaketi.com.tr/#kurulus",
+   "name": "Muhasebe Paketi",
+   "url": "https://muhasebepaketi.com.tr/"
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Excel'den vazgeçmem gerekir mi?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Hayır. Programlar Excel'den okur ve Excel'e rapor yazar: KDV Çapraz Kontrol Excel faturaları da alır, SGK E-Kesinti üretici listesini Excel'den okur, Ofis Kasası şifre listenizi Excel'den içeri alır, Luca Mizan Kontrol raporunu Excel olarak verir."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Elle yol ne zaman yeterlidir?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Dosya küçükse ve iş ayda bir yapılıyorsa elle yol iş görür. Satır sayısı ve mükellef sayısı arttıkça aynı adımları her seferinde tekrarlamak hem vakit alır hem de atlanan satır riskini artırır."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Neden dakika karşılaştırması yok?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Elle yolun süresi dosyanın büyüklüğüne, verinin temizliğine ve kişiye göre çok değişir. Uydurma bir rakam vermek yerine her işte zamanın nereye gittiğini yazdık."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<style>
+.iki-yol { display: grid; grid-template-columns: 1fr 1fr; gap: var(--gutter); margin-top: 1.25rem; }
+.iki-yol > div { background: var(--surface, #fff); border-radius: var(--radius, 6px); padding: clamp(1.1rem, 2.4vw, 1.75rem); }
+.iki-yol > .iki-yol__biz { background: #dfe9ff; }
+.iki-yol h3 { font-size: 1.125rem; font-weight: 500; margin: 0 0 0.75rem; }
+.iki-yol ol { margin: 0; padding-left: 1.2rem; display: grid; gap: 0.4rem; }
+.iki-yol__say { display: block; color: var(--muted); font-size: 0.875rem; margin-top: 0.85rem; }
+.fark { margin-top: 1rem; }
+@media (max-width: 47.99em) { .iki-yol { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+
+<header class="h-top">
+  <nav class="nav wrap" aria-label="Ana menü">
+    <a class="nav__mark" href="/"><img src="favicon.svg" alt="Muhasebe Paketi" width="28" height="28"> Muhasebe Paketi</a>
+    <a class="h-top__wa" href="https://wa.me/905462083854" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 18.8L4 20Z"/></svg><span>WhatsApp</span></a>
+    <button class="h-top__menu" type="button" aria-expanded="false" aria-controls="ana-menu" aria-label="Menüyü aç"><span aria-hidden="true">☰</span></button>
+    <div class="nav__links" id="ana-menu">
+      <a href="kdv.html">KDV</a>
+      <a href="mizan.html">Luca Mizan</a>
+      <a href="sgk.html">SGK</a>
+      <a href="kasa.html">Ofis Kasası</a>
+      <a href="radar.html">Mevzuat Radarı</a>
+      <a href="finansal-hesaplayici.html">Hesaplayıcı</a>
+      <a href="rehber.html">Rehber</a>
+      <a href="/#fiyatlar">Fiyatlar</a>
+      <a href="satin-al.html">Satın al</a>
+      <a href="https://lisans.muhasebepaketi.com.tr" rel="noopener">Lisansım</a>
+      <a href="index-en.html" lang="en">EN</a>
+      <a class="h-pill" href="indir/">İndir</a>
+    </div>
+  </nav>
+</header>
+
+<main id="ust">
+  <section class="hero">
+    <div class="hero__inner wrap">
+      <div class="hero__copy">
+        <h1 class="display lines"><span class="line"><span data-line style="--i:0">Excel ile mi,</span></span> <span class="line"><span data-line style="--i:1">Muhasebe Paketi ile mi?</span></span></h1>
+        <p class="tag rehber-imza" data-rise style="--i:2">Yazar: Arda Ekiz · Yayın: <time datetime="2026-12-20">20 Aralık 2026</time></p>
+        <p class="lead" data-rise style="--i:3">Ofisteki altı rutin işi iki yolda yan yana koyduk: elle Excel ile ve Muhasebe Paketi ile. Programdaki adımlar uygulamanın kendi akışından alındı. Elle yolun süresi dosyaya ve kişiye göre çok değiştiği için dakika vermiyoruz; zamanın nereye gittiğini yazıyoruz.</p>
+        <div class="hero__actions" data-rise style="--i:4">
+          <a class="button" href="indir/" data-press>İndir</a>
+          <a class="link" href="#ozet">Özete git</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section wrap" id="ozet">
+    <h2 class="head">Kısaca: kaç adım?</h2>
+    <p>Excel kötü bir araç değil; küçük dosyada ve ayda bir yapılan işte yeter. Fark, aynı adımları her ay ve her mükellef için yeniden yapmanız gerektiğinde ortaya çıkar. Elle yoldaki adımlar sitedeki rehberlerimizde anlattığımız tipik yoldur.</p>
+    <table class="tarife__table">
+      <thead><tr><th scope="col">İş</th><th scope="col" class="num">Excel ile, elle</th><th scope="col" class="num">Muhasebe Paketi ile</th></tr></thead>
+      <tbody><tr><th scope="row">KDV kontrolü</th><td class="num">8 adım</td><td class="num">3 adım</td></tr><tr><th scope="row">Mizan denetimi</th><td class="num">5 adım</td><td class="num">3 adım</td></tr><tr><th scope="row">Tarımsal kesinti bildirimi</th><td class="num">6 adım, çoğu üretici başına tekrar</td><td class="num">3 adım</td></tr><tr><th scope="row">Müşteri şifreleri</th><td class="num">3 adım</td><td class="num">3 adım</td></tr><tr><th scope="row">Mevzuat takibi</th><td class="num">4 adım</td><td class="num">3 adım</td></tr><tr><th scope="row">Günlük hesaplar</th><td class="num">4 adım</td><td class="num">3 adım</td></tr></tbody>
+    </table>
+  </section>
+
+  <section class="section wrap" id="kdv">
+    <h2 class="head">KDV kontrolü: faturalar muavinde var mı?</h2>
+    <div class="iki-yol">
+      <div><h3>Excel ile, elle</h3><ol><li>Faturaları tek listeye toplayın; XML ve PDF faturaları önce Excel'e geçirin.</li><li>Muavini muhasebe programından Excel'e aktarın.</li><li>Belge numarası sütununu iki tarafta aynı biçime getirin.</li><li>XLOOKUP ile her faturayı muavinde arayın.</li><li>Matrah ve KDV için ayrı fark sütunları açın.</li><li>Mükerrer kayıtları ayrıca arayın.</li><li>Kısmi düzeltme ve mahsup fişlerini elle ayıklayın.</li><li>Bulguları rapora yazın.</li></ol><span class="iki-yol__say">8 adım, her seferinde</span></div>
+      <div class="iki-yol__biz"><h3>Muhasebe Paketi ile</h3><ol><li>Fatura klasörünü seçin (e-Fatura, e-Arşiv XML, PDF ya da Excel; alt klasörler dahil).</li><li>Muavin klasörünü seçin.</li><li>Kontrolü başlatın; her satır durumuyla gelir: eşleşti, tutar farkı, muavinde yok, faturalarda yok, mükerrer.</li></ol><span class="iki-yol__say">3 adım</span></div>
+    </div>
+    <p class="fark"><b>Fark nerede?</b> Zaman eşleştirmede ve fark sütunlarında gider; satır sayısı arttıkça elle takip zorlaşır. Programda rapor (Excel, PDF, Ba/Bs) tek tıkla çıkar ve her kontrol bir öncekiyle karşılaştırılır.</p>
+    <p><a class="link" href="kdv.html">Modülü incele</a> · <a class="link" href="rehber-kdv-capraz-kontrol.html">Elle yolun ayrıntısı</a></p>
+  </section>
+
+  <section class="section wrap" id="mizan">
+    <h2 class="head">Mizan denetimi: ters bakiye var mı?</h2>
+    <div class="iki-yol">
+      <div><h3>Excel ile, elle</h3><ol><li>Luca'ya girip mükellefi açın.</li><li>Mizanı Excel'e alın.</li><li>Kasa, çekler, banka kredileri, alıcılar, satıcılar, vergi ve SGK, satış ve gider, KDV hesaplarını tek tek gezin.</li><li>Ters bakiye bulduğunuz hesabı ayrı bir listeye yazın.</li><li>Sıradaki mükellef için baştan başlayın.</li></ol><span class="iki-yol__say">5 adım, her seferinde</span></div>
+      <div class="iki-yol__biz"><h3>Muhasebe Paketi ile</h3><ol><li>Luca bilgilerinizi bir kez girin; parola yalnızca bu bilgisayarda saklanır.</li><li>Mükellefi seçin ya da filtrelenen bütün mükellefleri işaretleyin.</li><li>Mizan raporunu indirin; 12 kural aynı işte uygulanır, bulgular HATA ve UYARI olarak gelir.</li></ol><span class="iki-yol__say">3 adım</span></div>
+    </div>
+    <p class="fark"><b>Fark nerede?</b> Elle yolda 12 kuralın karşılığı hesap hesap bakmaktır ve her mükellef için tekrarlanır. Programda bulgular hesap kodu ve kural numarasıyla listelenir, rapor Excel olarak çıkar.</p>
+    <p><a class="link" href="mizan.html">Modülü incele</a> · <a class="link" href="rehber-luca-mizan-kontrol.html">Elle yolun ayrıntısı</a></p>
+  </section>
+
+  <section class="section wrap" id="sgk">
+    <h2 class="head">Tarımsal kesinti bildirimi: TAKEP girişi</h2>
+    <div class="iki-yol">
+      <div><h3>Excel ile, elle</h3><ol><li>Üretici listesini dört sütunla hazırlayın: ünvan, TC, matrah, Bağ-Kur kesintisi.</li><li>TAKEP'te üreticiyi TC ile sorgulayın.</li><li>Gelen ünvanı Excel'dekiyle karşılaştırın.</li><li>Matrahı ve kesintiyi yazın.</li><li>Kaydedin, makbuz numarasını Excel'e geri yazın.</li><li>2–5. adımları her üretici için tekrarlayın; 1.000.000 TL ve üzeri matrahı iki satıra bölün.</li></ol><span class="iki-yol__say">6 adım, her üretici için tekrar</span></div>
+      <div class="iki-yol__biz"><h3>Muhasebe Paketi ile</h3><ol><li>Dört sütunlu Excel'i klasöre koyun.</li><li>Chrome'da SGK'ya kullanıcı kodu ve şifreyle kendiniz giriş yapın.</li><li>Bir tuşa basın; program her üreticiyi girer, büyük matrahı böler, sonunda kaç kaydın geçtiğini ve hatalı TC'leri listeler.</li></ol><span class="iki-yol__say">3 adım</span></div>
+    </div>
+    <p class="fark"><b>Fark nerede?</b> Elle yolda adımlar üretici sayısıyla çarpılır. Programda giriş sizde kalır, tekrar eden kısım programda.</p>
+    <p><a class="link" href="sgk.html">Modülü incele</a> · <a class="link" href="rehber-sgk-takep-girisi.html">Elle yolun ayrıntısı</a></p>
+  </section>
+
+  <section class="section wrap" id="kasa">
+    <h2 class="head">Müşteri şifreleri: ortak Excel mi, kasa mı?</h2>
+    <div class="iki-yol">
+      <div><h3>Excel ile, elle</h3><ol><li>Şifre dosyasını açın.</li><li>Mükellefin satırını bulun.</li><li>Şifreyi kopyalayıp kullanın.</li></ol><span class="iki-yol__say">3 adım</span></div>
+      <div class="iki-yol__biz"><h3>Muhasebe Paketi ile</h3><ol><li>Kasada mükellefin adını yazın; liste anında süzülür.</li><li>Şifreyi tek tıkla kopyalayın; 30 saniye sonra panodan silinir.</li><li>Kim hangi kaydı açtı, denetim kaydında adıyla yazar.</li></ol><span class="iki-yol__say">3 adım</span></div>
+    </div>
+    <p class="fark"><b>Fark nerede?</b> Burada adım sayısı aynı; fark güvenlikte. Ortak dosyayı açan herkes bütün şifreleri görür ve kimin neyi kullandığı izlenmez. Kasada asistan şifreyi kullanır ama ekranda göremez, personel ayrılınca neyi değiştirmeniz gerektiği bellidir.</p>
+    <p><a class="link" href="kasa.html">Modülü incele</a> · <a class="link" href="rehber-ofis-sifre-yonetimi.html">Elle yolun ayrıntısı</a></p>
+  </section>
+
+  <section class="section wrap" id="radar">
+    <h2 class="head">Mevzuat takibi: her sabah neler çıktı?</h2>
+    <div class="iki-yol">
+      <div><h3>Excel ile, elle</h3><ol><li>Resmî Gazete'nin günlük içindekilerini açıp okuyun.</li><li>SGK duyurularını ayrı sitede kontrol edin.</li><li>Mesleki haber sitelerini gezin; aynı haberi birkaç kez okuyun.</li><li>Beyanname ve ödeme günlerine ayrı bir takvimden bakın.</li></ol><span class="iki-yol__say">4 adım</span></div>
+      <div class="iki-yol__biz"><h3>Muhasebe Paketi ile</h3><ol><li>Programı açın; Resmî Gazete, SGK duyuruları ve haberler tek listede, puana göre sıralı gelir.</li><li>Konuya göre süzün; aynı haber bir kez görünür.</li><li>Beyanname ve ödeme günleri aynı ekranda; son güne 3 gün kala hatırlatma gelir.</li></ol><span class="iki-yol__say">3 adım</span></div>
+    </div>
+    <p class="fark"><b>Fark nerede?</b> Elle yolda zaman, kaynakları tek tek gezmeye ve tekrar eden haberleri ayıklamaya gider.</p>
+    <p><a class="link" href="radar.html">Modülü incele</a></p>
+  </section>
+
+  <section class="section wrap" id="fh">
+    <h2 class="head">Günlük hesaplar: KDV, stopaj, tevkifat</h2>
+    <div class="iki-yol">
+      <div><h3>Excel ile, elle</h3><ol><li>Boş bir sayfada formülü kurun (KDV dahil mi hariç mi, brütten mi netten mi).</li><li>Hücre referanslarını ve oranı kontrol edin.</li><li>Yuvarlamayı ayarlayın.</li><li>Sonucu not alın; bir sonraki hesapta dosyayı yeniden bulun.</li></ol><span class="iki-yol__say">4 adım</span></div>
+      <div class="iki-yol__biz"><h3>Muhasebe Paketi ile</h3><ol><li>Modu seçin; kenar menüden ya da Ctrl+K ile.</li><li>Tutarı ve oranı yazın; döküm anında sağda görünür.</li><li>Sonucu panoya kopyalayın ya da geçmişe kaydedin.</li></ol><span class="iki-yol__say">3 adım</span></div>
+    </div>
+    <p class="fark"><b>Fark nerede?</b> Fark formülle uğraşmamakta ve hesabın geçmişte kalmasında. Finansal Hesaplayıcı pakete hediyedir, ücretsizdir.</p>
+    <p><a class="link" href="finansal-hesaplayici.html">Modülü incele</a></p>
+  </section>
+
+  <section class="section faq wrap" id="sss">
+    <div class="faq__grid">
+      <h2>Sık sorulanlar</h2>
+      <div class="faq__list">
+        <details>
+          <summary>Excel'den vazgeçmem gerekir mi?<span class="plus" aria-hidden="true"></span></summary>
+          <div class="answer"><p>Hayır. Programlar Excel'den okur ve Excel'e rapor yazar: KDV Çapraz Kontrol Excel faturaları da alır, SGK E-Kesinti üretici listesini Excel'den okur, Ofis Kasası şifre listenizi Excel'den içeri alır, Luca Mizan Kontrol raporunu Excel olarak verir.</p></div>
+        </details>
+        <details>
+          <summary>Elle yol ne zaman yeterlidir?<span class="plus" aria-hidden="true"></span></summary>
+          <div class="answer"><p>Dosya küçükse ve iş ayda bir yapılıyorsa elle yol iş görür. Satır sayısı ve mükellef sayısı arttıkça aynı adımları her seferinde tekrarlamak hem vakit alır hem de atlanan satır riskini artırır.</p></div>
+        </details>
+        <details>
+          <summary>Neden dakika karşılaştırması yok?<span class="plus" aria-hidden="true"></span></summary>
+          <div class="answer"><p>Elle yolun süresi dosyanın büyüklüğüne, verinin temizliğine ve kişiye göre çok değişir. Uydurma bir rakam vermek yerine her işte zamanın nereye gittiğini yazdık.</p></div>
+        </details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div class="alt-bar" role="region" aria-label="Hızlı iletişim"><a class="alt-bar__wa" href="https://wa.me/905462083854" rel="noopener">WhatsApp&#39;tan yazın</a><a class="alt-bar__ara" href="tel:+905462083854">Ara</a></div>
+
+
+<footer class="foot foot--duzen">
+  <div class="foot__ust">
+    <div class="foot__marka">
+      <a class="foot__logo" href="/"><img src="favicon.svg" alt="" width="28" height="28"> Muhasebe Paketi</a>
+      <p>Mali müşavir ofisleri için KDV, mizan, SGK ve ofis işlerini tek pakette toplayan masaüstü uygulamalar.</p>
+      <ul class="foot__iletisim">
+        <li><a href="mailto:info@muhasebepaketi.com.tr">info@muhasebepaketi.com.tr</a></li>
+        <li><a href="https://wa.me/905462083854" rel="noopener">WhatsApp · 0546 208 38 54</a></li>
+      </ul>
+    </div>
+    <nav class="foot__sutunlar" aria-label="Alt menü">
+      <div class="foot__sutun">
+        <h2>Uygulamalar</h2>
+        <ul>
+          <li><a class="link" href="kdv.html">KDV Çapraz Kontrol</a></li>
+          <li><a class="link" href="mizan.html">Luca Mizan</a></li>
+          <li><a class="link" href="sgk.html">SGK E-Kesinti</a></li>
+          <li><a class="link" href="kasa.html">Ofis Kasası</a></li>
+          <li><a class="link" href="radar.html">Mevzuat Radarı</a></li>
+          <li><a class="link" href="finansal-hesaplayici.html">Finansal Hesaplayıcı</a></li>
+        </ul>
+      </div>
+      <div class="foot__sutun">
+        <h2>Rehberler</h2>
+        <ul>
+          <li><a class="link" href="rehber-kdv-capraz-kontrol.html">KDV kontrol rehberi</a></li>
+          <li><a class="link" href="rehber-ba-bs-formu.html">Ba-Bs formu rehberi</a></li>
+          <li><a class="link" href="rehber-luca-mizan-kontrol.html">Luca mizan kontrolü rehberi</a></li>
+          <li><a class="link" href="rehber-mizan-cuzdan-mutabakat.html">Mizan mutabakatı rehberi</a></li>
+          <li><a class="link" href="rehber-sgk-takep-girisi.html">TAKEP giriş rehberi</a></li>
+          <li><a class="link" href="rehber-ofis-sifre-yonetimi.html">Şifre yönetimi rehberi</a></li>
+        </ul>
+      </div>
+      <div class="foot__sutun">
+        <h2>Destek</h2>
+        <ul>
+          <li><a class="link" href="indir/">İndir</a></li>
+          <li><a class="link" href="satin-al.html">Satın al</a></li>
+          <li><a class="link" href="/#fiyatlar">Fiyatlar</a></li>
+          <li><a class="link" href="https://lisans.muhasebepaketi.com.tr" rel="noopener">Lisansım</a></li>
+          <li><a class="link" href="/#iletisim">İletişim</a></li>
+        </ul>
+      </div>
+      <div class="foot__sutun">
+        <h2>Yasal</h2>
+        <ul>
+          <li><a class="link" href="kvkk.html">KVKK ve gizlilik</a></li>
+          <li><a class="link" href="mesafeli-satis.html">Mesafeli satış</a></li>
+          <li><a class="link" href="iade.html">İade</a></li>
+          <li><a class="link" href="lisans.html">Lisans sözleşmesi</a></li>
+        </ul>
+      </div>
+    </nav>
+  </div>
+  <div class="foot__alt">
+    <span class="muted">© 2026 Arda Ekiz · İzin verirseniz ziyaret sayısını ölçmek için Google Analytics kullanılır; reklam çerezi yoktur.</span>
+    <a class="link" href="/kvkk.html#cerez" data-cerez-tercih>Çerez tercihleri</a>
+    <a class="link foot__dil" href="index-en.html" lang="en">English</a>
+  </div>
+</footer>
+
+<script src="vendor/gsap.min.js" defer></script>
+<script src="vendor/ScrollTrigger.min.js" defer></script>
+<script src="scene.js" defer></script>
+<script src="app.js?v=20261212a" defer></script>
+<script src="ortak.js?v=20261212a" defer></script>
+<script src="/cerez.js?v=20261213a" defer></script>
+</body>
+</html>
