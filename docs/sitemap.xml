@@ -259,6 +259,30 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://muhasebepaketi.com.tr/rehber-mevzuat-radari.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://muhasebepaketi.com.tr/rehber-finansal-hesaplayici.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://muhasebepaketi.com.tr/rehber-kasa-yedek.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://muhasebepaketi.com.tr/sik-sorulanlar.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://muhasebepaketi.com.tr/radar-en.html</loc>
     <lastmod>2026-12-11</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://muhasebepaketi.com.tr/radar.html"/>

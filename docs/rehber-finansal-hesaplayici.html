@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://*.google-analytics.com https://*.googletagmanager.com; font-src 'self'; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; media-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'"><meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KDV, Tevkifat ve Stopaj Hesabı Nasıl Yapılır? Finansal Hesaplayıcı Rehberi · Muhasebe Paketi</title>
+<meta name="description" content="KDV dahil/hariç dönüşümü, kısmi KDV tevkifatı ve stopajı örneklerle adım adım hesaplama; sonucu panoya kopyalama, yazdırma ve geçmişe kaydetme.">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="canonical" href="https://muhasebepaketi.com.tr/rehber-finansal-hesaplayici.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Muhasebe Paketi">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:url" content="https://muhasebepaketi.com.tr/rehber-finansal-hesaplayici.html">
+<meta property="og:title" content="KDV, Tevkifat ve Stopaj Hesabı Nasıl Yapılır? Finansal Hesaplayıcı Rehberi · Muhasebe Paketi">
+<meta property="og:description" content="KDV dahil/hariç dönüşümü, kısmi KDV tevkifatı ve stopajı örneklerle adım adım hesaplama; sonucu panoya kopyalama, yazdırma ve geçmişe kaydetme.">
+<meta property="og:image" content="https://muhasebepaketi.com.tr/og-fh.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#2563eb">
+<link rel="preload" href="vendor/fonts/ClashGrotesk-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="vendor/fonts/ClashGrotesk-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css?v=20261117c">
+<link rel="stylesheet" href="ortak.css?v=20261213a">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://muhasebepaketi.com.tr/rehber-finansal-hesaplayici.html#makale",
+   "headline": "KDV, Tevkifat ve Stopaj Hesabı Nasıl Yapılır?",
+   "description": "KDV dahil/hariç dönüşümü, kısmi KDV tevkifatı ve stopajı örneklerle adım adım hesaplama; sonucu panoya kopyalama, yazdırma ve geçmişe kaydetme.",
+   "inLanguage": "tr",
+   "author": {
+    "@type": "Person",
+    "name": "Arda Ekiz"
+   },
+   "publisher": {
+    "@id": "https://muhasebepaketi.com.tr/#kurulus"
+   },
+   "image": "https://muhasebepaketi.com.tr/og-fh.png",
+   "datePublished": "2026-12-21",
+   "dateModified": "2026-12-21"
+  },
+  {
+   "@type": "Organization",
+   "@id": "https://muhasebepaketi.com.tr/#kurulus",
+   "name": "Muhasebe Paketi",
+   "url": "https://muhasebepaketi.com.tr/"
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Finansal Hesaplayıcı ücretli mi?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Hayır. Kalıcı ücretsizdir; Muhasebe Paketi'ne hediye modül olarak da dahildir. Tek başına kurulabilir, lisans anahtarı gerekmez."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Uygulama oranları kendisi mi belirler?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Hayır. KDV, stopaj ve tevkifat oranlarını ve payını siz girersiniz; böylece mevzuat değiştiğinde uygulamanın güncellenmesini beklemeniz gerekmez. Oranı doğru seçmek sizin sorumluluğunuzdadır."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Verilerim dışarı gider mi?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Hayır. Hesaplar çevrimdışı yapılır; geçmiş ve dönem kayıtları bilgisayarınızda tutulur. İnternet yalnız güncelleme kontrolü için kullanılır ve Ayarlar'dan kapatılabilir."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+
+<body>
+
+<header class="h-top">
+  <nav class="nav wrap" aria-label="Ana menü">
+    <a class="nav__mark" href="/"><img src="favicon.svg" alt="Muhasebe Paketi" width="28" height="28"> Muhasebe Paketi</a>
+    <a class="h-top__wa" href="https://wa.me/905462083854" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 18.8L4 20Z"/></svg><span>WhatsApp</span></a>
+    <button class="h-top__menu" type="button" aria-expanded="false" aria-controls="ana-menu" aria-label="Menüyü aç"><span aria-hidden="true">☰</span></button>
+    <div class="nav__links" id="ana-menu">
+      <a href="kdv.html">KDV</a>
+      <a href="mizan.html">Luca Mizan</a>
+      <a href="sgk.html">SGK</a>
+      <a href="kasa.html">Ofis Kasası</a>
+      <a href="radar.html">Mevzuat Radarı</a>
+      <a href="finansal-hesaplayici.html">Hesaplayıcı</a>
+      <a href="rehber.html">Rehber</a>
+      <a href="/#fiyatlar">Fiyatlar</a>
+      <a href="satin-al.html">Satın al</a>
+      <a href="https://lisans.muhasebepaketi.com.tr" rel="noopener">Lisansım</a>
+      <a href="index-en.html" lang="en">EN</a>
+      <a class="h-pill" href="indir/">İndir</a>
+    </div>
+  </nav>
+</header>
+
+<main id="ust">
+
+  <section class="hero">
+    <div class="hero__inner wrap">
+      <div class="hero__copy">
+        <h1 class="display lines"><span class="line"><span data-line style="--i:0">KDV, tevkifat ve stopaj</span></span> <span class="line"><span data-line style="--i:1">hesabı nasıl yapılır?</span></span></h1>
+        <p class="tag rehber-imza" data-rise style="--i:2">Yazar: Arda Ekiz · Yayın: <time datetime="2026-12-21">21 Aralık 2026</time> · Güncelleme: <time datetime="2026-12-21">21 Aralık 2026</time></p>
+        <p class="lead" data-rise style="--i:3">Tutarı yazdığınız anda dökümü gösteren ücretsiz bir hesaplayıcıyla KDV'yi ayırmayı, tevkifatı bölmeyi ve stopajı düşmeyi örneklerle anlatıyoruz. Her adımda hangi tutarın hangi beyana gideceği de görünür.</p>
+        <div class="hero__actions" data-rise style="--i:4">
+          <a class="button" href="indir/" data-press>İndir</a>
+          <a class="link" href="#hazirlik">Nereden başlayalım?</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section wrap" id="hazirlik">
+    <h2 class="head">Hesabı elle yapmanın kısa yolu</h2>
+    <p>KDV ayırmak, stopajı düşmek ya da tevkifatı bölmek hesap makinesinde üç dört tuş işidir; ama her seferinde kuruşu kuruşuna tutmak, hangi tutarın hangi beyana gideceğini ayırmak ve sonucu bir yere not etmek vakit alır. Finansal Hesaplayıcı, tutarı yazdığınız anda dökümü gösterir. İnternet gerekmez, hesap ve veriniz bilgisayarınızda kalır; kalıcı ücretsizdir.</p>
+    <p>Bu rehberde üç hesabı örnekle yapıyoruz: KDV tevkifatı, stopaj ve KDV dahil/hariç dönüşümü. Oranlar örnektir; her işlem için geçerli oranı kendi mevzuat bilginizden ya da ilgili tebliğden alırsınız, uygulama size oran dayatmaz.</p>
+  </section>
+
+  <section class="section wrap" id="kdv">
+    <h2 class="head">1. KDV dahil ya da hariç tutardan geçiş</h2>
+    <p>Kenar menüden <b>KDV Hesaplama</b>'yı seçin. Üç alan vardır: <b>Tutar</b>, <b>KDV oranı (%)</b> ve <b>Hesaplama yönü</b> (<i>KDV hariç</i> ya da <i>KDV dahil</i>). Elinizdeki tutar faturanın toplamıysa "KDV dahil" seçin; uygulama matrahı ve KDV'yi ayırır. Elinizdeki tutar matrahsa "KDV hariç" seçin; KDV'yi ve toplamı hesaplar.</p>
+    <p>Tutarları <code>1.234,56</code> biçiminde yazarsınız. Oran alanı boşsa sonuç çıkmaz; bu bilinçlidir, uygulama sizin yerinize bir oran varsaymaz.</p>
+  </section>
+
+  <section class="section wrap" id="tevkifat">
+    <h2 class="head">2. KDV tevkifatı: satıcıya ne ödenir, beyana ne yazılır?</h2>
+    <p>Kısmi tevkifat uygulanan bir işlemde alıcı, KDV'nin bir bölümünü satıcıya ödemez, kendisi beyan eder. <b>KDV Tevkifatı</b> modunda dört alan vardır: <b>Matrah</b>, <b>KDV oranı (%)</b>, <b>Tevkifat payı</b> (1/10'dan 10/10'a) ve isteğe bağlı <b>İşlem kodu</b>. Tevkifat payını hizmetin türüne göre KDV Genel Uygulama Tebliği'nden bulursunuz.</p>
+    <p>Örnek: 5.000 TL matrah, %20 KDV, 5/10 tevkifat. KDV 1.000 TL olur; bunun 5/10'u olan 500 TL tevkifat tutarıdır. Satıcıya 5.500 TL ödenir (matrah artı KDV eksi tevkifat). Dökümdeki <b>2 No'lu Beyan</b> satırı, 2 numaralı KDV beyannamesine yazılacak tevkifat tutarını gösterir.</p>
+<figure class="shot"><picture><source type="image/webp" srcset="ekran-fh-tevkifat.webp"><img src="ekran-fh-tevkifat.png" alt="Finansal Hesaplayıcı KDV Tevkifatı modu: matrah 5000, KDV yüzde 20, tevkifat payı 5/10; sağda 500,00 tevkifat ve 5.500,00 satıcıya ödenen" width="1360" height="820" loading="lazy"></picture><figcaption class="caption small">KDV Tevkifatı: matrah, oran ve pay girilince sağdaki döküm anında dolar. Görüntü gerçek uygulamadan, örnek değerlerle alınmıştır.</figcaption></figure>
+  </section>
+
+  <section class="section wrap" id="stopaj">
+    <h2 class="head">3. Stopaj: brütten net, netten brüt</h2>
+    <p><b>Stopaj / Tevkifat</b> modu iki yönde çalışır. "Brütten net" seçiliyken girdiğiniz tutar brüttür; uygulama kesintiyi ve net ödenecek tutarı gösterir. "Netten brüt" seçiliyken girdiğiniz tutar nettir; uygulama, o neti elde etmek için brüt tutarın ne olması gerektiğini bulur. Sözleşmede "net şu kadar ödenecek" yazıyorsa ikinci yönü kullanırsınız.</p>
+    <p>Örnek: 10.000 TL brüt ve %15 stopaj. Kesinti 1.500 TL, net ödenen 8.500 TL olur.</p>
+<figure class="shot"><picture><source type="image/webp" srcset="ekran-fh-stopaj.webp"><img src="ekran-fh-stopaj.png" alt="Finansal Hesaplayıcı Stopaj / Tevkifat modu: brüt 10000, oran yüzde 15; sağda kesinti 1.500,00 ve net 8.500,00" width="1360" height="820" loading="lazy"></picture><figcaption class="caption small">Stopaj / Tevkifat: brütten net. Oranı siz girersiniz.</figcaption></figure>
+  </section>
+
+  <section class="section wrap" id="kayit">
+    <h2 class="head">4. Sonucu kaybetmeyin</h2>
+    <p>Sağ paneldeki üç düğme işinizi bitirir: <b>Panoya kopyala</b> (sonucu başka bir programa yapıştırmak için), <b>Yazdır</b> (dökümü kâğıda ya da PDF'e) ve <b>Geçmişe kaydet</b>. Kaydettiğiniz hesaplar <b>Geçmiş</b> penceresinde kalır; <b>Dönemler</b> ile ay ve yıl bazında toplanır. Çok sayıda tutar varsa <b>Toplu Hesaplama</b> modu aynı hesabı alt alta yazdığınız satırlara uygular.</p>
+    <p>Sık kullandığınız modlara <b>Ctrl+K</b> ile açılan komut paletinden ad yazarak da geçebilirsiniz.</p>
+  </section>
+
+  <section class="section wrap" id="kontrol">
+    <h2 class="head">Beyan öncesi kısa kontrol</h2>
+    <ol>
+      <li>Matrah mı yoksa KDV dahil tutar mı elinizde? Yönü buna göre seçin.</li>
+      <li>Oranı ve tevkifat payını işlemin türüne göre mevzuattan teyit edin.</li>
+      <li>Dökümdeki satırların hangi beyanname alanına gittiğine bakın.</li>
+      <li>Sonucu geçmişe kaydedin; ay sonunda dönem özetinden kontrol edin.</li>
+    </ol>
+  </section>
+
+  <section class="section wrap" id="uygulama">
+    <h2 class="head">Uygulamanın kendisi: Finansal Hesaplayıcı</h2>
+    <p><a class="link" href="finansal-hesaplayici.html">Finansal Hesaplayıcı</a> yirmi hesaplama modunu tek pencerede toplar; hepsi ücretsizdir. Kurulum Windows 10 ve 11 içindir.</p>
+    <div class="hero__actions">
+      <a class="button" href="indir/" data-press>İndir</a>
+      <a class="link" href="finansal-hesaplayici.html">Hesaplayıcı'yı incele</a>
+    </div>
+  </section>
+
+  <section class="section faq wrap" id="sss">
+    <div class="faq__grid">
+      <h2>Sık sorulanlar</h2>
+      <div class="faq__list">
+        <details>
+          <summary>Finansal Hesaplayıcı ücretli mi?<span class="plus" aria-hidden="true"></span></summary>
+          <div class="answer"><p>Hayır. Kalıcı ücretsizdir; Muhasebe Paketi'ne hediye modül olarak da dahildir. Tek başına kurulabilir, lisans anahtarı gerekmez.</p></div>
+        </details>
+        <details>
+          <summary>Uygulama oranları kendisi mi belirler?<span class="plus" aria-hidden="true"></span></summary>
+          <div class="answer"><p>Hayır. KDV, stopaj ve tevkifat oranlarını ve payını siz girersiniz; böylece mevzuat değiştiğinde uygulamanın güncellenmesini beklemeniz gerekmez. Oranı doğru seçmek sizin sorumluluğunuzdadır.</p></div>
+        </details>
+        <details>
+          <summary>Verilerim dışarı gider mi?<span class="plus" aria-hidden="true"></span></summary>
+          <div class="answer"><p>Hayır. Hesaplar çevrimdışı yapılır; geçmiş ve dönem kayıtları bilgisayarınızda tutulur. İnternet yalnız güncelleme kontrolü için kullanılır ve Ayarlar'dan kapatılabilir.</p></div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<div class="alt-bar" role="region" aria-label="Hızlı iletişim"><a class="alt-bar__wa" href="https://wa.me/905462083854" rel="noopener">WhatsApp&#39;tan yazın</a><a class="alt-bar__ara" href="tel:+905462083854">Ara</a></div>
+
+
+<footer class="foot foot--duzen">
+  <div class="foot__ust">
+    <div class="foot__marka">
+      <a class="foot__logo" href="/"><img src="favicon.svg" alt="" width="28" height="28"> Muhasebe Paketi</a>
+      <p>Mali müşavir ofisleri için KDV, mizan, SGK ve ofis işlerini tek pakette toplayan masaüstü uygulamalar.</p>
+      <ul class="foot__iletisim">
+        <li><a href="mailto:info@muhasebepaketi.com.tr">info@muhasebepaketi.com.tr</a></li>
+        <li><a href="https://wa.me/905462083854" rel="noopener">WhatsApp · 0546 208 38 54</a></li>
+      </ul>
+    </div>
+    <nav class="foot__sutunlar" aria-label="Alt menü">
+      <div class="foot__sutun">
+        <h2>Uygulamalar</h2>
+        <ul>
+          <li><a class="link" href="kdv.html">KDV Çapraz Kontrol</a></li>
+          <li><a class="link" href="mizan.html">Luca Mizan</a></li>
+          <li><a class="link" href="sgk.html">SGK E-Kesinti</a></li>
+          <li><a class="link" href="kasa.html">Ofis Kasası</a></li>
+          <li><a class="link" href="radar.html">Mevzuat Radarı</a></li>
+          <li><a class="link" href="finansal-hesaplayici.html">Finansal Hesaplayıcı</a></li>
+        </ul>
+      </div>
+      <div class="foot__sutun">
+        <h2>Rehberler</h2>
+        <ul>
+          <li><a class="link" href="rehber-kdv-capraz-kontrol.html">KDV kontrol rehberi</a></li>
+          <li><a class="link" href="rehber-ba-bs-formu.html">Ba-Bs kaldırıldı mı?</a></li>
+          <li><a class="link" href="rehber-luca-mizan-kontrol.html">Luca mizan kontrolü rehberi</a></li>
+          <li><a class="link" href="rehber-mizan-cuzdan-mutabakat.html">Mizan mutabakatı rehberi</a></li>
+          <li><a class="link" href="rehber-sgk-takep-girisi.html">TAKEP giriş rehberi</a></li>
+          <li><a class="link" href="rehber-ofis-sifre-yonetimi.html">Şifre yönetimi rehberi</a></li>
+          <li><a class="link" href="rehber-mevzuat-radari.html">Mevzuat Radarı rehberi</a></li>
+          <li><a class="link" href="rehber-finansal-hesaplayici.html">Hesaplayıcı rehberi</a></li>
+          <li><a class="link" href="rehber-kasa-yedek.html">Kasa yedeği rehberi</a></li>
+        </ul>
+      </div>
+      <div class="foot__sutun">
+        <h2>Destek</h2>
+        <ul>
+          <li><a class="link" href="indir/">İndir</a></li>
+          <li><a class="link" href="sik-sorulanlar.html">Sık sorulanlar</a></li>
+          <li><a class="link" href="satin-al.html">Satın al</a></li>
+          <li><a class="link" href="/#fiyatlar">Fiyatlar</a></li>
+          <li><a class="link" href="https://lisans.muhasebepaketi.com.tr" rel="noopener">Lisansım</a></li>
+          <li><a class="link" href="/#iletisim">İletişim</a></li>
+        </ul>
+      </div>
+      <div class="foot__sutun">
+        <h2>Yasal</h2>
+        <ul>
+          <li><a class="link" href="kvkk.html">KVKK ve gizlilik</a></li>
+          <li><a class="link" href="mesafeli-satis.html">Mesafeli satış</a></li>
+          <li><a class="link" href="iade.html">İade</a></li>
+          <li><a class="link" href="lisans.html">Lisans sözleşmesi</a></li>
+        </ul>
+      </div>
+    </nav>
+  </div>
+  <div class="foot__alt">
+    <span class="muted">© 2026 Arda Ekiz · İzin verirseniz ziyaret sayısını ölçmek için Google Analytics kullanılır; reklam çerezi yoktur.</span>
+    <a class="link" href="/kvkk.html#cerez" data-cerez-tercih>Çerez tercihleri</a>
+    <a class="link foot__dil" href="index-en.html" lang="en">English</a>
+  </div>
+</footer>
+
+<script src="vendor/gsap.min.js" defer></script>
+<script src="vendor/ScrollTrigger.min.js" defer></script>
+<script src="scene.js" defer></script>
+<script src="app.js?v=20261212a" defer></script>
+<script src="ortak.js?v=20261212a" defer></script>
+<script src="/cerez.js?v=20261213a" defer></script>
+</body>
+</html>
