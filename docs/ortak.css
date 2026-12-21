@@ -359,3 +359,10 @@ main code { overflow-wrap: anywhere; }
   .cerez__dugmeler { flex: 1 1 100%; }
   .cerez__dugme { flex: 1 1 0; min-width: 0; }
 }
+
+/* dar ekranda kart olmayan tablolar (ör. Excel karşılaştırması) yana taşmasın */
+@media (max-width: 47.99em) {
+  .tarife__table:not(.tarife--kart .tarife__table) th,
+  .tarife__table:not(.tarife--kart .tarife__table) td { white-space: normal !important; padding-right: 0.6rem; }
+  .tarife__table:not(.tarife--kart .tarife__table) { font-size: 0.875rem; }
+}
