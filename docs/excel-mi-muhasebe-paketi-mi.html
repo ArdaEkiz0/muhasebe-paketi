@@ -41,7 +41,7 @@
    },
    "image": "https://muhasebepaketi.com.tr/og-image.png",
    "datePublished": "2026-12-20",
-   "dateModified": "2026-12-20"
+   "dateModified": "2026-12-22"
   },
   {
    "@type": "Organization",
@@ -89,7 +89,12 @@
 .iki-yol ol { margin: 0; padding-left: 1.2rem; display: grid; gap: 0.4rem; }
 .iki-yol__say { display: block; color: var(--muted); font-size: 0.875rem; margin-top: 0.85rem; }
 .fark { margin-top: 1rem; }
-@media (max-width: 47.99em) { .iki-yol { grid-template-columns: 1fr; } }
+@media (max-width: 47.99em) {
+  .iki-yol { grid-template-columns: 1fr; }
+  .kac-adim { table-layout: fixed; }
+  .kac-adim th, .kac-adim td { white-space: normal !important; overflow-wrap: break-word; }
+  .kac-adim thead th:first-child { width: 38%; }
+}
 </style>
 </head>
 <body>
@@ -134,7 +139,7 @@
   <section class="section wrap" id="ozet">
     <h2 class="head">Kısaca: kaç adım?</h2>
     <p>Excel kötü bir araç değil; küçük dosyada ve ayda bir yapılan işte yeter. Fark, aynı adımları her ay ve her mükellef için yeniden yapmanız gerektiğinde ortaya çıkar. Elle yoldaki adımlar sitedeki rehberlerimizde anlattığımız tipik yoldur.</p>
-    <table class="tarife__table">
+    <table class="tarife__table kac-adim">
       <thead><tr><th scope="col">İş</th><th scope="col" class="num">Excel ile, elle</th><th scope="col" class="num">Muhasebe Paketi ile</th></tr></thead>
       <tbody><tr><th scope="row">KDV kontrolü</th><td class="num">8 adım</td><td class="num">3 adım</td></tr><tr><th scope="row">Mizan denetimi</th><td class="num">5 adım</td><td class="num">3 adım</td></tr><tr><th scope="row">Tarımsal kesinti bildirimi</th><td class="num">6 adım, çoğu üretici başına tekrar</td><td class="num">3 adım</td></tr><tr><th scope="row">Müşteri şifreleri</th><td class="num">3 adım</td><td class="num">3 adım</td></tr><tr><th scope="row">Mevzuat takibi</th><td class="num">4 adım</td><td class="num">3 adım</td></tr><tr><th scope="row">Günlük hesaplar</th><td class="num">4 adım</td><td class="num">3 adım</td></tr></tbody>
     </table>
@@ -146,7 +151,7 @@
       <div><h3>Excel ile, elle</h3><ol><li>Faturaları tek listeye toplayın; XML ve PDF faturaları önce Excel'e geçirin.</li><li>Muavini muhasebe programından Excel'e aktarın.</li><li>Belge numarası sütununu iki tarafta aynı biçime getirin.</li><li>XLOOKUP ile her faturayı muavinde arayın.</li><li>Matrah ve KDV için ayrı fark sütunları açın.</li><li>Mükerrer kayıtları ayrıca arayın.</li><li>Kısmi düzeltme ve mahsup fişlerini elle ayıklayın.</li><li>Bulguları rapora yazın.</li></ol><span class="iki-yol__say">8 adım, her seferinde</span></div>
       <div class="iki-yol__biz"><h3>Muhasebe Paketi ile</h3><ol><li>Fatura klasörünü seçin (e-Fatura, e-Arşiv XML, PDF ya da Excel; alt klasörler dahil).</li><li>Muavin klasörünü seçin.</li><li>Kontrolü başlatın; her satır durumuyla gelir: eşleşti, tutar farkı, muavinde yok, faturalarda yok, mükerrer.</li></ol><span class="iki-yol__say">3 adım</span></div>
     </div>
-    <p class="fark"><b>Fark nerede?</b> Zaman eşleştirmede ve fark sütunlarında gider; satır sayısı arttıkça elle takip zorlaşır. Programda rapor (Excel, PDF, Ba/Bs) tek tıkla çıkar ve her kontrol bir öncekiyle karşılaştırılır.</p>
+    <p class="fark"><b>Fark nerede?</b> Zaman eşleştirmede ve fark sütunlarında gider; satır sayısı arttıkça elle takip zorlaşır. Programda rapor (Excel ve PDF) tek tıkla çıkar ve her kontrol bir öncekiyle karşılaştırılır.</p>
     <p><a class="link" href="kdv.html">Modülü incele</a> · <a class="link" href="rehber-kdv-capraz-kontrol.html">Elle yolun ayrıntısı</a></p>
   </section>
 
@@ -250,7 +255,7 @@
         <h2>Rehberler</h2>
         <ul>
           <li><a class="link" href="rehber-kdv-capraz-kontrol.html">KDV kontrol rehberi</a></li>
-          <li><a class="link" href="rehber-ba-bs-formu.html">Ba-Bs formu rehberi</a></li>
+          <li><a class="link" href="rehber-ba-bs-formu.html">Ba-Bs kaldırıldı mı?</a></li>
           <li><a class="link" href="rehber-luca-mizan-kontrol.html">Luca mizan kontrolü rehberi</a></li>
           <li><a class="link" href="rehber-mizan-cuzdan-mutabakat.html">Mizan mutabakatı rehberi</a></li>
           <li><a class="link" href="rehber-sgk-takep-girisi.html">TAKEP giriş rehberi</a></li>
