@@ -23,7 +23,13 @@
 - [Mizan – Cüzdan Mutabakatı Nasıl Yapılır? Adım Adım Rehber](https://muhasebepaketi.com.tr/rehber-mizan-cuzdan-mutabakat.html)
 - [Tarımsal Kesinti Bildirimi TAKEP'e Nasıl Girilir? Adım Adım Rehber](https://muhasebepaketi.com.tr/rehber-sgk-takep-girisi.html)
 - [Muhasebe Ofisinde Şifre Yönetimi: Ortak Excel'den Rol Bazlı Kasaya Nasıl Geçilir?](https://muhasebepaketi.com.tr/rehber-ofis-sifre-yonetimi.html)
+- [Mevzuat Radarı ile Günlük Mevzuat Takibi Nasıl Kurulur?](https://muhasebepaketi.com.tr/rehber-mevzuat-radari.html)
+- [KDV, Tevkifat ve Stopaj Hesabı Nasıl Yapılır? (Finansal Hesaplayıcı)](https://muhasebepaketi.com.tr/rehber-finansal-hesaplayici.html)
+- [Ofis Kasası Yedeği Nasıl Alınır? Ana Şifre Unutulursa Ne Olur?](https://muhasebepaketi.com.tr/rehber-kasa-yedek.html)
 - [Excel ile mi, Muhasebe Paketi ile mi? Aynı işin iki yolu](https://muhasebepaketi.com.tr/excel-mi-muhasebe-paketi-mi.html)
+
+## Sık sorulanlar
+- [Sık sorulanlar: kurulum uyarıları, lisans ve cihaz, fiyat, iade](https://muhasebepaketi.com.tr/sik-sorulanlar.html)
 
 ## Politika
 - [Lisans sözleşmesi](https://muhasebepaketi.com.tr/lisans.html)
