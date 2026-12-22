@@ -20,7 +20,7 @@
     return NaN;
   }
   function oranOku(s) {
-    s = String(s || '').trim().replace('%', '').replace(',', '.');
+    s = String(s || '').trim().replace(/%/g, '').replace(/,/g, '.');
     if (!/^\d+(\.\d+)?$/.test(s)) return NaN;
     return parseFloat(s);
   }
