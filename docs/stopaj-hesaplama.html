@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://*.google-analytics.com https://*.googletagmanager.com; font-src 'self'; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; media-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'"><meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stopaj Hesaplama: Brütten Net, Netten Brüt · Muhasebe Paketi</title>
+<meta name="description" content="Brüt tutardan stopajı ve neti, net tutardan brütü hesaplayın. Serbest meslek makbuzu için KDV ekleyin, tahsil edilecek toplamı görün. Tarayıcıda çalışır.">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="canonical" href="https://muhasebepaketi.com.tr/stopaj-hesaplama.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Muhasebe Paketi">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:url" content="https://muhasebepaketi.com.tr/stopaj-hesaplama.html">
+<meta property="og:title" content="Stopaj Hesaplama: Brütten Net, Netten Brüt · Muhasebe Paketi">
+<meta property="og:description" content="Brüt tutardan stopajı ve neti, net tutardan brütü hesaplayın. Serbest meslek makbuzu için KDV ekleyin, tahsil edilecek toplamı görün. Tarayıcıda çalışır.">
+<meta property="og:image" content="https://muhasebepaketi.com.tr/og-fh.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#2563eb">
+<link rel="preload" href="vendor/fonts/ClashGrotesk-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="vendor/fonts/ClashGrotesk-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css?v=20261117c">
+<link rel="stylesheet" href="ortak.css?v=20261222a">
+<link rel="stylesheet" href="hesapla.css?v=20261222a">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebApplication",
+   "@id": "https://muhasebepaketi.com.tr/stopaj-hesaplama.html#hesap",
+   "name": "Stopaj Hesaplama",
+   "url": "https://muhasebepaketi.com.tr/stopaj-hesaplama.html",
+   "description": "Brüt tutardan stopajı ve neti, net tutardan brütü hesaplayın. Serbest meslek makbuzu için KDV ekleyin, tahsil edilecek toplamı görün. Tarayıcıda çalışır.",
+   "applicationCategory": "FinanceApplication",
+   "operatingSystem": "Tarayıcı",
+   "inLanguage": "tr",
+   "isAccessibleForFree": true,
+   "publisher": {
+    "@id": "https://muhasebepaketi.com.tr/#kurulus"
+   }
+  },
+  {
+   "@type": "Organization",
+   "@id": "https://muhasebepaketi.com.tr/#kurulus",
+   "name": "Muhasebe Paketi",
+   "url": "https://muhasebepaketi.com.tr/"
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Netten brüte nasıl hesaplanır?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Neti (1 − oran ÷ 100) sayısına bölün. %20 stopajda neti 0,80'e bölersiniz; 8.000 TL net için brüt 10.000 TL olur."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Serbest meslek makbuzunda KDV neden brüt üzerinden?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "KDV, hizmet bedeli olan brüt ücret üzerinden hesaplanır; stopaj ise brütten düşülür. Bu yüzden tahsil edilecek tutar net ile KDV'nin toplamıdır."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Girdiğim tutarlar bir yere gönderiliyor mu?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Hayır. Hesap tarayıcınızda yapılır; sayfa tutarları sunucuya göndermez ve saklamaz."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+
+<body>
+
+<header class="h-top">
+  <nav class="nav wrap" aria-label="Ana menü">
+    <a class="nav__mark" href="/"><img src="favicon.svg" alt="Muhasebe Paketi" width="28" height="28"> Muhasebe Paketi</a>
+    <a class="h-top__wa" href="https://wa.me/905462083854?text=Merhaba%2C%20sitenizin%20%E2%80%9CStopaj%20hesaplama%E2%80%9D%20sayfas%C4%B1ndan%20yaz%C4%B1yorum." rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 18.8L4 20Z"/></svg><span>WhatsApp</span></a>
+    <button class="h-top__menu" type="button" aria-expanded="false" aria-controls="ana-menu" aria-label="Menüyü aç"><span aria-hidden="true">☰</span></button>
+    <div class="nav__links" id="ana-menu">
+      <a href="kdv.html">KDV</a>
+      <a href="mizan.html">Luca Mizan</a>
+      <a href="sgk.html">SGK</a>
+      <a href="kasa.html">Ofis Kasası</a>
+      <a href="radar.html">Mevzuat Radarı</a>
+      <a href="finansal-hesaplayici.html">Hesaplayıcı</a>
+      <a href="rehber.html">Rehber</a>
+      <a href="/#fiyatlar">Fiyatlar</a>
+      <a href="satin-al.html">Satın al</a>
+      <a href="https://lisans.muhasebepaketi.com.tr" rel="noopener">Lisansım</a>
+      <a href="index-en.html" lang="en">EN</a>
+      <a class="h-pill" href="indir/">İndir</a>
+    </div>
+  </nav>
+</header>
+
+<main id="ust">
+
+  <section class="hero">
+    <div class="hero__inner wrap">
+      <div class="hero__copy">
+        <h1 class="display lines"><span class="line"><span data-line style="--i:0">Stopaj hesaplama</span></span></h1>
+        <p class="lead" data-rise style="--i:2">Brütten neti ya da netten brütü bulun; serbest meslek makbuzu için KDV de ekleyin.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section wrap" id="hesapla" aria-label="Hesaplayıcı">
+    <form class="hesap" data-hesap="stopaj" novalidate>
+      <div class="hesap__giris">
+        <div class="hesap__alan"><label for="tutar">Tutar (TL)</label><input type="text" id="tutar" name="tutar" inputmode="decimal" autocomplete="off" placeholder="10.000,00" value="10.000"></div>
+        <fieldset class="hesap__alan"><legend>Elinizdeki tutar</legend><div class="hesap__yon"><label><input type="radio" name="yon" value="brut" checked> Brüt</label><label><input type="radio" name="yon" value="net"> Net</label></div></fieldset>
+        <div class="hesap__alan"><label for="oran">Stopaj oranı (%)</label><input type="text" id="oran" name="oran" inputmode="decimal" autocomplete="off" value="20"><div class="hesap__oranlar"><button type="button" data-oran="10" data-hedef="oran">%10</button><button type="button" data-oran="15" data-hedef="oran">%15</button><button type="button" data-oran="20" data-hedef="oran">%20</button></div></div>
+        <div class="hesap__alan"><label for="kdv">KDV oranı (%), serbest meslek makbuzu için, isteğe bağlı</label><input type="text" id="kdv" name="kdv" inputmode="decimal" autocomplete="off" placeholder="Boş bırakılabilir"><div class="hesap__oranlar"><button type="button" data-oran="20" data-hedef="kdv">%20</button></div></div>
+        <p class="hesap__ipucu">Stopaj oranı gelirin türüne göre değişir; geçerli oranı Gelir Vergisi Kanunu'nun 94. maddesi ve ilgili kararlardan teyit edin.</p>
+      </div>
+      <div class="hesap__sonuc" aria-live="polite">
+        <h2>Sonuç</h2>
+        <dl class="hesap__dokum" data-dokum></dl>
+        <p class="hesap__uyari" data-uyari hidden></p>
+        <button class="hesap__kopyala" type="button" data-kopyala disabled>Dökümü kopyala</button>
+      </div>
+    </form>
+    <noscript><p class="hesap__not">Hesaplayıcı için tarayıcınızda JavaScript açık olmalı.</p></noscript>
+    <p class="hesap__not">Sonuç bilgi amaçlıdır; oranı ve uygulamanın kapsamını işleminize göre mevzuattan teyit edin. Hazırlayan: Arda Ekiz · Güncelleme: <time datetime="2026-12-22">22 Aralık 2026</time></p>
+  </section>
+
+  <section class="section wrap" id="nasil">
+    <h2 class="head">Stopaj nasıl hesaplanır?</h2>
+    <p>Stopaj brüt tutar üzerinden kesilir. Ödemeyi yapan, kestiği tutarı muhtasar ve prim hizmet beyannamesiyle beyan eder; karşı tarafa net tutar ödenir. Sözleşmede net tutar kararlaştırıldıysa önce brüt bulunur.</p>
+    <div class="formul">
+      <p>Brütten: Stopaj = Brüt × Oran ÷ 100, Net = Brüt − Stopaj</p>
+      <p>Netten: Brüt = Net ÷ (1 − Oran ÷ 100), Stopaj = Brüt − Net</p>
+      <p>Serbest meslek makbuzu: KDV = Brüt × KDV oranı ÷ 100, Tahsil edilecek = Net + KDV</p>
+    </div>
+    <p><b>Örnek 1:</b> 10.000 TL brüt, %20 stopaj. Stopaj 2.000 TL, net 8.000 TL olur.</p>
+    <p><b>Örnek 2:</b> 8.000 TL net isteniyor, %20 stopaj. Brüt 8.000 ÷ 0,80 = 10.000 TL, stopaj 2.000 TL olur.</p>
+    <p><b>Örnek 3:</b> Serbest meslek makbuzu, 10.000 TL brüt, %20 stopaj, %20 KDV. Net 8.000 TL, KDV 2.000 TL; tahsil edilecek toplam 10.000 TL olur.</p>
+  </section>
+
+  <section class="section wrap" id="diger">
+    <h2 class="head">Diğer hesaplamalar</h2>
+    <ul class="hesap-diger"><li><a href="kdv-hesaplama.html"><b>KDV hesaplama</b><span>KDV dahil ve hariç tutar, matrah</span></a></li><li><a href="kdv-tevkifat-hesaplama.html"><b>KDV tevkifatı hesaplama</b><span>Tevkif edilen KDV ve satıcıya ödenecek tutar</span></a></li><li><a href="stopaj-hesaplama.html" aria-current="page"><b>Stopaj hesaplama</b><span>Brütten net, netten brüt, serbest meslek makbuzu</span></a></li></ul>
+  </section>
+
+  <section class="section wrap" id="uygulama">
+    <h2 class="head">Yirmi hesap, bilgisayarınızda</h2>
+    <p>Bu sayfadaki hesaplar <a class="link" href="finansal-hesaplayici.html">Finansal Hesaplayıcı</a>'dan alınmıştır. Masaüstü uygulamasında damga vergisi, gecikme faizi, kredi taksiti ve toplu hesaplama dahil yirmi mod, hesap geçmişi ve dönem özeti vardır. Uygulama kalıcı ücretsizdir, Windows 10 ve 11'de internet olmadan çalışır.</p>
+    <div class="hero__actions">
+      <a class="button" href="https://indir.muhasebepaketi.com.tr/Finansal-Hesaplayici-kurulum.exe" data-press>Finansal Hesaplayıcı'yı indir</a>
+      <a class="link" href="rehber-finansal-hesaplayici.html">Adım adım rehber</a>
+    </div>
+    <p class="hesap__not">KDV kayıtlarınızı faturalarla tek tek karşılaştırmak için <a class="link" href="kdv.html">KDV Çapraz Kontrol</a>'e bakın.</p>
+  </section>
+
+  <section class="section faq wrap" id="sss">
+    <div class="faq__grid">
+      <h2>Sık sorulanlar</h2>
+      <div class="faq__list">
+        <details>
+          <summary>Netten brüte nasıl hesaplanır?<span class="plus" aria-hidden="true"></span></summary>
+          <div class="answer"><p>Neti (1 − oran ÷ 100) sayısına bölün. %20 stopajda neti 0,80'e bölersiniz; 8.000 TL net için brüt 10.000 TL olur.</p></div>
+        </details>
+        <details>
+          <summary>Serbest meslek makbuzunda KDV neden brüt üzerinden?<span class="plus" aria-hidden="true"></span></summary>
+          <div class="answer"><p>KDV, hizmet bedeli olan brüt ücret üzerinden hesaplanır; stopaj ise brütten düşülür. Bu yüzden tahsil edilecek tutar net ile KDV'nin toplamıdır.</p></div>
+        </details>
+        <details>
+          <summary>Girdiğim tutarlar bir yere gönderiliyor mu?<span class="plus" aria-hidden="true"></span></summary>
+          <div class="answer"><p>Hayır. Hesap tarayıcınızda yapılır; sayfa tutarları sunucuya göndermez ve saklamaz.</p></div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<div class="alt-bar" role="region" aria-label="Hızlı iletişim"><a class="alt-bar__wa" href="https://wa.me/905462083854?text=Merhaba%2C%20sitenizin%20%E2%80%9CStopaj%20hesaplama%E2%80%9D%20sayfas%C4%B1ndan%20yaz%C4%B1yorum." rel="noopener">WhatsApp&#39;tan yazın</a><a class="alt-bar__ara" href="tel:+905462083854">Ara</a></div>
+
+
+<footer class="foot foot--duzen">
+  <div class="foot__ust">
+    <div class="foot__marka">
+      <a class="foot__logo" href="/"><img src="favicon.svg" alt="" width="28" height="28"> Muhasebe Paketi</a>
+      <p>Mali müşavir ofisleri için KDV, mizan, SGK ve ofis işlerini tek pakette toplayan masaüstü uygulamalar.</p>
+      <ul class="foot__iletisim">
+        <li><a href="mailto:info@muhasebepaketi.com.tr">info@muhasebepaketi.com.tr</a></li>
+        <li><a href="https://wa.me/905462083854?text=Merhaba%2C%20sitenizin%20%E2%80%9CStopaj%20hesaplama%E2%80%9D%20sayfas%C4%B1ndan%20yaz%C4%B1yorum." rel="noopener">WhatsApp · 0546 208 38 54</a></li>
+      </ul>
+    </div>
+    <nav class="foot__sutunlar" aria-label="Alt menü">
+      <div class="foot__sutun">
+        <h2>Uygulamalar</h2>
+        <ul>
+          <li><a class="link" href="kdv.html">KDV Çapraz Kontrol</a></li>
+          <li><a class="link" href="mizan.html">Luca Mizan</a></li>
+          <li><a class="link" href="sgk.html">SGK E-Kesinti</a></li>
+          <li><a class="link" href="kasa.html">Ofis Kasası</a></li>
+          <li><a class="link" href="radar.html">Mevzuat Radarı</a></li>
+          <li><a class="link" href="finansal-hesaplayici.html">Finansal Hesaplayıcı</a></li>
+        </ul>
+      </div>
+      <div class="foot__sutun">
+        <h2>Rehberler</h2>
+        <ul>
+          <li><a class="link" href="rehber-kdv-capraz-kontrol.html">KDV kontrol rehberi</a></li>
+          <li><a class="link" href="rehber-ba-bs-formu.html">Ba-Bs kaldırıldı mı?</a></li>
+          <li><a class="link" href="rehber-luca-mizan-kontrol.html">Luca mizan kontrolü rehberi</a></li>
+          <li><a class="link" href="rehber-mizan-cuzdan-mutabakat.html">Mizan mutabakatı rehberi</a></li>
+          <li><a class="link" href="rehber-sgk-takep-girisi.html">TAKEP giriş rehberi</a></li>
+          <li><a class="link" href="rehber-ofis-sifre-yonetimi.html">Şifre yönetimi rehberi</a></li>
+          <li><a class="link" href="rehber-mevzuat-radari.html">Mevzuat Radarı rehberi</a></li>
+          <li><a class="link" href="rehber-finansal-hesaplayici.html">Hesaplayıcı rehberi</a></li>
+          <li><a class="link" href="rehber-kasa-yedek.html">Kasa yedeği rehberi</a></li>
+          <li><a class="link" href="kdv-hesaplama.html">KDV ve stopaj hesaplama</a></li>
+        </ul>
+      </div>
+      <div class="foot__sutun">
+        <h2>Destek</h2>
+        <ul>
+          <li><a class="link" href="indir/">İndir</a></li>
+          <li><a class="link" href="sik-sorulanlar.html">Sık sorulanlar</a></li>
+          <li><a class="link" href="satin-al.html">Satın al</a></li>
+          <li><a class="link" href="/#fiyatlar">Fiyatlar</a></li>
+          <li><a class="link" href="https://lisans.muhasebepaketi.com.tr" rel="noopener">Lisansım</a></li>
+          <li><a class="link" href="/#iletisim">İletişim</a></li>
+        </ul>
+      </div>
+      <div class="foot__sutun">
+        <h2>Yasal</h2>
+        <ul>
+          <li><a class="link" href="kvkk.html">KVKK ve gizlilik</a></li>
+          <li><a class="link" href="mesafeli-satis.html">Mesafeli satış</a></li>
+          <li><a class="link" href="iade.html">İade</a></li>
+          <li><a class="link" href="lisans.html">Lisans sözleşmesi</a></li>
+        </ul>
+      </div>
+    </nav>
+  </div>
+  <div class="foot__alt">
+    <span class="muted">© 2026 Arda Ekiz · İzin verirseniz ziyaret sayısını ölçmek için Google Analytics kullanılır; reklam çerezi yoktur.</span>
+    <a class="link" href="/kvkk.html#cerez" data-cerez-tercih>Çerez tercihleri</a>
+    <a class="link foot__dil" href="index-en.html" lang="en">English</a>
+  </div>
+</footer>
+
+<script src="vendor/gsap.min.js" defer></script>
+<script src="vendor/ScrollTrigger.min.js" defer></script>
+<script src="scene.js" defer></script>
+<script src="app.js?v=20261212a" defer></script>
+<script src="ortak.js?v=20261212a" defer></script>
+<script src="hesapla.js?v=20261222a" defer></script>
+<script src="/cerez.js?v=20261213a" defer></script>
+</body>
+</html>

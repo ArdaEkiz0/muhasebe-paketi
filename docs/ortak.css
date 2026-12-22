@@ -53,7 +53,7 @@ html:has(.h-top) { scroll-padding-top: 80px; }
   .h-top .nav__links .h-pill { display: none !important; }
   html:not(.js) .h-top .h-top__menu { display: none; }
 }
-@media (max-width: 22em) { .h-top .h-top__wa span { display: none; } }
+@media (max-width: 24em) { .h-top .h-top__wa { padding: 0 0.8rem; } .h-top .h-top__wa span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; } } /* 360-384 px: logo + WhatsApp + menü tek satıra sığsın */
 
 /* ---------- telefon: alt çubuk (WhatsApp + Ara) ---------- */
 .alt-bar { display: none; }

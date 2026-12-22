@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://muhasebepaketi.com.tr/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://muhasebepaketi.com.tr/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://muhasebepaketi.com.tr/index-en.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://muhasebepaketi.com.tr/"/>
@@ -209,7 +209,7 @@
   </url>
   <url>
     <loc>https://muhasebepaketi.com.tr/finansal-hesaplayici.html</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://muhasebepaketi.com.tr/finansal-hesaplayici.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://muhasebepaketi.com.tr/finansal-hesaplayici-en.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://muhasebepaketi.com.tr/finansal-hesaplayici.html"/>
@@ -266,7 +266,7 @@
   </url>
   <url>
     <loc>https://muhasebepaketi.com.tr/rehber-finansal-hesaplayici.html</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -302,6 +302,24 @@
   </url>
   <url>
     <loc>https://muhasebepaketi.com.tr/excel-mi-muhasebe-paketi-mi.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://muhasebepaketi.com.tr/kdv-hesaplama.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://muhasebepaketi.com.tr/kdv-tevkifat-hesaplama.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://muhasebepaketi.com.tr/stopaj-hesaplama.html</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
