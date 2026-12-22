@@ -424,7 +424,7 @@
 
 /* ---------- duyarlı ---------- */
 @media (max-width: 64em) {
-  .h-hero__grid { grid-template-columns: 1fr; }
+  .h-hero__grid { grid-template-columns: minmax(0, 1fr); } /* 1fr pencerenin en dar genişliğine uzayıp 360 px telefonda taşıyordu */
   .h-window.hero__launch { transform: none; }
   .h-float--a { left: 0.5rem; bottom: -1.2rem; }
   .h-float--b { right: 0.5rem; }

@@ -38,6 +38,9 @@
 - [Mesafeli satış sözleşmesi](https://muhasebepaketi.com.tr/mesafeli-satis.html)
 
 ## Hesap araçları
+- [KDV hesaplama](https://muhasebepaketi.com.tr/kdv-hesaplama.html): KDV dahil/hariç tutar, matrah ve KDV; tarayıcıda çalışır.
+- [KDV tevkifatı hesaplama](https://muhasebepaketi.com.tr/kdv-tevkifat-hesaplama.html): tevkif edilen KDV ve satıcıya ödenecek tutar; tarayıcıda çalışır.
+- [Stopaj hesaplama](https://muhasebepaketi.com.tr/stopaj-hesaplama.html): brütten net, netten brüt, serbest meslek makbuzu; tarayıcıda çalışır.
 - [Finansal Hesaplayıcı (kalıcı ücretsiz)](https://muhasebepaketi.com.tr/finansal-hesaplayici.html): 20 mali hesaplama modu; çevrimdışı çalışır, veri cihazda kalır.
 
 ## İletişim
