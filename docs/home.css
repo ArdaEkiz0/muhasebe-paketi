@@ -254,7 +254,9 @@
 .h-ic svg { width: 26px; height: 26px; }
 .h-price { font-weight: 600; font-size: 1.05rem; font-variant-numeric: tabular-nums; padding: 0.35rem 0.75rem; border-radius: 999px; background: #eef2fb; color: var(--ink); }
 .h-price small { font-weight: 400; color: var(--muted); font-size: 0.8rem; margin-left: 2px; }
-.h-go { margin-top: auto; padding-top: 1.2rem; font-weight: 500; color: var(--blue); }
+.h-tile__alt { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.6rem 1rem; margin-top: auto; padding-top: 1.2rem; }
+.h-go { font-weight: 500; color: var(--blue); }
+.h-tile > .h-go { margin-top: auto; padding-top: 1.2rem; } /* fiyatsız kartlar (rehber) */
 .h-go span { display: inline-block; transition: transform 200ms var(--ease-out); }
 .h-shot {
   display: block; margin: 1.4rem calc(-1 * clamp(1.4rem, 2.4vw, 2rem)) 0 0;
@@ -271,7 +273,8 @@
 .h-tile--big { grid-column: span 4; grid-row: span 2; background: linear-gradient(165deg, #ffffff 40%, #eaf1ff); }
 .h-tile--big h3 { font-size: clamp(2rem, 3.2vw, 2.9rem); }
 .h-tile--big .h-shot { margin-top: auto; }
-.h-tile--big .h-go { margin-top: 0; }
+.h-tile--big .h-tile__alt, .h-tile--big > .h-go { margin-top: 0; }
+.h-tile--big .h-price { background: #fff; } /* açık mavi zeminde kaybolmasın */
 .h-tile--big .h-shot { margin-bottom: 0; }
 .h-tile--mizan, .h-tile--sgk { grid-column: span 2; }
 .h-tile--mizan .h-shot, .h-tile--sgk .h-shot { max-height: 150px; }
@@ -360,6 +363,8 @@
 .h-deal__price span, .h-office__price span { font-size: clamp(3.4rem, 7vw, 5.5rem); font-weight: 600; letter-spacing: -0.045em; line-height: 1; margin-right: 0.3rem; }
 .h-office__price span { font-size: clamp(2.8rem, 5vw, 4rem); }
 .h-deal__ref { color: #dbe7ff; font-size: 0.95rem; margin-top: 0.4rem; }
+.h-deal__kisi { margin-top: 0.9rem; font-size: 1.05rem; }
+.h-deal__kisi b { font-weight: 600; }
 .h-checks { list-style: none; padding: 0; margin: 1.5rem 0 0; display: grid; gap: 0.6rem; }
 .h-checks li { display: flex; gap: 0.6rem; align-items: baseline; }
 .h-checks li::before { content: "✓"; display: inline-grid; place-items: center; flex: none; width: 1.3rem; height: 1.3rem; border-radius: 50%; background: rgba(255,255,255,0.2); font-size: 0.75rem; }
