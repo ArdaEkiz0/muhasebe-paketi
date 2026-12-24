@@ -32,7 +32,8 @@ function sunucu() {
 const SAYFALAR = ['index.html', 'index-en.html', 'satin-al.html', 'kdv.html', 'hakkimizda.html', 'hakkimizda-en.html', 'gorusme.html', 'gorusme-en.html', 'demo.html',
   'maas-hesaplama.html', 'isveren-maliyeti-hesaplama.html', 'gelir-vergisi-hesaplama.html', 'vergi-takvimi.html', 'kdv-hesaplama.html',
   'destek.html', 'destek-en.html', 'guvenlik.html', 'guvenlik-en.html', 'mevzuat-gundemi.html', 'excelden-gecis.html',
-  'luca-kullanan-ofisler.html', 'tarim-bolgesi-muhasebe-ofisleri.html'];
+  'luca-kullanan-ofisler.html', 'tarim-bolgesi-muhasebe-ofisleri.html',
+  'bayilik.html', 'bayilik-en.html', 'egitim.html', 'egitim-en.html'];
 
 test('tarayıcı', { skip: !pw && 'playwright yok' }, async (t) => {
   const srv = await sunucu();
@@ -194,11 +195,13 @@ test('tarayıcı', { skip: !pw && 'playwright yok' }, async (t) => {
       const bag = await p.locator('.yardim__panel a').allInnerTexts();
       assert.deepEqual(bag, ["WhatsApp'tan yazın", 'Arayın: 0546 208 38 54', 'Görüşme planlayın', 'Destek merkezi']);
       assert.match(decodeURIComponent(await p.locator('.yardim__bag--wa').getAttribute('href')), /“Destek” sayfasından/);
+      assert.equal(await p.locator('.yardim__saat').innerText(), 'Hafta içi 09:00-18:00');
       await p.keyboard.press('Escape');
       assert.ok(await p.locator('.yardim__panel').isHidden());
       await p.goto(kok + 'index-en.html');
       await p.click('.yardim__dugme');
       assert.deepEqual(await p.locator('.yardim__panel a').allInnerTexts(), ['Write on WhatsApp', 'Call 0546 208 38 54', 'Book a call', 'Help centre']);
+      assert.match(await p.locator('.yardim__saat').innerText(), /^Weekdays/);
       await b.close();
       const bt = await baglam({ viewport: { width: 360, height: 740 }, deviceScaleFactor: 1 });
       const pt = await bt.newPage();

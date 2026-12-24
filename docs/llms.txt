@@ -51,6 +51,8 @@
 - [Görüşme planlama](https://muhasebepaketi.com.tr/gorusme.html): gün ve saat seçilir, istek WhatsApp veya e-postayla iletilir; 3 soruluk uygulama önerisi testi.
 - [Etkileşimli KDV demosu](https://muhasebepaketi.com.tr/demo.html): kurulumsuz, 8 adım.
 - [Destek merkezi](https://muhasebepaketi.com.tr/destek.html): kurulum adımları, Windows uyarısı, lisans ve bilgisayar değişimi, kullanım videoları, rehberler.
+- [Online eğitim](https://muhasebepaketi.com.tr/egitim.html): her ay bir akşam ücretsiz canlı eğitim (Google Meet), kayıt WhatsApp’tan.
+- [Bayilik](https://muhasebepaketi.com.tr/bayilik.html): yazılım bayileri, eğitim firmaları ve oda temsilcileri için satış başına komisyonlu iş ortaklığı.
 - [Güvenlik](https://muhasebepaketi.com.tr/guvenlik.html): veriler bilgisayarda kalır, Ofis Kasası AES-256-GCM, güncellemeler Ed25519 imza + SHA-256 ile doğrulanır, SBOM; kod imzalama sertifikası henüz yok.
 - [Mevzuat gündemi](https://muhasebepaketi.com.tr/mevzuat-gundemi.html): Resmî Gazete'de vergi, SGK, beyanname, e-belge ve muhasebeyle ilgili maddeler (Mevzuat Radarı ile seçilir).
 - [Excel'den geçiş](https://muhasebepaketi.com.tr/excelden-gecis.html): mevcut fatura, muavin, kesinti ve şifre listeleriyle başlangıç.
