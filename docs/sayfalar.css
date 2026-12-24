@@ -316,3 +316,12 @@ tr.is-siradaki td:first-child { box-shadow: inset 3px 0 0 var(--accent); }
 .mg-baslik:hover { color: var(--accent-deep); text-decoration: underline; }
 .mg-not { margin: 0.4rem 0 0; color: var(--muted); }
 .mg-dipnot { margin-top: 1.5rem; font-size: var(--step-small); color: var(--muted); }
+
+/* destek: çalışma saati satırı (koyu hero) */
+.ds-saat { margin-top: 1.1rem; font-size: .95rem; color: rgba(255,255,255,.72); }
+
+/* eğitim: tarih/saat/yer bilgi kutusu */
+.eg-bilgi { display: grid; grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr)); gap: .75rem; margin: 1.5rem 0 1rem; }
+.eg-bilgi > div { border: 1px solid var(--line, #e5e7eb); border-radius: 12px; padding: 1rem 1.1rem; background: #fff; }
+.eg-bilgi dt { font-size: .8rem; text-transform: uppercase; letter-spacing: .06em; color: var(--muted, #6b7280); margin-bottom: .3rem; }
+.eg-bilgi dd { margin: 0; font-weight: 600; }

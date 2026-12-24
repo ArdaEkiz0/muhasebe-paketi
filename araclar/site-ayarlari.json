@@ -1,0 +1,9 @@
+{
+  "_aciklama": "Sitede birden çok sayfada geçen değerler. Değiştirip `node araclar/ayarlari-uygula.js` çalıştırın; sayfalardaki <span data-ayar=\"…\"> içerikleri ve ortak.js'teki SAAT güncellenir.",
+  "saat": { "tr": "Hafta içi 09:00-18:00", "en": "Weekdays 09:00-18:00 (Turkey time)" },
+  "bayi_komisyon": { "tr": "%20", "en": "20%" },
+  "egitim_gun": { "tr": "Her ayın ilk salısı", "en": "First Tuesday of every month" },
+  "egitim_saat": { "tr": "20:00", "en": "20:00 (Turkey time)" },
+  "egitim_platform": { "tr": "Google Meet", "en": "Google Meet" },
+  "egitim_konu": { "tr": "KDV çapraz kontrol", "en": "KDV cross-check" }
+}

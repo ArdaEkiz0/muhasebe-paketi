@@ -26,8 +26,9 @@
   /* ---------- masaüstü: köşedeki yardım düğmesi ----------
      Telefonda alt çubuk (WhatsApp + Ara) var; masaüstünde aynı bağlantılar
      köşedeki "Yardım" düğmesinin panelinde. WhatsApp metni sayfanın alt
-     çubuğundan alınır (sayfaya özel). Çalışma saati SAAT boşsa yazılmaz. */
-  var SAAT = en ? '' : '';
+     çubuğundan alınır (sayfaya özel). Çalışma saati SAAT boşsa yazılmaz; değeri
+     araclar/site-ayarlari.json'dan ayarlari-uygula.js yazar. */
+  var SAAT = en ? 'Weekdays 09:00-18:00 (Turkey time)' : 'Hafta içi 09:00-18:00'; /* ayar:saat */
   var altBar = document.querySelector('.alt-bar');
   if (altBar && !document.querySelector('.yardim')) {
     var waA = altBar.querySelector('.alt-bar__wa');

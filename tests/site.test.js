@@ -115,7 +115,8 @@ test('yeni sayfalar: sürüm etiketi yok, WhatsApp metni sayfaya özel, ortak me
     'hakkimizda-en.html': 'About us', 'gorusme-en.html': 'Book a call',
     'destek.html': 'Destek', 'destek-en.html': 'Help centre', 'guvenlik.html': 'Güvenlik', 'guvenlik-en.html': 'Security',
     'mevzuat-gundemi.html': 'Mevzuat gündemi', 'excelden-gecis.html': 'Excel’den geçiş',
-    'luca-kullanan-ofisler.html': 'Luca kullanan ofisler', 'tarim-bolgesi-muhasebe-ofisleri.html': 'Tarım bölgesindeki ofisler'
+    'luca-kullanan-ofisler.html': 'Luca kullanan ofisler', 'tarim-bolgesi-muhasebe-ofisleri.html': 'Tarım bölgesindeki ofisler',
+    'bayilik.html': 'Bayilik', 'bayilik-en.html': 'Reseller programme', 'egitim.html': 'Online eğitim', 'egitim-en.html': 'Online training'
   };
   for (const [p, etiket] of Object.entries(YENI)) {
     const s = oku(p);
