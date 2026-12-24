@@ -30,7 +30,9 @@ function sunucu() {
 }
 
 const SAYFALAR = ['index.html', 'index-en.html', 'satin-al.html', 'kdv.html', 'hakkimizda.html', 'hakkimizda-en.html', 'gorusme.html', 'gorusme-en.html', 'demo.html',
-  'maas-hesaplama.html', 'isveren-maliyeti-hesaplama.html', 'gelir-vergisi-hesaplama.html', 'vergi-takvimi.html', 'kdv-hesaplama.html'];
+  'maas-hesaplama.html', 'isveren-maliyeti-hesaplama.html', 'gelir-vergisi-hesaplama.html', 'vergi-takvimi.html', 'kdv-hesaplama.html',
+  'destek.html', 'destek-en.html', 'guvenlik.html', 'guvenlik-en.html', 'mevzuat-gundemi.html', 'excelden-gecis.html',
+  'luca-kullanan-ofisler.html', 'tarim-bolgesi-muhasebe-ofisleri.html'];
 
 test('tarayıcı', { skip: !pw && 'playwright yok' }, async (t) => {
   const srv = await sunucu();
@@ -178,6 +180,44 @@ test('tarayıcı', { skip: !pw && 'playwright yok' }, async (t) => {
       // Ocak 2027'deki ilk satır sıradaki (tüm tablo 2027'de)
       assert.equal(await p.locator('tr.is-siradaki').count(), 1);
       assert.equal(await p.locator('tr.is-siradaki').getAttribute('data-son'), '2027-01-11');
+    });
+
+    await t.test('yardım düğmesi: masaüstünde açılır, sayfaya özel WhatsApp; telefonda yok', async () => {
+      const b = await baglam({ viewport: { width: 1280, height: 800 }, deviceScaleFactor: 1 });
+      const p = await b.newPage();
+      await p.goto(kok + 'destek.html');
+      const dugme = p.locator('.yardim__dugme');
+      assert.ok(await dugme.isVisible());
+      assert.equal(await dugme.getAttribute('aria-expanded'), 'false');
+      await dugme.click();
+      assert.equal(await dugme.getAttribute('aria-expanded'), 'true');
+      const bag = await p.locator('.yardim__panel a').allInnerTexts();
+      assert.deepEqual(bag, ["WhatsApp'tan yazın", 'Arayın: 0546 208 38 54', 'Görüşme planlayın', 'Destek merkezi']);
+      assert.match(decodeURIComponent(await p.locator('.yardim__bag--wa').getAttribute('href')), /“Destek” sayfasından/);
+      await p.keyboard.press('Escape');
+      assert.ok(await p.locator('.yardim__panel').isHidden());
+      await p.goto(kok + 'index-en.html');
+      await p.click('.yardim__dugme');
+      assert.deepEqual(await p.locator('.yardim__panel a').allInnerTexts(), ['Write on WhatsApp', 'Call 0546 208 38 54', 'Book a call', 'Help centre']);
+      await b.close();
+      const bt = await baglam({ viewport: { width: 360, height: 740 }, deviceScaleFactor: 1 });
+      const pt = await bt.newPage();
+      await pt.goto(kok + 'destek.html');
+      assert.ok(await pt.locator('.yardim__dugme').isHidden());
+      assert.ok(await pt.locator('.alt-bar').isVisible());
+      await bt.close();
+    });
+
+    await t.test('mevzuat gündemi: tarihli maddeler resmî metne bağlanır', async () => {
+      const b = await baglam({ viewport: { width: 1280, height: 800 }, deviceScaleFactor: 1 });
+      const p = await b.newPage();
+      await p.goto(kok + 'mevzuat-gundemi.html');
+      const n = await p.locator('.mg-liste li').count();
+      assert.ok(n >= 1, 'madde yok');
+      const hrefler = await p.locator('.mg-baslik').evaluateAll((a) => a.map((x) => x.getAttribute('href')));
+      assert.ok(hrefler.every((h) => h.startsWith('https://www.resmigazete.gov.tr/eskiler/')), hrefler.join(' '));
+      assert.match(await p.locator('[data-gundem-tarih]').innerText(), /\d+ [A-ZÇĞİÖŞÜ][a-zçğıöşü]+ \d{4}/);
+      await b.close();
     });
     await b.close();
   } finally {

@@ -50,6 +50,11 @@
 ## İletişim
 - [Görüşme planlama](https://muhasebepaketi.com.tr/gorusme.html): gün ve saat seçilir, istek WhatsApp veya e-postayla iletilir; 3 soruluk uygulama önerisi testi.
 - [Etkileşimli KDV demosu](https://muhasebepaketi.com.tr/demo.html): kurulumsuz, 8 adım.
+- [Destek merkezi](https://muhasebepaketi.com.tr/destek.html): kurulum adımları, Windows uyarısı, lisans ve bilgisayar değişimi, kullanım videoları, rehberler.
+- [Güvenlik](https://muhasebepaketi.com.tr/guvenlik.html): veriler bilgisayarda kalır, Ofis Kasası AES-256-GCM, güncellemeler Ed25519 imza + SHA-256 ile doğrulanır, SBOM; kod imzalama sertifikası henüz yok.
+- [Mevzuat gündemi](https://muhasebepaketi.com.tr/mevzuat-gundemi.html): Resmî Gazete'de vergi, SGK, beyanname, e-belge ve muhasebeyle ilgili maddeler (Mevzuat Radarı ile seçilir).
+- [Excel'den geçiş](https://muhasebepaketi.com.tr/excelden-gecis.html): mevcut fatura, muavin, kesinti ve şifre listeleriyle başlangıç.
+- [Luca kullanan ofisler](https://muhasebepaketi.com.tr/luca-kullanan-ofisler.html) ve [tarım bölgesindeki ofisler](https://muhasebepaketi.com.tr/tarim-bolgesi-muhasebe-ofisleri.html) için önerilen uygulamalar.
 - [Hakkımızda](https://muhasebepaketi.com.tr/hakkimizda.html): kurucu Arda Mehmet Ekiz, Nazilli / Aydın.
 - Tavsiye indirimi: öneriyle gelen ofis ilk alımında, öneren ofis bir sonraki yenilemesinde %10 indirim alır.
 - E-posta: info@muhasebepaketi.com.tr

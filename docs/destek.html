@@ -1,0 +1,383 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://*.google-analytics.com https://*.googletagmanager.com; font-src 'self'; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; media-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'"><meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Destek Merkezi: Kurulum, Lisans, Videolar · Muhasebe Paketi</title>
+<meta name="description" content="Muhasebe Paketi destek merkezi: kurulum adımları, Windows uyarısı, lisans ve bilgisayar değişimi, kullanım videoları, rehberler ve sık sorunlar.">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="canonical" href="https://muhasebepaketi.com.tr/destek.html">
+<link rel="alternate" hreflang="tr" href="https://muhasebepaketi.com.tr/destek.html">
+<link rel="alternate" hreflang="en" href="https://muhasebepaketi.com.tr/destek-en.html">
+<link rel="alternate" hreflang="x-default" href="https://muhasebepaketi.com.tr/destek.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Muhasebe Paketi">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:url" content="https://muhasebepaketi.com.tr/destek.html">
+<meta property="og:title" content="Destek Merkezi: Kurulum, Lisans, Videolar · Muhasebe Paketi">
+<meta property="og:description" content="Muhasebe Paketi destek merkezi: kurulum adımları, Windows uyarısı, lisans ve bilgisayar değişimi, kullanım videoları, rehberler ve sık sorunlar.">
+<meta property="og:image" content="https://muhasebepaketi.com.tr/og-image-v8.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#2563eb">
+<link rel="preload" href="vendor/fonts/ClashGrotesk-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="vendor/fonts/ClashGrotesk-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css?v=20261117c">
+<link rel="stylesheet" href="ortak.css?v=20261224b">
+<link rel="stylesheet" href="sayfalar.css?v=20261224c">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebPage",
+   "url": "https://muhasebepaketi.com.tr/destek.html",
+   "name": "Destek merkezi",
+   "inLanguage": "tr",
+   "publisher": {
+    "@id": "https://muhasebepaketi.com.tr/#kurulus"
+   }
+  },
+  {
+   "@type": "Organization",
+   "@id": "https://muhasebepaketi.com.tr/#kurulus",
+   "name": "Muhasebe Paketi",
+   "url": "https://muhasebepaketi.com.tr/"
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Kurulum için yönetici izni gerekir mi?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Hayır. Kurulum, kullanıcı klasörüne yapılır ve yönetici izni istemez."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Hep internet bağlantısı gerekir mi?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Hayır. İnternet yalnız lisans doğrulaması ve güncelleme için gerekir; hesaplamalar ve karşılaştırmalar bilgisayarınızda çalışır. Mevzuat Radarı ise haber ve duyuruları indirmek için internete ihtiyaç duyar; çevrimdışıyken daha önce açılmış günleri gösterir."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Güncellemeler güvenli mi?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Uygulamalar güncellemeyi kendi içinden kontrol eder. İndirilen dosya kurulmadan önce imzası ve SHA-256 özeti doğrulanır; doğrulama geçmezse kurulum başlamaz."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Programı nasıl kaldırırım?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Denetim Masası'ndaki Programlar ve Özellikler bölümünden Muhasebe Paketi'ni kaldırın. Bilgisayarınızdaki fatura, muavin ve rapor dosyalarınıza dokunulmaz."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Faturalarım ve mükellef bilgilerim dışarı gider mi?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Hayır. Fatura, muavin, mizan gibi dosyalarınız bilgisayarınızda işlenir. Lisansı doğrulamak için yalnızca cihaz kodu ve teknik bilgiler sunucuya gönderilir; ayrıntısı KVKK aydınlatma metnindedir."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Paket anahtarı hangi uygulamaları açar?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Altı uygulamalık paket anahtarı KDV Çapraz Kontrol, Luca Mizan, SGK E-Kesinti, Ofis Kasası ve Mevzuat Radarı'nı açar; Finansal Hesaplayıcı pakete hediyedir ve zaten ücretsizdir. İsterseniz uygulamaları tek tek de alabilirsiniz."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+
+<body>
+
+<header class="h-top">
+  <nav class="nav wrap" aria-label="Ana menü">
+    <a class="nav__mark" href="/"><img src="favicon.svg" alt="Muhasebe Paketi" width="28" height="28"> Muhasebe Paketi</a>
+    <a class="h-top__wa" href="https://wa.me/905462083854?text=Merhaba%2C%20sitenizin%20%E2%80%9CDestek%E2%80%9D%20sayfas%C4%B1ndan%20yaz%C4%B1yorum." rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 18.8L4 20Z"/></svg><span>WhatsApp</span></a>
+    <button class="h-top__menu" type="button" aria-expanded="false" aria-controls="ana-menu" aria-label="Menüyü aç"><span aria-hidden="true">☰</span></button>
+    <div class="nav__links" id="ana-menu">
+      <a href="kdv.html">KDV</a>
+      <a href="mizan.html">Luca Mizan</a>
+      <a href="sgk.html">SGK</a>
+      <a href="kasa.html">Ofis Kasası</a>
+      <a href="radar.html">Mevzuat Radarı</a>
+      <a href="finansal-hesaplayici.html">Hesaplayıcı</a>
+      <a href="rehber.html">Rehber</a>
+      <a href="/#fiyatlar">Fiyatlar</a>
+      <a href="satin-al.html">Satın al</a>
+      <a href="https://lisans.muhasebepaketi.com.tr" rel="noopener">Lisansım</a>
+      <a href="destek-en.html" lang="en">EN</a>
+      <a class="h-pill" href="indir/">İndir</a>
+    </div>
+  </nav>
+</header>
+
+<main id="ust">
+
+  <section class="sy-hero sy-hero--kisa">
+    <div class="wrap sy-hero__ic">
+      <p class="sy-kicker">Destek merkezi</p>
+      <h1 class="sy-h1">Nasıl yardımcı<br><em>olalım?</em></h1>
+      <p class="sy-lead">Kurulum, lisans, videolar ve rehberler bu sayfada. Bulamadığınızı WhatsApp'tan yazın, programı yazan kişi cevap verir.</p>
+      <div class="hero__actions">
+        <a class="button" href="https://wa.me/905462083854?text=Merhaba%2C%20sitenizin%20%E2%80%9CDestek%E2%80%9D%20sayfas%C4%B1ndan%20yaz%C4%B1yorum." rel="noopener" data-press>WhatsApp'tan yazın</a>
+        <a class="link sy-link-acik" href="gorusme.html">Görüşme planlayın →</a>
+      </div>
+      <!-- SAAT -->
+    </div>
+  </section>
+
+  <section class="section wrap">
+    <nav class="ds-konular" aria-label="Destek konuları">
+      <a href="#kurulum"><img src="ikon/kdv.png" alt="" width="40" height="40"><b>Kurulum</b><small>İndirme, Windows uyarısı, antivirüs</small></a>
+      <a href="#lisans"><img src="ikon/kasa.png" alt="" width="40" height="40"><b>Lisans ve cihaz</b><small>Ürün anahtarı, bilgisayar değişimi</small></a>
+      <a href="#videolar"><img src="ikon/radar.png" alt="" width="40" height="40"><b>Kullanım videoları</b><small>Her uygulama 1 dakikada</small></a>
+      <a href="#rehberler"><img src="ikon/luca.png" alt="" width="40" height="40"><b>Rehberler</b><small>Adım adım anlatımlar</small></a>
+      <a href="#sorunlar"><img src="ikon/ekesinti.png" alt="" width="40" height="40"><b>Sık sorunlar</b><small>Kısa cevaplar</small></a>
+      <a href="#iletisim"><img src="ikon/fh.png" alt="" width="40" height="40"><b>Bize ulaşın</b><small>WhatsApp, telefon, e-posta</small></a>
+    </nav>
+  </section>
+
+  <section class="section wrap" id="kurulum">
+    <p class="sy-kicker sy-kicker--koyu">Kurulum</p>
+    <h2 class="head">Dört adımda kurulum</h2>
+    <ol class="ds-adimlar">
+      <li><b>İndirin.</b> Kurulum dosyasını yalnız <a class="link" href="indir/">indirme sayfamızdan</a> alın. Windows 10 ve 11 (64 bit) desteklenir; yönetici izni gerekmez.</li>
+      <li><b>Windows uyarısını geçin.</b> "Windows bilgisayarınızı korudu" ekranında <b>Diğer bilgiler</b>'e, sonra <b>Yine de çalıştır</b>'a tıklayın. Uyarı, kod imzalama sertifikamız henüz olmadığı için çıkar; ayrıntısı <a class="link" href="guvenlik.html">güvenlik sayfasında</a>.</li>
+      <li><b>Antivirüs dosyayı tutarsa</b> indirme sayfasındaki adımlarla kurulum klasörünü hariç tutun. İmzasız programlara bazı antivirüsler yanlış alarm verebilir.</li>
+      <li><b>Ürün anahtarını yapıştırın.</b> Size gelen MP- ile başlayan anahtarı programın açılış ekranına bir kez yapıştırın; anahtar o bilgisayara bağlanır.</li>
+    </ol>
+  </section>
+
+  <section class="section wrap" id="lisans">
+    <p class="sy-kicker sy-kicker--koyu">Lisans ve cihaz</p>
+    <h2 class="head">Lisansla ilgili bilmeniz gerekenler</h2>
+    <div class="ds-kartlar">
+      <div><h3>Bir anahtar, bir bilgisayar</h3><p>Lisans cihaza bağlıdır. Ofiste 2-3 bilgisayar için <a class="link" href="/#fiyatlar">Ofis · 3 Cihaz</a> paketi vardır.</p></div>
+      <div><h3>Bilgisayar değişirse</h3><p>Yeni bilgisayara kurulumu yapıp bize yazın; yetki yeni cihaza taşınır, eski cihazınki kapanır.</p></div>
+      <div><h3>Süre dolunca</h3><p>Program kilitlenir, dosyalarınız silinmez. Yeni dönem lisansıyla kaldığınız yerden devam edersiniz.</p></div>
+      <div><h3>Anahtarım nerede?</h3><p>Satın alırken verdiğiniz e-postaya gönderilir. Bulamazsanız <a class="link" href="https://lisans.muhasebepaketi.com.tr" rel="noopener">Lisansım</a> sayfasından ya da WhatsApp'tan isteyin.</p></div>
+    </div>
+  </section>
+
+  <section class="section wrap" id="videolar">
+    <p class="sy-kicker sy-kicker--koyu">Kullanım videoları</p>
+    <h2 class="head">Her uygulama yaklaşık 1 dakikada</h2>
+    <div class="ds-videolar">
+      <figure class="ds-video">
+        <video controls playsinline preload="none" width="1280" height="720" poster="video/ozet-kapak.webp" aria-label="Muhasebe Paketi: 6 uygulama tek pakette">
+          <source src="video/ozet.mp4" type="video/mp4">
+          <track kind="subtitles" src="video/ozet.vtt" srclang="tr" label="Türkçe">
+        </video>
+        <figcaption>Muhasebe Paketi: 6 uygulama tek pakette</figcaption>
+      </figure>
+      <figure class="ds-video">
+        <video controls playsinline preload="none" width="1280" height="720" poster="video/eksik-fatura-kapak.webp" aria-label="KDV Çapraz Kontrol: muavinde eksik faturayı bulmak">
+          <source src="video/eksik-fatura.mp4" type="video/mp4">
+          <track kind="subtitles" src="video/eksik-fatura.vtt" srclang="tr" label="Türkçe">
+        </video>
+        <figcaption>KDV Çapraz Kontrol: muavinde eksik faturayı bulmak</figcaption>
+      </figure>
+      <figure class="ds-video">
+        <video controls playsinline preload="none" width="1280" height="720" poster="video/mizan-kapak.webp" aria-label="Luca Mizan Kontrol: 12 kural, hazır rapor">
+          <source src="video/mizan.mp4" type="video/mp4">
+          <track kind="subtitles" src="video/mizan.vtt" srclang="tr" label="Türkçe">
+        </video>
+        <figcaption>Luca Mizan Kontrol: 12 kural, hazır rapor</figcaption>
+      </figure>
+      <figure class="ds-video">
+        <video controls playsinline preload="none" width="1280" height="720" poster="video/sgk-kapak.webp" aria-label="SGK E-Kesinti: kesintiyi TAKEP'e toplu girmek">
+          <source src="video/sgk.mp4" type="video/mp4">
+          <track kind="subtitles" src="video/sgk.vtt" srclang="tr" label="Türkçe">
+        </video>
+        <figcaption>SGK E-Kesinti: kesintiyi TAKEP'e toplu girmek</figcaption>
+      </figure>
+      <figure class="ds-video">
+        <video controls playsinline preload="none" width="1280" height="720" poster="video/kasa-kapak.webp" aria-label="Ofis Kasası: şifreler şifreli kasada">
+          <source src="video/kasa.mp4" type="video/mp4">
+          <track kind="subtitles" src="video/kasa.vtt" srclang="tr" label="Türkçe">
+        </video>
+        <figcaption>Ofis Kasası: şifreler şifreli kasada</figcaption>
+      </figure>
+      <figure class="ds-video">
+        <video controls playsinline preload="none" width="1280" height="720" poster="video/radar-kapak.webp" aria-label="Mevzuat Radarı: her sabah süzülmüş mevzuat">
+          <source src="video/radar.mp4" type="video/mp4">
+          <track kind="subtitles" src="video/radar.vtt" srclang="tr" label="Türkçe">
+        </video>
+        <figcaption>Mevzuat Radarı: her sabah süzülmüş mevzuat</figcaption>
+      </figure>
+      <figure class="ds-video">
+        <video controls playsinline preload="none" width="1280" height="720" poster="video/fh-kapak.webp" aria-label="Finansal Hesaplayıcı: 20 hesap tek ekranda">
+          <source src="video/fh.mp4" type="video/mp4">
+          <track kind="subtitles" src="video/fh.vtt" srclang="tr" label="Türkçe">
+        </video>
+        <figcaption>Finansal Hesaplayıcı: 20 hesap tek ekranda</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section wrap" id="rehberler">
+    <p class="sy-kicker sy-kicker--koyu">Rehberler</p>
+    <h2 class="head">Adım adım anlatımlar</h2>
+    <ul class="ds-rehber">
+      <li><a href="rehber-kdv-capraz-kontrol.html">KDV çapraz kontrol rehberi</a></li>
+      <li><a href="rehber-luca-mizan-kontrol.html">Luca mizan kontrolü rehberi</a></li>
+      <li><a href="rehber-mizan-cuzdan-mutabakat.html">Mizan mutabakatı rehberi</a></li>
+      <li><a href="rehber-sgk-takep-girisi.html">TAKEP giriş rehberi</a></li>
+      <li><a href="rehber-ofis-sifre-yonetimi.html">Ofis şifre yönetimi rehberi</a></li>
+      <li><a href="rehber-kasa-yedek.html">Kasa yedeği rehberi</a></li>
+      <li><a href="rehber-mevzuat-radari.html">Mevzuat Radarı rehberi</a></li>
+      <li><a href="rehber-finansal-hesaplayici.html">Finansal Hesaplayıcı rehberi</a></li>
+      <li><a href="demo.html">Etkileşimli KDV demosu</a></li>
+    </ul>
+  </section>
+
+  <section class="section wrap" id="sorunlar">
+    <p class="sy-kicker sy-kicker--koyu">Sık sorunlar</p>
+    <h2 class="head">Kısa cevaplar</h2>
+    <div class="faq">
+        <details>
+          <summary>Kurulum için yönetici izni gerekir mi?<span class="plus" aria-hidden="true"></span></summary>
+          <div class="answer"><p>Hayır. Kurulum, kullanıcı klasörüne yapılır ve yönetici izni istemez.</p></div>
+        </details>
+        <details>
+          <summary>Hep internet bağlantısı gerekir mi?<span class="plus" aria-hidden="true"></span></summary>
+          <div class="answer"><p>Hayır. İnternet yalnız lisans doğrulaması ve güncelleme için gerekir; hesaplamalar ve karşılaştırmalar bilgisayarınızda çalışır. Mevzuat Radarı ise haber ve duyuruları indirmek için internete ihtiyaç duyar; çevrimdışıyken daha önce açılmış günleri gösterir.</p></div>
+        </details>
+        <details>
+          <summary>Güncellemeler güvenli mi?<span class="plus" aria-hidden="true"></span></summary>
+          <div class="answer"><p>Uygulamalar güncellemeyi kendi içinden kontrol eder. İndirilen dosya kurulmadan önce imzası ve SHA-256 özeti doğrulanır; doğrulama geçmezse kurulum başlamaz.</p></div>
+        </details>
+        <details>
+          <summary>Programı nasıl kaldırırım?<span class="plus" aria-hidden="true"></span></summary>
+          <div class="answer"><p>Denetim Masası'ndaki Programlar ve Özellikler bölümünden Muhasebe Paketi'ni kaldırın. Bilgisayarınızdaki fatura, muavin ve rapor dosyalarınıza dokunulmaz.</p></div>
+        </details>
+        <details>
+          <summary>Faturalarım ve mükellef bilgilerim dışarı gider mi?<span class="plus" aria-hidden="true"></span></summary>
+          <div class="answer"><p>Hayır. Fatura, muavin, mizan gibi dosyalarınız bilgisayarınızda işlenir. Lisansı doğrulamak için yalnızca cihaz kodu ve teknik bilgiler sunucuya gönderilir; ayrıntısı <a class="link" href="kvkk.html">KVKK aydınlatma metnindedir</a>.</p></div>
+        </details>
+        <details>
+          <summary>Paket anahtarı hangi uygulamaları açar?<span class="plus" aria-hidden="true"></span></summary>
+          <div class="answer"><p>Altı uygulamalık paket anahtarı KDV Çapraz Kontrol, Luca Mizan, SGK E-Kesinti, Ofis Kasası ve Mevzuat Radarı'nı açar; Finansal Hesaplayıcı pakete hediyedir ve zaten ücretsizdir. İsterseniz uygulamaları tek tek de alabilirsiniz.</p></div>
+        </details>
+    </div>
+    <p><a class="link" href="sik-sorulanlar.html">Tüm sık sorulan sorular →</a></p>
+  </section>
+
+  <section class="sy-kapanis" id="iletisim">
+    <div class="wrap">
+      <h2 class="sy-h2">Cevabı bulamadınız mı?</h2>
+      <p>Sorununuzu, mümkünse ekran görüntüsüyle WhatsApp'tan gönderin; çoğu sorunu aynı gün çözeriz.</p>
+      <!-- UZAK -->
+      <div class="hero__actions">
+        <a class="button" href="https://wa.me/905462083854?text=Merhaba%2C%20sitenizin%20%E2%80%9CDestek%E2%80%9D%20sayfas%C4%B1ndan%20yaz%C4%B1yorum." rel="noopener" data-press>WhatsApp'tan yazın</a>
+        <a class="link sy-link-acik" href="tel:+905462083854">0546 208 38 54</a>
+        <a class="link sy-link-acik" href="mailto:info@muhasebepaketi.com.tr">info@muhasebepaketi.com.tr</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<div class="alt-bar" role="region" aria-label="Hızlı iletişim"><a class="alt-bar__wa" href="https://wa.me/905462083854?text=Merhaba%2C%20sitenizin%20%E2%80%9CDestek%E2%80%9D%20sayfas%C4%B1ndan%20yaz%C4%B1yorum." rel="noopener">WhatsApp&#39;tan yazın</a><a class="alt-bar__ara" href="tel:+905462083854">Ara</a></div>
+
+
+<footer class="foot foot--duzen">
+  <div class="foot__ust">
+    <div class="foot__marka">
+      <a class="foot__logo" href="/"><img src="favicon.svg" alt="" width="28" height="28"> Muhasebe Paketi</a>
+      <p>Mali müşavir ofisleri için KDV, mizan, SGK ve ofis işlerini tek pakette toplayan masaüstü uygulamalar.</p>
+      <ul class="foot__iletisim">
+        <li><a href="mailto:info@muhasebepaketi.com.tr">info@muhasebepaketi.com.tr</a></li>
+        <li><a href="https://wa.me/905462083854?text=Merhaba%2C%20sitenizin%20%E2%80%9CDestek%E2%80%9D%20sayfas%C4%B1ndan%20yaz%C4%B1yorum." rel="noopener">WhatsApp · 0546 208 38 54</a></li>
+        <li><a href="https://www.linkedin.com/in/arda-mehmet-ekiz-107640333/" rel="noopener">LinkedIn · Arda M. Ekiz</a></li>
+      </ul>
+    </div>
+    <nav class="foot__sutunlar" aria-label="Alt menü">
+      <div class="foot__sutun">
+        <h2>Uygulamalar</h2>
+        <ul>
+          <li><a class="link" href="kdv.html">KDV Çapraz Kontrol</a></li>
+          <li><a class="link" href="mizan.html">Luca Mizan</a></li>
+          <li><a class="link" href="sgk.html">SGK E-Kesinti</a></li>
+          <li><a class="link" href="kasa.html">Ofis Kasası</a></li>
+          <li><a class="link" href="radar.html">Mevzuat Radarı</a></li>
+          <li><a class="link" href="finansal-hesaplayici.html">Finansal Hesaplayıcı</a></li>
+        </ul>
+      </div>
+      <div class="foot__sutun">
+        <h2>Rehberler</h2>
+        <ul>
+          <li><a class="link" href="rehber-kdv-capraz-kontrol.html">KDV kontrol rehberi</a></li>
+          <li><a class="link" href="rehber-ba-bs-formu.html">Ba-Bs kaldırıldı mı?</a></li>
+          <li><a class="link" href="rehber-luca-mizan-kontrol.html">Luca mizan kontrolü rehberi</a></li>
+          <li><a class="link" href="rehber-mizan-cuzdan-mutabakat.html">Mizan mutabakatı rehberi</a></li>
+          <li><a class="link" href="rehber-sgk-takep-girisi.html">TAKEP giriş rehberi</a></li>
+          <li><a class="link" href="rehber-ofis-sifre-yonetimi.html">Şifre yönetimi rehberi</a></li>
+          <li><a class="link" href="rehber-mevzuat-radari.html">Mevzuat Radarı rehberi</a></li>
+          <li><a class="link" href="rehber-finansal-hesaplayici.html">Hesaplayıcı rehberi</a></li>
+          <li><a class="link" href="rehber-kasa-yedek.html">Kasa yedeği rehberi</a></li>
+          <li><a class="link" href="mevzuat-gundemi.html">Mevzuat gündemi</a></li>
+          <li><a class="link" href="excelden-gecis.html">Excel'den geçiş</a></li>
+          <li><a class="link" href="kdv-hesaplama.html">KDV ve stopaj hesaplama</a></li>
+          <li><a class="link" href="maas-hesaplama.html">Maaş hesaplama</a></li>
+          <li><a class="link" href="vergi-takvimi.html">Vergi takvimi 2027</a></li>
+        </ul>
+      </div>
+      <div class="foot__sutun">
+        <h2>Destek</h2>
+        <ul>
+          <li><a class="link" href="indir/">İndir</a></li>
+          <li><a class="link" href="sik-sorulanlar.html">Sık sorulanlar</a></li>
+          <li><a class="link" href="satin-al.html">Satın al</a></li>
+          <li><a class="link" href="/#fiyatlar">Fiyatlar</a></li>
+          <li><a class="link" href="https://lisans.muhasebepaketi.com.tr" rel="noopener">Lisansım</a></li>
+          <li><a class="link" href="destek.html">Destek merkezi</a></li>
+          <li><a class="link" href="gorusme.html">Görüşme planla</a></li>
+          <li><a class="link" href="hakkimizda.html">Hakkımızda</a></li>
+          <li><a class="link" href="guvenlik.html">Güvenlik</a></li>
+          <li><a class="link" href="/#iletisim">İletişim</a></li>
+        </ul>
+      </div>
+      <div class="foot__sutun">
+        <h2>Yasal</h2>
+        <ul>
+          <li><a class="link" href="kvkk.html">KVKK ve gizlilik</a></li>
+          <li><a class="link" href="mesafeli-satis.html">Mesafeli satış</a></li>
+          <li><a class="link" href="iade.html">İade</a></li>
+          <li><a class="link" href="lisans.html">Lisans sözleşmesi</a></li>
+        </ul>
+      </div>
+    </nav>
+  </div>
+  <div class="foot__alt">
+    <span class="muted">© 2026 Arda M. Ekiz · İzin verirseniz ziyaret sayısını ölçmek için Google Analytics kullanılır; reklam çerezi yoktur.</span>
+    <a class="link" href="/kvkk.html#cerez" data-cerez-tercih>Çerez tercihleri</a>
+    <a class="link foot__dil" href="destek-en.html" lang="en">English</a>
+  </div>
+</footer>
+
+<script src="vendor/gsap.min.js" defer></script>
+<script src="vendor/ScrollTrigger.min.js" defer></script>
+<script src="scene.js" defer></script>
+<script src="app.js?v=20261212a" defer></script>
+<script src="ortak.js?v=20261224a" defer></script>
+<script src="/cerez.js?v=20261213a" defer></script>
+</body>
+</html>

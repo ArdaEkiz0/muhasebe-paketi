@@ -23,6 +23,63 @@
     });
   }
 
+  /* ---------- masaüstü: köşedeki yardım düğmesi ----------
+     Telefonda alt çubuk (WhatsApp + Ara) var; masaüstünde aynı bağlantılar
+     köşedeki "Yardım" düğmesinin panelinde. WhatsApp metni sayfanın alt
+     çubuğundan alınır (sayfaya özel). Çalışma saati SAAT boşsa yazılmaz. */
+  var SAAT = en ? '' : '';
+  var altBar = document.querySelector('.alt-bar');
+  if (altBar && !document.querySelector('.yardim')) {
+    var waA = altBar.querySelector('.alt-bar__wa');
+    var telA = altBar.querySelector('.alt-bar__ara');
+    var y = document.createElement('div');
+    y.className = 'yardim';
+    var yb = document.createElement('button');
+    yb.type = 'button';
+    yb.className = 'yardim__dugme';
+    yb.setAttribute('aria-expanded', 'false');
+    yb.setAttribute('aria-controls', 'yardim-panel');
+    yb.innerHTML = '<span aria-hidden="true">?</span>';
+    yb.appendChild(document.createTextNode(en ? 'Help' : 'Yardım'));
+    var yp = document.createElement('div');
+    yp.className = 'yardim__panel';
+    yp.id = 'yardim-panel';
+    yp.hidden = true;
+    var ph = document.createElement('p');
+    ph.className = 'yardim__baslik';
+    ph.textContent = en ? 'How can we help?' : 'Nasıl yardımcı olalım?';
+    yp.appendChild(ph);
+    if (SAAT) {
+      var ps = document.createElement('p');
+      ps.className = 'yardim__saat';
+      ps.textContent = SAAT;
+      yp.appendChild(ps);
+    }
+    var bag = function (href, metin, sinif) {
+      var a = document.createElement('a');
+      a.href = href; a.textContent = metin; a.className = 'yardim__bag' + (sinif ? ' ' + sinif : '');
+      if (/^https:/.test(href)) a.rel = 'noopener';
+      yp.appendChild(a);
+    };
+    if (waA) bag(waA.href, en ? 'Write on WhatsApp' : "WhatsApp'tan yazın", 'yardim__bag--wa');
+    if (telA) bag(telA.href, en ? 'Call 0546 208 38 54' : 'Arayın: 0546 208 38 54');
+    bag(en ? '/gorusme-en.html' : '/gorusme.html', en ? 'Book a call' : 'Görüşme planlayın');
+    bag(en ? '/destek-en.html' : '/destek.html', en ? 'Help centre' : 'Destek merkezi');
+    y.appendChild(yp);
+    y.appendChild(yb);
+    var yAc = function (acik) {
+      yp.hidden = !acik;
+      yb.setAttribute('aria-expanded', String(acik));
+      if (acik) { var ilk = yp.querySelector('a'); if (ilk) ilk.focus(); }
+    };
+    yb.addEventListener('click', function () { yAc(yp.hidden); });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && !yp.hidden) { yAc(false); yb.focus(); }
+    });
+    document.addEventListener('click', function (e) { if (!yp.hidden && !y.contains(e.target)) yAc(false); });
+    document.body.appendChild(y);
+  }
+
   /* ---------- dokununca büyüyen görsel ---------- */
   var resimler = document.querySelectorAll('.shot img, .showcase__pane img, img[data-buyut]');
   if (!resimler.length) return;
