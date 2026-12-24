@@ -53,6 +53,13 @@ function kacis(s) {
   return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 }
 
+// Bağlantı yalnız Resmî Gazete'nin https adresi olabilir. Radar çıktısı dış
+// kaynaktan ayrıştırıldığı için "javascript:" ya da başka alan adına giden bir
+// bağlantı sayfaya yazılmaz (24 Ara 2026 güvenlik taraması).
+function baglantiGuvenli(u) {
+  return /^https:\/\/www\.resmigazete\.gov\.tr\/[^\s"'<>]*$/.test(String(u || ''));
+}
+
 function tarihOku(t) {
   const [y, a, g] = t.split('-').map(Number);
   return new Date(Date.UTC(y, a - 1, g));
@@ -97,6 +104,10 @@ function main(dosyalar) {
     if (!/^\d{4}-\d{2}-\d{2}$/.test(tarih || '')) throw new Error(f + ': tarih yok');
     for (const m of d.maddeler || []) {
       if (!secilir(m)) continue;
+      if (!baglantiGuvenli(m.baglanti)) {
+        console.warn('atlandı (güvensiz bağlantı): ' + String(m.baglanti).slice(0, 120));
+        continue;
+      }
       const eski = var_.get(m.baglanti);
       var_.set(m.baglanti, {
         tarih, puan: m.puan, kaynak: 'Resmî Gazete', baslik: m.baslik.trim(), baglanti: m.baglanti,
@@ -129,4 +140,4 @@ if (require.main === module) {
   if (!a.length) { console.error('kullanım: node araclar/mevzuat-gundemi-uret.js <radar-json>...'); process.exit(1); }
   main(a);
 }
-module.exports = { secilir, htmlUret, okunur };
+module.exports = { secilir, htmlUret, okunur, baglantiGuvenli };
