@@ -112,13 +112,46 @@ test('tarayıcı', { skip: !pw && 'playwright yok' }, async (t) => {
       assert.match(href, /Zaman: Pzt 28 Ara 2026, 14:00/);
       assert.match(href, /Ofis: Deniz Mali Müşavirlik/);
       assert.equal(await wa.getAttribute('aria-disabled'), null);
-      await p.check('input[name="m"][value="orta"]');
-      await p.check('input[name="is"][value="mizan"]');
-      await p.check('input[name="pc"][value="1"]');
-      assert.match(await p.locator('[data-test-sonuc]').innerText(), /Önerimiz: Altı Uygulama Birlikte/);
-      await p.check('input[name="m"][value="az"]');
-      assert.match(await p.locator('[data-test-sonuc]').innerText(), /Önerimiz: Luca Mizan Kontrol[\s\S]*8\.900/);
-      await p.check('input[name="pc"][value="3"]');
+      // Test adım adım: her seferinde yalnız bir soru görünür, kartlar tıklanır.
+      const kart = (ad, d) => p.locator('label.test__kart:has(input[name="' + ad + '"][value="' + d + '"])');
+      const sayac = p.locator('[data-test-adim]');
+      assert.equal(await sayac.innerText(), 'Soru 1 / 3');
+      assert.equal(await p.locator('[data-soru]:visible').count(), 1);
+      assert.ok(await p.locator('[data-test-geri]').isHidden());
+      await kart('m', 'orta').click();
+      await p.waitForFunction(() => document.querySelector('[data-test-adim]').textContent === 'Soru 2 / 3');
+      assert.ok(await kart('is', 'mizan').isVisible());
+      await kart('is', 'mizan').click();
+      await p.waitForFunction(() => document.querySelector('[data-test-adim]').textContent === 'Soru 3 / 3');
+      await kart('pc', '1').click();
+      await p.locator('[data-test-sonuc]:visible').waitFor();
+      assert.equal(await p.locator('[data-soru]:visible').count(), 0);
+      assert.match(await p.locator('[data-test-sonuc]').innerText(), /Altı Uygulama Birlikte/);
+      assert.equal(await p.locator('[data-test-sonuc] .test__ikonlar img').count(), 6);
+      // Geri: önceki soruya döner, seçim korunur; birinci soruyu değiştirince öneri değişir.
+      await p.click('[data-test-geri]');
+      await p.click('[data-test-geri]');
+      await p.click('[data-test-geri]');
+      assert.equal(await sayac.innerText(), 'Soru 1 / 3');
+      assert.ok(await p.locator('input[name="m"][value="orta"]').isChecked());
+      await kart('m', 'az').click();
+      await p.waitForFunction(() => document.querySelector('[data-test-adim]').textContent === 'Soru 2 / 3');
+      await kart('is', 'mizan').click();
+      await p.waitForFunction(() => document.querySelector('[data-test-adim]').textContent === 'Soru 3 / 3');
+      await kart('pc', '1').click();
+      await p.locator('[data-test-sonuc]:visible').waitFor();
+      assert.match(await p.locator('[data-test-sonuc]').innerText(), /Luca Mizan Kontrol[\s\S]*8\.900/);
+      assert.match(await p.locator('[data-test-sonuc] a.button').getAttribute('href'), /konu=Canl%C4%B1%20demo%3A%20Luca/);
+      // Baştan başla: seçimler silinir, ilk soruya döner.
+      await p.click('.test__bastan');
+      assert.equal(await sayac.innerText(), 'Soru 1 / 3');
+      assert.equal(await p.locator('[data-test] input:checked').count(), 0);
+      await kart('m', 'az').click();
+      await p.waitForFunction(() => document.querySelector('[data-test-adim]').textContent === 'Soru 2 / 3');
+      await kart('is', 'kdv').click();
+      await p.waitForFunction(() => document.querySelector('[data-test-adim]').textContent === 'Soru 3 / 3');
+      await kart('pc', '3').click();
+      await p.locator('[data-test-sonuc]:visible').waitFor();
       assert.match(await p.locator('[data-test-sonuc]').innerText(), /Ofis · 3 Cihaz/);
     });
 

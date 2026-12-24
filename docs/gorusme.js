@@ -160,23 +160,98 @@
       link: mod[2], konu: mod[3]
     };
   };
-  var goster = function () {
-    var m = sec('m'), is = sec('is'), pc = sec('pc');
-    if (!m || !is || !pc) { sonuc.hidden = true; return; }
-    var o = oner(m, is, pc);
-    sonuc.innerHTML = '';
-    var p1 = document.createElement('p'); p1.className = 'test__oneri';
-    p1.textContent = (en ? 'Our suggestion: ' : 'Önerimiz: ') + o.ad;
-    var p2 = document.createElement('p'); p2.className = 'test__fiyat nums'; p2.textContent = o.fiyat;
-    var p3 = document.createElement('p'); p3.textContent = o.neden;
-    var dv = document.createElement('div'); dv.className = 'hero__actions';
-    var a1 = document.createElement('a'); a1.className = 'button';
-    a1.href = (en ? 'gorusme-en.html' : 'gorusme.html') + '?konu=' + encodeURIComponent(o.konu) + '#randevu';
-    a1.textContent = en ? 'Book a call with this' : 'Bu öneriyle görüşme planlayın';
-    var a2 = document.createElement('a'); a2.className = 'link'; a2.href = o.link; a2.textContent = en ? 'Details →' : 'Ayrıntılar →';
-    dv.appendChild(a1); dv.appendChild(a2);
-    [p1, p2, p3, dv].forEach(function (x) { sonuc.appendChild(x); });
-    sonuc.hidden = false;
+  var IKON = { kdv: 'kdv', mizan: 'luca', sgk: 'ekesinti', kasa: 'kasa', radar: 'radar' };
+  var HEPSI = ['kdv', 'luca', 'ekesinti', 'kasa', 'radar', 'fh'];
+  var el = function (ad, sinif, metin) {
+    var e = document.createElement(ad);
+    if (sinif) e.className = sinif;
+    if (metin != null) e.textContent = metin;
+    return e;
   };
-  test.addEventListener('change', goster);
+  var ikon = function (ad, boy) {
+    var i = el('img'); i.src = 'ikon/' + ad + '.png'; i.alt = ''; i.width = boy; i.height = boy;
+    return i;
+  };
+
+  /* Adım adım akış: her soru tek başına; seçim yapılınca sıradakine geçilir,
+     son sorudan sonra öneri kartı. Betik çalışmazsa sorular alt alta görünür. */
+  var sorular = Array.prototype.slice.call(test.querySelectorAll('[data-soru]'));
+  var sayac = test.querySelector('[data-test-adim]');
+  var cubuk = test.querySelector('[data-test-cubuk]');
+  var geri = test.querySelector('[data-test-geri]');
+  var adim = 0;
+  var zamanlayici = null;
+  test.classList.add('test--adim');
+
+  var sonucYaz = function () {
+    var m = sec('m'), is = sec('is'), pc = sec('pc');
+    if (!m || !is || !pc) { sonuc.hidden = true; return false; }
+    var o = oner(m, is, pc);
+    var paket = o.link.indexOf('fiyatlar') >= 0;
+    sonuc.innerHTML = '';
+    var ust = el('div', 'test__sonuc-ust');
+    var ik = el('div', paket ? 'test__ikonlar' : 'test__ikonlar test__ikonlar--tek');
+    (paket ? HEPSI : [IKON[is]]).forEach(function (a) { ik.appendChild(ikon(a, paket ? 40 : 64)); });
+    ust.appendChild(ik);
+    var bas = el('div');
+    bas.appendChild(el('p', 'test__etiket', en ? 'Our suggestion' : 'Önerimiz'));
+    bas.appendChild(el('p', 'test__oneri', o.ad));
+    bas.appendChild(el('p', 'test__fiyat nums', o.fiyat));
+    ust.appendChild(bas);
+    sonuc.appendChild(ust);
+    sonuc.appendChild(el('p', 'test__neden', o.neden));
+    var dv = el('div', 'test__eylem');
+    var a1 = el('a', 'button', en ? 'Book a call with this' : 'Bu öneriyle görüşme planlayın');
+    a1.href = (en ? 'gorusme-en.html' : 'gorusme.html') + '?konu=' + encodeURIComponent(o.konu) + '#randevu';
+    var a2 = el('a', 'link', en ? 'Details →' : 'Ayrıntılar →'); a2.href = o.link;
+    var b = el('button', 'test__bastan', en ? 'Start over' : 'Baştan başla'); b.type = 'button';
+    b.addEventListener('click', function () {
+      Array.prototype.forEach.call(test.querySelectorAll('input:checked'), function (x) { x.checked = false; });
+      git(0, true);
+    });
+    dv.appendChild(a1); dv.appendChild(a2); dv.appendChild(b);
+    sonuc.appendChild(dv);
+    return true;
+  };
+
+  var git = function (n, odakla) {
+    adim = n;
+    var bitti = n >= sorular.length;
+    sorular.forEach(function (f, i) { f.hidden = i !== n; });
+    if (bitti) sonucYaz();
+    sonuc.hidden = !bitti;
+    geri.hidden = n === 0;
+    sayac.textContent = bitti ? (en ? 'Your result' : 'Sonuç')
+      : (en ? 'Question ' : 'Soru ') + (n + 1) + ' / ' + sorular.length;
+    cubuk.style.width = (Math.min(n, sorular.length) / sorular.length * 100) + '%';
+    if (odakla) {
+      var hedef = bitti ? sonuc.querySelector('.test__oneri') : sorular[n].querySelector('input:checked, input');
+      if (hedef) { if (bitti) hedef.setAttribute('tabindex', '-1'); hedef.focus({ preventScroll: true }); }
+    }
+  };
+
+  /* Kart tıklanınca (seçili olana yeniden tıklamak dahil) ya da klavyede
+     Boşluk/Enter ile seçilince sıradaki soruya geçilir. Ok tuşları yalnız
+     seçimi değiştirir, ilerletmez. */
+  var ilerle = function (hedef) {
+    var f = hedef.closest('[data-soru]');
+    if (!f || f.hidden) return;
+    var girdi = f.querySelector('input:checked');
+    if (!girdi) return;
+    var i = sorular.indexOf(f);
+    clearTimeout(zamanlayici);
+    // Seçimin görülmesi için kısa bir an bekle, sonra sıradaki soru.
+    zamanlayici = setTimeout(function () { git(i + 1, true); }, 260);
+  };
+  test.addEventListener('click', function (e) {
+    if (e.detail > 0 && e.target.closest('.test__kart')) ilerle(e.target);
+  });
+  test.addEventListener('keyup', function (e) {
+    if ((e.key === ' ' || e.key === 'Enter') && e.target.matches('.test__kart input')) ilerle(e.target);
+  });
+  test.addEventListener('keydown', function (e) {
+    if (e.key === 'Enter' && e.target.matches('.test__kart input')) { e.preventDefault(); e.target.checked = true; }
+  });
+  geri.addEventListener('click', function () { clearTimeout(zamanlayici); git(Math.max(0, adim - 1), true); });
+  git(0, false);
 })();
