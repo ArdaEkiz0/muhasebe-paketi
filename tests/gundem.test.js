@@ -41,3 +41,12 @@ test('sayfa verideki maddeleri gösterir', () => {
   for (const k of veri.kayitlar) assert.ok(sayfa.includes('href="' + k.baglanti + '"'), 'sayfada yok: ' + k.baslik + ' — node araclar/mevzuat-gundemi-uret.js ile yeniden üretin');
   assert.equal((sayfa.match(/class="mg-baslik"/g) || []).length, veri.kayitlar.length);
 });
+
+test('gündem: yalnız Resmî Gazete https bağlantısı kabul edilir', () => {
+  const { baglantiGuvenli } = require('../araclar/mevzuat-gundemi-uret.js');
+  assert.ok(baglantiGuvenli('https://www.resmigazete.gov.tr/eskiler/2026/12/20261224-1.htm'));
+  for (const kotu of ['javascript:alert(1)', 'http://www.resmigazete.gov.tr/x', 'https://www.resmigazete.gov.tr.kotu.example/x',
+    'https://kotu.example/x', 'https://www.resmigazete.gov.tr/a"onmouseover=x', '', null]) {
+    assert.ok(!baglantiGuvenli(kotu), 'kabul edilmemeli: ' + kotu);
+  }
+});
