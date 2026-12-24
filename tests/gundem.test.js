@@ -14,6 +14,15 @@ test('seçim: eşik ve mesleki kategori', () => {
   assert.equal(secilir(m(60, ['diger'], 'Karayolları Trafik Yönetmeliği')), false, 'yalnız diğer');
 });
 
+test('seçim: kategoriye düşen ama meslekle ilgisiz başlıklar elenir', () => {
+  assert.equal(secilir(m(49, ['sgk-prim'], 'Sigorta ve Reasürans ile Emeklilik Şirketlerinin Mali Bünyelerine İlişkin Yönetmelik')), false);
+  assert.equal(secilir(m(33, ['sgk-prim'], 'Tarım Sigortaları Havuzu Tarafından 2027 Yılında Kapsama Alınacak Riskler')), false);
+  assert.equal(secilir(m(37, ['sgk-prim', 'diger'], '5510 Sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanununun Geçici 108 inci Maddesi')), true);
+  assert.equal(secilir(m(52, ['muhasebe'], 'Türkiye Odalar ve Borsalar Birliği ile Odalar ve Borsalar Bütçe ve Muhasebe Yönetmeliği')), false);
+  assert.equal(secilir(m(47, ['ceza-yaptirim'], '4054 Sayılı Rekabetin Korunması Hakkında Kanun idari para cezası')), false);
+  assert.equal(secilir(m(27, ['calisma-asgari-ucret'], '2027 Yılı Tanıklık Ücret Tarifesi')), false);
+});
+
 test('seçim: yalnız "çalışma/asgari ücret" yanlış eşleşmeleri elenir', () => {
   assert.equal(secilir(m(42, ['calisma-asgari-ucret', 'diger'], 'Su, Elektrik ve Gaz Sayaçları Tamir ve Ayar Ücret Tarifesi Hakkında Tebliğ')), false);
   assert.equal(secilir(m(35, ['calisma-asgari-ucret', 'diger'], 'Bankalarca Ticari Müşterilerden Alınabilecek Ücretlere İlişkin Tebliğ')), false);

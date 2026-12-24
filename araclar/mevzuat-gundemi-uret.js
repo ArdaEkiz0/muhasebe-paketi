@@ -10,10 +10,10 @@
 // tekil), son 60 gün tutulur ve docs/mevzuat-gundemi.html içindeki
 // <!-- GUNDEM:BAS --> ... <!-- GUNDEM:SON --> arası yeniden yazılır.
 //
-// Seçim kuralı: puan >= ESIK ve "diğer" dışında en az bir mesleki kategori.
-// "Çalışma / Asgari Ücret" tek başına başlıkta "asgari ücret" ya da "ücret
-// tarifesi" geçmiyorsa sayılmaz (banka ücreti, sayaç ücreti gibi yanlış
-// eşleşmeler). Elle eklenen "not" alanı korunur.
+// Seçim kuralı: puan >= ESIK ve "diğer" dışında en az bir mesleki kategori;
+// bazı kategoriler için başlıkta mesleki iz de aranır (KOSUL). Elle eklenen
+// "not" alanı korunur. Kural değişirse veriyi sıfırdan üretmek için
+// araclar/mevzuat-gundemi.json silinip tüm günler yeniden verilir.
 'use strict';
 const fs = require('fs');
 const path = require('path');
@@ -33,14 +33,20 @@ const ETIKET = {
 const AYLAR = ['Ocak', 'Şubat', 'Mart', 'Nisan', 'Mayıs', 'Haziran', 'Temmuz', 'Ağustos', 'Eylül', 'Ekim', 'Kasım', 'Aralık'];
 const GUNLER = ['Pazar', 'Pazartesi', 'Salı', 'Çarşamba', 'Perşembe', 'Cuma', 'Cumartesi'];
 
+// Radar'ın kategorisi tek başına yetmeyen durumlar: başlıkta mesleki bir iz
+// aranır (örneğin "sigorta" kelimesi özel sigorta şirketlerini de yakalar).
+const KOSUL = {
+  'sgk-prim': (b) => /sosyal sigorta|5510|sgk|prim|bağ-?kur|genel sağlık sigortası|sigortalı/i.test(b)
+    && !/reasürans|şirketlerinin|motorlu araç|tarım sigortaları|zorunlu mali sorumluluk|mevduat sigorta/i.test(b),
+  muhasebe: (b) => !/odalar ve borsalar|bütçe ve muhasebe yönetmeliği|üniversite/i.test(b),
+  'calisma-asgari-ucret': (b) => /asgari ücret/i.test(b),
+  'ceza-yaptirim': (b) => /vergi|usulsüzlük|amme|sgk|prim/i.test(b),
+};
+
 function secilir(m) {
   if (m.puan < ESIK) return false;
   const k = (m.kategoriler || []).filter((x) => x !== 'diger' && ETIKET[x]);
-  if (!k.length) return false;
-  if (k.length === 1 && k[0] === 'calisma-asgari-ucret') {
-    return /asgari ücret|ücret tarifesi(?!.*sayaç)/i.test(m.baslik) && !/sayaç|banka|finansal tüketici/i.test(m.baslik);
-  }
-  return true;
+  return k.some((x) => !KOSUL[x] || KOSUL[x](m.baslik));
 }
 
 function kacis(s) {

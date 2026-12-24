@@ -3,16 +3,6 @@
  "kayitlar": [
   {
    "tarih": "2026-12-24",
-   "puan": 52,
-   "kaynak": "Resmî Gazete",
-   "baslik": "Türkiye Odalar ve Borsalar Birliği ile Odalar ve Borsalar Bütçe ve Muhasebe Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
-   "baglanti": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261224-7.htm",
-   "kategoriler": [
-    "muhasebe"
-   ]
-  },
-  {
-   "tarih": "2026-12-24",
    "puan": 37,
    "kaynak": "Resmî Gazete",
    "baslik": "5510 Sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanununun Geçici 108 inci Maddesinin Uygulanma Süresinin 31/12/2027 Tarihine Kadar Uzatılması Hakkında Karar (Karar Sayısı: 12145)",
@@ -32,26 +22,6 @@
    ]
   },
   {
-   "tarih": "2026-12-23",
-   "puan": 27,
-   "kaynak": "Resmî Gazete",
-   "baslik": "2027 Yılı Tanıklık Ücret Tarifesi",
-   "baglanti": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261223-2.htm",
-   "kategoriler": [
-    "calisma-asgari-ucret"
-   ]
-  },
-  {
-   "tarih": "2026-12-23",
-   "puan": 27,
-   "kaynak": "Resmî Gazete",
-   "baslik": "Lisanslı Yediemin Depoları Yönetmeliği Ücret Tarifesi",
-   "baglanti": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261223-3.htm",
-   "kategoriler": [
-    "calisma-asgari-ucret"
-   ]
-  },
-  {
    "tarih": "2026-12-18",
    "puan": 54,
    "kaynak": "Resmî Gazete",
@@ -59,6 +29,56 @@
    "baglanti": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261218-7.htm",
    "kategoriler": [
     "vergi"
+   ]
+  },
+  {
+   "tarih": "2026-12-15",
+   "puan": 39,
+   "kaynak": "Resmî Gazete",
+   "baslik": "Gümrük Genel Tebliği (Gümrük İşlemleri) (Seri No: 102)’nde Değişiklik Yapılmasına Dair Tebliğ (Gümrük İşlemleri) (Seri No: 220)",
+   "baglanti": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261215-8.htm",
+   "kategoriler": [
+    "gumruk-dis-ticaret"
+   ]
+  },
+  {
+   "tarih": "2026-12-13",
+   "puan": 57,
+   "kaynak": "Resmî Gazete",
+   "baslik": "4760 Sayılı Özel Tüketim Vergisi Kanununa Ekli (III) Sayılı Listenin (A) Cetvelinde Yer Alan Bazı Mallara Uygulanacak Asgari Maktu Vergi Tutarının Yeniden Belirlenmesi Hakkında Karar (Karar Sayısı: 12129)",
+   "baglanti": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261213-2.pdf",
+   "kategoriler": [
+    "vergi"
+   ]
+  },
+  {
+   "tarih": "2026-12-11",
+   "puan": 35,
+   "kaynak": "Resmî Gazete",
+   "baslik": "İthalatta Korunma Önlemlerine İlişkin Tebliğ (No: 2026/7)",
+   "baglanti": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261211-14.htm",
+   "kategoriler": [
+    "gumruk-dis-ticaret"
+   ]
+  },
+  {
+   "tarih": "2026-12-10",
+   "puan": 78,
+   "kaynak": "Resmî Gazete",
+   "baslik": "193 Sayılı Gelir Vergisi Kanununun 94 üncü Maddesinin İkinci Fıkrası ile 5520 Sayılı Kurumlar Vergisi Kanununun 30 uncu Maddesinin Yedinci Fıkrası Kapsamında Vergi Kesintisi Yapılacak Ülkeler ile Uygulanacak Vergi Kesintisi Oranlarının Belirlenmesine İlişkin Karar (Karar Sayısı: 12107)",
+   "baglanti": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261210-3.pdf",
+   "kategoriler": [
+    "vergi"
+   ]
+  },
+  {
+   "tarih": "2026-12-10",
+   "puan": 39,
+   "kaynak": "Resmî Gazete",
+   "baslik": "Gümrük Genel Tebliği (Gümrük İşlemleri) (Seri No: 219)",
+   "baglanti": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261210-12.htm",
+   "kategoriler": [
+    "gumruk-dis-ticaret"
    ]
   }
  ]
