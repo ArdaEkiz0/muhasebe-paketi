@@ -26,7 +26,7 @@
 <link rel="preload" href="vendor/fonts/ClashGrotesk-600.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css?v=20261117c">
 <link rel="stylesheet" href="ortak.css?v=20261224a">
-<link rel="stylesheet" href="sayfalar.css?v=20261224a">
+<link rel="stylesheet" href="sayfalar.css?v=20261224b">
 </head>
 
 <body>
@@ -110,34 +110,42 @@
   </section>
 
   <section class="section wrap" id="test">
-    <div class="sy-iki">
+    <div class="sy-iki test-kap">
       <div>
         <p class="sy-kicker sy-kicker--koyu">3 soru · 30 saniye</p>
         <h2 class="head">Hangi uygulama size uygun?</h2>
-        <p class="muted">Cevaplarınıza göre bir uygulama ya da paket öneririz; fiyatı da yanında yazar.</p>
+        <p class="muted">Üç soruya tıklayın, size uygun uygulamayı ya da paketi fiyatıyla birlikte gösterelim.</p>
       </div>
       <form class="test" data-test novalidate>
-        <fieldset>
-          <legend>1. Kaç mükellefe bakıyorsunuz?</legend>
-          <label><input type="radio" name="m" value="az"> 1-20</label>
-          <label><input type="radio" name="m" value="orta"> 21-60</label>
-          <label><input type="radio" name="m" value="cok"> 60'tan fazla</label>
+        <div class="test__ust" aria-hidden="true"><span class="test__sayac" data-test-adim>Soru 1 / 3</span><span class="test__cubuk"><i data-test-cubuk></i></span></div>
+        <fieldset class="test__soru" data-soru="1">
+          <legend>Kaç mükellefe bakıyorsunuz?</legend>
+          <div class="test__kartlar">
+            <label class="test__kart test__kart--sayi"><input type="radio" name="m" value="az"><b class="nums">1-20</b><small>Küçük ofis</small></label>
+            <label class="test__kart test__kart--sayi"><input type="radio" name="m" value="orta"><b class="nums">21-60</b><small>Orta ölçekli ofis</small></label>
+            <label class="test__kart test__kart--sayi"><input type="radio" name="m" value="cok"><b class="nums">60+</b><small>Büyük ofis</small></label>
+          </div>
         </fieldset>
-        <fieldset>
-          <legend>2. Her ay en çok hangi iş zaman alıyor?</legend>
-          <label><input type="radio" name="is" value="kdv"> Faturaları muavinle karşılaştırmak</label>
-          <label><input type="radio" name="is" value="mizan"> Luca mizanını kontrol etmek</label>
-          <label><input type="radio" name="is" value="sgk"> Tarımsal kesintiyi TAKEP'e girmek</label>
-          <label><input type="radio" name="is" value="kasa"> Şifreleri ve yetkileri yönetmek</label>
-          <label><input type="radio" name="is" value="radar"> Mevzuatı ve son günleri takip etmek</label>
+        <fieldset class="test__soru" data-soru="2">
+          <legend>Her ay en çok hangi iş zaman alıyor?</legend>
+          <div class="test__kartlar test__kartlar--is">
+            <label class="test__kart"><input type="radio" name="is" value="kdv"><img src="ikon/kdv.png" alt="" width="48" height="48" loading="lazy"><b>Faturaları muavinle karşılaştırmak</b><small>Eksik, mükerrer, tutarı farklı fatura</small></label>
+            <label class="test__kart"><input type="radio" name="is" value="mizan"><img src="ikon/luca.png" alt="" width="48" height="48" loading="lazy"><b>Luca mizanını kontrol etmek</b><small>Ters bakiye, kapanmayan hesap</small></label>
+            <label class="test__kart"><input type="radio" name="is" value="sgk"><img src="ikon/ekesinti.png" alt="" width="48" height="48" loading="lazy"><b>Tarımsal kesintiyi TAKEP'e girmek</b><small>Üretici üretici elle giriş</small></label>
+            <label class="test__kart"><input type="radio" name="is" value="kasa"><img src="ikon/kasa.png" alt="" width="48" height="48" loading="lazy"><b>Şifreleri ve yetkileri yönetmek</b><small>GİB, SGK, Luca şifreleri</small></label>
+            <label class="test__kart"><input type="radio" name="is" value="radar"><img src="ikon/radar.png" alt="" width="48" height="48" loading="lazy"><b>Mevzuatı ve son günleri takip etmek</b><small>Resmî Gazete, SGK duyuruları</small></label>
+          </div>
         </fieldset>
-        <fieldset>
-          <legend>3. Programı kaç bilgisayarda kullanacaksınız?</legend>
-          <label><input type="radio" name="pc" value="1"> 1</label>
-          <label><input type="radio" name="pc" value="3"> 2-3</label>
-          <label><input type="radio" name="pc" value="4"> 4 ya da daha fazla</label>
+        <fieldset class="test__soru" data-soru="3">
+          <legend>Programı kaç bilgisayarda kullanacaksınız?</legend>
+          <div class="test__kartlar">
+            <label class="test__kart test__kart--sayi"><input type="radio" name="pc" value="1"><b class="nums">1</b><small>Tek bilgisayar</small></label>
+            <label class="test__kart test__kart--sayi"><input type="radio" name="pc" value="3"><b class="nums">2-3</b><small>Küçük ekip</small></label>
+            <label class="test__kart test__kart--sayi"><input type="radio" name="pc" value="4"><b class="nums">4+</b><small>Kalabalık ekip</small></label>
+          </div>
         </fieldset>
         <div class="test__sonuc" data-test-sonuc aria-live="polite" hidden></div>
+        <button type="button" class="test__geri" data-test-geri hidden>← Önceki soru</button>
       </form>
     </div>
   </section>
@@ -223,7 +231,7 @@
 <script src="app.js?v=20261212a" defer></script>
 <script src="ortak.js?v=20261212a" defer></script>
 <script src="takvim.js?v=20261224a" defer></script>
-<script src="gorusme.js?v=20261224a" defer></script>
+<script src="gorusme.js?v=20261224b" defer></script>
 <script src="/cerez.js?v=20261213a" defer></script>
 </body>
 </html>
