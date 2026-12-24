@@ -1,0 +1,154 @@
+// Tarayıcı testleri (Playwright + Chromium): yeni sayfalar telefonda ve
+// masaüstünde taşmıyor, hata vermiyor, hesaplar ve akışlar çalışıyor.
+// Playwright yoksa atlanır. Çalıştırma: node --test tests/
+// Ekran görüntüsü için: EKRAN_DIZINI=/yol node --test tests/tarayici.test.js
+'use strict';
+const test = require('node:test');
+const assert = require('node:assert/strict');
+const http = require('node:http');
+const fs = require('node:fs');
+const path = require('node:path');
+
+let pw = null;
+try { pw = require('playwright'); } catch (e) { /* yoksa atla */ }
+const DOCS = path.join(__dirname, '..', 'docs');
+const TUR = { '.html': 'text/html; charset=utf-8', '.css': 'text/css', '.js': 'text/javascript', '.svg': 'image/svg+xml', '.png': 'image/png', '.webp': 'image/webp', '.woff2': 'font/woff2', '.ico': 'image/x-icon', '.ics': 'text/calendar', '.json': 'application/json' };
+const EKRAN = process.env.EKRAN_DIZINI || '';
+
+function sunucu() {
+  return new Promise((coz) => {
+    const s = http.createServer((req, res) => {
+      let p = decodeURIComponent(req.url.split('?')[0]);
+      if (p.endsWith('/')) p += 'index.html';
+      const f = path.join(DOCS, p);
+      if (!f.startsWith(DOCS) || !fs.existsSync(f)) { res.writeHead(404); res.end(); return; }
+      res.writeHead(200, { 'content-type': TUR[path.extname(f)] || 'application/octet-stream' });
+      fs.createReadStream(f).pipe(res);
+    });
+    s.listen(0, '127.0.0.1', () => coz(s));
+  });
+}
+
+const SAYFALAR = ['index.html', 'index-en.html', 'satin-al.html', 'kdv.html', 'hakkimizda.html', 'hakkimizda-en.html', 'gorusme.html', 'gorusme-en.html', 'demo.html',
+  'maas-hesaplama.html', 'isveren-maliyeti-hesaplama.html', 'gelir-vergisi-hesaplama.html', 'vergi-takvimi.html', 'kdv-hesaplama.html'];
+
+test('tarayıcı', { skip: !pw && 'playwright yok' }, async (t) => {
+  const srv = await sunucu();
+  const kok = 'http://127.0.0.1:' + srv.address().port + '/';
+  const tarayici = await pw.chromium.launch();
+  // Testin tarihi sabit: 24 Aralık 2026 öğlen, Türkiye saati
+  const SABIT = Date.parse('2026-12-24T09:00:00Z');
+  const baglam = async (opt) => {
+    const b = await tarayici.newContext(opt);
+    await b.addInitScript(`{ const S = ${SABIT}; const D = Date; class F extends D { constructor(...a) { a.length ? super(...a) : super(S); } static now() { return S; } } globalThis.Date = F; }`);
+    await b.route(/googletagmanager|google-analytics/, (r) => r.abort());
+    return b;
+  };
+  try {
+    for (const [ad, opt] of [['telefon', { viewport: { width: 360, height: 740 }, deviceScaleFactor: 1 }], ['masaustu', { viewport: { width: 1280, height: 800 }, deviceScaleFactor: 1 }]]) {
+      await t.test(ad + ': taşma ve sayfa hatası yok', async () => {
+        const b = await baglam(opt);
+        const hatalar = [];
+        for (const s of SAYFALAR) {
+          const p = await b.newPage();
+          p.on('pageerror', (e) => hatalar.push(s + ': ' + e.message));
+          p.on('console', (m) => { if (m.type() === 'error' && !/net::ERR_FAILED|ERR_BLOCKED|Failed to load resource/.test(m.text())) hatalar.push(s + ': ' + m.text()); });
+          await p.goto(kok + s, { waitUntil: 'load' });
+          await p.waitForTimeout(150);
+          const tasma = await p.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);
+          assert.ok(tasma <= 1, `${s} ${ad} yatay taşma ${tasma}px`);
+          if (EKRAN && ['hakkimizda.html', 'gorusme.html', 'demo.html', 'maas-hesaplama.html', 'vergi-takvimi.html', 'index.html'].includes(s)) {
+            await p.screenshot({ path: path.join(EKRAN, s.replace('.html', '') + '-' + ad + '.png'), fullPage: s !== 'index.html' && s !== 'vergi-takvimi.html' });
+          }
+          await p.close();
+        }
+        assert.deepEqual(hatalar, []);
+        await b.close();
+      });
+    }
+
+    const b = await baglam({ viewport: { width: 1280, height: 900 } });
+    const p = await b.newPage();
+    const dokum = () => p.locator('[data-dokum]').innerText();
+
+    await t.test('maaş: brüt 100.000 → Ocak neti 75.953,03; net 28.075,50 → brüt 33.030', async () => {
+      await p.goto(kok + 'maas-hesaplama.html');
+      await p.fill('#tutar', '100.000');
+      assert.match(await dokum(), /75\.953,03 TL/);
+      assert.equal(await p.locator('[data-aylik] tbody tr').count(), 12);
+      await p.check('input[name="yon"][value="net"]');
+      await p.fill('#tutar', '28.075,50');
+      assert.match(await dokum(), /33\.030,00 TL/);
+    });
+
+    await t.test('işveren maliyeti: asgari ücret 40.214,03, imalatta 39.223,13', async () => {
+      await p.goto(kok + 'isveren-maliyeti-hesaplama.html');
+      assert.match(await dokum(), /40\.214,03 TL/);
+      await p.selectOption('#indirim', 'imalat');
+      assert.match(await dokum(), /39\.223,13 TL/);
+    });
+
+    await t.test('gelir vergisi: 750.000 ücret dışı 2026 → 165.000', async () => {
+      await p.goto(kok + 'gelir-vergisi-hesaplama.html');
+      assert.match(await dokum(), /165\.000,00 TL/);
+      await p.selectOption('#yil', '2025');
+      // 2025: 23.700 + 34.400 + (750.000-330.000)×%27 = 171.500
+      assert.match(await dokum(), /171\.500,00 TL/);
+    });
+
+    await t.test('görüşme: gün ve saat seçilince WhatsApp mesajı dolar; test öneri verir', async () => {
+      await p.goto(kok + 'gorusme.html');
+      const wa = p.locator('[data-gonder-wa]');
+      assert.equal(await wa.getAttribute('aria-disabled'), 'true');
+      const gunler = await p.locator('[data-gunler] button').allInnerTexts();
+      assert.equal(gunler.length, 6);
+      // 25 Aralık Cuma ilk iş günü; hafta sonu yok
+      assert.equal(gunler[0], 'Cum 25 Ara');
+      assert.ok(!gunler.some((g) => /Cmt|Paz /.test(g)), gunler.join(','));
+      await p.locator('[data-gunler] button').nth(1).click();
+      await p.locator('[data-saatler] button', { hasText: '14:00' }).click();
+      await p.fill('input[name="ofis"]', 'Deniz Mali Müşavirlik');
+      const href = decodeURIComponent(await wa.getAttribute('href'));
+      assert.match(href, /Zaman: Pzt 28 Ara 2026, 14:00/);
+      assert.match(href, /Ofis: Deniz Mali Müşavirlik/);
+      assert.equal(await wa.getAttribute('aria-disabled'), null);
+      await p.check('input[name="m"][value="orta"]');
+      await p.check('input[name="is"][value="mizan"]');
+      await p.check('input[name="pc"][value="1"]');
+      assert.match(await p.locator('[data-test-sonuc]').innerText(), /Önerimiz: Altı Uygulama Birlikte/);
+      await p.check('input[name="m"][value="az"]');
+      assert.match(await p.locator('[data-test-sonuc]').innerText(), /Önerimiz: Luca Mizan Kontrol[\s\S]*8\.900/);
+      await p.check('input[name="pc"][value="3"]');
+      assert.match(await p.locator('[data-test-sonuc]').innerText(), /Ofis · 3 Cihaz/);
+    });
+
+    await t.test('demo: ofis tipi süreleri değiştirir, 8 adım sonra çağrı', async () => {
+      await p.goto(kok + 'demo.html');
+      await p.click('[data-tip="120"]');
+      await p.fill('[data-demo-ad]', 'Ege Müşavirlik');
+      for (let i = 0; i < 7; i++) await p.click('[data-demo-ileri]');
+      assert.match(await p.locator('[data-demo-sayac]').innerText(), /Adım 7 \/ 8/);
+      assert.match(await p.locator('[data-demo-elle]').innerText(), /^60 saat$/);
+      assert.match(await p.locator('[data-demo-prog]').innerText(), /^72 dakika$/);
+      assert.match(await p.locator('[data-adim]:not([hidden]) h2').innerText(), /Ege Müşavirlik/);
+      await p.click('[data-demo-ileri]');
+      assert.ok(await p.locator('[data-demo-ileri]').isHidden());
+      assert.ok(await p.locator('a[href^="gorusme.html"]').first().isVisible());
+    });
+
+    await t.test('geri sayım şeridi ve vergi takvimi sıradaki satır', async () => {
+      await p.goto(kok + 'index.html');
+      const serit = p.locator('[data-geri-sayim]');
+      assert.ok(await serit.isVisible());
+      assert.match(await serit.innerText(), /Kasım 2026 dönemi KDV beyannamesine 4 gün kaldı[\s\S]*28 Aralık Pazartesi/);
+      await p.goto(kok + 'vergi-takvimi.html');
+      // Ocak 2027'deki ilk satır sıradaki (tüm tablo 2027'de)
+      assert.equal(await p.locator('tr.is-siradaki').count(), 1);
+      assert.equal(await p.locator('tr.is-siradaki').getAttribute('data-son'), '2027-01-11');
+    });
+    await b.close();
+  } finally {
+    await tarayici.close();
+    srv.close();
+  }
+});

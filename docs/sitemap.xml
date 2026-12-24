@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://muhasebepaketi.com.tr/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://muhasebepaketi.com.tr/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://muhasebepaketi.com.tr/index-en.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://muhasebepaketi.com.tr/"/>
@@ -11,7 +11,7 @@
   </url>
   <url>
     <loc>https://muhasebepaketi.com.tr/index-en.html</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://muhasebepaketi.com.tr/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://muhasebepaketi.com.tr/index-en.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://muhasebepaketi.com.tr/"/>
@@ -20,7 +20,7 @@
   </url>
   <url>
     <loc>https://muhasebepaketi.com.tr/kdv.html</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://muhasebepaketi.com.tr/kdv.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://muhasebepaketi.com.tr/kdv-en.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://muhasebepaketi.com.tr/kdv.html"/>
@@ -29,7 +29,7 @@
   </url>
   <url>
     <loc>https://muhasebepaketi.com.tr/kdv-en.html</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://muhasebepaketi.com.tr/kdv.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://muhasebepaketi.com.tr/kdv-en.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://muhasebepaketi.com.tr/kdv.html"/>
@@ -191,7 +191,7 @@
   </url>
   <url>
     <loc>https://muhasebepaketi.com.tr/satin-al.html</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://muhasebepaketi.com.tr/satin-al.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://muhasebepaketi.com.tr/satin-al-en.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://muhasebepaketi.com.tr/satin-al.html"/>
@@ -200,7 +200,7 @@
   </url>
   <url>
     <loc>https://muhasebepaketi.com.tr/satin-al-en.html</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://muhasebepaketi.com.tr/satin-al-en.html"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://muhasebepaketi.com.tr/satin-al.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://muhasebepaketi.com.tr/satin-al.html"/>
@@ -218,7 +218,7 @@
   </url>
   <url>
     <loc>https://muhasebepaketi.com.tr/rehber.html</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -308,20 +308,86 @@
   </url>
   <url>
     <loc>https://muhasebepaketi.com.tr/kdv-hesaplama.html</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://muhasebepaketi.com.tr/kdv-tevkifat-hesaplama.html</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://muhasebepaketi.com.tr/stopaj-hesaplama.html</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://muhasebepaketi.com.tr/hakkimizda.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://muhasebepaketi.com.tr/hakkimizda.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://muhasebepaketi.com.tr/hakkimizda-en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://muhasebepaketi.com.tr/hakkimizda.html"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://muhasebepaketi.com.tr/hakkimizda-en.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://muhasebepaketi.com.tr/hakkimizda.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://muhasebepaketi.com.tr/hakkimizda-en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://muhasebepaketi.com.tr/hakkimizda.html"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://muhasebepaketi.com.tr/gorusme.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://muhasebepaketi.com.tr/gorusme.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://muhasebepaketi.com.tr/gorusme-en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://muhasebepaketi.com.tr/gorusme.html"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://muhasebepaketi.com.tr/gorusme-en.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://muhasebepaketi.com.tr/gorusme.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://muhasebepaketi.com.tr/gorusme-en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://muhasebepaketi.com.tr/gorusme.html"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://muhasebepaketi.com.tr/demo.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://muhasebepaketi.com.tr/maas-hesaplama.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://muhasebepaketi.com.tr/isveren-maliyeti-hesaplama.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://muhasebepaketi.com.tr/gelir-vergisi-hesaplama.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://muhasebepaketi.com.tr/vergi-takvimi.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
 </urlset>
