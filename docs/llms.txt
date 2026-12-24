@@ -50,7 +50,7 @@
 ## İletişim
 - [Görüşme planlama](https://muhasebepaketi.com.tr/gorusme.html): gün ve saat seçilir, istek WhatsApp veya e-postayla iletilir; 3 soruluk uygulama önerisi testi.
 - [Etkileşimli KDV demosu](https://muhasebepaketi.com.tr/demo.html): kurulumsuz, 8 adım.
-- [Hakkımızda](https://muhasebepaketi.com.tr/hakkimizda.html): kurucu Arda Ekiz, Nazilli / Aydın.
+- [Hakkımızda](https://muhasebepaketi.com.tr/hakkimizda.html): kurucu Arda Mehmet Ekiz, Nazilli / Aydın.
 - Tavsiye indirimi: öneriyle gelen ofis ilk alımında, öneren ofis bir sonraki yenilemesinde %10 indirim alır.
 - E-posta: info@muhasebepaketi.com.tr
 - Web sitesi, yalnız ziyaretçi çerez bandında onay verirse GA4 istatistik çerezini (`_ga`) kullanır; reklam veya takip çerezi yoktur.
