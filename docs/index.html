@@ -32,8 +32,8 @@
 <link rel="preload" href="vendor/fonts/ClashGrotesk-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="vendor/fonts/ClashGrotesk-600.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css?v=20261211a">
-<link rel="stylesheet" href="home.css?v=20261223a">
-<link rel="stylesheet" href="ortak.css?v=20261222a">
+<link rel="stylesheet" href="home.css?v=20261224a">
+<link rel="stylesheet" href="ortak.css?v=20261224a">
 <script src="js-baslat.js"></script>
 <script type="application/ld+json">
 {
@@ -239,8 +239,10 @@
     </div>
   </nav>
 </header>
+<p class="geri-sayim" data-geri-sayim hidden><span class="geri-sayim__nokta" aria-hidden="true"></span><b data-gs-metin></b> <span data-gs-tarih></span> <a href="kdv.html">Eksik faturayı beyandan önce bulun →</a></p>
 
 <main id="ust">
+
 
   <!-- ================= HERO ================= -->
   <section class="h-hero">
@@ -268,6 +270,7 @@
           <li>Veriniz bilgisayarınızda kalır</li>
           <li>Sınırsız mükellef</li>
         </ul>
+        <p class="h-demo-link" data-rise style="--i:5"><a href="demo.html">Kurulum yapmadan 2 dakikalık demoyu izleyin →</a></p>
       </div>
 
       <div class="h-hero__visual" data-rise style="--i:2">
@@ -512,7 +515,7 @@
         <li data-reveal>
           <span class="h-step__n">2</span>
           <h3>Bize yazın</h3>
-          <p>WhatsApp veya e-posta. İsterseniz önce canlı demo.</p>
+          <p>WhatsApp veya e-posta. İsterseniz önce <a class="link" href="gorusme.html">canlı demo planlayın</a>.</p>
         </li>
         <li data-reveal>
           <span class="h-step__n">3</span>
@@ -539,7 +542,8 @@
         <h3>Altı Uygulama Birlikte <span class="h-deal__not">(biri hediye)</span></h3>
         <p class="h-deal__price nums"><span>23.900</span> TL + KDV / yıl</p>
         <p class="h-deal__ref nums">Tek tek toplamı 37.500 TL</p>
-        <p class="h-deal__kisi nums">50 mükellefli ofiste mükellef başına yılda <b>478 TL</b> + KDV</p>
+        <p class="h-deal__kisi nums">Aylık karşılığı yaklaşık <b>1.992 TL</b> + KDV, sınırsız mükellef</p>
+        <p class="h-deal__kisi h-deal__kisi--alt nums">50 mükellefli ofiste mükellef başına yılda <b>478 TL</b> + KDV</p>
         <ul class="h-checks">
           <li>KDV · Mizan · SGK · Ofis Kasası · Mevzuat Radarı</li>
           <li>+ Finansal Hesaplayıcı hediye</li>
@@ -557,6 +561,7 @@
         <h3>Ofis · 3 Cihaz</h3>
         <p class="h-office__price nums"><span>59.900</span> TL + KDV / yıl</p>
         <p class="h-office__ref nums">Liste fiyatı <s>79.900 TL</s> + KDV</p>
+        <p class="h-office__ay nums">Aylık karşılığı yaklaşık <b>4.992 TL</b> + KDV</p>
         <ul class="h-checks h-checks--ink">
           <li>Altı uygulama, 3 bilgisayar</li>
           <li>Cihaz değişince yetki taşınır</li>
@@ -565,6 +570,12 @@
         <a class="h-btn h-btn--ink satin" href="https://wa.me/905462083854?text=Merhaba%2C%20Ofis%20%C2%B7%203%20Cihaz%20paketi%20i%C3%A7in%20teklif%20almak%20istiyorum." rel="noopener" data-press>Teklif alın · WhatsApp</a>
       </article>
     </div>
+
+    <aside class="h-tavsiye" data-reveal>
+      <p class="h-tavsiye__baslik"><b>Meslektaşınızı getirin, ikinize de %10.</b></p>
+      <p>Sizin önerinizle lisans alan ofis ilk alımında, siz de bir sonraki yenilemenizde %10 indirim alırsınız. Sipariş verirken sizi öneren ofisin adını yazmaları yeterli.</p>
+      <a class="link" href="https://wa.me/905462083854?text=Merhaba%2C%20tavsiye%20indirimi%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." rel="noopener">Tavsiye indirimini sorun →</a>
+    </aside>
 
     <details class="h-all">
       <summary>Tüm fiyatları göster <span aria-hidden="true">+</span></summary>
@@ -654,6 +665,10 @@
           <div class="answer"><p>Hayır. Luca muhasebe programı yerinde kalır; bu modül Luca'dan veriyi çekip mizan ile muavin dökümünü karşılaştırır ve raporu hazırlar. Luca lisansınız ayrıca gerekir.</p></div>
         </details>
         <details>
+          <summary>Meslektaşıma önerirsem indirim var mı?<span class="plus" aria-hidden="true"></span></summary>
+          <div class="answer"><p>Evet, ikinize de %10. Önerinizle lisans alan ofis ilk alımında, siz de bir sonraki yenilemenizde %10 indirim alırsınız. Sipariş verirken sizi öneren ofisin adını yazmaları yeterli.</p></div>
+        </details>
+        <details>
           <summary>Paketi aldım, bilgisayar değişirse?<span class="plus" aria-hidden="true"></span></summary>
           <div class="answer"><p>Lisans cihaza bağlıdır. Yeni bilgisayarda kurulum yapıp bize yazın; yetki yeni cihaza taşınır, eski cihazın yetkisi kapanır.</p></div>
         </details>
@@ -723,7 +738,8 @@
     <div class="contact__grid">
       <div class="contact__col">
         <h2 class="head">Hangi modül size uygun?</h2>
-        <p class="contact__prompt"><span class="soft">Yazın, birlikte bakalım.</span></p>
+        <p class="contact__prompt"><span class="soft">3 soruda bulun ya da yazın, birlikte bakalım.</span></p>
+        <p class="contact__wa"><a class="button" href="gorusme.html#test">3 soruluk testi açın</a><a class="button button--ghost" href="gorusme.html">Görüşme planlayın</a></p>
         <p class="contact__wa"><a class="button wa" href="https://wa.me/905462083854?text=Merhaba%2C%20sitenizin%20%E2%80%9Cana%20sayfa%E2%80%9D%20sayfas%C4%B1ndan%20yaz%C4%B1yorum." rel="noopener">WhatsApp&#39;tan yazın</a><a class="button button--ghost" href="tel:+905462083854">Ara: 0546 208 38 54</a></p>
       </div>
       <dl class="contact__rows">
@@ -776,6 +792,8 @@
           <li><a class="link" href="rehber-finansal-hesaplayici.html">Hesaplayıcı rehberi</a></li>
           <li><a class="link" href="rehber-kasa-yedek.html">Kasa yedeği rehberi</a></li>
           <li><a class="link" href="kdv-hesaplama.html">KDV ve stopaj hesaplama</a></li>
+          <li><a class="link" href="maas-hesaplama.html">Maaş hesaplama</a></li>
+          <li><a class="link" href="vergi-takvimi.html">Vergi takvimi 2027</a></li>
         </ul>
       </div>
       <div class="foot__sutun">
@@ -786,6 +804,8 @@
           <li><a class="link" href="satin-al.html">Satın al</a></li>
           <li><a class="link" href="#fiyatlar">Fiyatlar</a></li>
           <li><a class="link" href="https://lisans.muhasebepaketi.com.tr" rel="noopener">Lisansım</a></li>
+          <li><a class="link" href="gorusme.html">Görüşme planla</a></li>
+          <li><a class="link" href="hakkimizda.html">Hakkımızda</a></li>
           <li><a class="link" href="#iletisim">İletişim</a></li>
         </ul>
       </div>
@@ -810,6 +830,7 @@
 
 <script src="app.js?v=20261212a" defer></script>
 <script src="ortak.js?v=20261212a" defer></script>
+<script src="takvim.js?v=20261224a" defer></script>
 <script src="/cerez.js?v=20261213a" defer></script>
 </body>
 </html>

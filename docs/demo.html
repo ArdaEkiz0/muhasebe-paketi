@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://*.google-analytics.com https://*.googletagmanager.com; font-src 'self'; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; media-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'"><meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Etkileşimli Demo: KDV Kontrolü 8 Adımda · Muhasebe Paketi</title>
+<meta name="description" content="KDV Çapraz Kontrol’ü kurulum ve kayıt olmadan 8 adımda görün: klasör seçimi, eşleşme, fark türleri, rapor ve ofisinize göre süre karşılaştırması.">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="canonical" href="https://muhasebepaketi.com.tr/demo.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Muhasebe Paketi">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:url" content="https://muhasebepaketi.com.tr/demo.html">
+<meta property="og:title" content="Etkileşimli Demo: KDV Kontrolü 8 Adımda · Muhasebe Paketi">
+<meta property="og:description" content="KDV Çapraz Kontrol’ü kurulum ve kayıt olmadan 8 adımda görün: klasör seçimi, eşleşme, fark türleri, rapor ve ofisinize göre süre karşılaştırması.">
+<meta property="og:image" content="https://muhasebepaketi.com.tr/og-kdv.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#2563eb">
+<link rel="preload" href="vendor/fonts/ClashGrotesk-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="vendor/fonts/ClashGrotesk-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css?v=20261117c">
+<link rel="stylesheet" href="ortak.css?v=20261224a">
+<link rel="stylesheet" href="sayfalar.css?v=20261224a">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "WebPage",
+ "url": "https://muhasebepaketi.com.tr/demo.html",
+ "name": "KDV Çapraz Kontrol etkileşimli demo",
+ "inLanguage": "tr",
+ "about": {
+  "@type": "SoftwareApplication",
+  "name": "KDV Çapraz Kontrol",
+  "operatingSystem": "Windows 10, Windows 11",
+  "applicationCategory": "BusinessApplication"
+ }
+}
+</script>
+</head>
+
+<body>
+
+<header class="h-top">
+  <nav class="nav wrap" aria-label="Ana menü">
+    <a class="nav__mark" href="/"><img src="favicon.svg" alt="Muhasebe Paketi" width="28" height="28"> Muhasebe Paketi</a>
+    <a class="h-top__wa" href="https://wa.me/905462083854?text=Merhaba%2C%20sitenizin%20%E2%80%9CDemo%E2%80%9D%20sayfas%C4%B1ndan%20yaz%C4%B1yorum." rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 18.8L4 20Z"/></svg><span>WhatsApp</span></a>
+    <button class="h-top__menu" type="button" aria-expanded="false" aria-controls="ana-menu" aria-label="Menüyü aç"><span aria-hidden="true">☰</span></button>
+    <div class="nav__links" id="ana-menu">
+      <a href="kdv.html">KDV</a>
+      <a href="mizan.html">Luca Mizan</a>
+      <a href="sgk.html">SGK</a>
+      <a href="kasa.html">Ofis Kasası</a>
+      <a href="radar.html">Mevzuat Radarı</a>
+      <a href="finansal-hesaplayici.html">Hesaplayıcı</a>
+      <a href="rehber.html">Rehber</a>
+      <a href="/#fiyatlar">Fiyatlar</a>
+      <a href="satin-al.html">Satın al</a>
+      <a href="https://lisans.muhasebepaketi.com.tr" rel="noopener">Lisansım</a>
+      <a href="index-en.html" lang="en">EN</a>
+      <a class="h-pill" href="indir/">İndir</a>
+    </div>
+  </nav>
+</header>
+
+<main id="ust">
+
+  <section class="sy-hero sy-hero--kisa">
+    <div class="wrap sy-hero__ic">
+      <p class="sy-kicker">Etkileşimli demo · kurulum ve kayıt gerekmez</p>
+      <h1 class="sy-h1">KDV kontrolü,<br><em>8 adımda, 2 dakikada.</em></h1>
+      <p class="sy-lead">Ofisinize en yakın tipi seçin; örnek bir ayın kontrolünü adım adım izleyin. Son adımda programla ve elle kontrolün sizin ofisinizdeki süresini yan yana görün.</p>
+    </div>
+  </section>
+
+  <section class="section wrap demo" data-demo>
+    <div class="demo__ilerleme" aria-hidden="true"><span data-demo-cubuk></span></div>
+    <p class="demo__sayac" data-demo-sayac>Hazırlık: ofisinizi seçin</p>
+
+    <section class="demo__adim" data-adim>
+      <h2 class="head">Ofisinizi seçin</h2>
+      <p class="muted">Ekranlardaki sayılar seçtiğiniz ofise göre değişir.</p>
+      <div class="demo__tipler" role="radiogroup" aria-label="Ofis tipi">
+        <button type="button" role="radio" aria-checked="false" data-tip="15"><b>Serbest muhasebeci</b><span>Yaklaşık 15 mükellef, tek bilgisayar</span></button>
+        <button type="button" role="radio" aria-checked="true" data-tip="40"><b>Küçük ofis</b><span>Yaklaşık 40 mükellef, 1-2 kişi</span></button>
+        <button type="button" role="radio" aria-checked="false" data-tip="120"><b>Büyük ofis</b><span>Yaklaşık 120 mükellef, ekip</span></button>
+      </div>
+      <label class="demo__ad">Ofis adınız (isteğe bağlı, ekranlarda görünür)<input type="text" data-demo-ad maxlength="40" placeholder="Örnek Mali Müşavirlik" autocomplete="organization"></label>
+    </section>
+
+    <section class="demo__adim" data-adim hidden>
+      <h2 class="head">1. Fatura ve muavin klasörünü seçin</h2>
+      <p>e-Fatura XML'leri, MAHSUP fişleri ya da Excel; yanına muavin dökümü. Alt klasörler dahil taranır. <b data-demo-ofis>Örnek Mali Müşavirlik</b> için örnek mükellef: <b>Deniz Gıda Ltd.</b>, Temmuz dönemi.</p>
+      <figure class="demo__ekran"><picture><source media="(max-width: 47.99em)" type="image/webp" srcset="ekran-uygulama-tel.webp"><source type="image/webp" srcset="ekran-uygulama.webp"><img src="ekran-uygulama.png" alt="KDV Çapraz Kontrol penceresi: dosya seçimi ve sonuç tablosu" width="1800" height="1000" loading="lazy" data-buyut></picture></figure>
+    </section>
+
+    <section class="demo__adim" data-adim hidden>
+      <h2 class="head">2. Program kayıtları belge numarasıyla eşler</h2>
+      <p>Her satış faturası muavindeki kaydıyla belge numarası üzerinden eşlenir; sonra matrah, KDV ve VKN karşılaştırılır.</p>
+      <div class="demo__eslesme">
+        <div><b class="nums">10</b><span>fatura</span></div>
+        <div class="demo__ok" aria-hidden="true">⇄</div>
+        <div><b class="nums">35</b><span>muavin kaydı</span></div>
+        <div class="demo__ok" aria-hidden="true">→</div>
+        <div><b class="nums">39</b><span>sonuç satırı, 1 saniyede</span></div>
+      </div>
+    </section>
+
+    <section class="demo__adim" data-adim hidden>
+      <h2 class="head">3. Farklar türüyle listelenir</h2>
+      <p>Eşleşmeyen her belge kendi durumuyla işaretlenir: tutar farkı, VKN farkı, muavinde yok, faturalarda yok, mükerrer.</p>
+      <div class="tablo-kap">
+        <table class="demo__tablo">
+          <thead><tr><th>Durum</th><th>Belge no</th><th>Tarih</th><th class="num">Matrah</th><th class="num">KDV</th></tr></thead>
+          <tbody>
+            <tr><td><span class="d-durum d-durum--ok">Eşleşti</span></td><td>GFE202600000001</td><td>05.07.2026</td><td class="num">1.000,00</td><td class="num">200,00</td></tr>
+            <tr><td><span class="d-durum d-durum--fark">Tutar farkı</span></td><td>GFE202600000003</td><td>11.07.2026</td><td class="num">500,00</td><td class="num">50,00</td></tr>
+            <tr><td><span class="d-durum d-durum--fark">VKN farkı</span></td><td>GFE202600000010</td><td>13.07.2026</td><td class="num">800,00</td><td class="num">160,00</td></tr>
+            <tr><td><span class="d-durum d-durum--yok">Muavinde yok</span></td><td>GFE202600009003</td><td>17.07.2026</td><td class="num">1.000,00</td><td class="num">200,00</td></tr>
+            <tr><td><span class="d-durum d-durum--yok">Mükerrer</span></td><td>GFE202600000007</td><td>21.07.2026</td><td class="num">2.400,00</td><td class="num">480,00</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="hesap__not">Muavine işlenmemiş bir fatura, beyana girmemiş bir KDV demektir. Program bunu beyandan önce gösterir.</p>
+    </section>
+
+    <section class="demo__adim" data-adim hidden>
+      <h2 class="head">4. Satıra çift tıklayın, belgenin tamamı açılır</h2>
+      <p>Faturanın satırları, muavindeki karşılığı ve farkın hangi alanda olduğu ayrı pencerede görünür. Düzeltmeyi Luca'da yapar, kontrolü yeniden çalıştırırsınız.</p>
+      <figure class="demo__ekran"><picture><source type="image/webp" srcset="ekran-tablo.webp"><img src="ekran-tablo.png" alt="Sonuç tablosu: her satırın durumu, belgesi ve tutarları" width="1749" height="355" loading="lazy" data-buyut></picture></figure>
+    </section>
+
+    <section class="demo__adim" data-adim hidden>
+      <h2 class="head">5. Rapor tek tıkla hazır</h2>
+      <p>Excel ve PDF raporu, satıcı bazında özet ve muhasebeci paketi. Aşağıdakiler gerçek çıktının anonim örnekleridir.</p>
+      <div class="demo__dosyalar">
+        <a href="indir/ornek/KDV_Kontrol_Rapor_ORNEK.xlsx"><b>Excel raporu</b><span>.xlsx · örnek</span></a>
+        <a href="indir/ornek/KDV_Kontrol_Rapor_ORNEK.pdf"><b>PDF raporu</b><span>.pdf · örnek</span></a>
+      </div>
+    </section>
+
+    <section class="demo__adim" data-adim hidden>
+      <h2 class="head">6. Ertesi ay, program neyin değiştiğini söyler</h2>
+      <p>Her kontrol bir öncekiyle karşılaştırılır. Yeni çıkan eksik ve çözülen belgeler özet şeridinde ayrıca işaretlenir; geçen ay düzelttiğinizi bir daha aramazsınız.</p>
+      <figure class="demo__ekran demo__ekran--dar"><picture><source type="image/webp" srcset="ekran-karsilastirma.webp"><img src="ekran-karsilastirma.png" alt="Karşılaştırma kartları: yeni eksik 1, çözüldü 2" width="826" height="92" loading="lazy" data-buyut></picture></figure>
+    </section>
+
+    <section class="demo__adim" data-adim hidden>
+      <h2 class="head">7. <span data-demo-ofis>Örnek Mali Müşavirlik</span> için bir ay</h2>
+      <p class="muted">Varsayım: mükellef başına ayda <span data-demo-fatura-mk>60</span> satış faturası; elle kontrolde kayıt başına 30 saniye, programda 100 kayıt yaklaşık 1 dakika.</p>
+      <div class="demo__karsi">
+        <div class="demo__karsi-kol demo__karsi-kol--elle">
+          <h3>Elle (Excel ile)</h3>
+          <p class="demo__buyuk nums" data-demo-elle>20 saat</p>
+          <p><span class="nums" data-demo-kayit>2.400</span> kayıt tek tek aranır; mükerrer ve tutar farkı gözden kaçabilir.</p>
+        </div>
+        <div class="demo__karsi-kol demo__karsi-kol--prog">
+          <h3>KDV Çapraz Kontrol ile</h3>
+          <p class="demo__buyuk nums" data-demo-prog>24 dakika</p>
+          <p>Aynı kayıtlar kurala göre eşlenir; her fark satır satır listelenir ve rapora geçer.</p>
+        </div>
+      </div>
+      <p class="demo__fiyat">KDV Çapraz Kontrol: <b class="nums">12.900 TL + KDV / yıl</b>, sınırsız mükellef. <span data-demo-saatbasi></span></p>
+    </section>
+
+    <section class="demo__adim" data-adim hidden>
+      <h2 class="head">Kendi verinizle görmek ister misiniz?</h2>
+      <p>30 dakikalık görüşmede programı ekran paylaşımıyla kendi mükellefinizin bir ayı üzerinden çalıştırırız.</p>
+      <div class="hero__actions">
+        <a class="button" href="gorusme.html?konu=Canl%C4%B1%20demo%3A%20KDV%20%C3%87apraz%20Kontrol#randevu" data-press>Görüşme planlayın</a>
+        <a class="button button--ghost" href="kdv.html">KDV Çapraz Kontrol'ü inceleyin</a>
+        <a class="link" href="satin-al.html">Satın al →</a>
+      </div>
+      <p class="hesap__not">Bu demodaki ekranlar gerçek uygulamadan alınmıştır; firma adları, belge numaraları ve tutarlar uydurmadır. Süre karşılaştırması yukarıdaki varsayımlara dayanır.</p>
+    </section>
+
+    <div class="demo__gezinti">
+      <button type="button" class="button button--ghost" data-demo-geri disabled>← Geri</button>
+      <button type="button" class="button" data-demo-ileri>Başla →</button>
+    </div>
+  </section>
+
+</main>
+
+<div class="alt-bar" role="region" aria-label="Hızlı iletişim"><a class="alt-bar__wa" href="https://wa.me/905462083854?text=Merhaba%2C%20sitenizin%20%E2%80%9CDemo%E2%80%9D%20sayfas%C4%B1ndan%20yaz%C4%B1yorum." rel="noopener">WhatsApp&#39;tan yazın</a><a class="alt-bar__ara" href="tel:+905462083854">Ara</a></div>
+
+
+<footer class="foot foot--duzen">
+  <div class="foot__ust">
+    <div class="foot__marka">
+      <a class="foot__logo" href="/"><img src="favicon.svg" alt="" width="28" height="28"> Muhasebe Paketi</a>
+      <p>Mali müşavir ofisleri için KDV, mizan, SGK ve ofis işlerini tek pakette toplayan masaüstü uygulamalar.</p>
+      <ul class="foot__iletisim">
+        <li><a href="mailto:info@muhasebepaketi.com.tr">info@muhasebepaketi.com.tr</a></li>
+        <li><a href="https://wa.me/905462083854?text=Merhaba%2C%20sitenizin%20%E2%80%9CDemo%E2%80%9D%20sayfas%C4%B1ndan%20yaz%C4%B1yorum." rel="noopener">WhatsApp · 0546 208 38 54</a></li>
+      </ul>
+    </div>
+    <nav class="foot__sutunlar" aria-label="Alt menü">
+      <div class="foot__sutun">
+        <h2>Uygulamalar</h2>
+        <ul>
+          <li><a class="link" href="kdv.html">KDV Çapraz Kontrol</a></li>
+          <li><a class="link" href="mizan.html">Luca Mizan</a></li>
+          <li><a class="link" href="sgk.html">SGK E-Kesinti</a></li>
+          <li><a class="link" href="kasa.html">Ofis Kasası</a></li>
+          <li><a class="link" href="radar.html">Mevzuat Radarı</a></li>
+          <li><a class="link" href="finansal-hesaplayici.html">Finansal Hesaplayıcı</a></li>
+        </ul>
+      </div>
+      <div class="foot__sutun">
+        <h2>Rehberler</h2>
+        <ul>
+          <li><a class="link" href="rehber-kdv-capraz-kontrol.html">KDV kontrol rehberi</a></li>
+          <li><a class="link" href="rehber-ba-bs-formu.html">Ba-Bs kaldırıldı mı?</a></li>
+          <li><a class="link" href="rehber-luca-mizan-kontrol.html">Luca mizan kontrolü rehberi</a></li>
+          <li><a class="link" href="rehber-mizan-cuzdan-mutabakat.html">Mizan mutabakatı rehberi</a></li>
+          <li><a class="link" href="rehber-sgk-takep-girisi.html">TAKEP giriş rehberi</a></li>
+          <li><a class="link" href="rehber-ofis-sifre-yonetimi.html">Şifre yönetimi rehberi</a></li>
+          <li><a class="link" href="rehber-mevzuat-radari.html">Mevzuat Radarı rehberi</a></li>
+          <li><a class="link" href="rehber-finansal-hesaplayici.html">Hesaplayıcı rehberi</a></li>
+          <li><a class="link" href="rehber-kasa-yedek.html">Kasa yedeği rehberi</a></li>
+          <li><a class="link" href="kdv-hesaplama.html">KDV ve stopaj hesaplama</a></li>
+          <li><a class="link" href="maas-hesaplama.html">Maaş hesaplama</a></li>
+          <li><a class="link" href="vergi-takvimi.html">Vergi takvimi 2027</a></li>
+        </ul>
+      </div>
+      <div class="foot__sutun">
+        <h2>Destek</h2>
+        <ul>
+          <li><a class="link" href="indir/">İndir</a></li>
+          <li><a class="link" href="sik-sorulanlar.html">Sık sorulanlar</a></li>
+          <li><a class="link" href="satin-al.html">Satın al</a></li>
+          <li><a class="link" href="/#fiyatlar">Fiyatlar</a></li>
+          <li><a class="link" href="https://lisans.muhasebepaketi.com.tr" rel="noopener">Lisansım</a></li>
+          <li><a class="link" href="gorusme.html">Görüşme planla</a></li>
+          <li><a class="link" href="hakkimizda.html">Hakkımızda</a></li>
+          <li><a class="link" href="/#iletisim">İletişim</a></li>
+        </ul>
+      </div>
+      <div class="foot__sutun">
+        <h2>Yasal</h2>
+        <ul>
+          <li><a class="link" href="kvkk.html">KVKK ve gizlilik</a></li>
+          <li><a class="link" href="mesafeli-satis.html">Mesafeli satış</a></li>
+          <li><a class="link" href="iade.html">İade</a></li>
+          <li><a class="link" href="lisans.html">Lisans sözleşmesi</a></li>
+        </ul>
+      </div>
+    </nav>
+  </div>
+  <div class="foot__alt">
+    <span class="muted">© 2026 Arda Ekiz · İzin verirseniz ziyaret sayısını ölçmek için Google Analytics kullanılır; reklam çerezi yoktur.</span>
+    <a class="link" href="/kvkk.html#cerez" data-cerez-tercih>Çerez tercihleri</a>
+    <a class="link foot__dil" href="index-en.html" lang="en">English</a>
+  </div>
+</footer>
+
+<script src="vendor/gsap.min.js" defer></script>
+<script src="vendor/ScrollTrigger.min.js" defer></script>
+<script src="scene.js" defer></script>
+<script src="app.js?v=20261212a" defer></script>
+<script src="ortak.js?v=20261212a" defer></script>
+<script src="demo.js?v=20261224a" defer></script>
+<script src="/cerez.js?v=20261213a" defer></script>
+</body>
+</html>

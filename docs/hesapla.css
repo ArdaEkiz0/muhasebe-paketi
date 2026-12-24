@@ -52,3 +52,19 @@
 }
 /* hesaplayıcı ilk ekranda görünsün: başlıktan hemen sonra gelir */
 #hesapla.section { padding-top: clamp(1rem, 2.5vw, 2rem); }
+/* 12 aylık döküm ve dilim tabloları (maaş, işveren maliyeti, gelir vergisi) */
+.tablo-kap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.tablo-kap--aylik { margin-top: 1.25rem; }
+.aylik { width: 100%; border-collapse: collapse; background: var(--surface); border: 1px solid var(--rule); font-variant-numeric: tabular-nums; font-size: 0.95rem; }
+.aylik th, .aylik td { padding: 0.55rem 0.8rem; border-bottom: 1px solid var(--rule); text-align: left; white-space: nowrap; }
+.aylik thead th { color: var(--muted); font-weight: 500; font-size: var(--step-small); }
+.aylik .num { text-align: right; }
+.aylik tfoot th, .aylik tfoot td { font-weight: 600; border-bottom: 0; background: var(--bg); }
+.aylik--sabit { margin-top: 1rem; }
+.hesap__alan select { appearance: auto; }
+@media (max-width: 47.99em) {
+  .hesap-diger { grid-template-columns: 1fr; }
+}
+@media (min-width: 48em) {
+  .hesap-diger { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}

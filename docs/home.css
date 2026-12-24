@@ -624,3 +624,23 @@ html:has(.home) { scroll-padding-top: 80px; }
 /* 30 saniyelik özet video */
 .h-ozet .h-head { text-align: center; margin-inline: auto; }
 .h-ozet__fig { max-width: 60rem; margin-inline: auto; }
+
+/* aylık karşılık ve tavsiye indirimi */
+.h-deal__kisi--alt { margin-top: 0.35rem; font-size: 0.95rem; color: #dbe7ff; }
+.h-office__ay { margin-top: 0.6rem; font-size: 1.05rem; }
+.h-office__ay b { font-weight: 600; }
+.h-tavsiye {
+  display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 0.4rem 1.5rem; align-items: center;
+  margin-top: 1.25rem; padding: 1.1rem 1.4rem; background: var(--surface); border: 1px solid var(--rule); border-left: 3px solid var(--accent);
+}
+.h-tavsiye p { margin: 0; }
+.h-tavsiye__baslik { font-size: 1.1rem; }
+.h-tavsiye > p:nth-child(2) { color: var(--muted); grid-column: 1; }
+.h-tavsiye .link { grid-column: 2; grid-row: 1 / span 2; white-space: nowrap; }
+@media (max-width: 47.99em) {
+  .h-tavsiye { grid-template-columns: 1fr; }
+  .h-tavsiye .link { grid-column: 1; grid-row: auto; }
+}
+.h-demo-link { margin-top: 1.1rem; }
+.h-demo-link a { color: #93b4ff; text-decoration: underline; text-underline-offset: 3px; }
+.h-demo-link a:hover { color: #fff; }

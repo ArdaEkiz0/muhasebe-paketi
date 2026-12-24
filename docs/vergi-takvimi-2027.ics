@@ -1,0 +1,663 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Muhasebe Paketi//Vergi Takvimi 2027//TR
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Vergi takvimi 2027 (Muhasebe Paketi)
+BEGIN:VEVENT
+UID:edefter-gv-20270111@muhasebepaketi.com.tr
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:e-Defter beratı (gelir vergisi mükellefi) (Eylül 2026)
+DESCRIPTION:Son gün. İdari uzatma için GİB ve SGK duyurularına bakın.
+  muhasebepaketi.com.tr/vergi-takvimi.html
+END:VEVENT
+BEGIN:VEVENT
+UID:edefter-diger-20270114@muhasebepaketi.com.tr
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:e-Defter beratı (diğer mükellefler) (Eylül 2026)
+DESCRIPTION:Son gün. İdari uzatma için GİB ve SGK duyurularına bakın.
+  muhasebepaketi.com.tr/vergi-takvimi.html
+END:VEVENT
+BEGIN:VEVENT
+UID:muhtasar-aylik-20270126@muhasebepaketi.com.tr
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:Muhtasar ve prim hizmet beyannamesi (aylık) (Aralık 2026)
+DESCRIPTION:Son gün. İdari uzatma için GİB ve SGK duyurularına bakın.
+  muhasebepaketi.com.tr/vergi-takvimi.html
+END:VEVENT
+BEGIN:VEVENT
+UID:damga-aylik-20270126@muhasebepaketi.com.tr
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:Damga vergisi beyannamesi (sürekli mükellef) (Aralık 2026)
+DESCRIPTION:Son gün. İdari uzatma için GİB ve SGK duyurularına bakın.
+  muhasebepaketi.com.tr/vergi-takvimi.html
+END:VEVENT
+BEGIN:VEVENT
+UID:muhtasar-ucaylik-20270126@muhasebepaketi.com.tr
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:3 aylık muhtasar ve prim hizmet beyannamesi (Ekim–Aralık 2026)
+DESCRIPTION:Son gün. İdari uzatma için GİB ve SGK duyurularına bakın.
+  muhasebepaketi.com.tr/vergi-takvimi.html
+END:VEVENT
+BEGIN:VEVENT
+UID:kdv-aylik-20270128@muhasebepaketi.com.tr
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:Aylık KDV beyannamesi ve ödemesi (Aralık 2026)
+DESCRIPTION:Son gün. İdari uzatma için GİB ve SGK duyurularına bakın.
+  muhasebepaketi.com.tr/vergi-takvimi.html
+END:VEVENT
+BEGIN:VEVENT
+UID:kdv-ucaylik-20270128@muhasebepaketi.com.tr
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:3 aylık KDV beyannamesi (Ekim–Aralık 2026)
+DESCRIPTION:Son gün. İdari uzatma için GİB ve SGK duyurularına bakın.
+  muhasebepaketi.com.tr/vergi-takvimi.html
+END:VEVENT
+BEGIN:VEVENT
+UID:edefter-gv-20270210@muhasebepaketi.com.tr
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:e-Defter beratı (gelir vergisi mükellefi) (Ekim 2026)
+DESCRIPTION:Son gün. İdari uzatma için GİB ve SGK duyurularına bakın.
+  muhasebepaketi.com.tr/vergi-takvimi.html
+END:VEVENT
+BEGIN:VEVENT
+UID:edefter-diger-20270215@muhasebepaketi.com.tr
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:e-Defter beratı (diğer mükellefler) (Ekim 2026)
+DESCRIPTION:Son gün. İdari uzatma için GİB ve SGK duyurularına bakın.
+  muhasebepaketi.com.tr/vergi-takvimi.html
+END:VEVENT
+BEGIN:VEVENT
+UID:gecici-20270217@muhasebepaketi.com.tr
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:Geçici vergi beyannamesi (Ekim–Aralık 2026)
+DESCRIPTION:Son gün. İdari uzatma için GİB ve SGK duyurularına bakın.
+  muhasebepaketi.com.tr/vergi-takvimi.html
+END:VEVENT
+BEGIN:VEVENT
+UID:muhtasar-aylik-20270226@muhasebepaketi.com.tr
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:Muhtasar ve prim hizmet beyannamesi (aylık) (Ocak 2027)
+DESCRIPTION:Son gün. İdari uzatma için GİB ve SGK duyurularına bakın.
+  muhasebepaketi.com.tr/vergi-takvimi.html
+END:VEVENT
+BEGIN:VEVENT
+UID:damga-aylik-20270226@muhasebepaketi.com.tr
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:Damga vergisi beyannamesi (sürekli mükellef) (Ocak 2027)
+DESCRIPTION:Son gün. İdari uzatma için GİB ve SGK duyurularına bakın.
+  muhasebepaketi.com.tr/vergi-takvimi.html
+END:VEVENT
+BEGIN:VEVENT
+UID:kdv-aylik-20270301@muhasebepaketi.com.tr
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Aylık KDV beyannamesi ve ödemesi (Ocak 2027)
+DESCRIPTION:Son gün. İdari uzatma için GİB ve SGK duyurularına bakın.
+  muhasebepaketi.com.tr/vergi-takvimi.html
+END:VEVENT
+BEGIN:VEVENT
+UID:edefter-gv-20270312@muhasebepaketi.com.tr
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+SUMMARY:e-Defter beratı (gelir vergisi mükellefi) (Kasım 2026)
+DESCRIPTION:Son gün. İdari uzatma için GİB ve SGK duyurularına bakın.
+  muhasebepaketi.com.tr/vergi-takvimi.html
+END:VEVENT
+BEGIN:VEVENT
+UID:edefter-diger-20270315@muhasebepaketi.com.tr
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:e-Defter beratı (diğer mükellefler) (Kasım 2026)
+DESCRIPTION:Son gün. İdari uzatma için GİB ve SGK duyurularına bakın.
+  muhasebepaketi.com.tr/vergi-takvimi.html
+END:VEVENT
+BEGIN:VEVENT
+UID:muhtasar-aylik-20270326@muhasebepaketi.com.tr
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:Muhtasar ve prim hizmet beyannamesi (aylık) (Şubat 2027)
+DESCRIPTION:Son gün. İdari uzatma için GİB ve SGK duyurularına bakın.
+  muhasebepaketi.com.tr/vergi-takvimi.html
+END:VEVENT
+BEGIN:VEVENT
+UID:damga-aylik-20270326@muhasebepaketi.com.tr
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:Damga vergisi beyannamesi (sürekli mükellef) (Şubat 2027)
+DESCRIPTION:Son gün. İdari uzatma için GİB ve SGK duyurularına bakın.
+  muhasebepaketi.com.tr/vergi-takvimi.html
+END:VEVENT
+BEGIN:VEVENT
+UID:kdv-aylik-20270329@muhasebepaketi.com.tr
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270330
+SUMMARY:Aylık KDV beyannamesi ve ödemesi (Şubat 2027)
+DESCRIPTION:Son gün. İdari uzatma için GİB ve SGK duyurularına bakın.
+  muhasebepaketi.com.tr/vergi-takvimi.html
+END:VEVENT
+BEGIN:VEVENT
+UID:gelir-20270331@muhasebepaketi.com.tr
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Yıllık gelir vergisi beyannamesi ve 1. taksit (2026)
+DESCRIPTION:Son gün. İdari uzatma için GİB ve SGK duyurularına bakın.
+  muhasebepaketi.com.tr/vergi-takvimi.html
+END:VEVENT
+BEGIN:VEVENT
+UID:muhtasar-aylik-20270426@muhasebepaketi.com.tr
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270426
+DTEND;VALUE=DATE:20270427
+SUMMARY:Muhtasar ve prim hizmet beyannamesi (aylık) (Mart 2027)
+DESCRIPTION:Son gün. İdari uzatma için GİB ve SGK duyurularına bakın.
+  muhasebepaketi.com.tr/vergi-takvimi.html
+END:VEVENT
+BEGIN:VEVENT
+UID:damga-aylik-20270426@muhasebepaketi.com.tr
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270426
+DTEND;VALUE=DATE:20270427
+SUMMARY:Damga vergisi beyannamesi (sürekli mükellef) (Mart 2027)
+DESCRIPTION:Son gün. İdari uzatma için GİB ve SGK duyurularına bakın.
+  muhasebepaketi.com.tr/vergi-takvimi.html
+END:VEVENT
+BEGIN:VEVENT
+UID:muhtasar-ucaylik-20270426@muhasebepaketi.com.tr
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270426
+DTEND;VALUE=DATE:20270427
+SUMMARY:3 aylık muhtasar ve prim hizmet beyannamesi (Ocak–Mart 2027)
+DESCRIPTION:Son gün. İdari uzatma için GİB ve SGK duyurularına bakın.
+  muhasebepaketi.com.tr/vergi-takvimi.html
+END:VEVENT
+BEGIN:VEVENT
+UID:kdv-aylik-20270428@muhasebepaketi.com.tr
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270429
+SUMMARY:Aylık KDV beyannamesi ve ödemesi (Mart 2027)
+DESCRIPTION:Son gün. İdari uzatma için GİB ve SGK duyurularına bakın.
+  muhasebepaketi.com.tr/vergi-takvimi.html
+END:VEVENT
+BEGIN:VEVENT
+UID:kdv-ucaylik-20270428@muhasebepaketi.com.tr
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270429
+SUMMARY:3 aylık KDV beyannamesi (Ocak–Mart 2027)
+DESCRIPTION:Son gün. İdari uzatma için GİB ve SGK duyurularına bakın.
+  muhasebepaketi.com.tr/vergi-takvimi.html
+END:VEVENT
+BEGIN:VEVENT
+UID:kurumlar-20270430@muhasebepaketi.com.tr
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:Kurumlar vergisi beyannamesi (2026)
+DESCRIPTION:Son gün. İdari uzatma için GİB ve SGK duyurularına bakın.
+  muhasebepaketi.com.tr/vergi-takvimi.html
+END:VEVENT
+BEGIN:VEVENT
+UID:edefter-gv-20270510@muhasebepaketi.com.tr
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270510
+DTEND;VALUE=DATE:20270511
+SUMMARY:e-Defter beratı (gelir vergisi mükellefi) (Ocak 2027)
+DESCRIPTION:Son gün. İdari uzatma için GİB ve SGK duyurularına bakın.
+  muhasebepaketi.com.tr/vergi-takvimi.html
+END:VEVENT
+BEGIN:VEVENT
+UID:edefter-diger-20270514@muhasebepaketi.com.tr
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270514
+DTEND;VALUE=DATE:20270515
+SUMMARY:e-Defter beratı (diğer mükellefler) (Ocak 2027)
+DESCRIPTION:Son gün. İdari uzatma için GİB ve SGK duyurularına bakın.
+  muhasebepaketi.com.tr/vergi-takvimi.html
+END:VEVENT
+BEGIN:VEVENT
+UID:gecici-20270520@muhasebepaketi.com.tr
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270521
+SUMMARY:Geçici vergi beyannamesi (Ocak–Mart 2027)
+DESCRIPTION:Son gün. İdari uzatma için GİB ve SGK duyurularına bakın.
+  muhasebepaketi.com.tr/vergi-takvimi.html
+END:VEVENT
+BEGIN:VEVENT
+UID:muhtasar-aylik-20270526@muhasebepaketi.com.tr
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270526
+DTEND;VALUE=DATE:20270527
+SUMMARY:Muhtasar ve prim hizmet beyannamesi (aylık) (Nisan 2027)
+DESCRIPTION:Son gün. İdari uzatma için GİB ve SGK duyurularına bakın.
+  muhasebepaketi.com.tr/vergi-takvimi.html
+END:VEVENT
+BEGIN:VEVENT
+UID:damga-aylik-20270526@muhasebepaketi.com.tr
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270526
+DTEND;VALUE=DATE:20270527
+SUMMARY:Damga vergisi beyannamesi (sürekli mükellef) (Nisan 2027)
+DESCRIPTION:Son gün. İdari uzatma için GİB ve SGK duyurularına bakın.
+  muhasebepaketi.com.tr/vergi-takvimi.html
+END:VEVENT
+BEGIN:VEVENT
+UID:kdv-aylik-20270528@muhasebepaketi.com.tr
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270528
+DTEND;VALUE=DATE:20270529
+SUMMARY:Aylık KDV beyannamesi ve ödemesi (Nisan 2027)
+DESCRIPTION:Son gün. İdari uzatma için GİB ve SGK duyurularına bakın.
+  muhasebepaketi.com.tr/vergi-takvimi.html
+END:VEVENT
+BEGIN:VEVENT
+UID:edefter-gv-20270610@muhasebepaketi.com.tr
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270611
+SUMMARY:e-Defter beratı (gelir vergisi mükellefi) (Şubat 2027)
+DESCRIPTION:Son gün. İdari uzatma için GİB ve SGK duyurularına bakın.
+  muhasebepaketi.com.tr/vergi-takvimi.html
+END:VEVENT
+BEGIN:VEVENT
+UID:edefter-diger-20270614@muhasebepaketi.com.tr
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270615
+SUMMARY:e-Defter beratı (diğer mükellefler) (Şubat 2027)
+DESCRIPTION:Son gün. İdari uzatma için GİB ve SGK duyurularına bakın.
+  muhasebepaketi.com.tr/vergi-takvimi.html
+END:VEVENT
+BEGIN:VEVENT
+UID:kdv-aylik-20270628@muhasebepaketi.com.tr
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270628
+DTEND;VALUE=DATE:20270629
+SUMMARY:Aylık KDV beyannamesi ve ödemesi (Mayıs 2027)
+DESCRIPTION:Son gün. İdari uzatma için GİB ve SGK duyurularına bakın.
+  muhasebepaketi.com.tr/vergi-takvimi.html
+END:VEVENT
+BEGIN:VEVENT
+UID:muhtasar-aylik-20270628@muhasebepaketi.com.tr
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270628
+DTEND;VALUE=DATE:20270629
+SUMMARY:Muhtasar ve prim hizmet beyannamesi (aylık) (Mayıs 2027)
+DESCRIPTION:Son gün. İdari uzatma için GİB ve SGK duyurularına bakın.
+  muhasebepaketi.com.tr/vergi-takvimi.html
+END:VEVENT
+BEGIN:VEVENT
+UID:damga-aylik-20270628@muhasebepaketi.com.tr
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270628
+DTEND;VALUE=DATE:20270629
+SUMMARY:Damga vergisi beyannamesi (sürekli mükellef) (Mayıs 2027)
+DESCRIPTION:Son gün. İdari uzatma için GİB ve SGK duyurularına bakın.
+  muhasebepaketi.com.tr/vergi-takvimi.html
+END:VEVENT
+BEGIN:VEVENT
+UID:edefter-gv-20270712@muhasebepaketi.com.tr
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270712
+DTEND;VALUE=DATE:20270713
+SUMMARY:e-Defter beratı (gelir vergisi mükellefi) (Mart 2027)
+DESCRIPTION:Son gün. İdari uzatma için GİB ve SGK duyurularına bakın.
+  muhasebepaketi.com.tr/vergi-takvimi.html
+END:VEVENT
+BEGIN:VEVENT
+UID:edefter-diger-20270714@muhasebepaketi.com.tr
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270714
+DTEND;VALUE=DATE:20270715
+SUMMARY:e-Defter beratı (diğer mükellefler) (Mart 2027)
+DESCRIPTION:Son gün. İdari uzatma için GİB ve SGK duyurularına bakın.
+  muhasebepaketi.com.tr/vergi-takvimi.html
+END:VEVENT
+BEGIN:VEVENT
+UID:muhtasar-aylik-20270726@muhasebepaketi.com.tr
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270726
+DTEND;VALUE=DATE:20270727
+SUMMARY:Muhtasar ve prim hizmet beyannamesi (aylık) (Haziran 2027)
+DESCRIPTION:Son gün. İdari uzatma için GİB ve SGK duyurularına bakın.
+  muhasebepaketi.com.tr/vergi-takvimi.html
+END:VEVENT
+BEGIN:VEVENT
+UID:damga-aylik-20270726@muhasebepaketi.com.tr
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270726
+DTEND;VALUE=DATE:20270727
+SUMMARY:Damga vergisi beyannamesi (sürekli mükellef) (Haziran 2027)
+DESCRIPTION:Son gün. İdari uzatma için GİB ve SGK duyurularına bakın.
+  muhasebepaketi.com.tr/vergi-takvimi.html
+END:VEVENT
+BEGIN:VEVENT
+UID:muhtasar-ucaylik-20270726@muhasebepaketi.com.tr
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270726
+DTEND;VALUE=DATE:20270727
+SUMMARY:3 aylık muhtasar ve prim hizmet beyannamesi (Nisan–Haziran 2027)
+DESCRIPTION:Son gün. İdari uzatma için GİB ve SGK duyurularına bakın.
+  muhasebepaketi.com.tr/vergi-takvimi.html
+END:VEVENT
+BEGIN:VEVENT
+UID:kdv-aylik-20270728@muhasebepaketi.com.tr
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270728
+DTEND;VALUE=DATE:20270729
+SUMMARY:Aylık KDV beyannamesi ve ödemesi (Haziran 2027)
+DESCRIPTION:Son gün. İdari uzatma için GİB ve SGK duyurularına bakın.
+  muhasebepaketi.com.tr/vergi-takvimi.html
+END:VEVENT
+BEGIN:VEVENT
+UID:kdv-ucaylik-20270728@muhasebepaketi.com.tr
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270728
+DTEND;VALUE=DATE:20270729
+SUMMARY:3 aylık KDV beyannamesi (Nisan–Haziran 2027)
+DESCRIPTION:Son gün. İdari uzatma için GİB ve SGK duyurularına bakın.
+  muhasebepaketi.com.tr/vergi-takvimi.html
+END:VEVENT
+BEGIN:VEVENT
+UID:gelir-2-20270802@muhasebepaketi.com.tr
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270802
+DTEND;VALUE=DATE:20270803
+SUMMARY:Yıllık gelir vergisi 2. taksit (2026)
+DESCRIPTION:Son gün. İdari uzatma için GİB ve SGK duyurularına bakın.
+  muhasebepaketi.com.tr/vergi-takvimi.html
+END:VEVENT
+BEGIN:VEVENT
+UID:edefter-gv-20270810@muhasebepaketi.com.tr
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270810
+DTEND;VALUE=DATE:20270811
+SUMMARY:e-Defter beratı (gelir vergisi mükellefi) (Nisan 2027)
+DESCRIPTION:Son gün. İdari uzatma için GİB ve SGK duyurularına bakın.
+  muhasebepaketi.com.tr/vergi-takvimi.html
+END:VEVENT
+BEGIN:VEVENT
+UID:edefter-diger-20270816@muhasebepaketi.com.tr
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270816
+DTEND;VALUE=DATE:20270817
+SUMMARY:e-Defter beratı (diğer mükellefler) (Nisan 2027)
+DESCRIPTION:Son gün. İdari uzatma için GİB ve SGK duyurularına bakın.
+  muhasebepaketi.com.tr/vergi-takvimi.html
+END:VEVENT
+BEGIN:VEVENT
+UID:gecici-20270817@muhasebepaketi.com.tr
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270817
+DTEND;VALUE=DATE:20270818
+SUMMARY:Geçici vergi beyannamesi (Nisan–Haziran 2027)
+DESCRIPTION:Son gün. İdari uzatma için GİB ve SGK duyurularına bakın.
+  muhasebepaketi.com.tr/vergi-takvimi.html
+END:VEVENT
+BEGIN:VEVENT
+UID:muhtasar-aylik-20270826@muhasebepaketi.com.tr
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270826
+DTEND;VALUE=DATE:20270827
+SUMMARY:Muhtasar ve prim hizmet beyannamesi (aylık) (Temmuz 2027)
+DESCRIPTION:Son gün. İdari uzatma için GİB ve SGK duyurularına bakın.
+  muhasebepaketi.com.tr/vergi-takvimi.html
+END:VEVENT
+BEGIN:VEVENT
+UID:damga-aylik-20270826@muhasebepaketi.com.tr
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270826
+DTEND;VALUE=DATE:20270827
+SUMMARY:Damga vergisi beyannamesi (sürekli mükellef) (Temmuz 2027)
+DESCRIPTION:Son gün. İdari uzatma için GİB ve SGK duyurularına bakın.
+  muhasebepaketi.com.tr/vergi-takvimi.html
+END:VEVENT
+BEGIN:VEVENT
+UID:kdv-aylik-20270831@muhasebepaketi.com.tr
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270831
+DTEND;VALUE=DATE:20270901
+SUMMARY:Aylık KDV beyannamesi ve ödemesi (Temmuz 2027)
+DESCRIPTION:Son gün. İdari uzatma için GİB ve SGK duyurularına bakın.
+  muhasebepaketi.com.tr/vergi-takvimi.html
+END:VEVENT
+BEGIN:VEVENT
+UID:edefter-gv-20270910@muhasebepaketi.com.tr
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270910
+DTEND;VALUE=DATE:20270911
+SUMMARY:e-Defter beratı (gelir vergisi mükellefi) (Mayıs 2027)
+DESCRIPTION:Son gün. İdari uzatma için GİB ve SGK duyurularına bakın.
+  muhasebepaketi.com.tr/vergi-takvimi.html
+END:VEVENT
+BEGIN:VEVENT
+UID:edefter-diger-20270914@muhasebepaketi.com.tr
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270914
+DTEND;VALUE=DATE:20270915
+SUMMARY:e-Defter beratı (diğer mükellefler) (Mayıs 2027)
+DESCRIPTION:Son gün. İdari uzatma için GİB ve SGK duyurularına bakın.
+  muhasebepaketi.com.tr/vergi-takvimi.html
+END:VEVENT
+BEGIN:VEVENT
+UID:muhtasar-aylik-20270927@muhasebepaketi.com.tr
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270927
+DTEND;VALUE=DATE:20270928
+SUMMARY:Muhtasar ve prim hizmet beyannamesi (aylık) (Ağustos 2027)
+DESCRIPTION:Son gün. İdari uzatma için GİB ve SGK duyurularına bakın.
+  muhasebepaketi.com.tr/vergi-takvimi.html
+END:VEVENT
+BEGIN:VEVENT
+UID:damga-aylik-20270927@muhasebepaketi.com.tr
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270927
+DTEND;VALUE=DATE:20270928
+SUMMARY:Damga vergisi beyannamesi (sürekli mükellef) (Ağustos 2027)
+DESCRIPTION:Son gün. İdari uzatma için GİB ve SGK duyurularına bakın.
+  muhasebepaketi.com.tr/vergi-takvimi.html
+END:VEVENT
+BEGIN:VEVENT
+UID:kdv-aylik-20270928@muhasebepaketi.com.tr
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270928
+DTEND;VALUE=DATE:20270929
+SUMMARY:Aylık KDV beyannamesi ve ödemesi (Ağustos 2027)
+DESCRIPTION:Son gün. İdari uzatma için GİB ve SGK duyurularına bakın.
+  muhasebepaketi.com.tr/vergi-takvimi.html
+END:VEVENT
+BEGIN:VEVENT
+UID:edefter-gv-20271011@muhasebepaketi.com.tr
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271011
+DTEND;VALUE=DATE:20271012
+SUMMARY:e-Defter beratı (gelir vergisi mükellefi) (Haziran 2027)
+DESCRIPTION:Son gün. İdari uzatma için GİB ve SGK duyurularına bakın.
+  muhasebepaketi.com.tr/vergi-takvimi.html
+END:VEVENT
+BEGIN:VEVENT
+UID:edefter-diger-20271014@muhasebepaketi.com.tr
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271014
+DTEND;VALUE=DATE:20271015
+SUMMARY:e-Defter beratı (diğer mükellefler) (Haziran 2027)
+DESCRIPTION:Son gün. İdari uzatma için GİB ve SGK duyurularına bakın.
+  muhasebepaketi.com.tr/vergi-takvimi.html
+END:VEVENT
+BEGIN:VEVENT
+UID:muhtasar-aylik-20271026@muhasebepaketi.com.tr
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271026
+DTEND;VALUE=DATE:20271027
+SUMMARY:Muhtasar ve prim hizmet beyannamesi (aylık) (Eylül 2027)
+DESCRIPTION:Son gün. İdari uzatma için GİB ve SGK duyurularına bakın.
+  muhasebepaketi.com.tr/vergi-takvimi.html
+END:VEVENT
+BEGIN:VEVENT
+UID:damga-aylik-20271026@muhasebepaketi.com.tr
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271026
+DTEND;VALUE=DATE:20271027
+SUMMARY:Damga vergisi beyannamesi (sürekli mükellef) (Eylül 2027)
+DESCRIPTION:Son gün. İdari uzatma için GİB ve SGK duyurularına bakın.
+  muhasebepaketi.com.tr/vergi-takvimi.html
+END:VEVENT
+BEGIN:VEVENT
+UID:muhtasar-ucaylik-20271026@muhasebepaketi.com.tr
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271026
+DTEND;VALUE=DATE:20271027
+SUMMARY:3 aylık muhtasar ve prim hizmet beyannamesi (Temmuz–Eylül 2027)
+DESCRIPTION:Son gün. İdari uzatma için GİB ve SGK duyurularına bakın.
+  muhasebepaketi.com.tr/vergi-takvimi.html
+END:VEVENT
+BEGIN:VEVENT
+UID:kdv-aylik-20271028@muhasebepaketi.com.tr
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271028
+DTEND;VALUE=DATE:20271029
+SUMMARY:Aylık KDV beyannamesi ve ödemesi (Eylül 2027)
+DESCRIPTION:Son gün. İdari uzatma için GİB ve SGK duyurularına bakın.
+  muhasebepaketi.com.tr/vergi-takvimi.html
+END:VEVENT
+BEGIN:VEVENT
+UID:kdv-ucaylik-20271028@muhasebepaketi.com.tr
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271028
+DTEND;VALUE=DATE:20271029
+SUMMARY:3 aylık KDV beyannamesi (Temmuz–Eylül 2027)
+DESCRIPTION:Son gün. İdari uzatma için GİB ve SGK duyurularına bakın.
+  muhasebepaketi.com.tr/vergi-takvimi.html
+END:VEVENT
+BEGIN:VEVENT
+UID:edefter-gv-20271110@muhasebepaketi.com.tr
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271110
+DTEND;VALUE=DATE:20271111
+SUMMARY:e-Defter beratı (gelir vergisi mükellefi) (Temmuz 2027)
+DESCRIPTION:Son gün. İdari uzatma için GİB ve SGK duyurularına bakın.
+  muhasebepaketi.com.tr/vergi-takvimi.html
+END:VEVENT
+BEGIN:VEVENT
+UID:edefter-diger-20271115@muhasebepaketi.com.tr
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271115
+DTEND;VALUE=DATE:20271116
+SUMMARY:e-Defter beratı (diğer mükellefler) (Temmuz 2027)
+DESCRIPTION:Son gün. İdari uzatma için GİB ve SGK duyurularına bakın.
+  muhasebepaketi.com.tr/vergi-takvimi.html
+END:VEVENT
+BEGIN:VEVENT
+UID:gecici-20271117@muhasebepaketi.com.tr
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271117
+DTEND;VALUE=DATE:20271118
+SUMMARY:Geçici vergi beyannamesi (Temmuz–Eylül 2027)
+DESCRIPTION:Son gün. İdari uzatma için GİB ve SGK duyurularına bakın.
+  muhasebepaketi.com.tr/vergi-takvimi.html
+END:VEVENT
+BEGIN:VEVENT
+UID:muhtasar-aylik-20271126@muhasebepaketi.com.tr
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271126
+DTEND;VALUE=DATE:20271127
+SUMMARY:Muhtasar ve prim hizmet beyannamesi (aylık) (Ekim 2027)
+DESCRIPTION:Son gün. İdari uzatma için GİB ve SGK duyurularına bakın.
+  muhasebepaketi.com.tr/vergi-takvimi.html
+END:VEVENT
+BEGIN:VEVENT
+UID:damga-aylik-20271126@muhasebepaketi.com.tr
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271126
+DTEND;VALUE=DATE:20271127
+SUMMARY:Damga vergisi beyannamesi (sürekli mükellef) (Ekim 2027)
+DESCRIPTION:Son gün. İdari uzatma için GİB ve SGK duyurularına bakın.
+  muhasebepaketi.com.tr/vergi-takvimi.html
+END:VEVENT
+BEGIN:VEVENT
+UID:kdv-aylik-20271129@muhasebepaketi.com.tr
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271129
+DTEND;VALUE=DATE:20271130
+SUMMARY:Aylık KDV beyannamesi ve ödemesi (Ekim 2027)
+DESCRIPTION:Son gün. İdari uzatma için GİB ve SGK duyurularına bakın.
+  muhasebepaketi.com.tr/vergi-takvimi.html
+END:VEVENT
+BEGIN:VEVENT
+UID:edefter-gv-20271210@muhasebepaketi.com.tr
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271210
+DTEND;VALUE=DATE:20271211
+SUMMARY:e-Defter beratı (gelir vergisi mükellefi) (Ağustos 2027)
+DESCRIPTION:Son gün. İdari uzatma için GİB ve SGK duyurularına bakın.
+  muhasebepaketi.com.tr/vergi-takvimi.html
+END:VEVENT
+BEGIN:VEVENT
+UID:edefter-diger-20271214@muhasebepaketi.com.tr
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271214
+DTEND;VALUE=DATE:20271215
+SUMMARY:e-Defter beratı (diğer mükellefler) (Ağustos 2027)
+DESCRIPTION:Son gün. İdari uzatma için GİB ve SGK duyurularına bakın.
+  muhasebepaketi.com.tr/vergi-takvimi.html
+END:VEVENT
+BEGIN:VEVENT
+UID:muhtasar-aylik-20271227@muhasebepaketi.com.tr
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271227
+DTEND;VALUE=DATE:20271228
+SUMMARY:Muhtasar ve prim hizmet beyannamesi (aylık) (Kasım 2027)
+DESCRIPTION:Son gün. İdari uzatma için GİB ve SGK duyurularına bakın.
+  muhasebepaketi.com.tr/vergi-takvimi.html
+END:VEVENT
+BEGIN:VEVENT
+UID:damga-aylik-20271227@muhasebepaketi.com.tr
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271227
+DTEND;VALUE=DATE:20271228
+SUMMARY:Damga vergisi beyannamesi (sürekli mükellef) (Kasım 2027)
+DESCRIPTION:Son gün. İdari uzatma için GİB ve SGK duyurularına bakın.
+  muhasebepaketi.com.tr/vergi-takvimi.html
+END:VEVENT
+BEGIN:VEVENT
+UID:kdv-aylik-20271228@muhasebepaketi.com.tr
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271228
+DTEND;VALUE=DATE:20271229
+SUMMARY:Aylık KDV beyannamesi ve ödemesi (Kasım 2027)
+DESCRIPTION:Son gün. İdari uzatma için GİB ve SGK duyurularına bakın.
+  muhasebepaketi.com.tr/vergi-takvimi.html
+END:VEVENT
+END:VCALENDAR

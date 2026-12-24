@@ -41,9 +41,17 @@
 - [KDV hesaplama](https://muhasebepaketi.com.tr/kdv-hesaplama.html): KDV dahil/hariç tutar, matrah ve KDV; tarayıcıda çalışır.
 - [KDV tevkifatı hesaplama](https://muhasebepaketi.com.tr/kdv-tevkifat-hesaplama.html): tevkif edilen KDV ve satıcıya ödenecek tutar; tarayıcıda çalışır.
 - [Stopaj hesaplama](https://muhasebepaketi.com.tr/stopaj-hesaplama.html): brütten net, netten brüt, serbest meslek makbuzu; tarayıcıda çalışır.
+- [Maaş hesaplama](https://muhasebepaketi.com.tr/maas-hesaplama.html): 2026 bordrosuyla brütten nete ve netten brüte, 12 ay; tarayıcıda çalışır.
+- [İşveren maliyeti hesaplama](https://muhasebepaketi.com.tr/isveren-maliyeti-hesaplama.html): SGK ve işsizlik işveren payı, 2026 prim indirimi; tarayıcıda çalışır.
+- [Gelir vergisi hesaplama](https://muhasebepaketi.com.tr/gelir-vergisi-hesaplama.html): 2025 ve 2026 tarifesi, ücret ve ücret dışı gelir; tarayıcıda çalışır.
+- [2027 vergi takvimi](https://muhasebepaketi.com.tr/vergi-takvimi.html): beyanname ve ödeme son günleri, VUK md. 18 kaydırmasıyla; .ics olarak indirilebilir.
 - [Finansal Hesaplayıcı (kalıcı ücretsiz)](https://muhasebepaketi.com.tr/finansal-hesaplayici.html): 20 mali hesaplama modu; çevrimdışı çalışır, veri cihazda kalır.
 
 ## İletişim
+- [Görüşme planlama](https://muhasebepaketi.com.tr/gorusme.html): gün ve saat seçilir, istek WhatsApp veya e-postayla iletilir; 3 soruluk uygulama önerisi testi.
+- [Etkileşimli KDV demosu](https://muhasebepaketi.com.tr/demo.html): kurulumsuz, 8 adım.
+- [Hakkımızda](https://muhasebepaketi.com.tr/hakkimizda.html): kurucu Arda Ekiz, Nazilli / Aydın.
+- Tavsiye indirimi: öneriyle gelen ofis ilk alımında, öneren ofis bir sonraki yenilemesinde %10 indirim alır.
 - E-posta: info@muhasebepaketi.com.tr
 - Web sitesi, yalnız ziyaretçi çerez bandında onay verirse GA4 istatistik çerezini (`_ga`) kullanır; reklam veya takip çerezi yoktur.
 
