@@ -16,14 +16,16 @@
 <meta property="og:url" content="https://muhasebepaketi.com.tr/mevzuat-gundemi.html">
 <meta property="og:title" content="Mevzuat Gündemi: Resmî Gazete’de Vergi ve SGK · Muhasebe Paketi">
 <meta property="og:description" content="Mevzuat gündemi: Resmî Gazete’de yayımlanan vergi, SGK, beyanname, e-belge ve muhasebe düzenlemeleri, Mevzuat Radarı ile süzülmüş, resmî metne bağlantılı.">
-<meta property="og:image" content="https://muhasebepaketi.com.tr/og-radar.png">
+<meta property="og:image" content="https://muhasebepaketi.com.tr/og-gundem.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#2563eb">
 <link rel="preload" href="vendor/fonts/ClashGrotesk-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="vendor/fonts/ClashGrotesk-600.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css?v=20261117c">
 <link rel="stylesheet" href="ortak.css?v=20261224b">
-<link rel="stylesheet" href="sayfalar.css?v=20261225a">
+<link rel="stylesheet" href="sayfalar.css?v=20261225b">
+<link rel="stylesheet" href="grafik.css?v=20261225a">
+<link rel="alternate" type="application/rss+xml" title="Mevzuat gündemi · Muhasebe Paketi" href="https://muhasebepaketi.com.tr/mevzuat-gundemi.xml">
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -31,10 +33,36 @@
  "url": "https://muhasebepaketi.com.tr/mevzuat-gundemi.html",
  "name": "Mevzuat gündemi",
  "inLanguage": "tr",
- "dateModified": "2026-12-24",
+ "dateModified": "2026-12-25",
  "publisher": {
   "@id": "https://muhasebepaketi.com.tr/#kurulus"
  }
+}
+</script>
+<script type="application/ld+json" data-yol>
+{
+ "@context": "https://schema.org",
+ "@type": "BreadcrumbList",
+ "itemListElement": [
+  {
+   "@type": "ListItem",
+   "position": 1,
+   "name": "Muhasebe Paketi",
+   "item": "https://muhasebepaketi.com.tr/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 2,
+   "name": "Rehberler",
+   "item": "https://muhasebepaketi.com.tr/rehber.html"
+  },
+  {
+   "@type": "ListItem",
+   "position": 3,
+   "name": "Mevzuat Gündemi",
+   "item": "https://muhasebepaketi.com.tr/mevzuat-gundemi.html"
+  }
+ ]
 }
 </script>
 </head>
@@ -69,7 +97,7 @@
     <div class="wrap sy-hero__ic">
       <p class="sy-kicker">Mevzuat gündemi</p>
       <h1 class="sy-h1">Resmî Gazete'den<br><em>mesleği ilgilendirenler.</em></h1>
-      <p class="sy-lead">Mevzuat Radarı'nın her gün süzdüğü Resmî Gazete maddelerinden vergi, SGK, beyanname, e-belge ve muhasebeyle ilgili olanlar. Her madde resmî metne bağlanır. Son güncelleme: <span data-gundem-tarih>24 Aralık 2026</span>.</p>
+      <p class="sy-lead">Mevzuat Radarı'nın her gün süzdüğü Resmî Gazete maddelerinden vergi, SGK, beyanname, e-belge ve muhasebeyle ilgili olanlar. Her madde resmî metne bağlanır. Son madde: <span data-gundem-tarih>25 Aralık 2026</span> · son kontrol: <span data-gundem-kontrol>25 Aralık 2026</span>. Liste her sabah kendiliğinden yenilenir.</p>
       <div class="hero__actions">
         <a class="button" href="radar.html" data-press>Her sabah bilgisayarınızda görün</a>
         <a class="link sy-link-acik" href="vergi-takvimi.html">2027 vergi takvimi →</a>
@@ -77,8 +105,62 @@
     </div>
   </section>
 
+  <section class="section wrap mg-ozet" aria-labelledby="mg-ozet-baslik" data-olcum-konum="gundem_ozet">
+    <h2 class="head" id="mg-ozet-baslik">Son 60 günün özeti</h2>
+    <div class="rakamlar" data-gundem-rakam>
+      <div><b data-r="toplam">–</b><span>meslekle ilgili madde</span></div>
+      <div><b data-r="hafta">–</b><span>son 7 günde</span></div>
+      <div><b data-r="konu">–</b><span>en yoğun konu</span></div>
+      <div><b data-r="gun">–</b><span>madde çıkan gün</span></div>
+    </div>
+    <div class="grafik-ikili">
+      <div class="grafik-kart">
+        <h3>Konulara göre</h3>
+        <p class="grafik-kart__alt">Bir madde birden çok konuya girebilir.</p>
+        <div data-gundem-grafik="konu"></div>
+      </div>
+      <div class="grafik-kart">
+        <h3>Haftalara göre</h3>
+        <p class="grafik-kart__alt">Pazartesiden başlayan haftalarda madde sayısı.</p>
+        <div data-gundem-grafik="hafta"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section wrap takip" id="takip" aria-labelledby="takip-baslik">
+    <div class="takip__kutu">
+      <div>
+        <h2 id="takip-baslik">Gündemi takip edin</h2>
+        <p>Yeni madde düştüğünde haber okuyucunuzda, Outlook'ta ya da Feedly'de görün. Kayıt ve e-posta gerekmez.</p>
+      </div>
+      <div class="takip__dugmeler">
+        <a class="takip__dugme" href="mevzuat-gundemi.xml" type="application/rss+xml"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 5a14 14 0 0 1 14 14M5 11a8 8 0 0 1 8 8"/><circle cx="6" cy="18" r="1.4" fill="currentColor"/></svg>RSS akışı</a>
+        <button class="takip__dugme takip__dugme--ikincil" type="button" data-kopyala-adres="https://muhasebepaketi.com.tr/mevzuat-gundemi.xml">Adresi kopyala</button>
+        <a class="takip__dugme takip__dugme--ikincil" href="vergi-takvimi.xml" type="application/rss+xml">Vergi son günleri (RSS)</a>
+        <a class="takip__dugme takip__dugme--ikincil" href="vergi-takvimi-2027.ics">Takvime ekle (.ics)</a>
+      </div>
+    </div>
+  </section>
+
   <section class="section wrap mg">
     <!-- GUNDEM:BAS -->
+    <section class="mg-gun" id="g20261225">
+      <h2 class="mg-tarih"><time datetime="2026-12-25">25 Aralık 2026, Cuma</time></h2>
+      <ul class="mg-liste">
+        <li>
+          <p class="mg-ust"><span class="mg-etiket">Çalışma / Asgari Ücret</span><span class="mg-kaynak">Resmî Gazete</span></p>
+          <a class="mg-baslik" href="https://www.resmigazete.gov.tr/eskiler/2026/12/20261225-6-1.pdf" rel="noopener">Asgari Ücret Tespit Komisyonu Kararı</a>
+        </li>
+        <li>
+          <p class="mg-ust"><span class="mg-etiket">Gümrük / Dış Ticaret</span><span class="mg-kaynak">Resmî Gazete</span></p>
+          <a class="mg-baslik" href="https://www.resmigazete.gov.tr/eskiler/2026/12/20261225-3.htm" rel="noopener">Gümrüksüz Satış Mağazaları Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik</a>
+        </li>
+        <li>
+          <p class="mg-ust"><span class="mg-etiket">Gümrük / Dış Ticaret</span><span class="mg-kaynak">Resmî Gazete</span></p>
+          <a class="mg-baslik" href="https://www.resmigazete.gov.tr/eskiler/2026/12/20261225-16.pdf" rel="noopener">4458 Sayılı Gümrük Kanununa Göre Tasfiye Edilecek Bazı Eşyaya Uygulanacak Ek Mali Yükümlülük Esaslarının Düzenlenmesi Hakkında Karar (Karar Sayısı: 12153)</a>
+        </li>
+      </ul>
+    </section>
     <section class="mg-gun" id="g20261224">
       <h2 class="mg-tarih"><time datetime="2026-12-24">24 Aralık 2026, Perşembe</time></h2>
       <ul class="mg-liste">
@@ -98,6 +180,36 @@
         <li>
           <p class="mg-ust"><span class="mg-etiket">Vergi</span><span class="mg-kaynak">Resmî Gazete</span></p>
           <a class="mg-baslik" href="https://www.resmigazete.gov.tr/eskiler/2026/12/20261218-7.htm" rel="noopener">Gelir Vergisi Genel Tebliği (Seri No: 309)’nde Değişiklik Yapılmasına Dair Tebliğ (Seri No: 336)</a>
+        </li>
+      </ul>
+    </section>
+    <section class="mg-gun" id="g20261217">
+      <h2 class="mg-tarih"><time datetime="2026-12-17">17 Aralık 2026, Perşembe</time></h2>
+      <ul class="mg-liste">
+        <li>
+          <p class="mg-ust"><span class="mg-etiket">Gümrük / Dış Ticaret</span><span class="mg-kaynak">Resmî Gazete</span></p>
+          <a class="mg-baslik" href="https://www.resmigazete.gov.tr/eskiler/2026/12/20261217-3.htm" rel="noopener">Doğal Çiçek Soğanlarının 2027 Yılı İhracat Listesi Hakkında Tebliğ (No: 2026/32)</a>
+        </li>
+      </ul>
+    </section>
+    <section class="mg-gun" id="g20261216">
+      <h2 class="mg-tarih"><time datetime="2026-12-16">16 Aralık 2026, Çarşamba</time></h2>
+      <ul class="mg-liste">
+        <li>
+          <p class="mg-ust"><span class="mg-etiket">SGK / Prim</span><span class="mg-etiket">Muhasebe</span><span class="mg-kaynak">Resmî Gazete</span></p>
+          <a class="mg-baslik" href="https://www.resmigazete.gov.tr/eskiler/2026/12/20261216-3.htm" rel="noopener">Sigorta ve Reasürans Şirketleri ile Emeklilik Şirketlerinin Finansal Raporlamaları Hakkında Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik</a>
+        </li>
+        <li>
+          <p class="mg-ust"><span class="mg-etiket">Vergi</span><span class="mg-kaynak">Resmî Gazete</span></p>
+          <a class="mg-baslik" href="https://www.resmigazete.gov.tr/eskiler/2026/12/20261216-5.htm" rel="noopener">Vergi Usul Kanunu Genel Tebliği (Sıra No: 435)’nde Değişiklik Yapılmasına Dair Tebliğ (Sıra No: 600)</a>
+        </li>
+        <li>
+          <p class="mg-ust"><span class="mg-etiket">Vergi</span><span class="mg-kaynak">Resmî Gazete</span></p>
+          <a class="mg-baslik" href="https://www.resmigazete.gov.tr/eskiler/2026/12/20261216-6.htm" rel="noopener">Vergi Usul Kanunu Genel Tebliği (Sıra No: 465)’nde Değişiklik Yapılmasına Dair Tebliğ (Sıra No: 601)</a>
+        </li>
+        <li>
+          <p class="mg-ust"><span class="mg-etiket">Vergi</span><span class="mg-kaynak">Resmî Gazete</span></p>
+          <a class="mg-baslik" href="https://www.resmigazete.gov.tr/eskiler/2026/12/20261216-1.pdf" rel="noopener">Bazı Mallara Uygulanan Özel Tüketim Vergisi Tutarlarının Yeniden Belirlenmesi Hakkında Karar (Karar Sayısı: 12131)</a>
         </li>
       </ul>
     </section>
@@ -200,6 +312,7 @@
           <li><a class="link" href="excelden-gecis.html">Excel'den geçiş</a></li>
           <li><a class="link" href="kdv-hesaplama.html">KDV ve stopaj hesaplama</a></li>
           <li><a class="link" href="maas-hesaplama.html">Maaş hesaplama</a></li>
+          <li><a class="link" href="hesaplamalar.html">Tüm hesaplayıcılar</a></li>
           <li><a class="link" href="vergi-takvimi.html">Vergi takvimi 2027</a></li>
         </ul>
       </div>
@@ -212,6 +325,7 @@
           <li><a class="link" href="/#fiyatlar">Fiyatlar</a></li>
           <li><a class="link" href="https://lisans.muhasebepaketi.com.tr" rel="noopener">Lisansım</a></li>
           <li><a class="link" href="destek.html">Destek merkezi</a></li>
+          <li><a class="link" href="yenilikler.html">Yenilikler</a></li>
           <li><a class="link" href="egitim.html">Online eğitim</a></li>
           <li><a class="link" href="bayilik.html">Bayilik</a></li>
           <li><a class="link" href="gorusme.html">Görüşme planla</a></li>
@@ -243,6 +357,9 @@
 <script src="scene.js" defer></script>
 <script src="app.js?v=20261212a" defer></script>
 <script src="ortak.js?v=20261225a" defer></script>
-<script src="/cerez.js?v=20261213a" defer></script>
+<script src="grafik.js?v=20261225a" defer></script>
+<script src="gundem-grafik.js?v=20261225a" defer></script>
+<script src="takip.js?v=20261225a" defer></script>
+<script src="/cerez.js?v=20261225a" defer></script>
 </body>
 </html>

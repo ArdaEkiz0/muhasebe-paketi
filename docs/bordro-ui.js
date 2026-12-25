@@ -10,7 +10,7 @@
   var uyari = form.querySelector('[data-uyari]');
   var kopyala = form.querySelector('[data-kopyala]');
   var tablo = document.querySelector('[data-aylik]');
-  var sonMetin = '';
+  var sonMetin = '', bildirildi = false, kullanici = false;
 
   function tutarOku(s) {
     s = String(s || '').trim().replace(/\s/g, '').replace(/₺|TL/gi, '');
@@ -41,6 +41,10 @@
     uyari.textContent = not || '';
     uyari.hidden = !not;
     if (kopyala) kopyala.disabled = !satirlar.length;
+    if (satirlar.length && kullanici && !bildirildi) {
+      bildirildi = true;
+      try { document.dispatchEvent(new CustomEvent('mp:hesap', { detail: { hesap: tur } })); } catch (e) {}
+    }
   }
 
   function tabloYaz(basliklar, satirlar, toplam) {
@@ -136,6 +140,8 @@
 
   function hesapla() { if (tur === 'gelir') gelirVergisi(); else bordro(); }
 
+  /* ölçüm yalnız ziyaretçi bir alanı değiştirince (açılıştaki örnek hesap sayılmaz) */
+  ['input', 'change'].forEach(function (o) { form.addEventListener(o, function () { kullanici = true; }, true); });
   form.addEventListener('input', hesapla);
   form.addEventListener('change', hesapla);
   form.addEventListener('submit', function (e) { e.preventDefault(); hesapla(); });

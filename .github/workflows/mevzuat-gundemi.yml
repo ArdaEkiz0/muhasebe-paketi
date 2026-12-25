@@ -1,0 +1,105 @@
+name: mevzuat-gundemi
+# Mevzuat gündemi sayfasını her sabah kendiliğinden yeniler:
+# Resmî Gazete'nin son 7 gününü indirir, Mevzuat Radarı'nın komut satırı
+# çekirdeğiyle puanlar, docs/mevzuat-gundemi.{html,json,xml} ve
+# docs/vergi-takvimi.xml dosyalarını, Radar sürüm notlarıyla Yenilikler'i yazar; değişiklik varsa main'e işler.
+# Bot yalnız bu dosyalara dokunur; site testleri geçmezse hiçbir şey yazılmaz.
+#
+# Gerekli sır: MEVZUAT_RADARI_ANAHTARI = mevzuat-radari deposunun salt
+# okunur "deploy key"inin özel anahtarı (kaynak gizli depoda).
+on:
+  schedule:
+    - cron: "20 4 * * *" # her gün 07:20 (Türkiye)
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - "araclar/gundem-otomatik.js"
+      - "araclar/mevzuat-gundemi-uret.js"
+      - "araclar/rss-uret.js"
+      - "araclar/yenilikler-uret.js"
+      - ".github/workflows/mevzuat-gundemi.yml"
+
+permissions:
+  contents: write
+  pages: write
+  pull-requests: write
+
+concurrency:
+  group: mevzuat-gundemi
+  cancel-in-progress: false
+
+jobs:
+  guncelle:
+    name: Gündemi yenile
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Sır kontrolü
+        env:
+          ANAHTAR: ${{ secrets.MEVZUAT_RADARI_ANAHTARI }}
+        run: |
+          if [ -z "$ANAHTAR" ]; then
+            echo "::error::MEVZUAT_RADARI_ANAHTARI sırrı tanımlı değil (Settings > Secrets and variables > Actions)."
+            exit 1
+          fi
+
+      - name: Mevzuat Radarı kaynağı
+        uses: actions/checkout@v7
+        with:
+          repository: ArdaEkiz0/mevzuat-radari
+          ssh-key: ${{ secrets.MEVZUAT_RADARI_ANAHTARI }}
+          path: radar
+          persist-credentials: false
+
+      - name: Radar komut satırı çekirdeğini derle
+        run: cargo build --release --locked --bin mevzuat-radari --manifest-path radar/Cargo.toml
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+
+      - name: Resmî Gazete'yi indir, puanla, sayfayı yaz
+        run: node araclar/gundem-otomatik.js --radar radar/target/release/mevzuat-radari --gun 7
+
+      - name: Yenilikler (Radar sürüm notları)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api "repos/ArdaEkiz0/mevzuat-radari-indir/releases?per_page=60" > "$RUNNER_TEMP/radar-surumler.json" || echo "[]" > "$RUNNER_TEMP/radar-surumler.json"
+          node araclar/yenilikler-uret.js --radar-tarihleri "$RUNNER_TEMP/radar-surumler.json" --radar radar/CHANGELOG.md
+
+      - name: Site testleri (statik)
+        run: node --test tests/site.test.js tests/gundem.test.js tests/rss.test.js
+
+      - name: Değişikliği işle
+        if: github.event_name != 'pull_request'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add araclar/mevzuat-gundemi.json docs/mevzuat-gundemi.html docs/mevzuat-gundemi.json docs/mevzuat-gundemi.xml docs/vergi-takvimi.xml \
+            araclar/yenilikler.json araclar/surum-tarihleri.json docs/yenilikler.html docs/yenilikler.xml
+          if git diff --cached --quiet; then
+            echo "Değişiklik yok."
+            exit 0
+          fi
+          git config user.name "mevzuat-gundemi[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          gun=$(TZ=Europe/Istanbul date +%F)
+          git commit -m "Mevzuat gündemi: $gun otomatik güncelleme"
+          if git push origin HEAD:main; then
+            # GITHUB_TOKEN ile yapılan push yayını her zaman tetiklemez; elle iste.
+            gh api -X POST "repos/${GITHUB_REPOSITORY}/pages/builds" >/dev/null || echo "::warning::Pages yeniden yayın isteği başarısız."
+          else
+            # main korumalıysa: dal + PR
+            dal="otomatik/mevzuat-gundemi-$gun"
+            git push -f origin HEAD:"refs/heads/$dal"
+            gh api "repos/${GITHUB_REPOSITORY}/pulls" -f title="Mevzuat gündemi: $gun" -f head="$dal" -f base=main \
+              -f body="Otomatik güncelleme (main'e doğrudan yazılamadı)." >/dev/null || true
+            echo "::warning::main'e yazılamadı; $dal dalında PR açıldı."
+          fi
+
+      - name: Kuru çalışma özeti (PR)
+        if: github.event_name == 'pull_request'
+        run: git status --short && git diff --stat

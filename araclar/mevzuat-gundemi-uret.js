@@ -21,6 +21,8 @@ const path = require('path');
 const KOK = path.join(__dirname, '..');
 const VERI = path.join(__dirname, 'mevzuat-gundemi.json');
 const SAYFA = path.join(KOK, 'docs', 'mevzuat-gundemi.html');
+// Sayfadaki grafikler ve dışarıdan okumak isteyenler için açık veri
+const ACIK_VERI = path.join(KOK, 'docs', 'mevzuat-gundemi.json');
 const ESIK = 25;
 const GUN_SAKLA = 60;
 
@@ -95,7 +97,8 @@ function htmlUret(kayitlar) {
   return o;
 }
 
-function main(dosyalar) {
+function main(dosyalar, secenek) {
+  secenek = secenek || {};
   let veri = fs.existsSync(VERI) ? JSON.parse(fs.readFileSync(VERI, 'utf8')) : { kayitlar: [] };
   const var_ = new Map(veri.kayitlar.map((k) => [k.baglanti, k]));
   for (const f of dosyalar) {
@@ -119,8 +122,18 @@ function main(dosyalar) {
   const tumu = [...var_.values()].sort((a, b) => (a.tarih < b.tarih ? 1 : a.tarih > b.tarih ? -1 : b.puan - a.puan));
   const enYeni = tumu.length ? tarihOku(tumu[0].tarih) : new Date();
   const sinir = new Date(enYeni.getTime() - GUN_SAKLA * 864e5);
-  veri = { guncellendi: tumu.length ? tumu[0].tarih : null, kayitlar: tumu.filter((k) => tarihOku(k.tarih) >= sinir) };
+  const eskiKontrol = veri.kontrol || null;
+  veri = { guncellendi: tumu.length ? tumu[0].tarih : null, kontrol: secenek.kontrol || eskiKontrol, kayitlar: tumu.filter((k) => tarihOku(k.tarih) >= sinir) };
+  if (!veri.kontrol) delete veri.kontrol;
   fs.writeFileSync(VERI, JSON.stringify(veri, null, 1) + '\n');
+  const acik = {
+    guncellendi: veri.guncellendi,
+    kontrol: veri.kontrol || veri.guncellendi,
+    kaynak: 'Resmî Gazete, Mevzuat Radarı puanlaması',
+    etiketler: ETIKET,
+    kayitlar: veri.kayitlar.map((k) => ({ tarih: k.tarih, baslik: k.baslik, baglanti: k.baglanti, kategoriler: k.kategoriler, puan: k.puan }))
+  };
+  fs.writeFileSync(ACIK_VERI, JSON.stringify(acik) + '\n');
 
   let s = fs.readFileSync(SAYFA, 'utf8');
   const bas = '<!-- GUNDEM:BAS -->', son = '<!-- GUNDEM:SON -->';
@@ -131,13 +144,14 @@ function main(dosyalar) {
     s = s.replace(/(<span data-gundem-tarih>)[^<]*(<\/span>)/, '$1' + okunur(veri.guncellendi).replace(/, .*/, '') + '$2');
     s = s.replace(/"dateModified": "[^"]*"/, '"dateModified": "' + veri.guncellendi + '"');
   }
+  if (veri.kontrol) s = s.replace(/(<span data-gundem-kontrol>)[^<]*(<\/span>)/, '$1' + okunur(veri.kontrol).replace(/, .*/, '') + '$2');
   fs.writeFileSync(SAYFA, s);
   console.log('gündem:', veri.kayitlar.length, 'madde, son', veri.guncellendi);
 }
 
 if (require.main === module) {
   const a = process.argv.slice(2);
-  if (!a.length) { console.error('kullanım: node araclar/mevzuat-gundemi-uret.js <radar-json>...'); process.exit(1); }
-  main(a);
+  if (!a.length) { console.error('kullanım: node araclar/mevzuat-gundemi-uret.js <radar-json>... (yalnız yeniden yazmak için: --yeniden)'); process.exit(1); }
+  main(a.filter((x) => x !== '--yeniden'));
 }
-module.exports = { secilir, htmlUret, okunur, baglantiGuvenli };
+module.exports = { secilir, htmlUret, okunur, baglantiGuvenli, main, ETIKET };

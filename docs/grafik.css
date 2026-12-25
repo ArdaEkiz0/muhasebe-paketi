@@ -1,0 +1,48 @@
+/* grafik.js bileşeninin görünümü */
+.grafik { position: relative; width: 100%; min-height: 60px; }
+.grafik-svg { display: block; overflow: visible; font-family: var(--font-text); }
+.grafik-svg--halka { margin: 0 auto; }
+.grafik-eksen { font-size: 11.5px; fill: var(--muted); font-variant-numeric: tabular-nums; }
+.grafik-kilavuz { stroke: var(--rule); stroke-width: 1; stroke-dasharray: 2 4; }
+.grafik-taban { stroke: var(--rule-strong); stroke-width: 1; }
+.grafik-ad { font-size: 13px; fill: var(--ink); }
+.grafik-deger { font-size: 13px; fill: var(--ink); font-weight: 600; font-variant-numeric: tabular-nums; }
+.grafik-iz { fill: var(--bg); }
+.is-vurgu .grafik-ad { font-weight: 600; }
+.grafik-merkez { font-size: 19px; font-weight: 600; fill: var(--ink); font-variant-numeric: tabular-nums; }
+.grafik-merkez-alt { font-size: 11.5px; fill: var(--muted); }
+.grafik-isaret-cizgi { stroke: #d97706; stroke-width: 1.5; stroke-dasharray: 4 3; }
+.grafik-isaret-yazi { font-size: 11px; fill: #b45309; font-weight: 600; }
+.grafik-isaret { cursor: default; outline: none; transition: opacity var(--t-hover, 180ms); }
+.grafik-isaret:focus-visible { stroke: var(--ink); stroke-width: 2; }
+.grafik-svg:hover .grafik-cubuk:not(:hover), .grafik-svg:hover .grafik-dilim:not(:hover) { opacity: 0.55; }
+/* giriş hareketi */
+.grafik-cubuk { transition: transform 700ms var(--ease-out, ease-out), opacity 180ms; }
+.grafik-svg.is-giris .grafik-cubuk { transform: scaleY(0); }
+.grafik-svg.is-giris .grafik-cubuk--yatay { transform: scaleX(0); }
+.grafik-dilim { transition: opacity 600ms var(--ease-out, ease-out), transform 600ms var(--ease-out, ease-out); transform-origin: center; }
+.grafik-svg.is-giris .grafik-dilim { opacity: 0; transform: scale(0.9); }
+.grafik-cizgi, .grafik-alan { transition: opacity 700ms var(--ease-out, ease-out); }
+.grafik-svg.is-giris .grafik-cizgi, .grafik-svg.is-giris .grafik-alan { opacity: 0; }
+@media (prefers-reduced-motion: reduce) { .grafik-cubuk, .grafik-dilim, .grafik-cizgi, .grafik-alan { transition: none; } }
+.grafik-lejant { display: flex; flex-wrap: wrap; gap: 0.4rem 1.1rem; list-style: none; padding: 0; margin: 0.8rem 0 0; font-size: var(--step-small); color: var(--muted); }
+.grafik-lejant li { display: inline-flex; align-items: center; gap: 0.45rem; }
+.grafik-lejant i { width: 0.8rem; height: 0.8rem; display: inline-block; }
+.grafik-lejant i.is-cizgi { height: 3px; width: 1.1rem; }
+.grafik-ipucu {
+  position: absolute; z-index: 60; pointer-events: none; max-width: 18rem;
+  background: var(--deep, #0f172a); color: #fff; padding: 0.4rem 0.65rem;
+  font-size: 0.82rem; line-height: 1.35; font-variant-numeric: tabular-nums;
+  box-shadow: 0 6px 18px rgba(15, 23, 42, 0.25);
+}
+/* grafik kartı */
+.grafik-kart { background: var(--surface); border: 1px solid var(--rule); padding: clamp(1rem, 2.5vw, 1.75rem); margin-top: 1.25rem; }
+.grafik-kart h2, .grafik-kart h3 { font-size: 1.05rem; font-weight: 600; margin: 0 0 0.25rem; }
+.grafik-kart__alt { color: var(--muted); font-size: var(--step-small); margin: 0 0 1rem; }
+.grafik-ikili { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 1.25rem; }
+@media (max-width: 47.99em) { .grafik-ikili { grid-template-columns: 1fr; } }
+/* özet rakamlar */
+.rakamlar { display: grid; grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr)); gap: 1px; background: var(--rule); border: 1px solid var(--rule); margin-top: 1.25rem; }
+.rakamlar div { background: var(--surface); padding: 1rem 1.2rem; }
+.rakamlar b { display: block; font-size: clamp(1.5rem, 3vw, 2.1rem); font-weight: 600; font-variant-numeric: tabular-nums; line-height: 1.1; }
+.rakamlar span { display: block; color: var(--muted); font-size: var(--step-small); margin-top: 0.3rem; }

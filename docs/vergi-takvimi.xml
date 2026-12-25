@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Yaklaşan vergi son günleri · Muhasebe Paketi</title>
+<link>https://muhasebepaketi.com.tr/vergi-takvimi.html</link>
+<atom:link href="https://muhasebepaketi.com.tr/vergi-takvimi.xml" rel="self" type="application/rss+xml"/>
+<description>Önümüzdeki 45 günün beyanname ve ödeme son günleri. Resmî tatil ve süre uzatmaları işlenmiştir.</description>
+<language>tr</language>
+<lastBuildDate>Mon, 18 Jan 2027 06:00:00 +0300</lastBuildDate>
+<ttl>720</ttl>
+<item>
+<title>28 Ocak 2027 · 3 aylık KDV beyannamesi</title>
+<link>https://muhasebepaketi.com.tr/vergi-takvimi.html</link>
+<guid isPermaLink="false">vergi-takvimi:kdv-ucaylik:2027-01-28</guid>
+<pubDate>Mon, 18 Jan 2027 08:00:00 +0300</pubDate>
+<category>vergi</category>
+<description>3 aylık KDV beyannamesi, Ekim–Aralık 2026 dönemi. Son gün 28 Ocak 2027.</description>
+</item>
+<item>
+<title>28 Ocak 2027 · Aylık KDV beyannamesi ve ödemesi</title>
+<link>https://muhasebepaketi.com.tr/vergi-takvimi.html</link>
+<guid isPermaLink="false">vergi-takvimi:kdv-aylik:2027-01-28</guid>
+<pubDate>Mon, 18 Jan 2027 08:00:00 +0300</pubDate>
+<category>vergi</category>
+<description>Aylık KDV beyannamesi ve ödemesi, Aralık 2026 dönemi. Son gün 28 Ocak 2027.</description>
+</item>
+<item>
+<title>26 Ocak 2027 · 3 aylık muhtasar ve prim hizmet beyannamesi</title>
+<link>https://muhasebepaketi.com.tr/vergi-takvimi.html</link>
+<guid isPermaLink="false">vergi-takvimi:muhtasar-ucaylik:2027-01-26</guid>
+<pubDate>Sat, 16 Jan 2027 08:00:00 +0300</pubDate>
+<category>vergi</category>
+<description>3 aylık muhtasar ve prim hizmet beyannamesi, Ekim–Aralık 2026 dönemi. Son gün 26 Ocak 2027.</description>
+</item>
+<item>
+<title>26 Ocak 2027 · Damga vergisi beyannamesi (sürekli mükellef)</title>
+<link>https://muhasebepaketi.com.tr/vergi-takvimi.html</link>
+<guid isPermaLink="false">vergi-takvimi:damga-aylik:2027-01-26</guid>
+<pubDate>Sat, 16 Jan 2027 08:00:00 +0300</pubDate>
+<category>vergi</category>
+<description>Damga vergisi beyannamesi (sürekli mükellef), Aralık 2026 dönemi. Son gün 26 Ocak 2027.</description>
+</item>
+<item>
+<title>26 Ocak 2027 · Muhtasar ve prim hizmet beyannamesi (aylık)</title>
+<link>https://muhasebepaketi.com.tr/vergi-takvimi.html</link>
+<guid isPermaLink="false">vergi-takvimi:muhtasar-aylik:2027-01-26</guid>
+<pubDate>Sat, 16 Jan 2027 08:00:00 +0300</pubDate>
+<category>vergi</category>
+<description>Muhtasar ve prim hizmet beyannamesi (aylık), Aralık 2026 dönemi. Son gün 26 Ocak 2027.</description>
+</item>
+<item>
+<title>14 Ocak 2027 · e-Defter beratı (diğer mükellefler)</title>
+<link>https://muhasebepaketi.com.tr/vergi-takvimi.html</link>
+<guid isPermaLink="false">vergi-takvimi:edefter-diger:2027-01-14</guid>
+<pubDate>Mon, 04 Jan 2027 08:00:00 +0300</pubDate>
+<category>e-defter</category>
+<description>e-Defter beratı (diğer mükellefler), Eylül 2026 dönemi. Son gün 14 Ocak 2027.</description>
+</item>
+<item>
+<title>11 Ocak 2027 · e-Defter beratı (gelir vergisi mükellefi)</title>
+<link>https://muhasebepaketi.com.tr/vergi-takvimi.html</link>
+<guid isPermaLink="false">vergi-takvimi:edefter-gv:2027-01-11</guid>
+<pubDate>Fri, 01 Jan 2027 08:00:00 +0300</pubDate>
+<category>e-defter</category>
+<description>e-Defter beratı (gelir vergisi mükellefi), Eylül 2026 dönemi. Son gün 11 Ocak 2027. Asıl son gün tatile denk geldiği için ilk iş gününe kaydı.</description>
+</item>
+<item>
+<title>28 Aralık 2026 · Damga vergisi beyannamesi (sürekli mükellef)</title>
+<link>https://muhasebepaketi.com.tr/vergi-takvimi.html</link>
+<guid isPermaLink="false">vergi-takvimi:damga-aylik:2026-12-28</guid>
+<pubDate>Fri, 18 Dec 2026 08:00:00 +0300</pubDate>
+<category>vergi</category>
+<description>Damga vergisi beyannamesi (sürekli mükellef), Kasım 2026 dönemi. Son gün 28 Aralık 2026. Asıl son gün tatile denk geldiği için ilk iş gününe kaydı.</description>
+</item>
+<item>
+<title>28 Aralık 2026 · Muhtasar ve prim hizmet beyannamesi (aylık)</title>
+<link>https://muhasebepaketi.com.tr/vergi-takvimi.html</link>
+<guid isPermaLink="false">vergi-takvimi:muhtasar-aylik:2026-12-28</guid>
+<pubDate>Fri, 18 Dec 2026 08:00:00 +0300</pubDate>
+<category>vergi</category>
+<description>Muhtasar ve prim hizmet beyannamesi (aylık), Kasım 2026 dönemi. Son gün 28 Aralık 2026. Asıl son gün tatile denk geldiği için ilk iş gününe kaydı.</description>
+</item>
+<item>
+<title>28 Aralık 2026 · Aylık KDV beyannamesi ve ödemesi</title>
+<link>https://muhasebepaketi.com.tr/vergi-takvimi.html</link>
+<guid isPermaLink="false">vergi-takvimi:kdv-aylik:2026-12-28</guid>
+<pubDate>Fri, 18 Dec 2026 08:00:00 +0300</pubDate>
+<category>vergi</category>
+<description>Aylık KDV beyannamesi ve ödemesi, Kasım 2026 dönemi. Son gün 28 Aralık 2026.</description>
+</item>
+</channel>
+</rss>

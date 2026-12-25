@@ -116,7 +116,10 @@ test('yeni sayfalar: sürüm etiketi yok, WhatsApp metni sayfaya özel, ortak me
     'destek.html': 'Destek', 'destek-en.html': 'Help centre', 'guvenlik.html': 'Güvenlik', 'guvenlik-en.html': 'Security',
     'mevzuat-gundemi.html': 'Mevzuat gündemi', 'excelden-gecis.html': 'Excel’den geçiş',
     'luca-kullanan-ofisler.html': 'Luca kullanan ofisler', 'tarim-bolgesi-muhasebe-ofisleri.html': 'Tarım bölgesindeki ofisler',
-    'bayilik.html': 'Bayilik', 'bayilik-en.html': 'Reseller programme', 'egitim.html': 'Online eğitim', 'egitim-en.html': 'Online training'
+    'bayilik.html': 'Bayilik', 'bayilik-en.html': 'Reseller programme', 'egitim.html': 'Online eğitim', 'egitim-en.html': 'Online training',
+    'kidem-tazminati-hesaplama.html': 'Kıdem tazminatı hesaplama', 'gecikme-zammi-hesaplama.html': 'Gecikme zammı hesaplama',
+    'damga-vergisi-hesaplama.html': 'Damga vergisi hesaplama', 'amortisman-hesaplama.html': 'Amortisman hesaplama',
+    'hesaplamalar.html': 'Hesaplayıcılar', 'yenilikler.html': 'Yenilikler'
   };
   for (const [p, etiket] of Object.entries(YENI)) {
     const s = oku(p);
@@ -151,4 +154,18 @@ test('vergi takvimi sayfası ve .ics, takvim.js kurallarıyla aynı', () => {
   const ics = oku('vergi-takvimi-2027.ics');
   assert.equal((ics.match(/BEGIN:VEVENT/g) || []).length, kural.length);
   for (const satir of ics.split('\r\n')) assert.ok(Buffer.byteLength(satir) <= 75, 'ics satırı uzun');
+});
+
+test('SEO: paylaşım görseli var olan dosya; dizine giren sayfalarda sayfa yolu (BreadcrumbList) güncel', () => {
+  const Y = require('../araclar/yol-uret.js');
+  for (const p of sayfalar()) {
+    const s = oku(p);
+    if (YONLENDIRME(s)) continue;
+    const og = s.match(/<meta property="og:image" content="https:\/\/muhasebepaketi\.com\.tr\/([^"]+)">/);
+    if (og) assert.ok(fs.existsSync(path.join(DOCS, og[1])), p + ' og:image yok: ' + og[1]);
+  }
+  for (const p of Y.sayfalar()) assert.notEqual(Y.isle(p, false), true, p + ': sayfa yolu eski, node araclar/yol-uret.js çalıştırın');
+  for (const p of ['kidem-tazminati-hesaplama.html', 'hesaplamalar.html', 'rehber-kdv-capraz-kontrol.html', 'kdv-en.html']) {
+    assert.match(oku(p), /"@type": "BreadcrumbList"/, p);
+  }
 });

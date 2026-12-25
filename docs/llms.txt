@@ -44,6 +44,11 @@
 - [Maaş hesaplama](https://muhasebepaketi.com.tr/maas-hesaplama.html): 2026 bordrosuyla brütten nete ve netten brüte, 12 ay; tarayıcıda çalışır.
 - [İşveren maliyeti hesaplama](https://muhasebepaketi.com.tr/isveren-maliyeti-hesaplama.html): SGK ve işsizlik işveren payı, 2026 prim indirimi; tarayıcıda çalışır.
 - [Gelir vergisi hesaplama](https://muhasebepaketi.com.tr/gelir-vergisi-hesaplama.html): 2025 ve 2026 tarifesi, ücret ve ücret dışı gelir; tarayıcıda çalışır.
+- [Kıdem ve ihbar tazminatı hesaplama](https://muhasebepaketi.com.tr/kidem-tazminati-hesaplama.html): 2026 kıdem tavanı (64.948,77 / 73.729,87 TL), damga vergisi, ihbar süresi ve gelir vergisi; tarayıcıda çalışır.
+- [Gecikme zammı hesaplama](https://muhasebepaketi.com.tr/gecikme-zammi-hesaplama.html): 6183 md. 51 / VUK 112; 2010'dan bugüne oranlar, 27.11.2026'dan itibaren aylık %3,2; tarayıcıda çalışır.
+- [Damga vergisi hesaplama](https://muhasebepaketi.com.tr/damga-vergisi-hesaplama.html): 2026 nispi oranlar, üst sınır ve beyanname maktu tutarları; tarayıcıda çalışır.
+- [Amortisman hesaplama](https://muhasebepaketi.com.tr/amortisman-hesaplama.html): normal ve azalan bakiyeler, binek otomobil kıst amortismanı; tarayıcıda çalışır.
+- [Tüm hesaplayıcılar](https://muhasebepaketi.com.tr/hesaplamalar.html): on bir tarayıcı hesaplayıcısı tek sayfada.
 - [2027 vergi takvimi](https://muhasebepaketi.com.tr/vergi-takvimi.html): beyanname ve ödeme son günleri, VUK md. 18 kaydırmasıyla; .ics olarak indirilebilir.
 - [Finansal Hesaplayıcı (kalıcı ücretsiz)](https://muhasebepaketi.com.tr/finansal-hesaplayici.html): 20 mali hesaplama modu; çevrimdışı çalışır, veri cihazda kalır.
 
@@ -54,7 +59,9 @@
 - [Online eğitim](https://muhasebepaketi.com.tr/egitim.html): her ay bir akşam ücretsiz canlı eğitim (Google Meet), kayıt WhatsApp’tan.
 - [Bayilik](https://muhasebepaketi.com.tr/bayilik.html): yazılım bayileri, eğitim firmaları ve oda temsilcileri için satış başına komisyonlu iş ortaklığı.
 - [Güvenlik](https://muhasebepaketi.com.tr/guvenlik.html): veriler bilgisayarda kalır, Ofis Kasası AES-256-GCM, güncellemeler Ed25519 imza + SHA-256 ile doğrulanır, SBOM; kod imzalama sertifikası henüz yok.
-- [Mevzuat gündemi](https://muhasebepaketi.com.tr/mevzuat-gundemi.html): Resmî Gazete'de vergi, SGK, beyanname, e-belge ve muhasebeyle ilgili maddeler (Mevzuat Radarı ile seçilir).
+- [Mevzuat gündemi](https://muhasebepaketi.com.tr/mevzuat-gundemi.html): Resmî Gazete'de vergi, SGK, beyanname, e-belge ve muhasebeyle ilgili maddeler (Mevzuat Radarı ile her sabah otomatik seçilir). RSS: https://muhasebepaketi.com.tr/mevzuat-gundemi.xml, açık veri: https://muhasebepaketi.com.tr/mevzuat-gundemi.json
+- [Yenilikler](https://muhasebepaketi.com.tr/yenilikler.html): Muhasebe Paketi ve Mevzuat Radarı sürüm notları. RSS: https://muhasebepaketi.com.tr/yenilikler.xml
+- Vergi son günleri RSS (önümüzdeki 45 gün): https://muhasebepaketi.com.tr/vergi-takvimi.xml
 - [Excel'den geçiş](https://muhasebepaketi.com.tr/excelden-gecis.html): mevcut fatura, muavin, kesinti ve şifre listeleriyle başlangıç.
 - [Luca kullanan ofisler](https://muhasebepaketi.com.tr/luca-kullanan-ofisler.html) ve [tarım bölgesindeki ofisler](https://muhasebepaketi.com.tr/tarim-bolgesi-muhasebe-ofisleri.html) için önerilen uygulamalar.
 - [Hakkımızda](https://muhasebepaketi.com.tr/hakkimizda.html): kurucu Arda Mehmet Ekiz, Nazilli / Aydın.
