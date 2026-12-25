@@ -1,66 +1,33 @@
 # Muhasebe Paketi
 
-> Muhasebe Paketi, muhasebeciler ve SMMM büroları için Windows masaüstü kontrol/uyum araçlarıdır: KDV Çapraz Kontrol, Luca Mizan Kontrol, SGK E-Kesinti, Ofis Kasası ve Mevzuat Radarı tek lisansla sunulur. Her uygulama cihaz başına yıllık lisans anahtarıyla (key) açılır; deneme süresi yoktur, fiyatlar KDV hariç Türk Lirasıdır. Finansal Hesaplayıcı pakete hediye olarak dahildir ve kalıcı ücretsizdir. Yazılım yerelde çalışır; veri bilgisayardan dışarı gönderilmez.
+> Türkiye'deki mali müşavir ve muhasebe ofisleri için Windows masaüstü kontrol programları: KDV Çapraz Kontrol, Luca Mizan Kontrol, SGK E-Kesinti (tarımsal kesinti/TAKEP toplu giriş), Ofis Kasası (personel şifre kasası), Mevzuat Radarı ve hediye Finansal Hesaplayıcı. Kurulum dosyası ücretsiz, kullanım için cihaz başına yıllık lisans gerekir. Fiyatlar KDV hariç: altı uygulama birlikte 23.900 TL/yıl.
 
-## Ürünler
-- [KDV Çapraz Kontrol](https://muhasebepaketi.com.tr/kdv.html): Satış faturalarını muavin defteriyle karşılaştırır, beş fark türünü raporlar. Yıllık 12.900 ₺.
-- [Luca Mizan Kontrol](https://muhasebepaketi.com.tr/mizan.html): Luca'dan mizan ve muavin dökümünü çekip karşılaştırır, mutabakat raporunu hazırlar. Yıllık 8.900 ₺. Luca'nın yerine geçmez, onunla birlikte çalışır.
-- [SGK E-Kesinti](https://muhasebepaketi.com.tr/sgk.html): Tarımsal kesinti bildirimlerini Excel'den okuyup SGK TAKEP ekranına üretici üretici girer. Yıllık 6.900 ₺.
-- [Ofis Kasası](https://muhasebepaketi.com.tr/kasa.html): GİB, SGK ve Luca personel şifrelerini ofisin bilgisayarındaki şifreli kasada tutar; rol bazlı erişim (yönetici/yetkili/asistan) ve denetim günlüğü içerir. Paket kurulumuyla gelir, tek başına da kurulabilir. Yıllık 4.900 ₺.
-- [Mevzuat Radarı](https://muhasebepaketi.com.tr/radar.html): Resmî Gazete, SGK duyuruları ve mesleki haberleri toplar, konuya göre süzer; beyanname ve ödeme günlerini hatırlatır. Paket kurulumuyla gelir, tek başına da kurulabilir. Yıllık 3.900 ₺.
-- [Altı uygulama birlikte](https://muhasebepaketi.com.tr/index.html#fiyatlar): KDV + Mizan + SGK + Ofis Kasası + Mevzuat Radarı, tek anahtar, tek fatura. Finansal Hesaplayıcı hediye olarak dahil (toplam altı uygulama). Yıllık 23.900 ₺.
+Veriler müşterinin kendi bilgisayarında işlenir. İletişim: WhatsApp ve telefon +90 546 208 38 54, info@muhasebepaketi.com.tr.
 
-## Satın Alma ve İndirme
-- [Satın Al](https://muhasebepaketi.com.tr/satin-al.html)
-- [İndirme sayfası](https://muhasebepaketi.com.tr/indir/)
-- Lisans satın alma sonrası cihaza bağlanır; cihaz değişiminde bilgi verilirse yetki taşınır.
+## Uygulamalar
+- [KDV Çapraz Kontrol](https://muhasebepaketi.com.tr/kdv.html): satış faturalarını KDV muavini ile karşılaştırır; eksik, hatalı ve mükerrer kayıtları listeler. 12.900 TL/yıl.
+- [Luca Mizan Kontrol](https://muhasebepaketi.com.tr/mizan.html): Luca'dan mizan ve muavini alır, hesapları kurallara göre denetler, Excel raporu üretir. 8.900 TL/yıl.
+- [SGK E-Kesinti](https://muhasebepaketi.com.tr/sgk.html): Excel'deki tarımsal kesinti satırlarını SGK TAKEP ekranına toplu girer. 6.900 TL/yıl.
+- [Ofis Kasası](https://muhasebepaketi.com.tr/kasa.html): GİB, SGK, Luca şifrelerini ofis bilgisayarında şifreli kasada, rol bazlı yetkiyle saklar. 4.900 TL/yıl.
+- [Mevzuat Radarı](https://muhasebepaketi.com.tr/radar.html): Resmî Gazete, SGK ve mesleki duyuruları tek ekranda toplar. 3.900 TL/yıl.
+- [Finansal Hesaplayıcı](https://muhasebepaketi.com.tr/finansal-hesaplayici.html): KDV, tevkifat, stopaj ve 20 hesaplama modu; ücretsiz, çevrimdışı.
 
-## Rehberler (ücretsiz, kayıt gerekmez)
-- [Tüm rehberler](https://muhasebepaketi.com.tr/rehber.html)
-- [KDV Çapraz Kontrolü Nasıl Yapılır? Adım Adım Rehber](https://muhasebepaketi.com.tr/rehber-kdv-capraz-kontrol.html)
-- [Ba-Bs Formu Kaldırıldı mı? Yerine Ne Kontrol Edilmeli?](https://muhasebepaketi.com.tr/rehber-ba-bs-formu.html)
-- [Luca Mizan Kontrolü Nasıl Yapılır? Adım Adım Rehber](https://muhasebepaketi.com.tr/rehber-luca-mizan-kontrol.html)
-- [Mizan – Cüzdan Mutabakatı Nasıl Yapılır? Adım Adım Rehber](https://muhasebepaketi.com.tr/rehber-mizan-cuzdan-mutabakat.html)
-- [Tarımsal Kesinti Bildirimi TAKEP'e Nasıl Girilir? Adım Adım Rehber](https://muhasebepaketi.com.tr/rehber-sgk-takep-girisi.html)
-- [Muhasebe Ofisinde Şifre Yönetimi: Ortak Excel'den Rol Bazlı Kasaya Nasıl Geçilir?](https://muhasebepaketi.com.tr/rehber-ofis-sifre-yonetimi.html)
-- [Mevzuat Radarı ile Günlük Mevzuat Takibi Nasıl Kurulur?](https://muhasebepaketi.com.tr/rehber-mevzuat-radari.html)
-- [KDV, Tevkifat ve Stopaj Hesabı Nasıl Yapılır? (Finansal Hesaplayıcı)](https://muhasebepaketi.com.tr/rehber-finansal-hesaplayici.html)
-- [Ofis Kasası Yedeği Nasıl Alınır? Ana Şifre Unutulursa Ne Olur?](https://muhasebepaketi.com.tr/rehber-kasa-yedek.html)
-- [Excel ile mi, Muhasebe Paketi ile mi? Aynı işin iki yolu](https://muhasebepaketi.com.tr/excel-mi-muhasebe-paketi-mi.html)
+## Tarayıcıda hesaplayıcılar (kayıt gerektirmez)
+- [Maaş hesaplama](https://muhasebepaketi.com.tr/maas-hesaplama.html)
+- [İşveren maliyeti hesaplama](https://muhasebepaketi.com.tr/isveren-maliyeti-hesaplama.html)
+- [Gelir vergisi hesaplama](https://muhasebepaketi.com.tr/gelir-vergisi-hesaplama.html)
+- [KDV hesaplama](https://muhasebepaketi.com.tr/kdv-hesaplama.html)
+- [KDV tevkifatı hesaplama](https://muhasebepaketi.com.tr/kdv-tevkifat-hesaplama.html)
+- [Stopaj hesaplama](https://muhasebepaketi.com.tr/stopaj-hesaplama.html)
+- [Vergi takvimi](https://muhasebepaketi.com.tr/vergi-takvimi.html)
 
-## Sık sorulanlar
-- [Sık sorulanlar: kurulum uyarıları, lisans ve cihaz, fiyat, iade](https://muhasebepaketi.com.tr/sik-sorulanlar.html)
+## Rehberler
+- [Rehberler](https://muhasebepaketi.com.tr/rehber.html)
+- [Mevzuat gündemi](https://muhasebepaketi.com.tr/mevzuat-gundemi.html)
+- [Sık sorulanlar](https://muhasebepaketi.com.tr/sik-sorulanlar.html)
 
-## Politika
-- [Lisans sözleşmesi](https://muhasebepaketi.com.tr/lisans.html)
-- [KVKK aydınlatma metni](https://muhasebepaketi.com.tr/kvkk.html)
-- [İade politikası](https://muhasebepaketi.com.tr/iade.html)
-- [Mesafeli satış sözleşmesi](https://muhasebepaketi.com.tr/mesafeli-satis.html)
-
-## Hesap araçları
-- [KDV hesaplama](https://muhasebepaketi.com.tr/kdv-hesaplama.html): KDV dahil/hariç tutar, matrah ve KDV; tarayıcıda çalışır.
-- [KDV tevkifatı hesaplama](https://muhasebepaketi.com.tr/kdv-tevkifat-hesaplama.html): tevkif edilen KDV ve satıcıya ödenecek tutar; tarayıcıda çalışır.
-- [Stopaj hesaplama](https://muhasebepaketi.com.tr/stopaj-hesaplama.html): brütten net, netten brüt, serbest meslek makbuzu; tarayıcıda çalışır.
-- [Maaş hesaplama](https://muhasebepaketi.com.tr/maas-hesaplama.html): 2026 bordrosuyla brütten nete ve netten brüte, 12 ay; tarayıcıda çalışır.
-- [İşveren maliyeti hesaplama](https://muhasebepaketi.com.tr/isveren-maliyeti-hesaplama.html): SGK ve işsizlik işveren payı, 2026 prim indirimi; tarayıcıda çalışır.
-- [Gelir vergisi hesaplama](https://muhasebepaketi.com.tr/gelir-vergisi-hesaplama.html): 2025 ve 2026 tarifesi, ücret ve ücret dışı gelir; tarayıcıda çalışır.
-- [2027 vergi takvimi](https://muhasebepaketi.com.tr/vergi-takvimi.html): beyanname ve ödeme son günleri, VUK md. 18 kaydırmasıyla; .ics olarak indirilebilir.
-- [Finansal Hesaplayıcı (kalıcı ücretsiz)](https://muhasebepaketi.com.tr/finansal-hesaplayici.html): 20 mali hesaplama modu; çevrimdışı çalışır, veri cihazda kalır.
-
-## İletişim
-- [Görüşme planlama](https://muhasebepaketi.com.tr/gorusme.html): gün ve saat seçilir, istek WhatsApp veya e-postayla iletilir; 3 soruluk uygulama önerisi testi.
-- [Etkileşimli KDV demosu](https://muhasebepaketi.com.tr/demo.html): kurulumsuz, 8 adım.
-- [Destek merkezi](https://muhasebepaketi.com.tr/destek.html): kurulum adımları, Windows uyarısı, lisans ve bilgisayar değişimi, kullanım videoları, rehberler.
-- [Online eğitim](https://muhasebepaketi.com.tr/egitim.html): her ay bir akşam ücretsiz canlı eğitim (Google Meet), kayıt WhatsApp’tan.
-- [Bayilik](https://muhasebepaketi.com.tr/bayilik.html): yazılım bayileri, eğitim firmaları ve oda temsilcileri için satış başına komisyonlu iş ortaklığı.
-- [Güvenlik](https://muhasebepaketi.com.tr/guvenlik.html): veriler bilgisayarda kalır, Ofis Kasası AES-256-GCM, güncellemeler Ed25519 imza + SHA-256 ile doğrulanır, SBOM; kod imzalama sertifikası henüz yok.
-- [Mevzuat gündemi](https://muhasebepaketi.com.tr/mevzuat-gundemi.html): Resmî Gazete'de vergi, SGK, beyanname, e-belge ve muhasebeyle ilgili maddeler (Mevzuat Radarı ile seçilir).
-- [Excel'den geçiş](https://muhasebepaketi.com.tr/excelden-gecis.html): mevcut fatura, muavin, kesinti ve şifre listeleriyle başlangıç.
-- [Luca kullanan ofisler](https://muhasebepaketi.com.tr/luca-kullanan-ofisler.html) ve [tarım bölgesindeki ofisler](https://muhasebepaketi.com.tr/tarim-bolgesi-muhasebe-ofisleri.html) için önerilen uygulamalar.
-- [Hakkımızda](https://muhasebepaketi.com.tr/hakkimizda.html): kurucu Arda Mehmet Ekiz, Nazilli / Aydın.
-- Tavsiye indirimi: öneriyle gelen ofis ilk alımında, öneren ofis bir sonraki yenilemesinde %10 indirim alır.
-- E-posta: info@muhasebepaketi.com.tr
-- Web sitesi, yalnız ziyaretçi çerez bandında onay verirse GA4 istatistik çerezini (`_ga`) kullanır; reklam veya takip çerezi yoktur.
-
-## Dil
-- Birincil dil Türkçedir. İngilizce sayfalar aynı adın `-en` ekli hâlidir (ör. kdv-en.html).
+## Satın alma ve destek
+- [Satın al](https://muhasebepaketi.com.tr/satin-al.html)
+- [Destek merkezi](https://muhasebepaketi.com.tr/destek.html)
+- [Hakkımızda](https://muhasebepaketi.com.tr/hakkimizda.html)
+- [English](https://muhasebepaketi.com.tr/index-en.html)
