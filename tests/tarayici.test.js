@@ -76,6 +76,10 @@ test('tarayıcı', { skip: !pw && 'playwright yok' }, async (t) => {
 
     await t.test('maaş: brüt 100.000 → Ocak neti 75.953,03; net 28.075,50 → brüt 33.030', async () => {
       await p.goto(kok + 'maas-hesaplama.html');
+      // Varsayılan yıl 2027: asgari ücret brüt 42.966 → net 36.521,10.
+      await p.fill('#tutar', '42.966');
+      assert.match(await dokum(), /36\.521,10 TL/);
+      await p.selectOption('#yil', '2026');
       await p.fill('#tutar', '100.000');
       assert.match(await dokum(), /75\.953,03 TL/);
       assert.equal(await p.locator('[data-aylik] tbody tr').count(), 12);
@@ -84,8 +88,12 @@ test('tarayıcı', { skip: !pw && 'playwright yok' }, async (t) => {
       assert.match(await dokum(), /33\.030,00 TL/);
     });
 
-    await t.test('işveren maliyeti: asgari ücret 40.214,03, imalatta 39.223,13', async () => {
+    await t.test('işveren maliyeti: 2027 asgari 52.311,11; 2026 asgari 40.214,03, imalatta 39.223,13', async () => {
       await p.goto(kok + 'isveren-maliyeti-hesaplama.html');
+      // 2027: 42.966 + %19,75 (8.485,79) + %2 (859,32)
+      assert.match(await dokum(), /52\.311,11 TL/);
+      await p.selectOption('#yil', '2026');
+      await p.fill('#tutar', '33.030');
       assert.match(await dokum(), /40\.214,03 TL/);
       await p.selectOption('#indirim', 'imalat');
       assert.match(await dokum(), /39\.223,13 TL/);

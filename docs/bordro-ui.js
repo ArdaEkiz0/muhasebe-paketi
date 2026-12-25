@@ -67,7 +67,8 @@
     var t = tutarOku(alan('tutar').value);
     var yon = secili('yon') || 'brut';
     var indirim = alan('indirim') ? alan('indirim').value : 'genel';
-    var yil = 2026, P = B.BORDRO[yil];
+    var yil = alan('yil') ? parseInt(alan('yil').value, 10) : 2026, P = B.BORDRO[yil];
+    var tahmin = B.TARIFE[yil].tahmini ? yil + ' gelir vergisi tarifesi tahminîdir; tebliğ Resmî Gazete\'de yayımlanınca güncellenecek. ' : '';
     if (isNaN(t) || t <= 0) {
       yaz([], alan('tutar').value.trim() ? 'Tutarı 45.000,00 biçiminde yazın.' : 'Tutarı yazın, sonuç burada belirir.');
       if (tablo) tablo.hidden = true;
@@ -78,7 +79,7 @@
     var o = y.aylar[0], top = y.toplam;
     var not = '';
     var minBrut = Math.min.apply(null, y.aylar.map(function (a) { return a.brut; }));
-    if (minBrut < P.asgariBrut) not = 'Tutar 2026 asgari ücretinin (brüt 33.030,00 TL) altında; tam ay çalışan için bordro asgari ücretten az olamaz.';
+    if (minBrut < P.asgariBrut) not = 'Tutar ' + yil + ' asgari ücretinin (brüt ' + tl(P.asgariBrut) + ') altında; tam ay çalışan için bordro asgari ücretten az olamaz.';
 
     if (tur === 'maliyet') {
       yaz([
@@ -88,7 +89,7 @@
         ['Aylık işveren maliyeti (Ocak)', tl(o.maliyet), true],
         ['Çalışanın eline geçen (Ocak)', tl(o.net)],
         ['Yıllık işveren maliyeti', tl(top.maliyet), true]
-      ], not);
+      ], tahmin + not);
       tabloYaz(['Ay', 'Brüt', 'SGK işveren', 'İşsizlik işveren', 'Toplam maliyet', 'Net ücret'],
         y.aylar.map(function (a) { return [a.ay, sade(a.brut), sade(a.sgkIsveren), sade(a.issizIsveren), sade(a.maliyet), sade(a.net)]; }),
         ['Toplam', sade(top.brut), sade(top.sgkIsveren), sade(top.issizIsveren), sade(top.maliyet), sade(top.net)]);
@@ -101,7 +102,7 @@
       satir.push(['Damga vergisi (istisna sonrası, Ocak)', tl(o.dv)]);
       satir.push([yon === 'net' ? 'Yıllık brüt toplamı' : 'Yıllık net toplamı', tl(yon === 'net' ? top.brut : top.net)]);
       satir.push(['İşveren maliyeti (Ocak)', tl(o.maliyet)]);
-      yaz(satir, not || (yon === 'net' ? 'Net sabit kalır; vergi dilimi yükseldikçe brüt aylara göre artar.' : 'Brüt sabit kalır; kümülatif matrah vergi dilimini aşınca net düşer.'));
+      yaz(satir, tahmin + (not || (yon === 'net' ? 'Net sabit kalır; vergi dilimi yükseldikçe brüt aylara göre artar.' : 'Brüt sabit kalır; kümülatif matrah vergi dilimini aşınca net düşer.')));
       tabloYaz(['Ay', 'Brüt', 'SGK + işsizlik', 'Gelir vergisi', 'Damga', 'Net', 'İşveren maliyeti'],
         y.aylar.map(function (a) { return [a.ay, sade(a.brut), sade(a.sgk + a.issiz), sade(a.gv), sade(a.dv), sade(a.net), sade(a.maliyet)]; }),
         ['Toplam', sade(top.brut), sade(top.sgk + top.issiz), sade(top.gv), sade(top.dv), sade(top.net), sade(top.maliyet)]);
@@ -124,7 +125,7 @@
       ['Hesaplanan gelir vergisi', tl(g.vergi), true],
       ['Ortalama vergi oranı', '%' + g.ortalama.toFixed(2).replace('.', ',')],
       ['Son dilim (marjinal oran)', marj ? '%' + marj.oran : '-']
-    ], yil + ' tarifesi, ' + (gtur === 'ucret' ? 'ücret gelirleri' : 'ücret dışı gelirler') + ' · ' + B.TARIFE[yil].kaynak + '.');
+    ], (B.TARIFE[yil].tahmini ? 'Tahminî ' : '') + yil + ' tarifesi, ' + (gtur === 'ucret' ? 'ücret gelirleri' : 'ücret dışı gelirler') + ' · ' + B.TARIFE[yil].kaynak + '.');
     tabloYaz(['Dilim', 'Oran', 'Dilimdeki matrah', 'Dilimin vergisi'],
       g.dilimler.map(function (d) {
         var ad = d.ust === Infinity ? sade(d.alt) + ' TL üzeri' : (d.alt ? sade(d.alt) + ' – ' : '0 – ') + sade(d.ust) + ' TL';

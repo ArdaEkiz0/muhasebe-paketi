@@ -6,11 +6,16 @@
    Parametre kaynakları (yıl eklenirken aynı biçimde yazılır):
    - Gelir vergisi tarifesi 2026: GVK 332 Seri No.lu Genel Tebliğ (RG 31.12.2025).
    - Gelir vergisi tarifesi 2025: GVK 329 Seri No.lu Genel Tebliğ.
+   - Gelir vergisi tarifesi 2027: TAHMİNÎ (tahmini: true). Tebliğ Resmî
+     Gazete'de yayımlanınca tutarlar, kaynak ve tahmini: false yazılır.
    - Asgari ücret 2026: brüt 33.030,00 TL (Asgari Ücret Tespit Komisyonu).
-   - SGK tavanı 2026: aylık 297.270,00 TL (asgari ücretin 9 katı).
+   - Asgari ücret 2027: brüt 42.966,00 TL, net 36.521,10 TL (Komisyon kararı
+     22.12.2026).
+   - SGK tavanı: aylık asgari ücretin 9 katı (2026: 297.270,00; 2027: 386.694,00).
    - Prim oranları (5510 sayılı Kanun): işçi SGK %14, işsizlik işçi %1;
      işveren SGK %21,75, işsizlik işveren %2. MYÖ işveren indirimi 2026'da
-     imalatta 5 puan, diğer sektörlerde 2 puan (7566 sayılı Kanun md. 23).
+     imalatta 5 puan, diğer sektörlerde 2 puan (7566 sayılı Kanun md. 23);
+     imalattaki 5 puan 31.12.2027'ye uzatıldı.
    - Damga vergisi ücret oranı binde 7,59; asgari ücrete isabet eden kısım
      istisna (DVK 2 sayılı tablo, GVK md. 23/18). */
 (function (kok, kur) {
@@ -33,6 +38,14 @@
       ucret: [190000, 400000, 1500000, 5300000],
       ucretDisi: [190000, 400000, 1000000, 5300000],
       oranlar: [15, 20, 27, 35, 40]
+    },
+    2027: {
+      /* Tahmin: 2026 sınırları × %27,83 yeniden değerleme, aşağı yuvarlanmış. */
+      tahmini: true,
+      kaynak: 'tahminî tarife, 2027 Genel Tebliği henüz yayımlanmadı',
+      ucret: [240000, 500000, 1900000, 6700000],
+      ucretDisi: [240000, 500000, 1270000, 6700000],
+      oranlar: [15, 20, 27, 35, 40]
     }
   };
 
@@ -41,6 +54,14 @@
     2026: {
       asgariBrut: 3303000,
       sgkTavan: 29727000,
+      sgkIsci: 14, issizIsci: 1,
+      sgkIsveren: 21.75, issizIsveren: 2,
+      indirimler: { yok: 0, genel: 2, imalat: 5 },
+      damgaBinde: 7.59
+    },
+    2027: {
+      asgariBrut: 4296600,
+      sgkTavan: 38669400,
       sgkIsci: 14, issizIsci: 1,
       sgkIsveren: 21.75, issizIsveren: 2,
       indirimler: { yok: 0, genel: 2, imalat: 5 },

@@ -86,3 +86,22 @@ test('gelir vergisi dökümü: dilim vergilerinin toplamı vergiye eşit', () =>
   assert.ok(Math.abs(toplam - g.vergi) <= 2);
   assert.equal(g.dilimler.reduce((s, d) => s + d.matrah, 0), k(2345678.9));
 });
+
+test('2027 asgari ücret: brüt 42.966,00 → net 36.521,10, vergi ve damga sıfır', () => {
+  // Asgari Ücret Tespit Komisyonu 22.12.2026: brüt 42.966,00, net 36.521,10.
+  const y = B.yillikBrut(k(42966), 2027, 'genel');
+  for (const a of y.aylar) {
+    assert.equal(a.sgk, k(6015.24));
+    assert.equal(a.issiz, k(429.66));
+    assert.equal(a.gv, 0, a.ay);
+    assert.equal(a.dv, 0, a.ay);
+    assert.equal(a.net, k(36521.10), a.ay);
+  }
+  assert.equal(B.BORDRO[2027].sgkTavan, 9 * B.BORDRO[2027].asgariBrut);
+});
+
+test('2027 tarifesi tebliğ yayımlanana kadar tahminî işaretli', () => {
+  // Tebliğ gelince tutarlar, kaynak ve tahmini: false yazılır; bu test de güncellenir.
+  assert.equal(B.TARIFE[2027].tahmini, true);
+  assert.equal(B.TARIFE[2026].tahmini, undefined);
+});

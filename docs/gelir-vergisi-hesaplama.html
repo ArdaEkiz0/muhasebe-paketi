@@ -121,7 +121,7 @@
     <form class="hesap" data-bordro="gelir" novalidate>
       <div class="hesap__giris">
         <div class="hesap__alan"><label for="tutar">Yıllık vergi matrahı (TL)</label><input type="text" id="tutar" name="tutar" inputmode="decimal" autocomplete="off" placeholder="750.000,00" value="750.000"></div>
-        <div class="hesap__alan"><label for="yil">Gelirin elde edildiği yıl</label><select id="yil" name="yil"><option value="2026" selected>2026 (Mart 2027'de beyan edilir)</option><option value="2025">2025</option></select></div>
+        <div class="hesap__alan"><label for="yil">Gelirin elde edildiği yıl</label><select id="yil" name="yil"><option value="2027">2027 (tarife tahminî)</option><option value="2026" selected>2026 (Mart 2027'de beyan edilir)</option><option value="2025">2025</option></select></div>
         <fieldset class="hesap__alan"><legend>Gelir türü</legend><div class="hesap__yon"><label><input type="radio" name="tur" value="ucretDisi" checked> Ücret dışı</label><label><input type="radio" name="tur" value="ucret"> Ücret</label></div></fieldset>
         <p class="hesap__ipucu">Serbest meslek, ticari kazanç ve kira gibi gelirler "ücret dışı" tarifeye tabidir. Ücret tarifesinde üçüncü dilim daha geniştir.</p>
       </div>
@@ -134,7 +134,7 @@
     </form>
     <noscript><p class="hesap__not">Hesaplayıcı için tarayıcınızda JavaScript açık olmalı.</p></noscript>
     <div class="tablo-kap tablo-kap--aylik" data-aylik hidden></div>
-    <p class="hesap__not">Sonuç bilgi amaçlıdır; matraha indirim ve istisnaları siz uygulayın, mahsup edilecek vergiler hesaba katılmaz. Tarifeler: 2026 GVK 332, 2025 GVK 329 Seri No.lu Genel Tebliğ. Hazırlayan: Arda Mehmet Ekiz · Güncelleme: <time datetime="2026-12-24">24 Aralık 2026</time></p>
+    <p class="hesap__not">Sonuç bilgi amaçlıdır; matraha indirim ve istisnaları siz uygulayın, mahsup edilecek vergiler hesaba katılmaz. Tarifeler: 2026 GVK 332, 2025 GVK 329 Seri No.lu Genel Tebliğ; 2027 tarifesi tebliğ yayımlanana kadar tahminîdir. Hazırlayan: Arda Mehmet Ekiz · Güncelleme: <time datetime="2026-12-24">24 Aralık 2026</time></p>
   </section>
 
   <section class="section wrap" id="nasil">
@@ -266,8 +266,8 @@
 <script src="scene.js" defer></script>
 <script src="app.js?v=20261212a" defer></script>
 <script src="ortak.js?v=20261225a" defer></script>
-<script src="bordro.js?v=20261224a" defer></script>
-<script src="bordro-ui.js?v=20261224a" defer></script>
+<script src="bordro.js?v=20261225a" defer></script>
+<script src="bordro-ui.js?v=20261225a" defer></script>
 <script src="/cerez.js?v=20261213a" defer></script>
 </body>
 </html>
