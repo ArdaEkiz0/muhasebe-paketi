@@ -37,15 +37,23 @@ jobs:
       - uses: actions/checkout@v7
 
       - name: Sır kontrolü
+        id: sir
         env:
           ANAHTAR: ${{ secrets.MEVZUAT_RADARI_ANAHTARI }}
         run: |
-          if [ -z "$ANAHTAR" ]; then
+          if [ -n "$ANAHTAR" ]; then
+            echo "var=evet" >> "$GITHUB_OUTPUT"
+          elif [ "$GITHUB_EVENT_NAME" = "pull_request" ]; then
+            # PR'da sır yoksa (ya da fork PR'ı) Radar adımları atlanır, statik testler yine koşar.
+            echo "::warning::MEVZUAT_RADARI_ANAHTARI tanımlı değil; Radar adımları atlandı."
+            echo "var=hayir" >> "$GITHUB_OUTPUT"
+          else
             echo "::error::MEVZUAT_RADARI_ANAHTARI sırrı tanımlı değil (Settings > Secrets and variables > Actions)."
             exit 1
           fi
 
       - name: Mevzuat Radarı kaynağı
+        if: steps.sir.outputs.var == 'evet'
         uses: actions/checkout@v7
         with:
           repository: ArdaEkiz0/mevzuat-radari
@@ -54,6 +62,7 @@ jobs:
           persist-credentials: false
 
       - name: Radar komut satırı çekirdeğini derle
+        if: steps.sir.outputs.var == 'evet'
         run: cargo build --release --locked --bin mevzuat-radari --manifest-path radar/Cargo.toml
 
       - uses: actions/setup-node@v7
@@ -61,9 +70,11 @@ jobs:
           node-version: 22
 
       - name: Resmî Gazete'yi indir, puanla, sayfayı yaz
+        if: steps.sir.outputs.var == 'evet'
         run: node araclar/gundem-otomatik.js --radar radar/target/release/mevzuat-radari --gun 7
 
       - name: Yenilikler (Radar sürüm notları)
+        if: steps.sir.outputs.var == 'evet'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
