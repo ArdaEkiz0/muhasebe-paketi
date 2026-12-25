@@ -21,7 +21,7 @@ function ara(p) {
 // Sayfanın kısa adı: başlığın " · ", " | ", ":" öncesi
 function ad(s, p) {
   const t = (/<title>([^<]+)<\/title>/.exec(s) || [])[1] || p;
-  return t.replace(/&amp;/g, '&').replace(/&#39;/g, '\'').split(/ · | \| |: /)[0].replace(/\s+\d{4}$/, '').trim();
+  return t.replace(/&#39;/g, '\'').replace(/&amp;/g, '&').split(/ · | \| |: /)[0].replace(/\s+\d{4}$/, '').trim();
 }
 
 function sayfalar() {
