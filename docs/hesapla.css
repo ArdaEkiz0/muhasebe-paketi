@@ -68,3 +68,18 @@
 @media (min-width: 48em) {
   .hesap-diger { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
+/* kıdem, gecikme, damga, amortisman (25 Ara 2026) */
+.hesap__ikili { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 1rem; }
+.hesap__alan input[type="date"] {
+  width: 100%; min-height: 3.2rem; padding: 0.6rem 0.9rem; border: 1px solid var(--rule-strong);
+  background: #fff; border-radius: 0; font-size: 1.05rem; font-variant-numeric: tabular-nums; font-family: inherit;
+}
+.hesap__alan input[type="date"]:focus { outline: 2px solid var(--accent); outline-offset: 0; border-color: var(--accent); }
+.hesap__kutu { display: flex; align-items: flex-start; gap: 0.6rem; font-size: 1rem; cursor: pointer; line-height: 1.4; }
+.hesap__kutu input { accent-color: var(--accent); width: 1.15rem; height: 1.15rem; margin: 0.15rem 0 0; flex: none; }
+.hesap__alan[hidden] { display: none; }
+#hesapla .grafik-kart[hidden] { display: none; }
+@media (max-width: 30em) { .hesap__ikili { grid-template-columns: 1fr; } }
+@media (max-width: 47.99em) { .hesap { grid-template-columns: minmax(0, 1fr); } }
+.hesap__alan select { max-width: 100%; text-overflow: ellipsis; }
+.hesap__dokum dd.is-uzun { white-space: normal; text-align: right; overflow-wrap: anywhere; }

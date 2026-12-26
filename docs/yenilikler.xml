@@ -1,0 +1,241 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Muhasebe Paketi yenilikleri</title>
+<link>https://muhasebepaketi.com.tr/yenilikler.html</link>
+<atom:link href="https://muhasebepaketi.com.tr/yenilikler.xml" rel="self" type="application/rss+xml"/>
+<description>Muhasebe Paketi ve Mevzuat Radarı'nın her sürümünde eklenen özellikler.</description>
+<language>tr</language>
+<lastBuildDate>Fri, 25 Dec 2026 06:00:00 +0300</lastBuildDate>
+<ttl>720</ttl>
+<item>
+<title>Muhasebe Paketi 3.2.31: İş sürerken kapatma uyarısı</title>
+<link>https://muhasebepaketi.com.tr/yenilikler.html#paket-3-2-31</link>
+<guid isPermaLink="false">yenilik:paket-3-2-31:eklendi:0</guid>
+<pubDate>Fri, 25 Dec 2026 12:00:00 +0300</pubDate>
+<category>Muhasebe Paketi</category>
+<description>KDV kontrolü, güncelleme kurulumu, yazdırma, veri çekme, yedek alma/geri yükleme, önceki sürüm indirme ya da sorun raporu sürerken pencere kapatılırsa önce sorulur.</description>
+</item>
+<item>
+<title>Muhasebe Paketi 3.2.31: KDV raporunu tek tıkla yazdırma</title>
+<link>https://muhasebepaketi.com.tr/yenilikler.html#paket-3-2-31</link>
+<guid isPermaLink="false">yenilik:paket-3-2-31:eklendi:1</guid>
+<pubDate>Fri, 25 Dec 2026 12:00:00 +0300</pubDate>
+<category>Muhasebe Paketi</category>
+<description>araç çubuğunda &quot;Yazdır&quot; ve Ctrl+P.</description>
+</item>
+<item>
+<title>Muhasebe Paketi 3.2.31: Güvenli güncelleme</title>
+<link>https://muhasebepaketi.com.tr/yenilikler.html#paket-3-2-31</link>
+<guid isPermaLink="false">yenilik:paket-3-2-31:eklendi:2</guid>
+<pubDate>Fri, 25 Dec 2026 12:00:00 +0300</pubDate>
+<category>Muhasebe Paketi</category>
+<description>kurulumdan önce uygulama klasörü yedeklenir; yeni sürüm 3 dk içinde açılmazsa, hemen kapanırsa ya da kurulum hata verirse eski sürüm geri konur ve o sürüm bir daha kendiliğinden indirilmez.</description>
+</item>
+<item>
+<title>Muhasebe Paketi 3.2.31: Beklenmedik kapanmayı fark etme</title>
+<link>https://muhasebepaketi.com.tr/yenilikler.html#paket-3-2-31</link>
+<guid isPermaLink="false">yenilik:paket-3-2-31:eklendi:3</guid>
+<pubDate>Fri, 25 Dec 2026 12:00:00 +0300</pubDate>
+<category>Muhasebe Paketi</category>
+<description>modül ya da paket çökerse şerit ve &quot;Sorun raporu hazırla&quot;; çökme izi sorun raporuna girer.</description>
+</item>
+<item>
+<title>Muhasebe Paketi 3.2.31: &quot;BAŞKA MÜKELLEFTE DE VAR&quot;</title>
+<link>https://muhasebepaketi.com.tr/yenilikler.html#paket-3-2-31</link>
+<guid isPermaLink="false">yenilik:paket-3-2-31:eklendi:4</guid>
+<pubDate>Fri, 25 Dec 2026 12:00:00 +0300</pubDate>
+<category>Muhasebe Paketi</category>
+<description>fatura başka bir mükellefin muavinine de kaydedildiyse uyarı, özet kartı, Excel ve PDF raporunda.</description>
+</item>
+<item>
+<title>Muhasebe Paketi 3.2.31: Tema ▾</title>
+<link>https://muhasebepaketi.com.tr/yenilikler.html#paket-3-2-31</link>
+<guid isPermaLink="false">yenilik:paket-3-2-31:eklendi:5</guid>
+<pubDate>Fri, 25 Dec 2026 12:00:00 +0300</pubDate>
+<category>Muhasebe Paketi</category>
+<description>Açık / Koyu / Saate göre (güneşe göre).</description>
+</item>
+<item>
+<title>Muhasebe Paketi 3.2.31: Pencere boyu ve yeri hatırlanır; ekran dışında kalan pencere ekrana alınır</title>
+<link>https://muhasebepaketi.com.tr/yenilikler.html#paket-3-2-31</link>
+<guid isPermaLink="false">yenilik:paket-3-2-31:eklendi:6</guid>
+<pubDate>Fri, 25 Dec 2026 12:00:00 +0300</pubDate>
+<category>Muhasebe Paketi</category>
+</item>
+<item>
+<title>Muhasebe Paketi 3.2.31: Logolu açılış kartı; uzun KDV kontrolü, güncelleme indirme ve yedek bitince Windows bildirimi</title>
+<link>https://muhasebepaketi.com.tr/yenilikler.html#paket-3-2-31</link>
+<guid isPermaLink="false">yenilik:paket-3-2-31:eklendi:7</guid>
+<pubDate>Fri, 25 Dec 2026 12:00:00 +0300</pubDate>
+<category>Muhasebe Paketi</category>
+</item>
+<item>
+<title>Muhasebe Paketi 3.2.31: F1 kısayollar penceresi (paket ve KDV), paket penceresinde Ctrl+1…5</title>
+<link>https://muhasebepaketi.com.tr/yenilikler.html#paket-3-2-31</link>
+<guid isPermaLink="false">yenilik:paket-3-2-31:eklendi:8</guid>
+<pubDate>Fri, 25 Dec 2026 12:00:00 +0300</pubDate>
+<category>Muhasebe Paketi</category>
+</item>
+<item>
+<title>Muhasebe Paketi 3.2.31: Hatalarda sade açıklama ve &quot;Düzelt&quot; düğmesi; internet yokken &quot;Çevrimdışı&quot; işareti</title>
+<link>https://muhasebepaketi.com.tr/yenilikler.html#paket-3-2-31</link>
+<guid isPermaLink="false">yenilik:paket-3-2-31:eklendi:9</guid>
+<pubDate>Fri, 25 Dec 2026 12:00:00 +0300</pubDate>
+<category>Muhasebe Paketi</category>
+</item>
+<item>
+<title>Muhasebe Paketi 3.2.30: KDV kontrolünde &quot;Önceki ayda da var&quot; uyarısı</title>
+<link>https://muhasebepaketi.com.tr/yenilikler.html#paket-3-2-30</link>
+<guid isPermaLink="false">yenilik:paket-3-2-30:eklendi:0</guid>
+<pubDate>Wed, 23 Dec 2026 12:00:00 +0300</pubDate>
+<category>Muhasebe Paketi</category>
+<description>aynı fatura (satıcı VKN + belge no) başka bir ayın muavininde de kayıtlıysa satır işaretlenir, KDV iki kez indirilmiş olabilir. Görülen muavin kayıtları veri tabanında 3 yıl saklanır; aynı ay yeniden kontrol edilince o ayın kaydı yenilenir.</description>
+</item>
+<item>
+<title>Muhasebe Paketi 3.2.30: Kayıt dönemi uyarıları</title>
+<link>https://muhasebepaketi.com.tr/yenilikler.html#paket-3-2-30</link>
+<guid isPermaLink="false">yenilik:paket-3-2-30:eklendi:1</guid>
+<pubDate>Wed, 23 Dec 2026 12:00:00 +0300</pubDate>
+<category>Muhasebe Paketi</category>
+<description>faturanın ayından önceki bir aya kayıt (&quot;Faturadan önce kayıt&quot;), izleyen yıl sonundan sonra alış indirimi (&quot;İndirim süresi geçmiş&quot;) ve bilgi olarak &quot;Geç kayıt&quot;. Tek ay seçiliyken &quot;Muavinde yok&quot; / &quot;Faturada yok&quot; satırının karşılığı başka aydaysa hangi ay olduğu yazılır. Ay ay kontrolde, önceki ayın kontrolünde &quot;Muavinde yok&quot; çıkmış fatura sonraki ayın muavinine girince &quot;Geç kayıt&quot; olarak açıklanır.</description>
+</item>
+<item>
+<title>Muhasebe Paketi 3.2.30: Her sorunlu satıra sade dille &quot;Olası neden&quot; (KDV oranı yanlış, virgül kayması, rakamlar yer değiştirmiş, KDV dahil tutar matrah girilmiş, kuruş farkı...): seçim açıklamasında, detay penceresinde, Excel raporunda yeni sütunda ve PDF'te</title>
+<link>https://muhasebepaketi.com.tr/yenilikler.html#paket-3-2-30</link>
+<guid isPermaLink="false">yenilik:paket-3-2-30:eklendi:2</guid>
+<pubDate>Wed, 23 Dec 2026 12:00:00 +0300</pubDate>
+<category>Muhasebe Paketi</category>
+</item>
+<item>
+<title>Muhasebe Paketi 3.2.30: &quot;Bu satıcı için hatırla&quot; (sağ tık)</title>
+<link>https://muhasebepaketi.com.tr/yenilikler.html#paket-3-2-30</link>
+<guid isPermaLink="false">yenilik:paket-3-2-30:eklendi:3</guid>
+<pubDate>Wed, 23 Dec 2026 12:00:00 +0300</pubDate>
+<category>Muhasebe Paketi</category>
+<description>satıcıya özgü tevkifat oranı ya da muavinde farklı yazılmış VKN onaylanınca kurallara yazılır, sonraki kontrollerde kendiliğinden uygulanır. Kurallar penceresinde &quot;[Öğrenildi]&quot; diye görünür.</description>
+</item>
+<item>
+<title>Muhasebe Paketi 3.2.30: Ofis adı ve logosu</title>
+<link>https://muhasebepaketi.com.tr/yenilikler.html#paket-3-2-30</link>
+<guid isPermaLink="false">yenilik:paket-3-2-30:eklendi:4</guid>
+<pubDate>Wed, 23 Dec 2026 12:00:00 +0300</pubDate>
+<category>Muhasebe Paketi</category>
+<description>Lisans &gt; Ofis bilgileri; karşılama ekranında ve KDV PDF/Excel raporlarında görünür.</description>
+</item>
+<item>
+<title>Muhasebe Paketi 3.2.30: KDV penceresinde gizlilik perdesi</title>
+<link>https://muhasebepaketi.com.tr/yenilikler.html#paket-3-2-30</link>
+<guid isPermaLink="false">yenilik:paket-3-2-30:eklendi:5</guid>
+<pubDate>Wed, 23 Dec 2026 12:00:00 +0300</pubDate>
+<category>Muhasebe Paketi</category>
+<description>Gizle düğmesi ve Ctrl+G.</description>
+</item>
+<item>
+<title>Muhasebe Paketi 3.2.30: Güncel bilgiler internetten</title>
+<link>https://muhasebepaketi.com.tr/yenilikler.html#paket-3-2-30</link>
+<guid isPermaLink="false">yenilik:paket-3-2-30:eklendi:6</guid>
+<pubDate>Wed, 23 Dec 2026 12:00:00 +0300</pubDate>
+<category>Muhasebe Paketi</category>
+<description>resmî tatil, süre uzatması, KDV oranları imzalı dosyadan güncellenir; ulaşılamazsa paketteki dosya kullanılır.</description>
+</item>
+<item>
+<title>Muhasebe Paketi 3.2.30: Kilitli modülde &quot;Satın al&quot; fayda penceresi; Satın al yanında ve Lisans sayfasında 14 gün koşulsuz iade</title>
+<link>https://muhasebepaketi.com.tr/yenilikler.html#paket-3-2-30</link>
+<guid isPermaLink="false">yenilik:paket-3-2-30:eklendi:7</guid>
+<pubDate>Wed, 23 Dec 2026 12:00:00 +0300</pubDate>
+<category>Muhasebe Paketi</category>
+</item>
+<item>
+<title>Muhasebe Paketi 3.2.30: Veri sağlık kontrolü</title>
+<link>https://muhasebepaketi.com.tr/yenilikler.html#paket-3-2-30</link>
+<guid isPermaLink="false">yenilik:paket-3-2-30:eklendi:8</guid>
+<pubDate>Wed, 23 Dec 2026 12:00:00 +0300</pubDate>
+<category>Muhasebe Paketi</category>
+<description>ayda bir kendiliğinden, Yardım'da &quot;Verileri denetle&quot;.</description>
+</item>
+<item>
+<title>Muhasebe Paketi 3.2.30: Yardım</title>
+<link>https://muhasebepaketi.com.tr/yenilikler.html#paket-3-2-30</link>
+<guid isPermaLink="false">yenilik:paket-3-2-30:eklendi:9</guid>
+<pubDate>Wed, 23 Dec 2026 12:00:00 +0300</pubDate>
+<category>Muhasebe Paketi</category>
+<description>önceki sürüme dön.</description>
+</item>
+<item>
+<title>Muhasebe Paketi 3.2.30: Kabuk kaldığınız sayfadan açılır</title>
+<link>https://muhasebepaketi.com.tr/yenilikler.html#paket-3-2-30</link>
+<guid isPermaLink="false">yenilik:paket-3-2-30:eklendi:10</guid>
+<pubDate>Wed, 23 Dec 2026 12:00:00 +0300</pubDate>
+<category>Muhasebe Paketi</category>
+</item>
+<item>
+<title>Muhasebe Paketi 3.2.30: Yazı boyutu</title>
+<link>https://muhasebepaketi.com.tr/yenilikler.html#paket-3-2-30</link>
+<guid isPermaLink="false">yenilik:paket-3-2-30:eklendi:11</guid>
+<pubDate>Wed, 23 Dec 2026 12:00:00 +0300</pubDate>
+<category>Muhasebe Paketi</category>
+<description>Ctrl + / Ctrl − / Ctrl 0.</description>
+</item>
+<item>
+<title>Muhasebe Paketi 3.2.30: Küçük canlılıklar</title>
+<link>https://muhasebepaketi.com.tr/yenilikler.html#paket-3-2-30</link>
+<guid isPermaLink="false">yenilik:paket-3-2-30:eklendi:12</guid>
+<pubDate>Wed, 23 Dec 2026 12:00:00 +0300</pubDate>
+<category>Muhasebe Paketi</category>
+<description>kart parıltısı, başarı tiki, boş arama çizimi.</description>
+</item>
+<item>
+<title>Muhasebe Paketi 3.2.30: Ana ekranda beyanname takvimi ay görünümü</title>
+<link>https://muhasebepaketi.com.tr/yenilikler.html#paket-3-2-30</link>
+<guid isPermaLink="false">yenilik:paket-3-2-30:eklendi:13</guid>
+<pubDate>Wed, 23 Dec 2026 12:00:00 +0300</pubDate>
+<category>Muhasebe Paketi</category>
+</item>
+<item>
+<title>Muhasebe Paketi 3.2.30: Güncelleme sonrası Yenilikler kartı</title>
+<link>https://muhasebepaketi.com.tr/yenilikler.html#paket-3-2-30</link>
+<guid isPermaLink="false">yenilik:paket-3-2-30:eklendi:14</guid>
+<pubDate>Wed, 23 Dec 2026 12:00:00 +0300</pubDate>
+<category>Muhasebe Paketi</category>
+</item>
+<item>
+<title>Muhasebe Paketi 3.2.30: Yardım</title>
+<link>https://muhasebepaketi.com.tr/yenilikler.html#paket-3-2-30</link>
+<guid isPermaLink="false">yenilik:paket-3-2-30:eklendi:15</guid>
+<pubDate>Wed, 23 Dec 2026 12:00:00 +0300</pubDate>
+<category>Muhasebe Paketi</category>
+<description>tek tıkla sorun raporu (Sorun bildir).</description>
+</item>
+<item>
+<title>Muhasebe Paketi 3.2.30: Mükellef araması 1000 kayıtta 5 sn'den 0,2 sn'ye indi</title>
+<link>https://muhasebepaketi.com.tr/yenilikler.html#paket-3-2-30</link>
+<guid isPermaLink="false">yenilik:paket-3-2-30:iyilestirildi:0</guid>
+<pubDate>Wed, 23 Dec 2026 12:00:00 +0300</pubDate>
+<category>Muhasebe Paketi</category>
+</item>
+<item>
+<title>Muhasebe Paketi 3.2.30: Açılışta cihaz kimliği için disk serisi arka planda önceden okunur</title>
+<link>https://muhasebepaketi.com.tr/yenilikler.html#paket-3-2-30</link>
+<guid isPermaLink="false">yenilik:paket-3-2-30:iyilestirildi:1</guid>
+<pubDate>Wed, 23 Dec 2026 12:00:00 +0300</pubDate>
+<category>Muhasebe Paketi</category>
+</item>
+<item>
+<title>Muhasebe Paketi 3.2.29: İlk açılışta beş adımlık kısa tur (ana ekran, ürün anahtarı, modüller, örnek mükellef, yardım)</title>
+<link>https://muhasebepaketi.com.tr/yenilikler.html#paket-3-2-29</link>
+<guid isPermaLink="false">yenilik:paket-3-2-29:eklendi:0</guid>
+<pubDate>Tue, 22 Dec 2026 12:00:00 +0300</pubDate>
+<category>Muhasebe Paketi</category>
+<description>Yalnız ilk kurulumda, tanışma ekranından sonra kendiliğinden açılır; her adımda atlanabilir. Yardım &gt; Başlangıç'taki &quot;Turu göster&quot; ile yeniden açılır.</description>
+</item>
+<item>
+<title>Muhasebe Paketi 3.2.29: Örnek mükellef</title>
+<link>https://muhasebepaketi.com.tr/yenilikler.html#paket-3-2-29</link>
+<guid isPermaLink="false">yenilik:paket-3-2-29:eklendi:1</guid>
+<pubDate>Tue, 22 Dec 2026 12:00:00 +0300</pubDate>
+<category>Muhasebe Paketi</category>
+<description>turda ya da Yardım'dan tek tıkla eklenir, &quot;Örnek mükellefi sil&quot; ile kalkar. Kayıt işaretlidir; silme yalnız onu kaldırır, gerçek mükelleflere ve bozuk bir mükellef dosyasına dokunulmaz.</description>
+</item>
+</channel>
+</rss>

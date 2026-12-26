@@ -98,6 +98,69 @@
     goster(true);
   });
 
+  /* ---- Olay ölçümü (yalnız ziyaretçi "Kabul et" dediyse; gtag yoksa hiçbir
+     şey gönderilmez). Hangi sayfa ve hangi düğme müşteri getiriyor görülsün diye
+     tıklamalar adlandırılır; Analytics'te "Temel etkinlik" olarak işaretlenir.
+     Kişisel veri yok: yalnız olay adı, sayfa yolu, düğmenin yeri ve türü. */
+  var olay = function (ad, ek) {
+    if (!gaYuklendi || window['ga-disable-' + GA_ID] || typeof window.gtag !== 'function') return;
+    var p = { sayfa: location.pathname, transport_type: 'beacon' };
+    for (var k in ek) if (Object.prototype.hasOwnProperty.call(ek, k)) p[k] = ek[k];
+    window.gtag('event', ad, p);
+  };
+  var konum = function (el) {
+    if (el.closest('.h-top')) return 'ust_menu';
+    if (el.closest('.alt-bar')) return 'alt_cubuk';
+    if (el.closest('footer')) return 'alt_bilgi';
+    if (el.closest('.hero, .sy-hero, .h-hero')) return 'giris';
+    var b = el.closest('section[id], [data-olcum-konum]');
+    if (b) return b.getAttribute('data-olcum-konum') || b.id;
+    return 'sayfa';
+  };
+  var siniflandir = function (a) {
+    var h = a.getAttribute('href') || '';
+    var metin = '';
+    try { metin = decodeURIComponent(h).toLowerCase(); } catch (e) { metin = h.toLowerCase(); }
+    if (/^https:\/\/wa\.me\//.test(h)) {
+      if (/almak istiyorum|teklif almak|satın al/.test(metin)) return ['satin_al_tikla', { kanal: 'whatsapp' }];
+      if (/demo/.test(metin)) return ['demo_tikla', { kanal: 'whatsapp' }];
+      return ['whatsapp_tikla', {}];
+    }
+    if (/^tel:/.test(h)) return ['telefon_tikla', {}];
+    if (/^mailto:/.test(h)) return ['eposta_tikla', {}];
+    if (/indir\.muhasebepaketi\.com\.tr\/.+\.(exe|zip|msi)$/i.test(h)) return ['indir_tikla', { dosya: h.split('/').pop() }];
+    if (/(^|\/)indir(-en)?\/(index\.html)?$/.test(h)) return ['indir_sayfasi_tikla', {}];
+    if (/(^|\/)satin-al(-en)?\.html/.test(h)) return ['satin_al_tikla', { kanal: 'sayfa' }];
+    if (/(^|\/)demo\.html/.test(h)) return ['demo_tikla', { kanal: 'sayfa' }];
+    if (/(^|\/)gorusme(-en)?\.html/.test(h)) return ['gorusme_tikla', {}];
+    if (/\.xml$/.test(h)) return ['rss_tikla', { akis: h.split('/').pop() }];
+    if (/\.ics$/.test(h)) return ['takvim_indir', { dosya: h.split('/').pop() }];
+    if (/lisans\.muhasebepaketi\.com\.tr/.test(h)) return ['lisans_portali_tikla', {}];
+    if (/\/ornek\/.+\.(pdf|xlsx)$/i.test(h)) return ['ornek_rapor_tikla', { dosya: h.split('/').pop() }];
+    return null;
+  };
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href]');
+    if (!a) return;
+    var s = siniflandir(a);
+    if (!s) return;
+    s[1].konum = konum(a);
+    olay(s[0], s[1]);
+  }, true);
+  /* tarayıcı hesaplayıcıları ilk geçerli sonuçta "mp:hesap" gönderir */
+  document.addEventListener('mp:hesap', function (e) {
+    olay('hesaplama_yapildi', { hesap: (e.detail && e.detail.hesap) || 'bilinmiyor' });
+  });
+  /* ürün videoları: ilk oynatma */
+  document.addEventListener('play', function (e) {
+    var v = e.target;
+    if (!v || v.tagName !== 'VIDEO' || v._olculdu) return;
+    v._olculdu = true;
+    var src = v.currentSrc || v.getAttribute('src') || '';
+    olay('video_oynat', { video: src.split('/').pop().split('?')[0] });
+  }, true);
+  window.mpOlay = olay;
+
   var tercih = oku();
   if (tercih === 'kabul') gaYukle();
   else if (tercih !== 'red') goster(false);

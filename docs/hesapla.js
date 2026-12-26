@@ -34,7 +34,7 @@
   var dokum = form.querySelector('[data-dokum]');
   var uyari = form.querySelector('[data-uyari]');
   var kopyala = form.querySelector('[data-kopyala]');
-  var sonMetin = '';
+  var sonMetin = '', bildirildi = false, kullanici = false;
 
   function alan(ad) { return form.elements[ad]; }
   function secili(ad) {
@@ -58,6 +58,10 @@
     uyari.textContent = not || '';
     uyari.hidden = !not;
     if (kopyala) kopyala.disabled = !satirlar.length;
+    if (satirlar.length && kullanici && !bildirildi) {
+      bildirildi = true;
+      try { document.dispatchEvent(new CustomEvent('mp:hesap', { detail: { hesap: tur } })); } catch (e) {}
+    }
   }
 
   function hesapla() {
@@ -123,6 +127,8 @@
     }
   }
 
+  /* ölçüm yalnız ziyaretçi bir alanı değiştirince (açılıştaki örnek hesap sayılmaz) */
+  ['input', 'change'].forEach(function (o) { form.addEventListener(o, function () { kullanici = true; }, true); });
   form.addEventListener('input', hesapla);
   form.addEventListener('change', hesapla);
   form.addEventListener('submit', function (e) { e.preventDefault(); hesapla(); });
