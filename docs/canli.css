@@ -34,17 +34,16 @@
 @keyframes c-dolar { from { transform: scaleX(0); } }
 @keyframes c-yaz { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0); } }
 
-/* ---------- açılış cisimleri (canli-cisim.js): ilk bölümün altında yığılacak yer ---------- */
+/* ---------- kayıt akışı (canli-akis.js): ilk bölümün ve kapanışın altında akan çizgiler ---------- */
 @media (prefers-reduced-motion: no-preference) {
-  .js main > section:first-of-type:not(.h-hero) { padding-bottom: 130px; }
-  .js .h-hero .h-hero__grid { padding-bottom: 150px; }
+  .js main > section:first-of-type:not(.h-hero) { padding-bottom: 150px; }
+  .js .h-hero .h-hero__grid { padding-bottom: 130px; }
   .js .h-final { padding-bottom: calc(clamp(4rem, 9vw, 7.5rem) + 60px); }
-  .cisim-alani { position: relative; }
-  .cisim-serit { height: 190px; margin: 0; overflow: clip; } /* yalnız telefonda, bölümler arasında */
-  .cisimler { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 5; pointer-events: none; }
-  @media (max-width: 47.99em) { .js main > section:first-of-type:not(.h-hero) { padding-bottom: 110px; } }
+  .akis-alani { position: relative; isolation: isolate; }
+  .akis { position: absolute; left: 0; bottom: 0; width: 100%; z-index: -1; pointer-events: none; }
+  .akis-serit { height: 150px; } /* yalnız telefonda, bölümler arasında */
 }
-@media print { .cisimler { display: none; } }
+@media print { .akis, .akis-serit { display: none; } }
 
 /* =====================================================================
    ANA SAYFA
@@ -430,9 +429,9 @@
 
 /* ---------- rakamlar, güven simgeleri ---------- */
 .h-fact b { display: inline-block; }
-.hazir.h-facts b { animation: fy-say 700ms cubic-bezier(0.5, 0, 0.8, 0.6) backwards; transform-origin: 50% 100%; }
+.hazir.h-facts b { animation: fy-say 700ms var(--ease-out) backwards; transform-origin: 50% 100%; }
 .hazir.h-facts > :nth-child(2) b { animation-delay: 160ms; } .hazir.h-facts > :nth-child(3) b { animation-delay: 320ms; } .hazir.h-facts > :nth-child(4) b { animation-delay: 480ms; }
-@keyframes fy-say { 0% { opacity: 0; transform: translateY(-90px); } 15% { opacity: 1; } 55% { transform: scale(1.1, 0.82); animation-timing-function: ease-out; } 76% { transform: translateY(-16px); animation-timing-function: ease-in; } }
+@keyframes fy-say { from { opacity: 0; transform: translateY(18px); } }
 .hazir.h-trust svg { animation: fy-tik 420ms var(--ease-out) backwards; }
 .hazir.h-trust > :nth-child(2) svg { animation-delay: 160ms; } .hazir.h-trust > :nth-child(3) svg { animation-delay: 320ms; } .hazir.h-trust > :nth-child(4) svg { animation-delay: 480ms; }
 
