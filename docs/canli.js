@@ -54,6 +54,33 @@
     sahneler.forEach(function (el) { if (el.classList.contains('oyna') && gorunur(el)) bastan(el); });
   });
 
+  /* ---------- kaydırdıkça bölümler yerine oturur ----------
+     Yalnız konum/açı oynar, içerik hiçbir an görünmez olmaz (telefonda boş ekran kalmasın). */
+  var girenler = dizi('main > section:not(:first-of-type)').reduce(function (l, b) {
+    return l.concat(dizi('h2, h3, figure, article, details, .h-tile, .h-fact, .plan, .run, li, tr, blockquote, aside, .button', b));
+  }, []).filter(function (el) {
+    if (el.closest('.es, .sahne, .scene, .kabuk, .showcase__pane, [data-oyna] [data-oyna]')) return false;
+    var ust = el.parentElement.closest('figure, article, details, .h-tile, .h-fact, .plan, li, tr, blockquote, aside');
+    return !ust && el.getBoundingClientRect().top > window.innerHeight;
+  });
+  var gio = new IntersectionObserver(function (g) {
+    var n = 0;
+    g.forEach(function (e) {
+      if (!e.isIntersecting) return;
+      gio.unobserve(e.target);
+      if (!e.target.animate || e.target.offsetHeight === 0) return;
+      var yon = n % 2 ? 1 : -1, buyuk = e.target.offsetHeight > 90;
+      e.target.animate([
+        { transform: 'translateY(' + (buyuk ? 70 : 34) + 'px) rotate(' + (buyuk ? yon * 2.2 : 0) + 'deg)' },
+        { transform: 'translateY(-7px) rotate(' + (buyuk ? yon * -0.5 : 0) + 'deg)', offset: 0.65 },
+        { transform: 'none' }
+      ], { duration: 640, delay: Math.min(n, 7) * 70, easing: 'cubic-bezier(0.22, 1, 0.36, 1)', fill: 'backwards' });
+      if (buyuk && n < 4) setTimeout(function () { ses('kagit'); }, 60 + n * 70);
+      n++;
+    });
+  }, { rootMargin: '0px 0px -4% 0px' });
+  girenler.forEach(function (el) { gio.observe(el); });
+
   /* ---------- 2 · eşleşme ---------- */
   var es = document.querySelector('.es');
   if (es) {

@@ -1,5 +1,6 @@
 /* Canlı sahnelerin sesleri. Ses dosyası yok: her ses tarayıcıda (Web Audio) üretilir.
-   Kapalı başlar; ziyaretçi sağ alttaki düğmeyle açar, tercih bu tarayıcıda saklanır.
+   Açık başlar (Arda'nın kararı). Tarayıcı izin vermezse sayfadaki ilk tıklama, dokunuş ya da
+   tuşla başlar. Sağ alttaki düğme kapatır, tercih bu tarayıcıda saklanır.
    canli.js ve aşağıdaki animationstart dinleyicisi 'sahne-ses' olayı yayar, çalan yer tektir. */
 (function (kok, kur) {
   if (typeof module === 'object' && module.exports) module.exports = kur().SESLER;
@@ -46,6 +47,8 @@
     ac: function (c, k, t) { gurultu(c, k, t, 0.3, 0.14, 400, 2200, 0.7, 0.5); },
     kagit: function (c, k, t) { gurultu(c, k, t, 0.17, 0.3, 3200, 1100, 0.6, 0.3); },
     esles: function (c, k, t, i) { tus(c, k, t, DIZI[i % 8], 0.3); },
+    para: function (c, k, t, i) { var f = 2350 + (i % 4) * 190; nota(c, k, t, f, 0.34, 0.16); nota(c, k, t, f * 1.51, 0.22, 0.09); nota(c, k, t + 0.045, f * 1.02, 0.25, 0.08); },
+    metal: function (c, k, t, i) { var f = 1180 + (i % 5) * 130; nota(c, k, t, f, 0.16, 0.16, 'triangle'); nota(c, k, t, f * 2.76, 0.1, 0.08); gurultu(c, k, t, 0.03, 0.25, 4200, 2600, 1); },
     tik: function (c, k, t) { nota(c, k, t, 1500, 0.04, 0.11, 'triangle'); },
     centik: function (c, k, t) { nota(c, k, t, 2100, 0.022, 0.07, 'triangle'); },
     uyari: function (c, k, t) { tus(c, k, t, 466.16, 0.34); tus(c, k, t + 0.15, 349.23, 0.34); },
@@ -105,10 +108,10 @@
   function baslat() {
     if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
     var AC = window.AudioContext || window.webkitAudioContext;
-    if (!AC || !document.querySelector('[data-oyna]')) return;
+    if (!AC) return;
     var en = (document.documentElement.lang || '').indexOf('en') === 0;
-    var ANAHTAR = 'mp-ses', acik = false;
-    try { acik = localStorage.getItem(ANAHTAR) === '1'; } catch (e) {}
+    var ANAHTAR = 'mp-ses', acik = true;
+    try { acik = localStorage.getItem(ANAHTAR) !== '0'; } catch (e) {}
     var c = null, cikis = null, son = {}, bekleyen = [];
 
     var hazirla = function () {
@@ -118,17 +121,23 @@
         /* sıkıştırıcı yok: sessizlikten sonra gelen ilk notayı kısıyordu */
         cikis.gain.value = 0.7;
         cikis.connect(c.destination);
+        c.onstatechange = function () { goster(); };
       }
       if (c.state !== 'running') c.resume();
     };
-    var cal = function (ad, i) {
+    var cal = function (ad, i, guc) {
       if (!acik || !c || c.state !== 'running' || document.hidden) return;
       var an = c.currentTime;
       if (son[ad] && an - son[ad] < 0.045) return; /* hızlı kaydırmada üst üste binmesin */
       son[ad] = an;
-      SESLER[ad](c, cikis, an + 0.005, i || 0);
+      var yol = cikis;
+      if (guc) {
+        yol = c.createGain(); yol.gain.value = guc; yol.connect(cikis);
+        setTimeout(function () { yol.disconnect(); }, 1500);
+      }
+      SESLER[ad](c, yol, an + 0.005, i || 0);
     };
-    document.addEventListener('sahne-ses', function (e) { if (SESLER[e.detail.ad]) cal(e.detail.ad, e.detail.i); });
+    document.addEventListener('sahne-ses', function (e) { if (SESLER[e.detail.ad]) cal(e.detail.ad, e.detail.i, e.detail.guc); });
     document.addEventListener('animationstart', function (e) {
       var sahne = e.target.closest && e.target.closest('.oyna');
       if (!sahne) return;
@@ -146,23 +155,29 @@
     d.innerHTML = '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5Z"/><path class="ses-dugme__dalga" d="M15.5 9.2a4 4 0 0 1 0 5.6M18.3 6.5a8 8 0 0 1 0 11"/><path class="ses-dugme__kapali" d="m16 9.5 5 5m0-5-5 5"/></svg><span></span>';
     var yazi = d.querySelector('span');
     var goster = function () {
-      d.classList.toggle('is-acik', acik);
-      yazi.textContent = acik ? (en ? 'Turn sound off' : 'Sesi kapat') : (en ? 'Turn sound on' : 'Sesi aç');
+      var calar = acik && c && c.state === 'running';
+      d.classList.toggle('is-acik', !!calar);
+      yazi.textContent = calar ? (en ? 'Turn sound off' : 'Sesi kapat') : (en ? 'Turn sound on' : 'Sesi aç');
     };
     d.addEventListener('click', function () {
-      acik = !acik;
+      acik = !(acik && c && c.state === 'running');
       try { localStorage.setItem(ANAHTAR, acik ? '1' : '0'); } catch (e) {}
-      goster();
-      if (!acik) { if (c) c.suspend(); return; }
+      if (!acik) { if (c) c.suspend(); goster(); return; }
       hazirla();
+      goster();
       /* açar açmaz duyulsun: ekrandaki sahne baştan oynar */
       document.dispatchEvent(new CustomEvent('sahne-tekrar'));
+      document.dispatchEvent(new CustomEvent('cisim-zipla'));
     });
+    if (acik) hazirla(); /* tarayıcı izin veriyorsa ses açılışta başlar */
     goster();
     document.body.appendChild(d);
     /* tarayıcı, sayfada bir dokunuş olmadan ses çaldırmaz; tercih açıksa ilk dokunuşta başlar */
-    ['pointerup', 'keydown'].forEach(function (o) {
-      document.addEventListener(o, function (e) { if (acik && !d.contains(e.target)) hazirla(); });
+    ['mousedown', 'pointerup', 'keydown'].forEach(function (o) {
+      document.addEventListener(o, function (e) {
+        if (!acik || d.contains(e.target) || c.state === 'running') return;
+        c.resume().then(function () { document.dispatchEvent(new CustomEvent('cisim-zipla')); });
+      });
     });
     document.addEventListener('visibilitychange', function () {
       if (!c || !acik) return;

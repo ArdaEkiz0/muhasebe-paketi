@@ -271,27 +271,42 @@ test('tarayıcı', { skip: !pw && 'playwright yok' }, async (t) => {
       assert.equal(await p.locator('[data-pane="moduller"]').isVisible(), true);
       await b.close();
     });
-    await t.test('ses: kapalı başlar, düğmeyle açılır, tercih sonraki sayfada durur; hareket azaltılmışsa düğme yok', async () => {
+    await t.test('açılış cisimleri: her sayfada düşer, çarpınca ses olayı yayar, tıklamayı engellemez', async () => {
+      const b = await baglam({ viewport: { width: 1280, height: 800 } });
+      await b.addInitScript(() => { window.sesler = 0; document.addEventListener('sahne-ses', (e) => { if (e.detail.guc) window.sesler++; }); });
+      await Promise.all(['index.html', 'rehber.html', 'kvkk.html', 'indir/', 'satin-al.html', 'mizan-en.html'].map(async (s) => {
+        const p = await b.newPage();
+        await p.goto(kok + s);
+        await p.waitForSelector('.cisim-alani > .cisimler', { state: 'attached' });
+        await p.waitForFunction(() => window.sesler > 5, null, { timeout: 15000 });
+        assert.equal(await p.evaluate(() => getComputedStyle(document.querySelector('.cisimler')).pointerEvents), 'none', s);
+      }));
+      await b.close();
+    });
+    await t.test('ses: tarayıcı izin verince başlar, düğmeyle kapanır, kapatma tercihi sonraki sayfada durur; hareket azaltılmışsa yok', async () => {
       const b = await baglam({ viewport: { width: 1280, height: 800 } });
       await b.addInitScript(() => { const A = window.AudioContext; window.AudioContext = class extends A { constructor() { super(); window.sesCtx = this; } }; });
       const p = await b.newPage();
       await p.goto(kok + 'mizan.html');
-      assert.equal(await p.evaluate(() => typeof window.sesCtx), 'undefined', 'ses izinsiz başladı');
-      await p.locator('.ses-dugme').click();
+      assert.equal(await p.locator('.ses-dugme').innerText(), 'Sesi aç');
+      await p.locator('h1').click(); // sayfaya ilk tıklama yeter
       await p.waitForFunction(() => window.sesCtx && window.sesCtx.state === 'running');
       assert.equal(await p.locator('.ses-dugme').innerText(), 'Sesi kapat');
       await p.goto(kok + 'sgk.html');
-      assert.equal(await p.evaluate(() => typeof window.sesCtx), 'undefined');
       await p.locator('h1').click();
       await p.waitForFunction(() => window.sesCtx && window.sesCtx.state === 'running');
       await p.locator('.ses-dugme').click();
       await p.waitForFunction(() => window.sesCtx.state === 'suspended');
       assert.equal(await p.locator('.ses-dugme').innerText(), 'Sesi aç');
+      await p.goto(kok + 'kasa.html');
+      await p.locator('h1').click();
+      await p.waitForTimeout(150);
+      assert.equal(await p.evaluate(() => typeof window.sesCtx), 'undefined', 'kapatılan ses kendiliğinden açıldı');
       await b.close();
       const b2 = await baglam({ reducedMotion: 'reduce' });
       const p2 = await b2.newPage();
       await p2.goto(kok + 'mizan.html');
-      assert.equal(await p2.locator('.ses-dugme').count(), 0);
+      assert.equal(await p2.locator('.ses-dugme, .cisimler').count(), 0);
       await b2.close();
     });
     await b.close();

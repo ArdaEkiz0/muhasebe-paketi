@@ -34,7 +34,17 @@
 @keyframes c-dolar { from { transform: scaleX(0); } }
 @keyframes c-yaz { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0); } }
 
-/* ---------- ses düğmesi (canli-ses.js ekler; ses kapalı başlar) ---------- */
+/* ---------- açılış cisimleri (canli-cisim.js): ilk bölümün altında yığılacak yer ---------- */
+@media (prefers-reduced-motion: no-preference) {
+  .js main > section:first-of-type:not(.h-hero) { padding-bottom: 130px; }
+  .js .h-hero .h-hero__grid { padding-bottom: 150px; }
+  .cisim-alani { position: relative; }
+  .cisimler { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 5; pointer-events: none; }
+  @media (max-width: 47.99em) { .js main > section:first-of-type:not(.h-hero) { padding-bottom: 110px; } }
+}
+@media print { .cisimler { display: none; } }
+
+/* ---------- ses düğmesi (canli-ses.js ekler) ---------- */
 .ses-dugme {
   position: fixed; z-index: 58; right: 20px; bottom: 76px; /* Yardım düğmesinin üstünde */
   display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem; min-height: 46px; padding: 0 1.1rem 0 0.9rem;
