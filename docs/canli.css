@@ -45,24 +45,6 @@
 }
 @media print { .cisimler { display: none; } }
 
-/* ---------- ses düğmesi (canli-ses.js ekler) ---------- */
-.ses-dugme {
-  position: fixed; z-index: 58; right: 20px; bottom: 76px; /* Yardım düğmesinin üstünde */
-  display: inline-flex; align-items: center; justify-content: center; width: 46px; min-height: 46px; padding: 0;
-  border: 1px solid rgba(255, 255, 255, 0.22); border-radius: 999px; background: #0d1530; color: #fff;
-  cursor: pointer; transition: translate 200ms var(--ease-out);
-}
-/* yalnız simge: metni ve düğmeleri örtmesin */
-.ses-dugme span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
-.ses-dugme.is-kenarda:not(:hover, :focus-visible) { translate: 42px 0; } /* altında satın alma/indirme düğmesi var */
-.ses-dugme:hover { background: #1b2550; }
-.ses-dugme.is-acik { background: var(--accent, #2563eb); }
-.ses-dugme:focus-visible { outline: 3px solid #7dd3fc; outline-offset: 3px; }
-.ses-dugme__dalga, .ses-dugme.is-acik .ses-dugme__kapali { display: none; }
-.ses-dugme.is-acik .ses-dugme__dalga { display: inline; }
-@media (max-width: 47.99em) { .ses-dugme { right: 12px; bottom: calc(76px + env(safe-area-inset-bottom)); } }
-@media print { .ses-dugme { display: none; } }
-
 /* =====================================================================
    ANA SAYFA
    ===================================================================== */

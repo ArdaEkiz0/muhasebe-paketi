@@ -1,6 +1,6 @@
 /* Canlı sahnelerin sesleri. Ses dosyası yok: her ses tarayıcıda (Web Audio) üretilir.
-   Açık başlar (Arda'nın kararı). Tarayıcı izin vermezse sayfadaki ilk tıklama, dokunuş ya da
-   tuşla başlar. Sağ alttaki düğme kapatır, tercih bu tarayıcıda saklanır.
+   Sayfa açılınca kendiliğinden başlar, kapatma düğmesi yoktur (Arda'nın kararı). Tarayıcı
+   açılışta izin vermezse sayfadaki ilk tıklama, dokunuş ya da tuşla başlar.
    canli.js ve aşağıdaki animationstart dinleyicisi 'sahne-ses' olayı yayar, çalan yer tektir. */
 (function (kok, kur) {
   if (typeof module === 'object' && module.exports) module.exports = kur().SESLER;
@@ -123,9 +123,6 @@
     if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
     var AC = window.AudioContext || window.webkitAudioContext;
     if (!AC) return;
-    var en = (document.documentElement.lang || '').indexOf('en') === 0;
-    var ANAHTAR = 'mp-ses', acik = true;
-    try { acik = localStorage.getItem(ANAHTAR) !== '0'; } catch (e) {}
     var c = null, cikis = null, son = {}, bekleyen = [];
 
     var hazirla = function () {
@@ -135,12 +132,11 @@
         /* sıkıştırıcı yok: sessizlikten sonra gelen ilk notayı kısıyordu */
         cikis.gain.value = 0.7;
         cikis.connect(c.destination);
-        c.onstatechange = function () { goster(); };
       }
       if (c.state !== 'running') c.resume();
     };
     var cal = function (ad, i, guc) {
-      if (!acik || !c || c.state !== 'running' || document.hidden) return;
+      if (!c || c.state !== 'running' || document.hidden) return;
       var an = c.currentTime;
       if (son[ad] && an - son[ad] < 0.045) return; /* hızlı kaydırmada üst üste binmesin */
       son[ad] = an;
@@ -163,52 +159,18 @@
     /* sahne baştan alınınca önceki turun gecikmeli sesi çalmasın */
     document.addEventListener('sahne-sustur', function () { bekleyen.forEach(clearTimeout); bekleyen = []; });
 
-    var d = document.createElement('button');
-    d.type = 'button';
-    d.className = 'ses-dugme';
-    d.innerHTML = '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5Z"/><path class="ses-dugme__dalga" d="M15.5 9.2a4 4 0 0 1 0 5.6M18.3 6.5a8 8 0 0 1 0 11"/><path class="ses-dugme__kapali" d="m16 9.5 5 5m0-5-5 5"/></svg><span></span>';
-    var yazi = d.querySelector('span');
-    var goster = function () {
-      var calar = acik && c && c.state === 'running';
-      d.classList.toggle('is-acik', !!calar);
-      yazi.textContent = calar ? (en ? 'Turn sound off' : 'Sesi kapat') : (en ? 'Turn sound on' : 'Sesi aç');
-      d.title = yazi.textContent;
-    };
-    d.addEventListener('click', function () {
-      acik = !(acik && c && c.state === 'running');
-      try { localStorage.setItem(ANAHTAR, acik ? '1' : '0'); } catch (e) {}
-      if (!acik) { if (c) c.suspend(); goster(); return; }
-      hazirla();
-      goster();
-      /* açar açmaz duyulsun: ekrandaki sahne baştan oynar */
-      document.dispatchEvent(new CustomEvent('sahne-tekrar'));
+    hazirla(); /* tarayıcı izin veriyorsa ses açılışta başlar */
+    /* izin vermediyse sayfadaki ilk etkileşimde başlar ve cisimler yeniden zıplar */
+    var ilk = c.state !== 'running';
+    c.addEventListener('statechange', function () {
+      if (c.state !== 'running' || !ilk) return;
+      ilk = false;
       document.dispatchEvent(new CustomEvent('cisim-zipla'));
     });
-    if (acik) hazirla(); /* tarayıcı izin veriyorsa ses açılışta başlar */
-    goster();
-    document.body.appendChild(d);
-    /* altına düğme ya da iletişim bilgisi gelince kenara çekilir */
-    var sira = false;
-    var cekil = function () {
-      sira = false;
-      var x = window.innerWidth - d.offsetWidth - 26, y = d.getBoundingClientRect();
-      d.classList.toggle('is-kenarda', Array.prototype.some.call(document.querySelectorAll('main .h-btn, main .button, .contact__rows dd'), function (b) {
-        var r = b.getBoundingClientRect();
-        return r.width > 0 && r.right > x && r.bottom > y.top - 4 && r.top < y.bottom + 4;
-      }));
-    };
-    window.addEventListener('scroll', function () { if (!sira) { sira = true; requestAnimationFrame(cekil); } }, { passive: true });
-    window.addEventListener('resize', cekil);
-    cekil();
-    /* tarayıcı, sayfada bir dokunuş olmadan ses çaldırmaz; tercih açıksa ilk dokunuşta başlar */
-    ['mousedown', 'pointerup', 'keydown'].forEach(function (o) {
-      document.addEventListener(o, function (e) {
-        if (!acik || d.contains(e.target) || c.state === 'running') return;
-        c.resume().then(function () { document.dispatchEvent(new CustomEvent('cisim-zipla')); });
-      });
+    ['mousedown', 'pointerup', 'touchend', 'keydown'].forEach(function (o) {
+      document.addEventListener(o, function () { if (c.state !== 'running') c.resume(); }, { passive: true, capture: true });
     });
     document.addEventListener('visibilitychange', function () {
-      if (!c || !acik) return;
       if (document.hidden) c.suspend(); else c.resume();
     });
   }
