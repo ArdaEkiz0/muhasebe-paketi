@@ -283,7 +283,7 @@ test('tarayıcı', { skip: !pw && 'playwright yok' }, async (t) => {
       }));
       await b.close();
     });
-    await t.test('fiyat bölümü: çizimler metni ve düğmeleri örtmez, rakamlar oynamaz, ses düğmesi kenara çekilir', async () => {
+    await t.test('fiyat bölümü: çizimler metni ve düğmeleri örtmez, rakamlar oynamaz, kapanış sahneleri tamamlanır', async () => {
       const b = await baglam({ viewport: { width: 1102, height: 817 } });
       for (const s of ['index.html', 'index-en.html']) {
         const p = await b.newPage();
@@ -301,7 +301,6 @@ test('tarayıcı', { skip: !pw && 'playwright yok' }, async (t) => {
         });
         assert.deepEqual(sonuc, { baslik: false, kart: [], resim: 0 }, s);
         await p.locator('.h-office .h-btn').evaluate((e) => window.scrollTo({ top: e.getBoundingClientRect().top + window.scrollY - 700, behavior: 'instant' }));
-        await p.waitForSelector('.ses-dugme.is-kenarda');
         // kapanış bölümü: cisimler ancak görününce düşer; üç soruluk sahne son hâline gelir
         assert.equal(await p.locator('.cisimler').count(), 1);
         await p.locator('.h-final').scrollIntoViewIfNeeded();
@@ -316,30 +315,31 @@ test('tarayıcı', { skip: !pw && 'playwright yok' }, async (t) => {
       }
       await b.close();
     });
-    await t.test('ses: tarayıcı izin verince başlar, düğmeyle kapanır, kapatma tercihi sonraki sayfada durur; hareket azaltılmışsa yok', async () => {
+    await t.test('ses: izin varsa açılışta, yoksa ilk tıklamada başlar; kapatma düğmesi yok; hareket azaltılmışsa ses de yok', async () => {
+      const kanca = () => { const A = window.AudioContext; window.AudioContext = class extends A { constructor() { super(); window.sesCtx = this; } }; };
       const b = await baglam({ viewport: { width: 1280, height: 800 } });
-      await b.addInitScript(() => { const A = window.AudioContext; window.AudioContext = class extends A { constructor() { super(); window.sesCtx = this; } }; });
+      await b.addInitScript(kanca);
+      await b.addInitScript(() => localStorage.setItem('mp-ses', '0')); // eski düğmeyle kapatanda da çalar
       const p = await b.newPage();
       await p.goto(kok + 'mizan.html');
-      assert.equal(await p.locator('.ses-dugme').innerText(), 'Sesi aç');
+      assert.equal(await p.evaluate(() => window.sesCtx.state), 'suspended');
       await p.locator('h1').click(); // sayfaya ilk tıklama yeter
-      await p.waitForFunction(() => window.sesCtx && window.sesCtx.state === 'running');
-      assert.equal(await p.locator('.ses-dugme').innerText(), 'Sesi kapat');
-      await p.goto(kok + 'sgk.html');
-      await p.locator('h1').click();
-      await p.waitForFunction(() => window.sesCtx && window.sesCtx.state === 'running');
-      await p.locator('.ses-dugme').click();
-      await p.waitForFunction(() => window.sesCtx.state === 'suspended');
-      assert.equal(await p.locator('.ses-dugme').innerText(), 'Sesi aç');
-      await p.goto(kok + 'kasa.html');
-      await p.locator('h1').click();
-      await p.waitForTimeout(150);
-      assert.equal(await p.evaluate(() => typeof window.sesCtx), 'undefined', 'kapatılan ses kendiliğinden açıldı');
+      await p.waitForFunction(() => window.sesCtx.state === 'running');
+      assert.equal(await p.locator('.ses-dugme').count(), 0);
       await b.close();
+      const izinli = await pw.chromium.launch({ args: ['--autoplay-policy=no-user-gesture-required'] });
+      try {
+        const p3 = await izinli.newPage();
+        await p3.addInitScript(kanca);
+        await p3.goto(kok + 'index.html');
+        await p3.waitForFunction(() => window.sesCtx && window.sesCtx.state === 'running');
+      } finally { await izinli.close(); }
       const b2 = await baglam({ reducedMotion: 'reduce' });
+      await b2.addInitScript(kanca);
       const p2 = await b2.newPage();
       await p2.goto(kok + 'mizan.html');
-      assert.equal(await p2.locator('.ses-dugme, .cisimler').count(), 0);
+      assert.equal(await p2.locator('.cisimler').count(), 0);
+      assert.equal(await p2.evaluate(() => typeof window.sesCtx), 'undefined');
       await b2.close();
     });
     await b.close();
