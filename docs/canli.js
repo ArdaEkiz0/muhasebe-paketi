@@ -9,6 +9,19 @@
   var dizi = function (s, k) { return Array.prototype.slice.call((k || document).querySelectorAll(s)); };
   var en = (document.documentElement.lang || '').indexOf('en') === 0;
 
+  /* sesler canli-ses.js'te; burada yalnız ne olduğu duyurulur */
+  var ses = function (ad, i) { document.dispatchEvent(new CustomEvent('sahne-ses', { detail: { ad: ad, i: i || 0 } })); };
+  var bastan = function (el) {
+    document.dispatchEvent(new CustomEvent('sahne-sustur'));
+    el.classList.remove('hazir', 'oyna');
+    void el.offsetWidth;
+    el.classList.add('hazir', 'oyna');
+  };
+  var gorunur = function (el) {
+    var r = el.getBoundingClientRect(), h = window.innerHeight;
+    return Math.min(r.bottom, h) - Math.max(r.top, 0) > Math.min(r.height, h) * 0.5;
+  };
+
   /* ---------- 1 · bir kez oynayan sahneler ---------- */
   var sahneler = dizi('[data-oyna]');
   var io = new IntersectionObserver(function (g) {
@@ -30,12 +43,15 @@
       }) : false;
       if (suren) return;
       bitince = Date.now() + 800;
-      el.classList.remove('hazir', 'oyna');
-      void el.offsetWidth;
-      el.classList.add('hazir', 'oyna');
+      bastan(el);
     };
     el.addEventListener('pointerenter', function (e) { if (e.pointerType === 'mouse') tekrar(); });
     if (el.tagName !== 'A') el.addEventListener('click', tekrar);
+  });
+
+  /* ses açılınca ekrandaki sahne baştan oynar */
+  document.addEventListener('sahne-tekrar', function () {
+    sahneler.forEach(function (el) { if (el.classList.contains('oyna') && gorunur(el)) bastan(el); });
   });
 
   /* ---------- 2 · eşleşme ---------- */
@@ -76,6 +92,10 @@
           'translate3d(' + (k.d[0] * k.w * u).toFixed(1) + 'px,' + ((k.dy + k.d[1]) * u + kavis).toFixed(1) + 'px,0) rotate(' + (k.d[2] * u).toFixed(2) + 'deg)';
         k.fis.style.zIndex = t > 0 && t < 1 ? 5 : t === 1 ? 2 : 3;
         var oldu = t >= 0.98;
+        if (t > 0 && t < 1 && !k.ucus) ses('kagit');
+        k.ucus = t > 0 && t < 1;
+        if (oldu && k.oldu === false) ses(son ? 'uyari' : 'esles', i);
+        k.oldu = oldu;
         k.sat.classList.toggle('is-es', oldu);
         if (oldu && !son) tamam++;
         if (son && yok) yok.style.visibility = oldu ? 'visible' : 'hidden';
@@ -159,23 +179,24 @@
       imlec.style.transition = '';
       imlec.classList.add('is-var');
       imlec.style.transform = 'translate(' + d.x + 'px,' + d.y + 'px)';
-      sonra(960, function () { imlec.classList.add('is-tik'); kdv.classList.add('is-basili'); });
+      sonra(960, function () { imlec.classList.add('is-tik'); kdv.classList.add('is-basili'); ses('tikla'); });
       t = 1150;
     }
-    sonra(t, function () { kdv.classList.remove('is-basili'); imlec.classList.remove('is-var'); demo.classList.add('is-acik'); });
+    sonra(t, function () { kdv.classList.remove('is-basili'); imlec.classList.remove('is-var'); demo.classList.add('is-acik'); ses('ac'); });
     t += 520;
     satirlar.forEach(function (s, i) {
       sonra(t + i * 260, function () { s.classList.add('is-bak'); cubuk.style.setProperty('--p', (i + 1) / satirlar.length); });
-      sonra(t + i * 260 + 230, function () { s.classList.remove('is-bak'); s.classList.add('is-tamam'); });
+      sonra(t + i * 260 + 230, function () { s.classList.remove('is-bak'); s.classList.add('is-tamam'); if (S[i][2] === 'e') ses('esles', i); else ses('uyari'); });
     });
     t += satirlar.length * 260 + 200;
-    sonra(t, function () { demo.classList.add('is-bitti'); gorsel.classList.remove('is-calisiyor'); });
+    sonra(t, function () { demo.classList.add('is-bitti'); gorsel.classList.remove('is-calisiyor'); ses('bitti'); });
     sonra(t + 2600, bitir);
   };
   dugme.addEventListener('click', function (e) { e.stopPropagation(); if (!calisiyor) oynat(false); });
   /* ziyaretçi pencereyi kullanmaya başlarsa gösteri çekilir */
   gorsel.addEventListener('pointerdown', function (e) { oynandi = true; if (calisiyor && !dugme.contains(e.target)) bitir(); });
   gorsel.addEventListener('focusin', function () { oynandi = true; if (calisiyor) bitir(); });
+  document.addEventListener('sahne-tekrar', function () { if (gorunur(kabuk)) { oynandi = true; bitir(); oynat(true); } });
   var oynandi = false;
   var go = new IntersectionObserver(function (g) {
     if (!g[0].isIntersecting) return;
