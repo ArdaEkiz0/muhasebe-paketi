@@ -79,8 +79,21 @@
       secici.style.setProperty('--sure', sure + 'ms');
       if (calis) saat = setTimeout(function () { goster(simdi + 1); }, sure);
     };
+    /* yalnız ilk uygulamanın görseli hemen iner; ötekiler sayfa açıldıktan sonra sırayla */
+    var indir = function (i, sonra) {
+      var k = slayt[i] && slayt[i].querySelector('source[data-srcset]');
+      if (!k) { if (sonra) sonra(); return; }
+      var r = k.parentNode.querySelector('img');
+      if (sonra) { r.addEventListener('load', sonra, { once: true }); r.addEventListener('error', sonra, { once: true }); }
+      k.srcset = k.getAttribute('data-srcset');
+      k.removeAttribute('data-srcset');
+    };
+    var sirayla = function (i) { if (i < slayt.length) indir(i, function () { sirayla(i + 1); }); };
+    if (document.readyState === 'complete') sirayla(1);
+    else window.addEventListener('load', function () { sirayla(1); });
     var goster = function (n) {
       simdi = (n + slayt.length) % slayt.length;
+      indir(simdi);
       slayt.forEach(function (s, i) { s.classList.toggle('is-acik', i === simdi); });
       hepsi('button', secici).forEach(function (b, i) { b.setAttribute('aria-current', String(i === simdi)); });
       kur();
@@ -95,9 +108,10 @@
     document.addEventListener('visibilitychange', kur);
     if ('IntersectionObserver' in window) {
       new IntersectionObserver(function (k) {
-        var g = k[k.length - 1].isIntersecting;
+        var g = k[k.length - 1].intersectionRatio >= 0.2;
+        sahne.classList.toggle('is-uzak', !k[k.length - 1].intersectionRatio);
         if (g !== gorunur) { gorunur = g; kur(); }
-      }, { threshold: 0.2 }).observe(sahne);
+      }, { threshold: [0, 0.2] }).observe(sahne);
     }
     goster(0);
   }

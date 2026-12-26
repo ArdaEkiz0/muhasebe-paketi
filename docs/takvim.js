@@ -147,7 +147,7 @@
     if (!el) return;
     var en = (document.documentElement.lang || '').indexOf('en') === 0;
     var s = seritMetni(bugun(), en);
-    if (!s) return;
+    if (!s) { el.remove(); return; } /* ortak.css yerini ayırır; yazı yoksa yer de kalkar */
     var b = el.querySelector('[data-gs-metin]'), t = el.querySelector('[data-gs-tarih]');
     if (b) b.textContent = s.metin;
     if (t) t.textContent = (en ? 'Deadline: ' : 'Son gün: ') + s.tarih;

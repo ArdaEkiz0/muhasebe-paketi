@@ -104,7 +104,18 @@
   }
 
   /* ---------- hareket katmanı (GSAP) ---------- */
-  if (calm || dar || typeof window.gsap === 'undefined') return;
+  /* GSAP (46 KB) yalnız kullanılacağı yerde iner: telefonda ve hareket azaltılmışsa hiç istenmez */
+  if (calm || dar) return;
+  var vendor = document.currentScript.src.replace(/app\.js.*$/, 'vendor/');
+  function yukle(ad, bitince) {
+    var s = document.createElement('script');
+    s.src = vendor + ad;
+    s.onload = bitince;
+    document.head.appendChild(s);
+  }
+  yukle('gsap.min.js', function () { yukle('ScrollTrigger.min.js', hareket); });
+
+  function hareket() {
   var gsap = window.gsap;
   var ST = window.ScrollTrigger;
   if (ST) gsap.registerPlugin(ST);
@@ -181,6 +192,7 @@
      fiyat görebilir — kabul edilemez. Fiyat kaynakta ne yazıyorsa her an
      odur; hareketi taşıyan üst kapsayıcı (.plan) zaten rise() ile yükseliyor.
      prefers-reduced-motion yukarıdaki erken dönüşte kalır. */
+  }
 })();
 
   /* ---------- cerez bilgi notu (cerez yok; yalniz bilgi) ---------- */

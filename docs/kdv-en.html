@@ -35,9 +35,9 @@
 <link rel="preload" href="vendor/fonts/ClashGrotesk-600.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css?v=20261211b">
 <link rel="stylesheet" href="driver-hints.1.14.0.css">
-<link rel="stylesheet" href="ortak.css?v=20261226m">
+<link rel="stylesheet" href="ortak.css?v=20261226p">
 <link rel="stylesheet" href="canli.css?v=20261226h">
-<link rel="stylesheet" href="mobil.css?v=20261226n" media="(max-width: 47.99em)">
+<link rel="stylesheet" href="mobil.css?v=20261226p" media="(max-width: 47.99em)">
 <style>
 /* Fiyat bölümünde iki kart var (modül + altı uygulama birlikte); varsayılan
    3 sütun grid üçüncü sütunu boş bırakıyordu. */
@@ -197,7 +197,7 @@
     </div>
   </nav>
 </header>
-<p class="geri-sayim" data-geri-sayim hidden><span class="geri-sayim__nokta" aria-hidden="true"></span><b data-gs-metin></b> <span data-gs-tarih></span> <a href="#how">Find missing invoices before you file →</a></p>
+<p class="geri-sayim" data-geri-sayim hidden><span class="geri-sayim__nokta" aria-hidden="true"></span><b data-gs-metin>&nbsp;</b> <span data-gs-tarih></span> <a href="#how">Find missing invoices before you file →</a></p>
 
 <main id="top">
 
@@ -211,7 +211,7 @@
           <span class="line"><span data-line style="--i:0">Leave no VAT</span></span>
           <span class="line"><span data-line style="--i:1">difference.</span></span>
         </h1>
-        <picture class="m-var m-gorsel m-gorsel--kdv"><source media="(max-width: 47.99em)" type="image/webp" srcset="mobil/kdv.webp"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="An invoice under a magnifier" width="880" height="880" decoding="async"></picture>
+        <picture class="m-var m-gorsel m-gorsel--kdv"><source media="(max-width: 47.99em)" type="image/webp" srcset="mobil/kdv.webp"><img fetchpriority="high" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="An invoice under a magnifier" width="880" height="880" decoding="async"></picture>
         <p class="lead" data-rise style="--i:3">Checks e-Invoices, VAT offset slips and Excel invoices against your VAT ledger; lists what's missing, wrong or duplicated. A record missing from the ledger is a sale left undeclared — left alone, it returns as tax, penalty and interest.</p>
         <div class="hero__actions" data-rise style="--i:4">
           <a class="button wa yalniz-tel" href="https://wa.me/905462083854?text=Hello%2C%20I%20would%20like%20a%20live%20demo%20of%20Muhasebe%20Paketi." rel="noopener">Ask for a live demo / WhatsApp</a>
@@ -288,7 +288,7 @@
 
   <section class="section wrap pvideo" aria-label="KDV Cross-Check: finding invoices missing from the ledger, 60-second screen video">
     <figure class="pvideo__fig" data-reveal>
-      <video controls playsinline preload="none" width="1280" height="720" poster="video/eksik-fatura-kapak-en.webp" aria-label="KDV Cross-Check: finding invoices missing from the ledger, 60-second screen video">
+      <video controls playsinline preload="none" width="1280" height="720" data-poster="video/eksik-fatura-kapak-en.webp" aria-label="KDV Cross-Check: finding invoices missing from the ledger, 60-second screen video">
         <source src="video/eksik-fatura-en.mp4" type="video/mp4">
       </video>
       <figcaption>60 seconds · a real screen recording of the program (Turkish interface) with sample July data</figcaption>
@@ -665,16 +665,14 @@
   </div>
 </footer>
 
-<script src="vendor/gsap.min.js" defer></script>
-<script src="vendor/ScrollTrigger.min.js" defer></script>
 <script src="scene.js" defer></script>
-<script src="app.js?v=20261212a" defer></script>
-<script src="ortak.js?v=20261225a" defer></script>
-<script src="mobil.js?v=20261226m" defer></script>
+<script src="app.js?v=20261226p" defer></script>
+<script src="ortak.js?v=20261226p" defer></script>
+<script src="mobil.js?v=20261226p" defer></script>
 <script src="canli.js?v=20261226h" defer></script>
 <script src="canli-ses.js?v=20261226h" defer></script>
-<script src="canli-akis.js?v=20261226m" defer></script>
-<script src="takvim.js?v=20261224a" defer></script>
+<script src="canli-akis.js?v=20261226p" defer></script>
+<script src="takvim.js?v=20261226p" defer></script>
 <script src="/cerez.js?v=20261225a" defer></script>
 </body>
 </html>
