@@ -271,15 +271,15 @@ test('tarayıcı', { skip: !pw && 'playwright yok' }, async (t) => {
       assert.equal(await p.locator('[data-pane="moduller"]').isVisible(), true);
       await b.close();
     });
-    await t.test('açılış cisimleri: her sayfada düşer, çarpınca ses olayı yayar, tıklamayı engellemez', async () => {
+    await t.test('kayıt akışı: her sayfada akar, eşleşince ses olayı yayar, metnin arkasında durur', async () => {
       const b = await baglam({ viewport: { width: 1280, height: 800 } });
       await b.addInitScript(() => { window.sesler = 0; document.addEventListener('sahne-ses', (e) => { if (e.detail.guc) window.sesler++; }); });
       await Promise.all(['index.html', 'rehber.html', 'kvkk.html', 'indir/', 'satin-al.html', 'mizan-en.html'].map(async (s) => {
         const p = await b.newPage();
         await p.goto(kok + s);
-        await p.waitForSelector('.cisim-alani > .cisimler', { state: 'attached' });
-        await p.waitForFunction(() => window.sesler > 5, null, { timeout: 15000 });
-        assert.equal(await p.evaluate(() => getComputedStyle(document.querySelector('.cisimler')).pointerEvents), 'none', s);
+        await p.waitForSelector('.akis-alani > .akis', { state: 'attached' });
+        await p.waitForFunction(() => window.sesler >= 3, null, { timeout: 15000 });
+        assert.equal(await p.evaluate(() => getComputedStyle(document.querySelector('.akis')).zIndex), '-1', s);
       }));
       await b.close();
     });
@@ -301,10 +301,9 @@ test('tarayıcı', { skip: !pw && 'playwright yok' }, async (t) => {
         });
         assert.deepEqual(sonuc, { baslik: false, kart: [], resim: 0 }, s);
         await p.locator('.h-office .h-btn').evaluate((e) => window.scrollTo({ top: e.getBoundingClientRect().top + window.scrollY - 700, behavior: 'instant' }));
-        // kapanış bölümü: cisimler ancak görününce düşer; üç soruluk sahne son hâline gelir
-        assert.equal(await p.locator('.cisimler').count(), 1);
+        // kapanış bölümünde de akış var; üç soruluk sahne son hâline gelir
         await p.locator('.h-final').scrollIntoViewIfNeeded();
-        await p.waitForSelector('.h-final > .cisimler', { state: 'attached' });
+        await p.waitForSelector('.h-final > .akis', { state: 'attached' });
         await p.locator('.bul').evaluate((e) => e.scrollIntoView({ block: 'center', behavior: 'instant' }));
         await p.waitForFunction(() => document.querySelector('.bul').classList.contains('oyna') && !document.querySelector('.bul').getAnimations({ subtree: true }).length);
         assert.equal(await p.evaluate(() => {
@@ -315,17 +314,17 @@ test('tarayıcı', { skip: !pw && 'playwright yok' }, async (t) => {
       }
       await b.close();
     });
-    await t.test('telefon: bölümler arasında cisim alanları, fiyat/SSS/rehber çizimleri görünür, geri gelince sahne yeniden oynar', async () => {
+    await t.test('telefon: bölümler arasında akış şeritleri, fiyat/SSS/rehber çizimleri görünür, geri gelince sahne yeniden oynar', async () => {
       const b = await baglam({ viewport: { width: 360, height: 664 }, hasTouch: true, isMobile: true });
       const p = await b.newPage();
       await p.goto(kok + 'index.html');
-      await p.waitForSelector('.cisim-serit', { state: 'attached' });
-      assert.ok(await p.locator('.cisim-serit').count() >= 3);
+      await p.waitForSelector('.akis-serit', { state: 'attached' });
+      assert.ok(await p.locator('.akis-serit').count() >= 3);
       for (const s of ['.cuzdan', '.soru', '.kitap']) assert.ok(await p.locator(s).isVisible(), s);
       assert.ok(await p.evaluate(() => document.documentElement.scrollWidth) <= 360, 'yatay taşma');
       const git = (s) => p.locator(s).first().evaluate((e) => e.scrollIntoView({ block: 'center', behavior: 'instant' }));
-      await git('.cisim-serit');
-      await p.waitForSelector('.cisim-serit > .cisimler', { state: 'attached' });
+      await git('.akis-serit');
+      await p.waitForSelector('.akis-serit > .akis', { state: 'attached' });
       await git('.cuzdan');
       await p.waitForSelector('.cuzdan.oyna');
       await git('.kitap');
@@ -357,7 +356,7 @@ test('tarayıcı', { skip: !pw && 'playwright yok' }, async (t) => {
       await b2.addInitScript(kanca);
       const p2 = await b2.newPage();
       await p2.goto(kok + 'mizan.html');
-      assert.equal(await p2.locator('.cisimler').count(), 0);
+      assert.equal(await p2.locator('.akis').count(), 0);
       assert.equal(await p2.evaluate(() => typeof window.sesCtx), 'undefined');
       await b2.close();
     });

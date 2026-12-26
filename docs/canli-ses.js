@@ -47,6 +47,9 @@
     ac: function (c, k, t) { gurultu(c, k, t, 0.3, 0.14, 400, 2200, 0.7, 0.5); },
     kagit: function (c, k, t) { gurultu(c, k, t, 0.17, 0.3, 3200, 1100, 0.6, 0.3); },
     esles: function (c, k, t, i) { tus(c, k, t, DIZI[i % 8], 0.3); },
+    /* kayıt akışı: açılışta yumuşak yükselen akor, eşleşmede tek cam tınısı */
+    acilis: function (c, k, t) { nota(c, k, t, 220, 2.2, 0.12, 'sine', 330); nota(c, k, t + 0.12, 329.63, 2, 0.08, 'sine', 440); nota(c, k, t + 0.3, 659.25, 1.8, 0.05); },
+    uyum: function (c, k, t, i) { var f = [523.25, 587.33, 659.25, 783.99, 880][i % 5]; nota(c, k, t, f, 0.9, 0.2); nota(c, k, t + 0.09, f * 1.5, 1.1, 0.13); },
     para: function (c, k, t, i) { var f = 2350 + (i % 4) * 190; nota(c, k, t, f, 0.34, 0.16); nota(c, k, t, f * 1.51, 0.22, 0.09); nota(c, k, t + 0.045, f * 1.02, 0.25, 0.08); },
     metal: function (c, k, t, i) { var f = 1180 + (i % 5) * 130; nota(c, k, t, f, 0.16, 0.16, 'triangle'); nota(c, k, t, f * 2.76, 0.1, 0.08); gurultu(c, k, t, 0.03, 0.25, 4200, 2600, 1); },
     tik: function (c, k, t) { nota(c, k, t, 1500, 0.04, 0.11, 'triangle'); },
@@ -105,7 +108,7 @@
       case 'fy-dus': return i === 5 ? [['bitti', 0, 460]] : [['esles', i, 450]];
       case 'fy-gez': return [['metal', 0, 400], ['metal', 2, 1200], ['metal', 4, 2000]];
       case 'fy-ekran': return [['ac']];
-      case 'fy-say': return [['esles', Array.prototype.indexOf.call(el.parentNode.parentNode.children, el.parentNode), 385]];
+      case 'fy-say': return [['esles', Array.prototype.indexOf.call(el.parentNode.parentNode.children, el.parentNode), 60]];
       case 'fy-soru': return [['balon']];
       case 'fy-yaprak': case 'fy-mektup': return [['kagit']];
       case 'fy-cevir': return [['tik', 0, 240]];
@@ -160,12 +163,12 @@
     document.addEventListener('sahne-sustur', function () { bekleyen.forEach(clearTimeout); bekleyen = []; });
 
     hazirla(); /* tarayıcı izin veriyorsa ses açılışta başlar */
-    /* izin vermediyse sayfadaki ilk etkileşimde başlar ve cisimler yeniden zıplar */
+    /* izin vermediyse sayfadaki ilk etkileşimde başlar; ekrandaki akış açılış sesini yeniden verir */
     var ilk = c.state !== 'running';
     c.addEventListener('statechange', function () {
       if (c.state !== 'running' || !ilk) return;
       ilk = false;
-      document.dispatchEvent(new CustomEvent('cisim-zipla'));
+      document.dispatchEvent(new CustomEvent('ses-basladi'));
     });
     ['mousedown', 'pointerup', 'touchend', 'keydown'].forEach(function (o) {
       document.addEventListener(o, function () { if (c.state !== 'running') c.resume(); }, { passive: true, capture: true });
