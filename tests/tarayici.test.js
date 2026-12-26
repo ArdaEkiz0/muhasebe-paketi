@@ -380,6 +380,14 @@ test('tarayıcı', { skip: !pw && 'playwright yok' }, async (t) => {
         // alt gezinme: beş hedef, WhatsApp metni sayfaya özel kalır
         assert.equal(await p.locator('.alt-bar a').count(), 5);
         assert.match(await p.locator('.alt-bar__wa').getAttribute('href'), /^https:\/\/wa\.me\/905462083854\?text=/);
+        // ilk ekran görünmezken büyüteç durur, geri gelince sürer (pil)
+        const buyutec = () => p.evaluate(() => getComputedStyle(document.querySelector('.m-kat--buyutec')).animationPlayState);
+        await p.evaluate(() => scrollTo({ top: 4000, behavior: 'instant' }));
+        await p.waitForSelector('.m-sahne.is-uzak', { state: 'attached' });
+        assert.match(await buyutec(), /^paused/);
+        await p.evaluate(() => scrollTo({ top: 0, behavior: 'instant' }));
+        await p.waitForSelector('.m-sahne:not(.is-uzak)');
+        assert.doesNotMatch(await buyutec(), /paused/);
         // akan çizgiler görünür ama telefonda ses çıkarmaz
         await p.locator('.akis-serit').first().evaluate((e) => e.scrollIntoView({ block: 'center', behavior: 'instant' }));
         await p.waitForTimeout(3000);

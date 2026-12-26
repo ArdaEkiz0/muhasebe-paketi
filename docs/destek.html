@@ -25,10 +25,11 @@
 <link rel="preload" href="vendor/fonts/ClashGrotesk-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="vendor/fonts/ClashGrotesk-600.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css?v=20261117c">
-<link rel="stylesheet" href="ortak.css?v=20261226m">
+<link rel="stylesheet" href="ortak.css?v=20261226p">
 <link rel="stylesheet" href="canli.css?v=20261226h">
 <link rel="stylesheet" href="sayfalar.css?v=20261225b">
-<link rel="stylesheet" href="mobil.css?v=20261226n" media="(max-width: 47.99em)">
+<link rel="stylesheet" href="mobil.css?v=20261226p" media="(max-width: 47.99em)">
+<script src="js-baslat.js"></script>
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -203,49 +204,49 @@
     <h2 class="head">Her uygulama yaklaşık 1 dakikada</h2>
     <div class="ds-videolar">
       <figure class="ds-video">
-        <video controls playsinline preload="none" width="1280" height="720" poster="video/ozet-kapak.webp" aria-label="Muhasebe Paketi: 6 uygulama tek pakette">
+        <video controls playsinline preload="none" width="1280" height="720" data-poster="video/ozet-kapak.webp" aria-label="Muhasebe Paketi: 6 uygulama tek pakette">
           <source src="video/ozet.mp4" type="video/mp4">
           <track kind="subtitles" src="video/ozet.vtt" srclang="tr" label="Türkçe">
         </video>
         <figcaption>Muhasebe Paketi: 6 uygulama tek pakette</figcaption>
       </figure>
       <figure class="ds-video">
-        <video controls playsinline preload="none" width="1280" height="720" poster="video/eksik-fatura-kapak.webp" aria-label="KDV Çapraz Kontrol: muavinde eksik faturayı bulmak">
+        <video controls playsinline preload="none" width="1280" height="720" data-poster="video/eksik-fatura-kapak.webp" aria-label="KDV Çapraz Kontrol: muavinde eksik faturayı bulmak">
           <source src="video/eksik-fatura.mp4" type="video/mp4">
           <track kind="subtitles" src="video/eksik-fatura.vtt" srclang="tr" label="Türkçe">
         </video>
         <figcaption>KDV Çapraz Kontrol: muavinde eksik faturayı bulmak</figcaption>
       </figure>
       <figure class="ds-video">
-        <video controls playsinline preload="none" width="1280" height="720" poster="video/mizan-kapak.webp" aria-label="Luca Mizan Kontrol: 12 kural, hazır rapor">
+        <video controls playsinline preload="none" width="1280" height="720" data-poster="video/mizan-kapak.webp" aria-label="Luca Mizan Kontrol: 12 kural, hazır rapor">
           <source src="video/mizan.mp4" type="video/mp4">
           <track kind="subtitles" src="video/mizan.vtt" srclang="tr" label="Türkçe">
         </video>
         <figcaption>Luca Mizan Kontrol: 12 kural, hazır rapor</figcaption>
       </figure>
       <figure class="ds-video">
-        <video controls playsinline preload="none" width="1280" height="720" poster="video/sgk-kapak.webp" aria-label="SGK E-Kesinti: kesintiyi TAKEP'e toplu girmek">
+        <video controls playsinline preload="none" width="1280" height="720" data-poster="video/sgk-kapak.webp" aria-label="SGK E-Kesinti: kesintiyi TAKEP'e toplu girmek">
           <source src="video/sgk.mp4" type="video/mp4">
           <track kind="subtitles" src="video/sgk.vtt" srclang="tr" label="Türkçe">
         </video>
         <figcaption>SGK E-Kesinti: kesintiyi TAKEP'e toplu girmek</figcaption>
       </figure>
       <figure class="ds-video">
-        <video controls playsinline preload="none" width="1280" height="720" poster="video/kasa-kapak.webp" aria-label="Ofis Kasası: şifreler şifreli kasada">
+        <video controls playsinline preload="none" width="1280" height="720" data-poster="video/kasa-kapak.webp" aria-label="Ofis Kasası: şifreler şifreli kasada">
           <source src="video/kasa.mp4" type="video/mp4">
           <track kind="subtitles" src="video/kasa.vtt" srclang="tr" label="Türkçe">
         </video>
         <figcaption>Ofis Kasası: şifreler şifreli kasada</figcaption>
       </figure>
       <figure class="ds-video">
-        <video controls playsinline preload="none" width="1280" height="720" poster="video/radar-kapak.webp" aria-label="Mevzuat Radarı: her sabah süzülmüş mevzuat">
+        <video controls playsinline preload="none" width="1280" height="720" data-poster="video/radar-kapak.webp" aria-label="Mevzuat Radarı: her sabah süzülmüş mevzuat">
           <source src="video/radar.mp4" type="video/mp4">
           <track kind="subtitles" src="video/radar.vtt" srclang="tr" label="Türkçe">
         </video>
         <figcaption>Mevzuat Radarı: her sabah süzülmüş mevzuat</figcaption>
       </figure>
       <figure class="ds-video">
-        <video controls playsinline preload="none" width="1280" height="720" poster="video/fh-kapak.webp" aria-label="Finansal Hesaplayıcı: 20 hesap tek ekranda">
+        <video controls playsinline preload="none" width="1280" height="720" data-poster="video/fh-kapak.webp" aria-label="Finansal Hesaplayıcı: 20 hesap tek ekranda">
           <source src="video/fh.mp4" type="video/mp4">
           <track kind="subtitles" src="video/fh.vtt" srclang="tr" label="Türkçe">
         </video>
@@ -399,15 +400,13 @@
   </div>
 </footer>
 
-<script src="vendor/gsap.min.js" defer></script>
-<script src="vendor/ScrollTrigger.min.js" defer></script>
 <script src="scene.js" defer></script>
-<script src="app.js?v=20261212a" defer></script>
-<script src="ortak.js?v=20261225a" defer></script>
-<script src="mobil.js?v=20261226m" defer></script>
+<script src="app.js?v=20261226p" defer></script>
+<script src="ortak.js?v=20261226p" defer></script>
+<script src="mobil.js?v=20261226p" defer></script>
 <script src="canli.js?v=20261226h" defer></script>
 <script src="canli-ses.js?v=20261226h" defer></script>
-<script src="canli-akis.js?v=20261226m" defer></script>
+<script src="canli-akis.js?v=20261226p" defer></script>
 <script src="/cerez.js?v=20261225a" defer></script>
 </body>
 </html>

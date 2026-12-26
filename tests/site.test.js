@@ -56,7 +56,7 @@ test('iç bağlantılar ve sayfa içi çapalar var olan yere gider', () => {
   for (const p of sayfalar()) {
     const s = oku(p);
     const dir = path.posix.dirname(p);
-    for (const m of s.matchAll(/\s(?:href|src|srcset|data-tam|poster)="([^"]+)"/g)) {
+    for (const m of s.matchAll(/\s(?:href|src|srcset|data-srcset|data-tam|poster|data-poster)="([^"]+)"/g)) {
       let u = m[1].split(' ')[0];
       if (/^(https?:|mailto:|tel:|data:|javascript:)/.test(u)) continue;
       const [yolSorgu, capa] = u.split('#');
@@ -167,5 +167,14 @@ test('SEO: paylaşım görseli var olan dosya; dizine giren sayfalarda sayfa yol
   for (const p of Y.sayfalar()) assert.notEqual(Y.isle(p, false), true, p + ': sayfa yolu eski, node araclar/yol-uret.js çalıştırın');
   for (const p of ['kidem-tazminati-hesaplama.html', 'hesaplamalar.html', 'rehber-kdv-capraz-kontrol.html', 'kdv-en.html']) {
     assert.match(oku(p), /"@type": "BreadcrumbList"/, p);
+  }
+});
+
+test('hız: js sınıfı <head> içinde eklenir (telefonda menü açılıp kapanmasın); GSAP sayfaya yazılmaz, video kapağı tembel iner', () => {
+  for (const p of sayfalar()) {
+    const s = oku(p);
+    if (!/ortak\.js\?v=/.test(s)) continue;
+    assert.match(s.slice(0, s.indexOf('</head>')), /js-baslat\.js/, p);
+    assert.doesNotMatch(s, /gsap\.min\.js|<video[^>]* poster=/, p);
   }
 });
