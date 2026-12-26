@@ -318,6 +318,7 @@ test('tarayıcı', { skip: !pw && 'playwright yok' }, async (t) => {
     });
     await t.test('telefon: akış şeritleri, 3B görseller, kart sekmeleri, alt gezinme, açılır alt bilgi', async () => {
       const b = await baglam({ viewport: { width: 360, height: 664 }, hasTouch: true, isMobile: true });
+      await b.addInitScript(() => { window.akisSesi = 0; document.addEventListener('sahne-ses', (e) => { if (e.detail.guc) window.akisSesi++; }); });
       const p = await b.newPage();
       for (const s of ['index.html', 'index-en.html']) {
         await p.goto(kok + s);
@@ -334,6 +335,10 @@ test('tarayıcı', { skip: !pw && 'playwright yok' }, async (t) => {
         await p.locator('.m-sahne__sec button').nth(4).tap();
         assert.equal(await p.locator('.m-slayt.is-acik').getAttribute('class'), 'm-slayt m-slayt--radar is-acik');
         assert.equal(await p.locator('.m-sahne__sec.is-oto').count(), 0);
+        for (let i = 0; i < 6; i++) { // görsel simgelerin dokunma alanını örtmemeli
+          await p.locator('.m-sahne__sec button').nth(i).tap({ timeout: 3000 });
+          assert.equal(await p.locator('.m-sahne__sec button').nth(i).getAttribute('aria-current'), 'true');
+        }
         await p.waitForFunction(() => [...document.querySelectorAll('.m-slayt')].filter((e) => getComputedStyle(e).visibility === 'visible').length === 1);
         // sekmeye dokununca deste o karta gider
         assert.equal(await p.locator('#moduller .m-sekme button').count(), 6);
@@ -342,6 +347,10 @@ test('tarayıcı', { skip: !pw && 'playwright yok' }, async (t) => {
         // alt gezinme: beş hedef, WhatsApp metni sayfaya özel kalır
         assert.equal(await p.locator('.alt-bar a').count(), 5);
         assert.match(await p.locator('.alt-bar__wa').getAttribute('href'), /^https:\/\/wa\.me\/905462083854\?text=/);
+        // akan çizgiler görünür ama telefonda ses çıkarmaz
+        await p.locator('.akis-serit').first().evaluate((e) => e.scrollIntoView({ block: 'center', behavior: 'instant' }));
+        await p.waitForTimeout(3000);
+        assert.equal(await p.evaluate(() => window.akisSesi), 0, 'akış sesi');
         // alt bilgi başlığa dokununca açılır
         const ac = p.locator('.foot__ac').first();
         assert.equal(await p.locator('.foot__sutun ul').first().isVisible(), false);
