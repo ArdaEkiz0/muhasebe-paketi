@@ -1,10 +1,20 @@
 {
- "guncellendi": "2026-12-25",
- "kontrol": "2026-12-25",
+ "guncellendi": "2026-12-26",
+ "kontrol": "2026-12-26",
  "kayitlar": [
   {
-   "tarih": "2026-12-25",
+   "tarih": "2026-12-26",
    "puan": 49,
+   "kaynak": "Resmî Gazete",
+   "baslik": "2027 Yılı Bilirkişilik Asgari Ücret Tarifesi",
+   "baglanti": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261226-6.htm",
+   "kategoriler": [
+    "calisma-asgari-ucret"
+   ]
+  },
+  {
+   "tarih": "2026-12-25",
+   "puan": 45,
    "kaynak": "Resmî Gazete",
    "baslik": "Asgari Ücret Tespit Komisyonu Kararı",
    "baglanti": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261225-6-1.pdf",
@@ -14,7 +24,7 @@
   },
   {
    "tarih": "2026-12-25",
-   "puan": 49,
+   "puan": 45,
    "kaynak": "Resmî Gazete",
    "baslik": "Gümrüksüz Satış Mağazaları Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
    "baglanti": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261225-3.htm",
@@ -24,7 +34,7 @@
   },
   {
    "tarih": "2026-12-25",
-   "puan": 41,
+   "puan": 37,
    "kaynak": "Resmî Gazete",
    "baslik": "4458 Sayılı Gümrük Kanununa Göre Tasfiye Edilecek Bazı Eşyaya Uygulanacak Ek Mali Yükümlülük Esaslarının Düzenlenmesi Hakkında Karar (Karar Sayısı: 12153)",
    "baglanti": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261225-16.pdf",
@@ -34,7 +44,7 @@
   },
   {
    "tarih": "2026-12-24",
-   "puan": 33,
+   "puan": 30,
    "kaynak": "Resmî Gazete",
    "baslik": "5510 Sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanununun Geçici 108 inci Maddesinin Uygulanma Süresinin 31/12/2027 Tarihine Kadar Uzatılması Hakkında Karar (Karar Sayısı: 12145)",
    "baglanti": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261224-17.pdf",
