@@ -35,7 +35,7 @@
  "name": "Yenilikler",
  "description": "Muhasebe Paketi ve Mevzuat Radarı'nın her sürümünde eklenen özellikler, iyileştirmeler ve düzeltmeler; sade dille, sürüm sürüm. RSS ile takip edilebilir.",
  "inLanguage": "tr",
- "dateModified": "2026-12-25",
+ "dateModified": "2026-12-26",
  "publisher": {
   "@id": "https://muhasebepaketi.com.tr/#kurulus"
  }
@@ -93,7 +93,7 @@
     <div class="wrap sy-hero__ic">
       <p class="sy-kicker">Yenilikler</p>
       <h1 class="sy-h1">Her sürümde<br><em>ne değişti?</em></h1>
-      <p class="sy-lead">Muhasebe Paketi ve Mevzuat Radarı kendini günceller; yeni sürüm açılışta sizi bekler. Burada her sürümün getirdiklerini sade dille okuyabilirsiniz. Son sürüm: <span data-yenilik-tarih>25 Aralık 2026</span>.</p>
+      <p class="sy-lead">Muhasebe Paketi ve Mevzuat Radarı kendini günceller; yeni sürüm açılışta sizi bekler. Burada her sürümün getirdiklerini sade dille okuyabilirsiniz. Son sürüm: <span data-yenilik-tarih>26 Aralık 2026</span>.</p>
       <div class="hero__actions">
         <a class="button" href="indir/" data-press>Son sürümü indir</a>
         <a class="link sy-link-acik" href="yenilikler.xml" type="application/rss+xml">RSS ile takip edin →</a>
@@ -123,6 +123,67 @@
       <button type="button" data-yn-filtre="Mevzuat Radarı" aria-pressed="false">Mevzuat Radarı</button>
     </div>
     <!-- YENILIK:BAS -->
+    <article class="yn-surum" id="paket-3-2-36" data-urun="Muhasebe Paketi" data-surum="3.2.36" data-tarih="2026-12-26" data-eklendi="3" data-iyilestirildi="0" data-duzeltildi="3">
+      <header class="yn-ust"><span class="yn-urun yn-urun--paket">Muhasebe Paketi</span><h2 class="yn-baslik">Sürüm 3.2.36</h2><time class="yn-tarih" datetime="2026-12-26">26 Aralık 2026</time></header>
+      <h3 class="yn-bolum yn-bolum--eklendi">Yeni</h3>
+      <ul class="yn-liste">
+        <li><b>KDV Çapraz Kontrol'e animasyonlar:</b> kontrol sürerken pencereyi kaplayan sahne (belgeler destelerden yüzde halkasına uçar), sonunda sorunlu sayısı ya da konfetili yeşil tik; tıklayınca beklemeden geçer. Sonuç kartları yaylanarak gelir, sayılar sayar, Dashboard grafikleri büyür. Gerçek ilerleme çubuğu ve &quot;12 / 36 dosya okundu&quot; yazısı, kayan bildirimler.</li>
+        <li><b>Paket penceresine animasyonlar:</b> logolu açılış sahnesi, alttan uçarak yerine oturan kartlar, dolan lisans çubukları, kayan sekme çizgisi. &quot;Aç&quot; deyince kart pencereyi kaplar, sonra düğmede noktalar zıplar ve uygulamanın penceresi görününce &quot;✓ Açıldı&quot; yazar. Lisans etkinleşince konfeti yağar, son gündeki beyannamenin gün yazısı parlar.</li>
+        <li><b>&quot;Animasyonlar&quot; aç/kapat:</b> pakette Tema menüsünde, KDV'de Ayarlar &gt; Genel'de (ortak ayar). Seçilmediyse Windows'un &quot;Animasyon efektleri&quot; ayarı geçerlidir; uzak masaüstünde kapalıdır, yavaş bilgisayarda paketin hareketleri kendiliğinden kapanır.</li>
+      </ul>
+      <h3 class="yn-bolum yn-bolum--duzeltildi">Düzeltildi</h3>
+      <ul class="yn-liste">
+        <li><b>Logolu açılış kartı pencere görünene dek ekranda kalır; içerik kurulurken erken kapanıp masaüstünü boş bırakıyordu</b></li>
+        <li><b>Pencere ilk gösterilirken gelen ara boylar ana ekranı boşuna ikinci kez kurdurmaz; ilk çizim pencerenin gerçek boyuna göre yapılır</b></li>
+        <li><b>Aktarım Hazırla, Luca'da Detay Fiş Listesi olmayan (işletme defteri) firmalarda genel hata yerine nedenini açıkça yazar</b></li>
+      </ul>
+    </article>
+    <article class="yn-surum" id="paket-3-2-35" data-urun="Muhasebe Paketi" data-surum="3.2.35" data-tarih="2026-12-25" data-eklendi="0" data-iyilestirildi="0" data-duzeltildi="5">
+      <header class="yn-ust"><span class="yn-urun yn-urun--paket">Muhasebe Paketi</span><h2 class="yn-baslik">Sürüm 3.2.35</h2><time class="yn-tarih" datetime="2026-12-25">25 Aralık 2026</time></header>
+      <h3 class="yn-bolum yn-bolum--duzeltildi">Düzeltildi</h3>
+      <ul class="yn-liste">
+        <li><b>Aktarım Hazırla penceresi Mükellefler penceresinin üstünde ve önde açılır.</b> İki ekranlı ya da uzak masaüstüyle kullanılan bilgisayarda pencere öbür ekranda açılıyor, düğme çalışmıyor gibi görünüyordu.</li>
+        <li><b>Aktarım Hazırla ekranı yeniden tasarlandı:</b> dönem seçilir, tek düğmeye basılır, Luca girişi / geçmiş fişler / faturalar / hazırlık adım adım izlenir; sonuçta kaç fişin hazır, kaçının zaten kayıtlı olduğu ve ne yapılacağı yazar. Tarihler, firma ayarları, elle dosya seçme ve kontrol ayrıntıları katlanır bölümlerde.</li>
+        <li><b>Boş aktarım şablonu artık gerekmiyor:</b> seçilmezse Luca'nın standart Fiş Aktarım Şablonu kullanılır (önceden şablonsuz hazırlıkta parça dosyası yazılmıyordu).</li>
+        <li><b>Mükellef kaydında VKN yoksa firma VKN'si indirilen faturalardan bulunur; emin olunamazsa sorulur</b></li>
+        <li><b>Hesap eşleştirme ekranı:</b> sorular tedarikçiye göre toplanır (bir tedarikçinin bütün kalemleri tek kodla, istenirse kalem kalem), KDV oran başına bir kez sorulur, tek alanla bütün tedarikçilerin boş kalemlerine aynı kod yazılabilir. Liste kaydırılabilir (önceden uzun listeler ekrana sığmıyordu).</li>
+      </ul>
+    </article>
+    <article class="yn-surum" id="paket-3-2-34" data-urun="Muhasebe Paketi" data-surum="3.2.34" data-tarih="2026-12-25" data-eklendi="1" data-iyilestirildi="0" data-duzeltildi="2">
+      <header class="yn-ust"><span class="yn-urun yn-urun--paket">Muhasebe Paketi</span><h2 class="yn-baslik">Sürüm 3.2.34</h2><time class="yn-tarih" datetime="2026-12-25">25 Aralık 2026</time></header>
+      <h3 class="yn-bolum yn-bolum--eklendi">Yeni</h3>
+      <ul class="yn-liste">
+        <li><b>Aktarım Hazırla'da &quot;Luca'dan çek ve hazırla&quot;:</b> tek düğmeyle, tek Luca oturumunda dönemin e-Fatura, e-Arşiv, e-SMM ve e-Müstahsil belgeleri ile son beş ayın Detay Fiş Listesi indirilir, aktarım dosyaları kendiliğinden hazırlanır. Luca girişi mükellefe kayıtlı bilgilerle yapılır, doğrulama çıkarsa kullanıcıya bırakılır. Luca'ya hiçbir şey aktarılmaz.</li>
+      </ul>
+      <h3 class="yn-bolum yn-bolum--duzeltildi">Düzeltildi</h3>
+      <ul class="yn-liste">
+        <li><b>Luca e-belge çekimi menü ve başlık karelerini artık ezmiyor (sonraki ekranlar menüden açılamıyordu)</b></li>
+        <li><b>Luca uyarı kutularında Luca'ya istek gönderen Tamam düğmesine basılmaz</b></li>
+      </ul>
+    </article>
+    <article class="yn-surum" id="paket-3-2-33" data-urun="Muhasebe Paketi" data-surum="3.2.33" data-tarih="2026-12-25" data-eklendi="1" data-iyilestirildi="0" data-duzeltildi="2">
+      <header class="yn-ust"><span class="yn-urun yn-urun--paket">Muhasebe Paketi</span><h2 class="yn-baslik">Sürüm 3.2.33</h2><time class="yn-tarih" datetime="2026-12-25">25 Aralık 2026</time></header>
+      <h3 class="yn-bolum yn-bolum--eklendi">Yeni</h3>
+      <ul class="yn-liste">
+        <li><b>Mükellefler panelinde &quot;Aktarım Hazırla&quot;:</b> e-Fatura, e-Arşiv ve e-SMM XML/ZIP dosyalarından Luca fiş aktarım şablonuna uygun Excel parçaları hazırlar. Hesaplar mükellefin önceki Luca detay fiş listesinden öğrenilir; bilinmeyen hesap tahmin edilmez, kullanıcıya sorulur. Luca'da zaten kayıtlı belgeler (belge numarasıyla) ayıklanır. Uygulama Luca'ya kendiliğinden fiş aktarmaz; veriler bilgisayarda kalır.</li>
+      </ul>
+      <h3 class="yn-bolum yn-bolum--duzeltildi">Düzeltildi</h3>
+      <ul class="yn-liste">
+        <li><b>Aktarım:</b> satır tutarları belge toplamıyla uyuşmayan faturalarda satırlar belge toplamına göre düzeltilir, 4 ondalıklı tutarlar kuruşa yuvarlanır, kuruş farkı gider/gelir satırında kapatılır (cari her zaman XML ödenecek), elektrik tüketim vergisi ve damga vergisi maliyete eklenir, tüm tutarları 0 olan belge kontrole düşer.</li>
+        <li><b>Para toplamları ve karşılaştırmaları Decimal ile:</b> satıcı özeti, çok oranlı fatura eşleşmesi ve Luca özetindeki oran kalemleri float kullanıyordu; tam tolerans sınırındaki tutar (ör. 100,04 / 100,02) &quot;farklı&quot; çıkabiliyordu.</li>
+      </ul>
+    </article>
+    <article class="yn-surum" id="paket-3-2-32" data-urun="Muhasebe Paketi" data-surum="3.2.32" data-tarih="2026-12-25" data-eklendi="0" data-iyilestirildi="0" data-duzeltildi="5">
+      <header class="yn-ust"><span class="yn-urun yn-urun--paket">Muhasebe Paketi</span><h2 class="yn-baslik">Sürüm 3.2.32</h2><time class="yn-tarih" datetime="2026-12-25">25 Aralık 2026</time></header>
+      <h3 class="yn-bolum yn-bolum--duzeltildi">Düzeltildi</h3>
+      <ul class="yn-liste">
+        <li><b>Dashboard &quot;Aylık Trend&quot; artık dönem başına tek çubuk ve yalnız seçili mükellefin kontrollerini gösteriyor (eskiden her kontrol ayrı çubuktu, mükellefler karışıyor, ay etiketleri yanlış yazıyordu). Çubuk eşleşme yüzdesi, çizgi eksik KDV (kısa TL ekseni)</b></li>
+        <li><b>Risk skoru oranlarla hesaplanıyor:</b> sorunlu kayıt yüzdesi ile eksik KDV'nin toplam KDV'ye oranının büyüğü (eskiden yüzde ile adet toplanıyordu).</li>
+        <li><b>Durum pastası yerine sıralı &quot;Sorun Dağılımı&quot; çubuk grafiği; her sorun türü ayrı renk, adetleri yazılı.</b> Grafikler pencereyle büyüyor, Windows ölçeğine uyuyor.</li>
+        <li><b>Excel raporu &quot;Grafik&quot; sayfası:</b> grafik artık satıcı tablosunu örtmüyor, sıfır olan durumlar grafikte yer almıyor.</li>
+        <li><b>Kontrol geçmişi kaydı arka plandaki Luca kayıtlarıyla çakışıp yarım kalamıyor (veritabanı kilidi)</b></li>
+      </ul>
+    </article>
     <article class="yn-surum" id="paket-3-2-31" data-urun="Muhasebe Paketi" data-surum="3.2.31" data-tarih="2026-12-25" data-eklendi="10" data-iyilestirildi="0" data-duzeltildi="1">
       <header class="yn-ust"><span class="yn-urun yn-urun--paket">Muhasebe Paketi</span><h2 class="yn-baslik">Sürüm 3.2.31</h2><time class="yn-tarih" datetime="2026-12-25">25 Aralık 2026</time></header>
       <h3 class="yn-bolum yn-bolum--eklendi">Yeni</h3>
@@ -275,46 +336,6 @@
         <li><b>Veri olmayan dönemde yanıltıcı uyarı.</b> Luca ne muavin ne e-belge döndürünce &quot;Önce fatura ve/veya muavin dosyalarını seçin&quot; uyarısı çıkıyordu; artık &quot;bu dönem için veri yok&quot; yazılır. Kontrol başlamadığında açık kalan &quot;geçmişe yazma&quot; bayrağı da indirilir.</li>
         <li><b>Boş e-Arşiv listesinde 3 dakika bekleme.</b> Luca panosu hiç hareket etmiyor ve liste boşsa 60 sn sonra liste yeniden sorgulanır (mükellef başına ~2 dk kazanç).</li>
         <li><b>Çekim hata penceresinin başlığı &quot;GİB Çekim Hatası&quot; yerine &quot;Çekim Hatası&quot;</b></li>
-      </ul>
-    </article>
-    <article class="yn-surum" id="paket-3-2-17" data-urun="Muhasebe Paketi" data-surum="3.2.17" data-tarih="2026-12-12" data-eklendi="0" data-iyilestirildi="0" data-duzeltildi="3">
-      <header class="yn-ust"><span class="yn-urun yn-urun--paket">Muhasebe Paketi</span><h2 class="yn-baslik">Sürüm 3.2.17</h2><time class="yn-tarih" datetime="2026-12-12">12 Aralık 2026</time></header>
-      <h3 class="yn-bolum yn-bolum--duzeltildi">Düzeltildi</h3>
-      <ul class="yn-liste">
-        <li><b>&quot;GİB'e bağlanılıyor...&quot; takılması.</b> Luca tanımlı mükellefte &quot;Faturaları Çek ve Kontrol Et&quot; önce GİB sunucusuna bağlantı denetimi yapıyor ve ekranda &quot;GİB'e bağlanılıyor&quot; yazıyordu; GİB yavaş ya da kapalıyken Luca çekimi hiç başlamıyordu. Artık Luca'lı mükellefte GİB'e hiç dokunulmaz: denetim Luca sunucusuna yapılır, ekranda &quot;Luca'ya bağlanılıyor...&quot; yazar ve GİB'in &quot;son 2 ay&quot; uyarısı sorulmaz.</li>
-        <li><b>Kontrol geçmişi kaydedilmiyordu.</b> Bilgisayardaki kontrol geçmişi dosyası bozulduğunda (liste yerine tek bir metin) her kontrol sonunda &quot;'str' object has no attribute 'get'&quot; hatası çıkıyor; kontrol geçmişi (Dashboard) kaydı ve geçmişle karşılaştırma hiç yapılmıyordu. Bozuk içerik artık yok sayılır.</li>
-        <li><b>Muavinsiz çekim kontrol geçmişine yazılmaz.</b> Luca boş muavin döndürdüğünde faturalar yalnız listelenir; &quot;hepsi muavinde yok&quot; sonucu Dashboard'a kontrol olarak düşmez. Uyarı metni de &quot;kutuyu işaretleyin&quot; yerine nedeni söyler.</li>
-      </ul>
-    </article>
-    <article class="yn-surum" id="paket-3-2-16" data-urun="Muhasebe Paketi" data-surum="3.2.16" data-tarih="2026-12-12" data-eklendi="1" data-iyilestirildi="0" data-duzeltildi="0">
-      <header class="yn-ust"><span class="yn-urun yn-urun--paket">Muhasebe Paketi</span><h2 class="yn-baslik">Sürüm 3.2.16</h2><time class="yn-tarih" datetime="2026-12-12">12 Aralık 2026</time></header>
-      <h3 class="yn-bolum yn-bolum--eklendi">Yeni</h3>
-      <ul class="yn-liste">
-        <li><b>Görüş bildir.</b> Yardım sekmesindeki Destek kutusuna &quot;Görüş bildir&quot; düğmesi eklendi. Kısa anket varsayılan tarayıcıda açılır; internet yoksa ya da tarayıcı açılamazsa anket adresi uyarıda gösterilir.</li>
-      </ul>
-    </article>
-    <article class="yn-surum" id="paket-3-2-15" data-urun="Muhasebe Paketi" data-surum="3.2.15" data-tarih="2026-12-12" data-eklendi="0" data-iyilestirildi="0" data-duzeltildi="4">
-      <header class="yn-ust"><span class="yn-urun yn-urun--paket">Muhasebe Paketi</span><h2 class="yn-baslik">Sürüm 3.2.15</h2><time class="yn-tarih" datetime="2026-12-12">12 Aralık 2026</time></header>
-      <h3 class="yn-bolum yn-bolum--duzeltildi">Düzeltildi</h3>
-      <ul class="yn-liste">
-        <li><b>Muavin yokken sahte &quot;N fark&quot;.</b> &quot;Muavini çek&quot; kapalıyken ya da muavin gelmediğinde bütün faturalar &quot;deftere işlenmemiş&quot; sayılıp mükellef listesine fark yazılıyordu. Artık kapalıyken o dönemin kayıtlı muavini kullanılır; yoksa &quot;karşılaştırma yapılamaz&quot; uyarısı verilir ve fark yazılmaz.</li>
-        <li><b>Luca boş muavin döndürünce.</b> Fişler girilmemiş bir dönemde uygulama boşuna iki kez deniyor ve &quot;aralık hatalı&quot; diyordu. Artık tek denemede &quot;Luca bu dönem için kayıt döndürmedi&quot; bildirilir; faturalar yine çekilir.</li>
-        <li><b>Mükellef listesinde kesilen adlar.</b> Boş VKN sütunu daraltıldı, liste genişliği ekran ölçeğine (%125/%150) göre hesaplanır, arama kutusu genişletildi.</li>
-        <li><b>Kontrol geçmişi.</b> Kayda alınmama ya da kayıt hatasının nedeni artık günlükte yazılır.</li>
-      </ul>
-    </article>
-    <article class="yn-surum" id="paket-3-2-14" data-urun="Muhasebe Paketi" data-surum="3.2.14" data-tarih="2026-12-11" data-eklendi="0" data-iyilestirildi="0" data-duzeltildi="1">
-      <header class="yn-ust"><span class="yn-urun yn-urun--paket">Muhasebe Paketi</span><h2 class="yn-baslik">Sürüm 3.2.14</h2><time class="yn-tarih" datetime="2026-12-11">11 Aralık 2026</time></header>
-      <h3 class="yn-bolum yn-bolum--duzeltildi">Düzeltildi</h3>
-      <ul class="yn-liste">
-        <li><b>Luca'dan muavin çekme.</b> Luca 30 Kasım güncellemesinden beri muavin &quot;Rapor&quot; düğmesi sol menü çerçevesindeki bir yardımcı işleve bağlı çalışıyor; muavin ekranı yüklenirken menü çerçevesi de değiştirildiği için Rapor'a basınca Luca sayfasında cache is not a function hatası çıkıyor ve dosya inmiyordu. Muavin ekranı artık yalnız içerik çerçevesine yükleniyor.</li>
-      </ul>
-    </article>
-    <article class="yn-surum" id="paket-3-2-13" data-urun="Muhasebe Paketi" data-surum="3.2.13" data-tarih="2026-12-11" data-eklendi="0" data-iyilestirildi="0" data-duzeltildi="1">
-      <header class="yn-ust"><span class="yn-urun yn-urun--paket">Muhasebe Paketi</span><h2 class="yn-baslik">Sürüm 3.2.13</h2><time class="yn-tarih" datetime="2026-12-11">11 Aralık 2026</time></header>
-      <h3 class="yn-bolum yn-bolum--duzeltildi">Düzeltildi</h3>
-      <ul class="yn-liste">
-        <li><b>&quot;Faturaları Çek ve Kontrol Et&quot; hiç başlamıyordu.</b> Onay verince &quot;İşlem beklenmedik bir hatayla durdu&quot; hatası çıkıyordu: düğme yeni tasarımda ttk düğmesine çevrilmiş ama eski renk ayarı kalmıştı. Renk ayarı kaldırıldı; düğme işlem sırasında zaten soluklaşır.</li>
       </ul>
     </article>
     <article class="yn-surum" id="radar-0-22-3" data-urun="Mevzuat Radarı" data-surum="0.22.3" data-tarih="2026-12-08" data-eklendi="3" data-iyilestirildi="0" data-duzeltildi="1">

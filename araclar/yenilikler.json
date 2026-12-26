@@ -2,6 +2,179 @@
  "surumler": [
   {
    "urun": "Muhasebe Paketi",
+   "surum": "3.2.36",
+   "tarih": "2026-12-26",
+   "konu": "",
+   "bolumler": [
+    {
+     "tur": "eklendi",
+     "maddeler": [
+      {
+       "baslik": "KDV Çapraz Kontrol'e animasyonlar",
+       "metin": "kontrol sürerken pencereyi kaplayan sahne (belgeler destelerden yüzde halkasına uçar), sonunda sorunlu sayısı ya da konfetili yeşil tik; tıklayınca beklemeden geçer. Sonuç kartları yaylanarak gelir, sayılar sayar, Dashboard grafikleri büyür. Gerçek ilerleme çubuğu ve \"12 / 36 dosya okundu\" yazısı, kayan bildirimler."
+      },
+      {
+       "baslik": "Paket penceresine animasyonlar",
+       "metin": "logolu açılış sahnesi, alttan uçarak yerine oturan kartlar, dolan lisans çubukları, kayan sekme çizgisi. \"Aç\" deyince kart pencereyi kaplar, sonra düğmede noktalar zıplar ve uygulamanın penceresi görününce \"✓ Açıldı\" yazar. Lisans etkinleşince konfeti yağar, son gündeki beyannamenin gün yazısı parlar."
+      },
+      {
+       "baslik": "\"Animasyonlar\" aç/kapat",
+       "metin": "pakette Tema menüsünde, KDV'de Ayarlar > Genel'de (ortak ayar). Seçilmediyse Windows'un \"Animasyon efektleri\" ayarı geçerlidir; uzak masaüstünde kapalıdır, yavaş bilgisayarda paketin hareketleri kendiliğinden kapanır."
+      }
+     ]
+    },
+    {
+     "tur": "duzeltildi",
+     "maddeler": [
+      {
+       "baslik": "Logolu açılış kartı pencere görünene dek ekranda kalır; içerik kurulurken erken kapanıp masaüstünü boş bırakıyordu",
+       "metin": ""
+      },
+      {
+       "baslik": "Pencere ilk gösterilirken gelen ara boylar ana ekranı boşuna ikinci kez kurdurmaz; ilk çizim pencerenin gerçek boyuna göre yapılır",
+       "metin": ""
+      },
+      {
+       "baslik": "Aktarım Hazırla, Luca'da Detay Fiş Listesi olmayan (işletme defteri) firmalarda genel hata yerine nedenini açıkça yazar",
+       "metin": ""
+      }
+     ]
+    }
+   ],
+   "kimlik": "paket-3-2-36"
+  },
+  {
+   "urun": "Muhasebe Paketi",
+   "surum": "3.2.35",
+   "tarih": "2026-12-25",
+   "konu": "",
+   "bolumler": [
+    {
+     "tur": "duzeltildi",
+     "maddeler": [
+      {
+       "baslik": "Aktarım Hazırla penceresi Mükellefler penceresinin üstünde ve önde açılır",
+       "metin": "İki ekranlı ya da uzak masaüstüyle kullanılan bilgisayarda pencere öbür ekranda açılıyor, düğme çalışmıyor gibi görünüyordu."
+      },
+      {
+       "baslik": "Aktarım Hazırla ekranı yeniden tasarlandı",
+       "metin": "dönem seçilir, tek düğmeye basılır, Luca girişi / geçmiş fişler / faturalar / hazırlık adım adım izlenir; sonuçta kaç fişin hazır, kaçının zaten kayıtlı olduğu ve ne yapılacağı yazar. Tarihler, firma ayarları, elle dosya seçme ve kontrol ayrıntıları katlanır bölümlerde."
+      },
+      {
+       "baslik": "Boş aktarım şablonu artık gerekmiyor",
+       "metin": "seçilmezse Luca'nın standart Fiş Aktarım Şablonu kullanılır (önceden şablonsuz hazırlıkta parça dosyası yazılmıyordu)."
+      },
+      {
+       "baslik": "Mükellef kaydında VKN yoksa firma VKN'si indirilen faturalardan bulunur; emin olunamazsa sorulur",
+       "metin": ""
+      },
+      {
+       "baslik": "Hesap eşleştirme ekranı",
+       "metin": "sorular tedarikçiye göre toplanır (bir tedarikçinin bütün kalemleri tek kodla, istenirse kalem kalem), KDV oran başına bir kez sorulur, tek alanla bütün tedarikçilerin boş kalemlerine aynı kod yazılabilir. Liste kaydırılabilir (önceden uzun listeler ekrana sığmıyordu)."
+      }
+     ]
+    }
+   ],
+   "kimlik": "paket-3-2-35"
+  },
+  {
+   "urun": "Muhasebe Paketi",
+   "surum": "3.2.34",
+   "tarih": "2026-12-25",
+   "konu": "",
+   "bolumler": [
+    {
+     "tur": "eklendi",
+     "maddeler": [
+      {
+       "baslik": "Aktarım Hazırla'da \"Luca'dan çek ve hazırla\"",
+       "metin": "tek düğmeyle, tek Luca oturumunda dönemin e-Fatura, e-Arşiv, e-SMM ve e-Müstahsil belgeleri ile son beş ayın Detay Fiş Listesi indirilir, aktarım dosyaları kendiliğinden hazırlanır. Luca girişi mükellefe kayıtlı bilgilerle yapılır, doğrulama çıkarsa kullanıcıya bırakılır. Luca'ya hiçbir şey aktarılmaz."
+      }
+     ]
+    },
+    {
+     "tur": "duzeltildi",
+     "maddeler": [
+      {
+       "baslik": "Luca e-belge çekimi menü ve başlık karelerini artık ezmiyor (sonraki ekranlar menüden açılamıyordu)",
+       "metin": ""
+      },
+      {
+       "baslik": "Luca uyarı kutularında Luca'ya istek gönderen Tamam düğmesine basılmaz",
+       "metin": ""
+      }
+     ]
+    }
+   ],
+   "kimlik": "paket-3-2-34"
+  },
+  {
+   "urun": "Muhasebe Paketi",
+   "surum": "3.2.33",
+   "tarih": "2026-12-25",
+   "konu": "",
+   "bolumler": [
+    {
+     "tur": "eklendi",
+     "maddeler": [
+      {
+       "baslik": "Mükellefler panelinde \"Aktarım Hazırla\"",
+       "metin": "e-Fatura, e-Arşiv ve e-SMM XML/ZIP dosyalarından Luca fiş aktarım şablonuna uygun Excel parçaları hazırlar. Hesaplar mükellefin önceki Luca detay fiş listesinden öğrenilir; bilinmeyen hesap tahmin edilmez, kullanıcıya sorulur. Luca'da zaten kayıtlı belgeler (belge numarasıyla) ayıklanır. Uygulama Luca'ya kendiliğinden fiş aktarmaz; veriler bilgisayarda kalır."
+      }
+     ]
+    },
+    {
+     "tur": "duzeltildi",
+     "maddeler": [
+      {
+       "baslik": "Aktarım",
+       "metin": "satır tutarları belge toplamıyla uyuşmayan faturalarda satırlar belge toplamına göre düzeltilir, 4 ondalıklı tutarlar kuruşa yuvarlanır, kuruş farkı gider/gelir satırında kapatılır (cari her zaman XML ödenecek), elektrik tüketim vergisi ve damga vergisi maliyete eklenir, tüm tutarları 0 olan belge kontrole düşer."
+      },
+      {
+       "baslik": "Para toplamları ve karşılaştırmaları Decimal ile",
+       "metin": "satıcı özeti, çok oranlı fatura eşleşmesi ve Luca özetindeki oran kalemleri float kullanıyordu; tam tolerans sınırındaki tutar (ör. 100,04 / 100,02) \"farklı\" çıkabiliyordu."
+      }
+     ]
+    }
+   ],
+   "kimlik": "paket-3-2-33"
+  },
+  {
+   "urun": "Muhasebe Paketi",
+   "surum": "3.2.32",
+   "tarih": "2026-12-25",
+   "konu": "",
+   "bolumler": [
+    {
+     "tur": "duzeltildi",
+     "maddeler": [
+      {
+       "baslik": "Dashboard \"Aylık Trend\" artık dönem başına tek çubuk ve yalnız seçili mükellefin kontrollerini gösteriyor (eskiden her kontrol ayrı çubuktu, mükellefler karışıyor, ay etiketleri yanlış yazıyordu). Çubuk eşleşme yüzdesi, çizgi eksik KDV (kısa TL ekseni)",
+       "metin": ""
+      },
+      {
+       "baslik": "Risk skoru oranlarla hesaplanıyor",
+       "metin": "sorunlu kayıt yüzdesi ile eksik KDV'nin toplam KDV'ye oranının büyüğü (eskiden yüzde ile adet toplanıyordu)."
+      },
+      {
+       "baslik": "Durum pastası yerine sıralı \"Sorun Dağılımı\" çubuk grafiği; her sorun türü ayrı renk, adetleri yazılı",
+       "metin": "Grafikler pencereyle büyüyor, Windows ölçeğine uyuyor."
+      },
+      {
+       "baslik": "Excel raporu \"Grafik\" sayfası",
+       "metin": "grafik artık satıcı tablosunu örtmüyor, sıfır olan durumlar grafikte yer almıyor."
+      },
+      {
+       "baslik": "Kontrol geçmişi kaydı arka plandaki Luca kayıtlarıyla çakışıp yarım kalamıyor (veritabanı kilidi)",
+       "metin": ""
+      }
+     ]
+    }
+   ],
+   "kimlik": "paket-3-2-32"
+  },
+  {
+   "urun": "Muhasebe Paketi",
    "surum": "3.2.31",
    "tarih": "2026-12-25",
    "konu": "",
@@ -470,116 +643,6 @@
     }
    ],
    "kimlik": "paket-3-2-18"
-  },
-  {
-   "urun": "Muhasebe Paketi",
-   "surum": "3.2.17",
-   "tarih": "2026-12-12",
-   "konu": "",
-   "bolumler": [
-    {
-     "tur": "duzeltildi",
-     "maddeler": [
-      {
-       "baslik": "\"GİB'e bağlanılıyor...\" takılması",
-       "metin": "Luca tanımlı mükellefte \"Faturaları Çek ve Kontrol Et\" önce GİB sunucusuna bağlantı denetimi yapıyor ve ekranda \"GİB'e bağlanılıyor\" yazıyordu; GİB yavaş ya da kapalıyken Luca çekimi hiç başlamıyordu. Artık Luca'lı mükellefte GİB'e hiç dokunulmaz: denetim Luca sunucusuna yapılır, ekranda \"Luca'ya bağlanılıyor...\" yazar ve GİB'in \"son 2 ay\" uyarısı sorulmaz."
-      },
-      {
-       "baslik": "Kontrol geçmişi kaydedilmiyordu",
-       "metin": "Bilgisayardaki kontrol geçmişi dosyası bozulduğunda (liste yerine tek bir metin) her kontrol sonunda \"'str' object has no attribute 'get'\" hatası çıkıyor; kontrol geçmişi (Dashboard) kaydı ve geçmişle karşılaştırma hiç yapılmıyordu. Bozuk içerik artık yok sayılır."
-      },
-      {
-       "baslik": "Muavinsiz çekim kontrol geçmişine yazılmaz",
-       "metin": "Luca boş muavin döndürdüğünde faturalar yalnız listelenir; \"hepsi muavinde yok\" sonucu Dashboard'a kontrol olarak düşmez. Uyarı metni de \"kutuyu işaretleyin\" yerine nedeni söyler."
-      }
-     ]
-    }
-   ],
-   "kimlik": "paket-3-2-17"
-  },
-  {
-   "urun": "Muhasebe Paketi",
-   "surum": "3.2.16",
-   "tarih": "2026-12-12",
-   "konu": "",
-   "bolumler": [
-    {
-     "tur": "eklendi",
-     "maddeler": [
-      {
-       "baslik": "Görüş bildir",
-       "metin": "Yardım sekmesindeki Destek kutusuna \"Görüş bildir\" düğmesi eklendi. Kısa anket varsayılan tarayıcıda açılır; internet yoksa ya da tarayıcı açılamazsa anket adresi uyarıda gösterilir."
-      }
-     ]
-    }
-   ],
-   "kimlik": "paket-3-2-16"
-  },
-  {
-   "urun": "Muhasebe Paketi",
-   "surum": "3.2.15",
-   "tarih": "2026-12-12",
-   "konu": "",
-   "bolumler": [
-    {
-     "tur": "duzeltildi",
-     "maddeler": [
-      {
-       "baslik": "Muavin yokken sahte \"N fark\"",
-       "metin": "\"Muavini çek\" kapalıyken ya da muavin gelmediğinde bütün faturalar \"deftere işlenmemiş\" sayılıp mükellef listesine fark yazılıyordu. Artık kapalıyken o dönemin kayıtlı muavini kullanılır; yoksa \"karşılaştırma yapılamaz\" uyarısı verilir ve fark yazılmaz."
-      },
-      {
-       "baslik": "Luca boş muavin döndürünce",
-       "metin": "Fişler girilmemiş bir dönemde uygulama boşuna iki kez deniyor ve \"aralık hatalı\" diyordu. Artık tek denemede \"Luca bu dönem için kayıt döndürmedi\" bildirilir; faturalar yine çekilir."
-      },
-      {
-       "baslik": "Mükellef listesinde kesilen adlar",
-       "metin": "Boş VKN sütunu daraltıldı, liste genişliği ekran ölçeğine (%125/%150) göre hesaplanır, arama kutusu genişletildi."
-      },
-      {
-       "baslik": "Kontrol geçmişi",
-       "metin": "Kayda alınmama ya da kayıt hatasının nedeni artık günlükte yazılır."
-      }
-     ]
-    }
-   ],
-   "kimlik": "paket-3-2-15"
-  },
-  {
-   "urun": "Muhasebe Paketi",
-   "surum": "3.2.14",
-   "tarih": "2026-12-11",
-   "konu": "",
-   "bolumler": [
-    {
-     "tur": "duzeltildi",
-     "maddeler": [
-      {
-       "baslik": "Luca'dan muavin çekme",
-       "metin": "Luca 30 Kasım güncellemesinden beri muavin \"Rapor\" düğmesi sol menü çerçevesindeki bir yardımcı işleve bağlı çalışıyor; muavin ekranı yüklenirken menü çerçevesi de değiştirildiği için Rapor'a basınca Luca sayfasında cache is not a function hatası çıkıyor ve dosya inmiyordu. Muavin ekranı artık yalnız içerik çerçevesine yükleniyor."
-      }
-     ]
-    }
-   ],
-   "kimlik": "paket-3-2-14"
-  },
-  {
-   "urun": "Muhasebe Paketi",
-   "surum": "3.2.13",
-   "tarih": "2026-12-11",
-   "konu": "",
-   "bolumler": [
-    {
-     "tur": "duzeltildi",
-     "maddeler": [
-      {
-       "baslik": "\"Faturaları Çek ve Kontrol Et\" hiç başlamıyordu",
-       "metin": "Onay verince \"İşlem beklenmedik bir hatayla durdu\" hatası çıkıyordu: düğme yeni tasarımda ttk düğmesine çevrilmiş ama eski renk ayarı kalmıştı. Renk ayarı kaldırıldı; düğme işlem sırasında zaten soluklaşır."
-      }
-     ]
-    }
-   ],
-   "kimlik": "paket-3-2-13"
   },
   {
    "urun": "Mevzuat Radarı",

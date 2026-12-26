@@ -6,8 +6,48 @@
 <atom:link href="https://muhasebepaketi.com.tr/yenilikler.xml" rel="self" type="application/rss+xml"/>
 <description>Muhasebe Paketi ve Mevzuat Radarı'nın her sürümünde eklenen özellikler.</description>
 <language>tr</language>
-<lastBuildDate>Fri, 25 Dec 2026 06:00:00 +0300</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 06:00:00 +0300</lastBuildDate>
 <ttl>720</ttl>
+<item>
+<title>Muhasebe Paketi 3.2.36: KDV Çapraz Kontrol'e animasyonlar</title>
+<link>https://muhasebepaketi.com.tr/yenilikler.html#paket-3-2-36</link>
+<guid isPermaLink="false">yenilik:paket-3-2-36:eklendi:0</guid>
+<pubDate>Sat, 26 Dec 2026 12:00:00 +0300</pubDate>
+<category>Muhasebe Paketi</category>
+<description>kontrol sürerken pencereyi kaplayan sahne (belgeler destelerden yüzde halkasına uçar), sonunda sorunlu sayısı ya da konfetili yeşil tik; tıklayınca beklemeden geçer. Sonuç kartları yaylanarak gelir, sayılar sayar, Dashboard grafikleri büyür. Gerçek ilerleme çubuğu ve &quot;12 / 36 dosya okundu&quot; yazısı, kayan bildirimler.</description>
+</item>
+<item>
+<title>Muhasebe Paketi 3.2.36: Paket penceresine animasyonlar</title>
+<link>https://muhasebepaketi.com.tr/yenilikler.html#paket-3-2-36</link>
+<guid isPermaLink="false">yenilik:paket-3-2-36:eklendi:1</guid>
+<pubDate>Sat, 26 Dec 2026 12:00:00 +0300</pubDate>
+<category>Muhasebe Paketi</category>
+<description>logolu açılış sahnesi, alttan uçarak yerine oturan kartlar, dolan lisans çubukları, kayan sekme çizgisi. &quot;Aç&quot; deyince kart pencereyi kaplar, sonra düğmede noktalar zıplar ve uygulamanın penceresi görününce &quot;✓ Açıldı&quot; yazar. Lisans etkinleşince konfeti yağar, son gündeki beyannamenin gün yazısı parlar.</description>
+</item>
+<item>
+<title>Muhasebe Paketi 3.2.36: &quot;Animasyonlar&quot; aç/kapat</title>
+<link>https://muhasebepaketi.com.tr/yenilikler.html#paket-3-2-36</link>
+<guid isPermaLink="false">yenilik:paket-3-2-36:eklendi:2</guid>
+<pubDate>Sat, 26 Dec 2026 12:00:00 +0300</pubDate>
+<category>Muhasebe Paketi</category>
+<description>pakette Tema menüsünde, KDV'de Ayarlar &gt; Genel'de (ortak ayar). Seçilmediyse Windows'un &quot;Animasyon efektleri&quot; ayarı geçerlidir; uzak masaüstünde kapalıdır, yavaş bilgisayarda paketin hareketleri kendiliğinden kapanır.</description>
+</item>
+<item>
+<title>Muhasebe Paketi 3.2.34: Aktarım Hazırla'da &quot;Luca'dan çek ve hazırla&quot;</title>
+<link>https://muhasebepaketi.com.tr/yenilikler.html#paket-3-2-34</link>
+<guid isPermaLink="false">yenilik:paket-3-2-34:eklendi:0</guid>
+<pubDate>Fri, 25 Dec 2026 12:00:00 +0300</pubDate>
+<category>Muhasebe Paketi</category>
+<description>tek düğmeyle, tek Luca oturumunda dönemin e-Fatura, e-Arşiv, e-SMM ve e-Müstahsil belgeleri ile son beş ayın Detay Fiş Listesi indirilir, aktarım dosyaları kendiliğinden hazırlanır. Luca girişi mükellefe kayıtlı bilgilerle yapılır, doğrulama çıkarsa kullanıcıya bırakılır. Luca'ya hiçbir şey aktarılmaz.</description>
+</item>
+<item>
+<title>Muhasebe Paketi 3.2.33: Mükellefler panelinde &quot;Aktarım Hazırla&quot;</title>
+<link>https://muhasebepaketi.com.tr/yenilikler.html#paket-3-2-33</link>
+<guid isPermaLink="false">yenilik:paket-3-2-33:eklendi:0</guid>
+<pubDate>Fri, 25 Dec 2026 12:00:00 +0300</pubDate>
+<category>Muhasebe Paketi</category>
+<description>e-Fatura, e-Arşiv ve e-SMM XML/ZIP dosyalarından Luca fiş aktarım şablonuna uygun Excel parçaları hazırlar. Hesaplar mükellefin önceki Luca detay fiş listesinden öğrenilir; bilinmeyen hesap tahmin edilmez, kullanıcıya sorulur. Luca'da zaten kayıtlı belgeler (belge numarasıyla) ayıklanır. Uygulama Luca'ya kendiliğinden fiş aktarmaz; veriler bilgisayarda kalır.</description>
+</item>
 <item>
 <title>Muhasebe Paketi 3.2.31: İş sürerken kapatma uyarısı</title>
 <link>https://muhasebepaketi.com.tr/yenilikler.html#paket-3-2-31</link>
@@ -198,44 +238,6 @@
 <guid isPermaLink="false">yenilik:paket-3-2-30:eklendi:14</guid>
 <pubDate>Wed, 23 Dec 2026 12:00:00 +0300</pubDate>
 <category>Muhasebe Paketi</category>
-</item>
-<item>
-<title>Muhasebe Paketi 3.2.30: Yardım</title>
-<link>https://muhasebepaketi.com.tr/yenilikler.html#paket-3-2-30</link>
-<guid isPermaLink="false">yenilik:paket-3-2-30:eklendi:15</guid>
-<pubDate>Wed, 23 Dec 2026 12:00:00 +0300</pubDate>
-<category>Muhasebe Paketi</category>
-<description>tek tıkla sorun raporu (Sorun bildir).</description>
-</item>
-<item>
-<title>Muhasebe Paketi 3.2.30: Mükellef araması 1000 kayıtta 5 sn'den 0,2 sn'ye indi</title>
-<link>https://muhasebepaketi.com.tr/yenilikler.html#paket-3-2-30</link>
-<guid isPermaLink="false">yenilik:paket-3-2-30:iyilestirildi:0</guid>
-<pubDate>Wed, 23 Dec 2026 12:00:00 +0300</pubDate>
-<category>Muhasebe Paketi</category>
-</item>
-<item>
-<title>Muhasebe Paketi 3.2.30: Açılışta cihaz kimliği için disk serisi arka planda önceden okunur</title>
-<link>https://muhasebepaketi.com.tr/yenilikler.html#paket-3-2-30</link>
-<guid isPermaLink="false">yenilik:paket-3-2-30:iyilestirildi:1</guid>
-<pubDate>Wed, 23 Dec 2026 12:00:00 +0300</pubDate>
-<category>Muhasebe Paketi</category>
-</item>
-<item>
-<title>Muhasebe Paketi 3.2.29: İlk açılışta beş adımlık kısa tur (ana ekran, ürün anahtarı, modüller, örnek mükellef, yardım)</title>
-<link>https://muhasebepaketi.com.tr/yenilikler.html#paket-3-2-29</link>
-<guid isPermaLink="false">yenilik:paket-3-2-29:eklendi:0</guid>
-<pubDate>Tue, 22 Dec 2026 12:00:00 +0300</pubDate>
-<category>Muhasebe Paketi</category>
-<description>Yalnız ilk kurulumda, tanışma ekranından sonra kendiliğinden açılır; her adımda atlanabilir. Yardım &gt; Başlangıç'taki &quot;Turu göster&quot; ile yeniden açılır.</description>
-</item>
-<item>
-<title>Muhasebe Paketi 3.2.29: Örnek mükellef</title>
-<link>https://muhasebepaketi.com.tr/yenilikler.html#paket-3-2-29</link>
-<guid isPermaLink="false">yenilik:paket-3-2-29:eklendi:1</guid>
-<pubDate>Tue, 22 Dec 2026 12:00:00 +0300</pubDate>
-<category>Muhasebe Paketi</category>
-<description>turda ya da Yardım'dan tek tıkla eklenir, &quot;Örnek mükellefi sil&quot; ile kalkar. Kayıt işaretlidir; silme yalnız onu kaldırır, gerçek mükelleflere ve bozuk bir mükellef dosyasına dokunulmaz.</description>
 </item>
 </channel>
 </rss>
