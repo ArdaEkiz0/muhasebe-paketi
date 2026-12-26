@@ -315,6 +315,25 @@ test('tarayıcı', { skip: !pw && 'playwright yok' }, async (t) => {
       }
       await b.close();
     });
+    await t.test('telefon: bölümler arasında cisim alanları, fiyat/SSS/rehber çizimleri görünür, geri gelince sahne yeniden oynar', async () => {
+      const b = await baglam({ viewport: { width: 360, height: 664 }, hasTouch: true, isMobile: true });
+      const p = await b.newPage();
+      await p.goto(kok + 'index.html');
+      await p.waitForSelector('.cisim-serit', { state: 'attached' });
+      assert.ok(await p.locator('.cisim-serit').count() >= 3);
+      for (const s of ['.cuzdan', '.soru', '.kitap']) assert.ok(await p.locator(s).isVisible(), s);
+      assert.ok(await p.evaluate(() => document.documentElement.scrollWidth) <= 360, 'yatay taşma');
+      const git = (s) => p.locator(s).first().evaluate((e) => e.scrollIntoView({ block: 'center', behavior: 'instant' }));
+      await git('.cisim-serit');
+      await p.waitForSelector('.cisim-serit > .cisimler', { state: 'attached' });
+      await git('.cuzdan');
+      await p.waitForSelector('.cuzdan.oyna');
+      await git('.kitap');
+      await p.waitForSelector('.cuzdan.hazir:not(.oyna)', { state: 'attached' });
+      await git('.cuzdan');
+      await p.waitForSelector('.cuzdan.oyna');
+      await b.close();
+    });
     await t.test('ses: izin varsa açılışta, yoksa ilk tıklamada başlar; kapatma düğmesi yok; hareket azaltılmışsa ses de yok', async () => {
       const kanca = () => { const A = window.AudioContext; window.AudioContext = class extends A { constructor() { super(); window.sesCtx = this; } }; };
       const b = await baglam({ viewport: { width: 1280, height: 800 } });

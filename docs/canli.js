@@ -24,13 +24,18 @@
 
   /* ---------- 1 · bir kez oynayan sahneler ---------- */
   var sahneler = dizi('[data-oyna]');
+  var dar = window.innerWidth < 768;
   var io = new IntersectionObserver(function (g) {
     g.forEach(function (e) {
-      if (!e.isIntersecting) return;
-      io.unobserve(e.target);
-      e.target.classList.add('oyna');
+      var el = e.target;
+      if (e.intersectionRatio >= 0.35) { el.classList.add('oyna'); if (!dar) io.unobserve(el); return; }
+      /* telefonda ekrandan çıkan sahne başa sarılır, geri gelince yeniden oynar */
+      if (e.isIntersecting || !el.classList.contains('oyna')) return;
+      el.classList.remove('hazir', 'oyna');
+      void el.offsetWidth;
+      el.classList.add('hazir');
     });
-  }, { threshold: 0.35 });
+  }, { threshold: [0, 0.35] });
   sahneler.forEach(function (el) {
     el.classList.add('hazir');
     io.observe(el);
@@ -67,7 +72,8 @@
     var n = 0;
     g.forEach(function (e) {
       if (!e.isIntersecting) return;
-      gio.unobserve(e.target);
+      if (!dar) gio.unobserve(e.target);
+      else if (e.boundingClientRect.top < window.innerHeight * 0.5) return; /* yukarı kaydırırken oynamasın */
       if (!e.target.animate || e.target.offsetHeight === 0) return;
       var yon = n % 2 ? 1 : -1, buyuk = e.target.offsetHeight > 90;
       e.target.animate([

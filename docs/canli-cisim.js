@@ -74,7 +74,7 @@
     } }; }
   };
   var V = en ? 'VAT' : 'KDV';
-  /* sayfa konusu → düşecekler ("ad:yazı"); telefonda ilk 9'u */
+  /* sayfa konusu → düşecekler ("ad:yazı"); telefonda ilk 11'i */
   var TAKIM = {
     ana: 'ikon:kdv ikon:luca ikon:ekesinti ikon:kasa ikon:radar ikon:fh para fis:' + V + ' damga para fis:' + V + ' kalem para fis:' + V,
     kdv: 'fis:' + V + ' fis:' + V + ' para damga fis:' + V + ' tus:% fis:' + V + ' kalem para fis:' + V + ' para fis:' + V + ' tus:%',
@@ -101,7 +101,7 @@
   var ses = function (ad, i, guc) { document.dispatchEvent(new CustomEvent('sahne-ses', { detail: { ad: ad, i: i || 0, guc: guc } })); };
 
   /* bir bölüme cisim yığını kurar: her sayfada ilk bölüm, ana sayfada ayrıca kapanış */
-  function kur(alan, takim) {
+  function kur(alan, takim, kayma) {
     var M = window.Matter;
     if (!M) return;
     var B = M.Bodies, motor = M.Engine.create({ enableSleeping: true });
@@ -159,7 +159,8 @@
 
     /* ---------- cisimler ---------- */
     var liste = TAKIM[takim].split(' ');
-    if (dar) liste = liste.slice(0, 9);
+    if (kayma) liste = liste.slice(kayma % liste.length).concat(liste.slice(0, kayma % liste.length));
+    if (dar) liste = liste.slice(0, kayma ? 7 : 11);
     var boy = dar ? 0.8 : W > 1500 ? 1.2 : 1.05;
     var cisimler = [];
     function hazirCiz(o) {
@@ -206,7 +207,7 @@
     });
 
     /* ---------- döngü: yalnız ekrandayken ve bir şey kımıldarken ---------- */
-    var gorunur = true, calisiyor = false, son = 0, birikim = 0, kalan = 9, sonZip = performance.now();
+    var gorunur = true, calisiyor = false, son = 0, birikim = 0, COK = dar ? 60 : 9, kalan = COK, sonZip = performance.now();
     function kare(t) {
       if (!gorunur || document.hidden) { calisiyor = false; return; }
       birikim += Math.min(50, t - son); son = t;
@@ -243,7 +244,7 @@
     /* kendi kendine küçük zıplamalar; ziyaretçi dokunmadıkça birkaç kez, sonra dinlenir */
     setInterval(function () {
       var n = performance.now();
-      if (!gorunur || document.hidden || kalan <= 0 || n - sonZip < 2600) return;
+      if (!gorunur || document.hidden || kalan <= 0 || n - sonZip < (dar ? 1200 : 2600)) return;
       sonZip = n; kalan--;
       var o = cisimler[Math.floor(Math.random() * cisimler.length)];
       var ust = -alan.getBoundingClientRect().top;
@@ -253,7 +254,7 @@
         return;
       }
       it(o, (Math.random() - 0.5) * 6, -9 - Math.random() * 4);
-    }, 700);
+    }, dar ? 400 : 700);
 
     /* ---------- fare ve dokunma ---------- */
     var tutulan = null, bag = null, fx = 0, fy = 0;
@@ -267,13 +268,13 @@
       if (e.target.closest('a, button, input, select, [data-senaryo]')) return;
       var o = bul(n);
       alan.style.cursor = o ? 'grab' : '';
-      if (o && Math.hypot(dx, dy) > 6) { kalan = 9; it(o, Math.max(-14, Math.min(14, dx * 0.5)), Math.max(-14, Math.min(6, dy * 0.5 - 3))); }
+      if (o && Math.hypot(dx, dy) > 6) { kalan = COK; it(o, Math.max(-14, Math.min(14, dx * 0.5)), Math.max(-14, Math.min(6, dy * 0.5 - 3))); }
     });
     alan.addEventListener('pointerdown', function (e) {
       if (e.target.closest('a, button, input, select')) return;
       var n = nokta(e), o = bul(n);
       if (!o) return;
-      kalan = 9;
+      kalan = COK;
       if (e.pointerType !== 'mouse') { it(o, (Math.random() - 0.5) * 9, -15); return; }
       e.preventDefault(); /* taşırken yazı seçilmesin */
       M.Sleeping.set(o.g, false);
@@ -295,9 +296,9 @@
       if (!gorunur || Math.abs(d) < 45 || n - sonSars < 700) return;
       sonSars = n; hepsiZipla(5);
     }, { passive: true });
-    document.addEventListener('cisim-zipla', function () { if (gorunur) { kalan = 9; hepsiZipla(13); } });
+    document.addEventListener('cisim-zipla', function () { if (gorunur) { kalan = COK; hepsiZipla(13); } });
 
-    new IntersectionObserver(function (g) { gorunur = g[0].isIntersecting; if (gorunur) { kalan = 9; uyan(); } }).observe(alan);
+    new IntersectionObserver(function (g) { gorunur = g[0].isIntersecting; if (gorunur) { kalan = COK; uyan(); } }).observe(alan);
     document.addEventListener('visibilitychange', function () { if (!document.hidden) uyan(); });
     var zaman = 0;
     new ResizeObserver(function () {
@@ -312,12 +313,38 @@
     uyan();
   }
 
+  /* telefon: sayfa uzun ve tek sütun; yaklaşık her iki ekranda bir, bölümler arasına yığın alanı */
+  function seritler() {
+    var yol = 0, sayi = 0, son = null, bolum = Array.prototype.slice.call(document.querySelectorAll('main > *'));
+    var gor = new IntersectionObserver(function (g) {
+      g.forEach(function (e) {
+        if (!e.isIntersecting) return;
+        gor.unobserve(e.target);
+        kur(e.target, konu, +e.target.getAttribute('data-kayma'));
+      });
+    }, { threshold: 0.4 });
+    bolum.forEach(function (b, i) {
+      yol += b.offsetHeight;
+      if (b === alan || b.classList.contains('h-final')) { yol = 0; return; }
+      var sonraki = bolum[i + 1], bitti = !sonraki;
+      if ((sonraki && sonraki.classList.contains('h-final')) || (!bitti && yol < window.innerHeight * 1.8) || sayi > 7) return;
+      yol = 0; sayi++;
+      son = document.createElement('div');
+      son.className = 'cisim-serit';
+      son.setAttribute('aria-hidden', 'true');
+      son.setAttribute('data-kayma', sayi * 3);
+      b.parentNode.insertBefore(son, b.nextSibling);
+      gor.observe(son);
+    });
+  }
+
   var basla = function () {
     var s = document.createElement('script');
     s.src = KOK + 'vendor/matter.min.js?v=0.20.0';
     s.onload = function () {
       kur(alan, konu);
       var son = document.querySelector('.h-final');
+      if (dar) seritler();
       if (!son) return;
       var g = new IntersectionObserver(function (e) {
         if (!e[0].isIntersecting) return;
