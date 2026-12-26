@@ -188,9 +188,9 @@
 .demo__dosyalar span { color: var(--muted); font-size: var(--step-small); }
 .demo__karsi { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin-top: 1.25rem; }
 .demo__karsi-kol { padding: 1.4rem; border: 1px solid var(--rule); background: var(--surface); }
-.demo__karsi-kol h3 { margin: 0; font-size: 1.05rem; font-weight: 600; color: var(--muted); }
+.demo__karsi-kol h4 { margin: 0; font-size: 1.05rem; font-weight: 600; color: var(--muted); }
 .demo__karsi-kol--prog { background: #0f172a; color: #fff; border-color: #0f172a; }
-.demo__karsi-kol--prog h3, .demo__karsi-kol--prog p { color: #c9d2e4; }
+.demo__karsi-kol--prog h4, .demo__karsi-kol--prog p { color: #c9d2e4; }
 .demo__karsi-kol p { margin: 0.5rem 0 0; }
 .demo__buyuk { font-size: clamp(2.2rem, 5vw, 3.4rem); line-height: 1; font-weight: 500; color: var(--ink); }
 .demo__karsi-kol--prog .demo__buyuk { color: #fff; }

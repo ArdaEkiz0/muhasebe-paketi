@@ -178,10 +178,43 @@ test('tarayıcı', { skip: !pw && 'playwright yok' }, async (t) => {
       assert.match(await p.locator('[data-demo-sayac]').innerText(), /Adım 7 \/ 8/);
       assert.match(await p.locator('[data-demo-elle]').innerText(), /^60 saat$/);
       assert.match(await p.locator('[data-demo-prog]').innerText(), /^72 dakika$/);
-      assert.match(await p.locator('[data-adim]:not([hidden]) h2').innerText(), /Ege Müşavirlik/);
+      assert.match(await p.locator('[data-adim]:not([hidden]) h3').innerText(), /Ege Müşavirlik/);
       await p.click('[data-demo-ileri]');
       assert.ok(await p.locator('[data-demo-ileri]').isHidden());
-      assert.ok(await p.locator('a[href^="gorusme.html"]').first().isVisible());
+      assert.ok(await p.locator('[data-demo] a[href^="gorusme.html"]').first().isVisible());
+    });
+
+    await t.test('oynanabilir demo: yanlış kayıt uyarır, eksik fatura bulunur, program da aynı sonuca varır', async () => {
+      await p.goto(kok + 'demo.html');
+      const durumlar = () => p.locator('.eo-sat .eo-durum').allInnerTexts();
+      const satir = (no) => p.locator('.eo-sat', { hasText: no }).first();
+      await p.locator('[data-eo-basla]').first().click();
+      await satir('0004').click();
+      await satir('0001').click();
+      await satir('0003').click();
+      assert.match(await p.locator('[data-eo-mesaj]').innerText(), /faturada 50,00, defterde 100,00/);
+      // 9003 defterde yok: aynı tutarlı 0009 kaydı tuzak
+      await satir('0009').click();
+      assert.match(await p.locator('[data-eo-mesaj]').innerText(), /Tutar aynı ama belge no farklı/);
+      await p.click('[data-eo-yok]');
+      await satir('0009').click();
+      await satir('0007').click();
+      await satir('0006').click();
+      await p.locator('[data-eo-sonuc]').waitFor();
+      assert.match(await p.locator('[data-eo-sonuc]').innerText(), /Eksik faturayı buldunuz[\s\S]*1 kez yanlış[\s\S]*Sizin hızınızla/);
+      const BEKLENEN = ['Eşleşti', 'Eşleşti', 'Eşleşti', 'Tutar farkı', 'Eşleşti', 'Eşleşti', 'Mükerrer', 'Muavinde yok'];
+      assert.deepEqual(await durumlar(), BEKLENEN);
+      await p.click('[data-eo-mk="120"]');
+      assert.equal(await p.locator('[data-eo-prog]').innerText(), '72 dakika');
+      await p.click('[data-eo-program-son]');
+      await p.locator('[data-eo-sonuc]').waitFor({ state: 'hidden' });
+      await p.locator('[data-eo-sonuc]').waitFor();
+      assert.deepEqual(await durumlar(), BEKLENEN);
+      // Fareyle sürükleme
+      await p.locator('[data-eo-basla]:visible').click();
+      await p.waitForTimeout(500);
+      await p.locator('[data-eo-kart]').first().dragTo(satir('0004'));
+      assert.equal(await satir('0004').locator('.eo-durum').innerText(), 'Eşleşti');
     });
 
     await t.test('geri sayım şeridi ve vergi takvimi sıradaki satır', async () => {

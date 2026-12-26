@@ -1,0 +1,146 @@
+/* Oynanabilir demo (esle.js): solda fatura destesi, sağda muavin defteri.
+   Telefonda deste üstte yapışık durur, defter altından akar. */
+.eo-bolum { padding: clamp(2.25rem, 4vw, 3.5rem) 0 clamp(3rem, 5vw, 4.5rem); }
+.eo-bolum [hidden] { display: none; }
+.eo { display: grid; grid-template-columns: minmax(0, 0.82fr) minmax(0, 1fr); column-gap: clamp(2rem, 5vw, 5rem); align-items: start; }
+.eo .sy-h1 { font-size: clamp(2.3rem, 4.5vw, 4rem); text-wrap: balance; }
+.eo .sy-lead { margin-top: 1rem; max-width: 30rem; font-size: 1.15rem; }
+
+/* ---------- fatura destesi ---------- */
+.eo__deste { --kalan: 6; position: relative; z-index: 3; margin-top: 1.75rem; max-width: 27rem; scroll-margin-top: 5.5rem; }
+.eo__durum { display: flex; justify-content: space-between; margin: 0 0 0.6rem; color: #c9d2e4; font-size: 0.95rem; font-variant-numeric: tabular-nums; }
+.eo__yigin { position: relative; }
+.eo__yigin::before, .eo__yigin::after { content: ""; position: absolute; inset: 0; background: #d5deef; transform-origin: 20% 100%; }
+.eo__yigin::before { transform: rotate(2.4deg) translate(5px, 3px); background: #b4c2dd; opacity: min(1, calc(var(--kalan) - 1)); }
+.eo__yigin::after { transform: rotate(1.1deg) translate(2px, 1px); opacity: min(1, var(--kalan)); }
+.eo-kart {
+  position: relative; z-index: 1; display: grid; grid-template-columns: minmax(0, 1fr) auto auto; gap: 0.15rem 1.5rem;
+  padding: 1.1rem 1.25rem 1.2rem; background: #fff; color: var(--ink); box-shadow: 0 18px 34px -18px rgba(0, 0, 0, 0.7);
+}
+.eo-kart__ust { grid-column: 1 / -1; display: flex; justify-content: space-between; gap: 1rem; padding-bottom: 0.6rem; margin-bottom: 0.7rem; border-bottom: 1px solid var(--rule); font-size: 0.95rem; }
+.eo-kart__ust b { font-weight: 600; }
+.eo-kart__ust span, .eo-kart small { color: var(--muted); font-size: 0.85rem; }
+.eo-kart small { display: block; }
+.eo-kart .eo-no { font-size: 1.15rem; }
+.eo-kart .eo-deger { text-align: right; font-size: 1.1rem; font-variant-numeric: tabular-nums; }
+.is-oyunda:not(.is-program) .eo-kart { cursor: grab; touch-action: pan-y; user-select: none; }
+.eo-kart.is-tutuldu { cursor: grabbing; pointer-events: none; box-shadow: 0 30px 50px -18px rgba(0, 0, 0, 0.8); }
+.eo-kart--ucan { position: fixed; z-index: 40; margin: 0; transform-origin: 0 0; pointer-events: none; overflow: hidden; }
+.eo-no { white-space: nowrap; font-variant-numeric: tabular-nums; letter-spacing: 0.01em; color: var(--muted); }
+.eo-no b { color: var(--ink); font-weight: 600; }
+
+/* başlamadan önce: kart içeriği yerine başlat düğmesi */
+.is-bekliyor .eo-kart > * { visibility: hidden; }
+.eo__basla { display: none; }
+.is-bekliyor .eo__basla { position: absolute; inset: 0; z-index: 2; display: flex; align-items: center; justify-content: center; }
+.eo__basla .button { min-height: 3.4rem; padding-inline: 1.6rem; }
+.is-bekliyor .eo__durum, .is-program .eo__durum [data-eo-saat] { visibility: hidden; }
+
+.eo__mesaj { margin: 1.1rem 0 0; min-height: 3em; color: #e4eaf6; line-height: 1.5; }
+.eo__mesaj--ok, .eo__mesaj--yok { color: #86efac; }
+.eo__mesaj--fark { color: #fcd34d; }
+.eo__mesaj--yanlis { color: #fda4a4; }
+.eo__birak { min-height: 44px; color: #b9ccff; text-decoration: underline; text-underline-offset: 4px; }
+.eo__birak:hover { color: #fff; }
+.is-program .eo__birak { visibility: hidden; }
+.eo__gizli { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+
+/* ---------- muavin defteri ---------- */
+.eo__defter { position: relative; z-index: 1; background: #fff; color: var(--ink); box-shadow: 0 30px 60px -30px rgba(0, 0, 0, 0.8); }
+.eo__defter-ust { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; padding: 1rem 1.1rem 0.9rem; }
+.eo__defter-ust h2 { margin: 0; font-size: 1.3rem; font-weight: 600; letter-spacing: -0.01em; }
+.eo__defter-ust span { color: var(--muted); font-size: 0.9rem; text-align: right; }
+.eo__sutun, .eo-sat {
+  display: grid; grid-template-columns: 5.6rem minmax(0, 1fr) 5.2rem 4.6rem 6.9rem; align-items: center; column-gap: 0.75rem;
+  width: 100%; padding: 0 1.1rem; text-align: left; font-variant-numeric: tabular-nums;
+}
+.eo__sutun { padding-block: 0.45rem; color: var(--muted); font-size: 0.82rem; border-bottom: 3px double #d98b8b; }
+.eo__sutun span:nth-child(n+3):nth-child(-n+4), .eo-tutar { text-align: right; }
+.eo-sat { position: relative; min-height: 52px; border-bottom: 1px solid #cfdcf3; transition: background-color var(--t-hover) ease; }
+.eo-tarih { color: var(--muted); font-size: 0.92rem; }
+.eo-durum:not(:empty) { justify-self: end; padding: 0.2rem 0.5rem; font-size: 0.85rem; white-space: nowrap; }
+.eo-sat--yok { min-height: 58px; border-bottom: 0; background: #f4f7fd; }
+.eo-sat--yok:not(.is-tamam) { justify-items: start; }
+.eo-sat--yok:not(.is-tamam) .eo-no { grid-column: 1 / -1; grid-row: 1; justify-self: center; color: var(--accent-deep); font-weight: 600; }
+.eo-sat--yok:not(.is-tamam) > :not(.eo-no) { display: none; }
+.is-bekliyor .eo-sat, .is-bitti .eo-sat, .is-program .eo-sat, .eo-sat.is-tamam { cursor: default; }
+.eo-sat:focus-visible { outline: 3px solid var(--accent); outline-offset: -3px; }
+@media (hover: hover) { .is-oyunda:not(.is-program) .eo-sat:not(.is-tamam):hover { background: #e8f0ff; } }
+.eo-sat.is-hedef { background: var(--accent-soft); box-shadow: inset 4px 0 0 var(--accent); }
+.eo-sat.is-ipucu { background: #fff7dc; }
+.eo-sat.is-ok .eo-durum { background: #dcfce7; color: #166534; }
+.eo-sat.is-fark { background: #fffaeb; }
+.eo-sat.is-fark .eo-durum { background: #fde9b0; color: #7c3a06; }
+.eo-sat.is-yok { background: #fdecec; }
+.eo-sat.is-yok .eo-durum { background: #b91c1c; color: #fff; }
+
+/* ---------- sonuç ---------- */
+.is-bitti .sy-lead { display: none; }
+.eo__sonuc { margin-top: 1.5rem; scroll-margin-top: 5.5rem; outline: 0; }
+.eo__sonuc h2 { margin: 0; font-size: clamp(1.7rem, 2.6vw, 2.3rem); line-height: 1.08; font-weight: 500; letter-spacing: -0.025em; }
+.eo__sonuc p { margin: 0.6rem 0 0; color: #c9d2e4; line-height: 1.5; }
+.eo__sonuc p b { color: #fff; font-weight: 600; }
+.eo__tipler { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 1.4rem 0 1rem; }
+.eo__tipler button { min-height: 44px; padding: 0 1rem; border: 1px solid rgba(255, 255, 255, 0.35); color: #dbe5fb; font-size: 0.98rem; }
+.eo__tipler [aria-pressed="true"] { background: #fff; border-color: #fff; color: #0f172a; font-weight: 600; }
+.eo__cubuklar { display: grid; gap: 0.9rem; margin: 0; }
+.eo__cubuklar div { display: grid; grid-template-columns: 1fr auto; align-items: baseline; row-gap: 0.35rem; }
+.eo__cubuklar dt { color: #c9d2e4; }
+.eo__cubuklar dd { margin: 0; font-size: 1.5rem; font-weight: 500; font-variant-numeric: tabular-nums; }
+.eo__cubuklar i { grid-column: 1 / -1; display: block; height: 10px; background: #f59e0b; transform-origin: 0 50%; transition: transform 700ms var(--ease-out); }
+.eo__cubuklar div + div i { background: #34d399; }
+.eo__sonuc .eo__not { font-size: 0.88rem; color: #a5b2cc; }
+.eo__git { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 1.25rem; margin-top: 1.4rem; }
+.eo__git .button { min-height: 3.2rem; }
+@media (prefers-reduced-motion: no-preference) {
+  .eo__sonuc.is-gel { animation: eo-gel 500ms var(--ease-out); }
+  .eo__sonuc.is-gel .eo__cubuklar i { animation: eo-dol 900ms var(--ease-out) 200ms backwards; }
+  .eo-sat.is-tamam .eo-durum { animation: eo-damga 320ms var(--ease-out) 180ms backwards; }
+}
+@keyframes eo-gel { from { opacity: 0; transform: translateY(16px); } }
+@keyframes eo-dol { from { transform: scaleX(0); } }
+@keyframes eo-damga { from { opacity: 0; transform: scale(1.35); } }
+
+.demo__giris { margin: 0 0 1.75rem; }
+.demo__giris .sy-h2 { margin-bottom: 0.4rem; }
+.demo__giris p { margin: 0; color: var(--muted); max-width: 40rem; }
+
+@media (max-width: 63.99em) and (min-width: 48em) {
+  .eo { grid-template-columns: minmax(0, 1fr); row-gap: 1.5rem; }
+}
+@media (max-width: 47.99em) {
+  .sy-hero.eo-bolum { padding-block: 1.5rem 2.5rem; }
+  .eo, .eo__sol { display: block; }
+  .eo__sol { display: contents; }
+  .eo .sy-h1 { font-size: clamp(2.1rem, 10vw, 2.7rem); }
+  .eo .sy-lead { margin-top: 0.75rem; font-size: 1.05rem; line-height: 1.4; }
+  .eo__deste { max-width: none; margin: 1.25rem 0 0; padding-bottom: 0.5rem; scroll-margin-top: 56px; }
+  /* oyun sürerken deste üst menünün altında durur; arkası kapalı ki defter altından geçsin */
+  .is-oyunda .eo__deste { position: sticky; top: 56px; margin-inline: calc(-1 * var(--margin)); padding: 0.6rem var(--margin) 0.5rem; background: #070d26; }
+  .eo__durum { margin-bottom: 0.35rem; font-size: 0.88rem; }
+  .eo-kart { padding: 0.65rem 0.9rem 0.7rem; border-radius: 12px; column-gap: 1rem; }
+  .eo__yigin::before, .eo__yigin::after { border-radius: 12px; }
+  .eo__yigin::before { transform: rotate(1.4deg) translate(2px, 3px); }
+  .eo__yigin::after { transform: rotate(0.7deg) translate(1px, 1px); }
+  .eo-kart__ust { padding-bottom: 0.35rem; margin-bottom: 0.4rem; }
+  .eo-kart .eo-no, .eo-kart .eo-deger { font-size: 1rem; }
+  .eo__mesaj { margin-top: 0.6rem; min-height: 2.7em; font-size: 0.95rem; line-height: 1.35; }
+  .is-bekliyor .eo__mesaj { display: none; }
+  .eo__defter { margin-top: 0.75rem; border-radius: 20px; overflow: clip; }
+  .eo__defter-ust { display: block; padding: 0.85rem 1rem 0.7rem; }
+  .eo__defter-ust h2 { font-size: 1.15rem; }
+  .eo__defter-ust span { display: block; text-align: left; font-size: 0.85rem; }
+  .eo__sutun { display: none; }
+  .eo__defter-ust { border-bottom: 3px double #d98b8b; }
+  .eo-sat { grid-template-columns: auto minmax(0, 1fr) auto; grid-template-rows: auto auto; column-gap: 0.5rem; row-gap: 1px; min-height: 50px; padding: 0.3rem 1rem; align-content: center; }
+  .eo-no { grid-column: 1 / 3; grid-row: 1; }
+  .eo-tarih { grid-column: 1; grid-row: 2; font-size: 0.85rem; }
+  .eo-tutar { grid-column: 3; grid-row: 1; }
+  .eo-kdv { grid-row: 2; font-size: 0.85rem; color: var(--muted); }
+  .eo-sat .eo-kdv:not(:empty)::before { content: "KDV "; }
+  .eo-sat .eo-durum:not(:empty) { grid-column: 2; grid-row: 2; justify-self: start; padding: 0 0.4rem; font-size: 0.8rem; border-radius: 5px; }
+  .eo__tipler button { flex: 1; padding: 0 0.4rem; border-radius: 14px; }
+  .eo__sonuc { margin: 1.25rem 0 0.5rem; scroll-margin-top: 72px; }
+  .eo__cubuklar i { border-radius: 5px; }
+  .eo__git .button { flex: 1 1 100%; }
+}
