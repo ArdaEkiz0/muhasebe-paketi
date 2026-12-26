@@ -12,7 +12,7 @@ const path = require('node:path');
 let pw = null;
 try { pw = require('playwright'); } catch (e) { /* yoksa atla */ }
 const DOCS = path.join(__dirname, '..', 'docs');
-const TUR = { '.html': 'text/html; charset=utf-8', '.css': 'text/css', '.js': 'text/javascript', '.svg': 'image/svg+xml', '.png': 'image/png', '.webp': 'image/webp', '.woff2': 'font/woff2', '.ico': 'image/x-icon', '.ics': 'text/calendar', '.json': 'application/json' };
+const TUR = { '.html': 'text/html; charset=utf-8', '.css': 'text/css', '.js': 'text/javascript', '.svg': 'image/svg+xml', '.png': 'image/png', '.webp': 'image/webp', '.woff2': 'font/woff2', '.ico': 'image/x-icon', '.ics': 'text/calendar', '.json': 'application/json', '.xml': 'application/xml' };
 const EKRAN = process.env.EKRAN_DIZINI || '';
 
 function sunucu() {
@@ -35,7 +35,9 @@ const SAYFALAR = ['index.html', 'index-en.html', 'satin-al.html', 'kdv.html', 'h
   'luca-kullanan-ofisler.html', 'tarim-bolgesi-muhasebe-ofisleri.html',
   'bayilik.html', 'bayilik-en.html', 'egitim.html', 'egitim-en.html',
   'mizan.html', 'mizan-en.html', 'sgk.html', 'sgk-en.html', 'kasa.html', 'kasa-en.html', 'radar.html', 'radar-en.html',
-  'finansal-hesaplayici.html', 'finansal-hesaplayici-en.html', 'kdv-en.html'];
+  'finansal-hesaplayici.html', 'finansal-hesaplayici-en.html', 'kdv-en.html',
+  'kidem-tazminati-hesaplama.html', 'gecikme-zammi-hesaplama.html', 'damga-vergisi-hesaplama.html', 'amortisman-hesaplama.html',
+  'hesaplamalar.html', 'yenilikler.html'];
 
 test('tarayıcı', { skip: !pw && 'playwright yok' }, async (t) => {
   const srv = await sunucu();
@@ -359,6 +361,143 @@ test('tarayıcı', { skip: !pw && 'playwright yok' }, async (t) => {
       assert.equal(await p2.locator('.akis').count(), 0);
       assert.equal(await p2.evaluate(() => typeof window.sesCtx), 'undefined');
       await b2.close();
+    });
+
+    const sonuc = async (p) => (await p.locator('[data-dokum]').innerText()).replace(/\s+/g, ' ');
+    const yazAlan = async (p, sec, deger) => { await p.fill(sec, deger); await p.locator(sec).dispatchEvent('input'); };
+
+    await t.test('kıdem: 100.000 TL, 15.03.2019–24.12.2026 → brüt 573.426,49, net 569.074,18; ihbar 8 hafta; grafikler', async () => {
+      const b = await baglam({ viewport: { width: 1280, height: 900 }, deviceScaleFactor: 1 });
+      const p = await b.newPage();
+      await p.goto(kok + 'kidem-tazminati-hesaplama.html');
+      await yazAlan(p, '#cikis', '2026-12-24');
+      await yazAlan(p, '#tutar', '100.000');
+      const m = await sonuc(p);
+      assert.match(m, /7 yıl 9 ay 10 gün/);
+      assert.match(m, /573\.426,49 TL/);
+      assert.match(m, /569\.074,18 TL/);
+      assert.match(m, /8 hafta \(56 gün\)/);
+      assert.match(await p.locator('[data-uyari]').innerText(), /tavan/);
+      assert.ok(await p.locator('[data-grafik="1"] path.grafik-dilim').count() >= 2, 'halka grafik');
+      assert.ok(await p.locator('[data-grafik="2"] rect.grafik-cubuk').count() >= 8, 'birikim grafiği');
+      await yazAlan(p, '#giris', '2026-06-01');
+      assert.match(await p.locator('[data-uyari]').innerText(), /en az 1 yıl/);
+      await b.close();
+    });
+
+    await t.test('gecikme zammı: 10.000 TL, vade 26.10.2026, ödeme 25.12.2026 → 681,00 TL; oran grafiği 10 dönem', async () => {
+      const b = await baglam({ viewport: { width: 1280, height: 900 }, deviceScaleFactor: 1 });
+      const p = await b.newPage();
+      await p.goto(kok + 'gecikme-zammi-hesaplama.html');
+      await yazAlan(p, '#tutar', '10.000');
+      await yazAlan(p, '#vade', '2026-10-26');
+      await yazAlan(p, '#odeme', '2026-12-25');
+      const m = await sonuc(p);
+      assert.match(m, /Gecikme zammı 681,00 TL/);
+      assert.match(m, /1 ay 29 gün/);
+      assert.equal(await p.locator('[data-aylik] tbody tr').count(), 2);
+      assert.ok(await p.locator('[data-grafik="1"] path.grafik-cizgi').count() === 1, 'birikim çizgisi');
+      assert.equal(await p.locator('[data-oran-grafik] rect.grafik-cubuk').count(), 10);
+      await p.selectOption('#tur', 'faiz');
+      assert.match(await sonuc(p), /Gecikme faizi 681,00 TL/);
+      await yazAlan(p, '#odeme', '2026-10-26');
+      assert.match(await sonuc(p), /0,00 TL/);
+      await b.close();
+    });
+
+    await t.test('damga vergisi: 1.000.000 TL sözleşme, 2 nüsha → 18.960,00 TL; üst sınır; yedi kâğıt türü grafikte', async () => {
+      const b = await baglam({ viewport: { width: 1280, height: 900 }, deviceScaleFactor: 1 });
+      const p = await b.newPage();
+      await p.goto(kok + 'damga-vergisi-hesaplama.html');
+      assert.match(await sonuc(p), /18\.960,00 TL/);
+      assert.equal(await p.locator('[data-grafik="1"] rect.grafik-cubuk').count(), 7);
+      await p.selectOption('#tur', 'kira');
+      assert.match(await sonuc(p), /Ödenecek damga vergisi 3\.780,00 TL/);
+      await yazAlan(p, '#tutar', '10.000.000.000');
+      await p.selectOption('#tur', 'sozlesme');
+      assert.match(await p.locator('[data-uyari]').innerText(), /üst sınır/);
+      assert.match(await sonuc(p), /58\.231\.922,20 TL/);
+      await b.close();
+    });
+
+    await t.test('amortisman: 1.200.000 TL, 5 yıl, binek Ekim → 2026: 60.000, 2030: 420.000; azalan %40', async () => {
+      const b = await baglam({ viewport: { width: 1280, height: 900 }, deviceScaleFactor: 1 });
+      const p = await b.newPage();
+      await p.goto(kok + 'amortisman-hesaplama.html');
+      assert.ok(await p.locator('[data-ay-alan]').isHidden());
+      await p.check('input[name="binek"]');
+      assert.ok(await p.locator('[data-ay-alan]').isVisible());
+      const m = await sonuc(p);
+      assert.match(m, /İlk yıl \(2026\) 60\.000,00 TL/);
+      assert.match(m, /Son yıl \(2030\) 420\.000,00 TL/);
+      assert.equal(await p.locator('[data-aylik] tbody tr').count(), 5);
+      assert.equal(await p.locator('[data-grafik="1"] rect.grafik-cubuk').count(), 5);
+      await p.uncheck('input[name="binek"]');
+      await p.check('input[name="yontem"][value="azalan"]');
+      assert.match(await sonuc(p), /%40/);
+      assert.match(await sonuc(p), /İlk yıl \(2026\) 480\.000,00 TL/);
+      await b.close();
+    });
+
+    await t.test('hesaplayıcılar sayfası: 11 hesaplayıcı + takvim, hepsi var olan sayfaya gider', async () => {
+      const b = await baglam({ viewport: { width: 1280, height: 900 }, deviceScaleFactor: 1 });
+      const p = await b.newPage();
+      await p.goto(kok + 'hesaplamalar.html');
+      const hrefler = await p.locator('.hb-kart').evaluateAll((a) => a.map((x) => x.getAttribute('href')));
+      assert.equal(hrefler.length, 11);
+      for (const h of hrefler) assert.ok(fs.existsSync(path.join(DOCS, h)), h);
+      await b.close();
+    });
+
+    await t.test('mevzuat gündemi özeti ve yenilikler grafikleri çizilir; yenilikler süzülür', async () => {
+      const b = await baglam({ viewport: { width: 1280, height: 900 }, deviceScaleFactor: 1 });
+      const p = await b.newPage();
+      await p.goto(kok + 'mevzuat-gundemi.html');
+      await p.waitForSelector('[data-gundem-grafik="konu"] svg');
+      assert.match(await p.locator('[data-r="toplam"]').innerText(), /^\d+$/);
+      assert.ok(await p.locator('[data-gundem-grafik="hafta"] rect.grafik-cubuk').count() >= 1);
+      assert.ok(await p.locator('a[href="mevzuat-gundemi.xml"]').count() >= 1);
+      const y = await b.newPage();
+      await y.goto(kok + 'yenilikler.html');
+      await y.waitForSelector('[data-yenilik-grafik] svg');
+      const hepsi = await y.locator('.yn-surum:visible').count();
+      await y.click('[data-yn-filtre="Mevzuat Radarı"]');
+      const radar = await y.locator('.yn-surum:visible').count();
+      assert.ok(radar >= 1 && radar < hepsi, `${radar} / ${hepsi}`);
+      assert.equal(await y.locator('.yn-surum:visible[data-urun="Muhasebe Paketi"]').count(), 0);
+      await b.close();
+    });
+
+    await t.test('ölçüm: izin varsa WhatsApp, indir ve hesaplama olayları gider; izin yoksa hiçbir şey', async () => {
+      const olaylar = (p) => p.evaluate(() => (window.dataLayer || []).map((a) => Array.from(a)).filter((a) => a[0] === 'event').map((a) => a[1] + ':' + (a[2].konum || a[2].hesap || a[2].dosya || '')));
+      const b = await baglam({ viewport: { width: 1280, height: 900 }, deviceScaleFactor: 1 });
+      await b.addInitScript(() => localStorage.setItem('mp-cerez-tercihi', 'kabul'));
+      await b.route(/wa\.me|indir\.muhasebepaketi/, (r) => r.abort());
+      const p = await b.newPage();
+      await p.goto(kok + 'kidem-tazminati-hesaplama.html');
+      await p.waitForTimeout(200);
+      assert.deepEqual(await olaylar(p), [], 'açılıştaki örnek hesap sayılmaz');
+      await yazAlan(p, '#tutar', '75.000');
+      await yazAlan(p, '#tutar', '80.000');
+      await p.evaluate(() => document.addEventListener('click', (e) => e.preventDefault()));
+      await p.click('.foot__iletisim a[href^="https://wa.me"]');
+      await p.click('.foot__iletisim a[href^="mailto:"]');
+      const o = await olaylar(p);
+      assert.deepEqual(o, ['hesaplama_yapildi:kidem', 'whatsapp_tikla:alt_bilgi', 'eposta_tikla:alt_bilgi']);
+      const d = await b.newPage();
+      await d.goto(kok + 'indir/');
+      await d.evaluate(() => document.addEventListener('click', (e) => e.preventDefault()));
+      await d.locator('a[href$="Muhasebe-Paketi-kurulum.exe"]').first().click();
+      const io = await d.evaluate(() => (window.dataLayer || []).map((a) => Array.from(a)).find((a) => a[0] === 'event' && a[1] === 'indir_tikla'));
+      assert.ok(io && io[2].dosya === 'Muhasebe-Paketi-kurulum.exe', JSON.stringify(io));
+      await b.close();
+      const r = await baglam({ viewport: { width: 1280, height: 900 }, deviceScaleFactor: 1 });
+      await r.addInitScript(() => localStorage.setItem('mp-cerez-tercihi', 'red'));
+      const q = await r.newPage();
+      await q.goto(kok + 'kidem-tazminati-hesaplama.html');
+      await yazAlan(q, '#tutar', '75.000');
+      assert.equal(await q.evaluate(() => typeof window.dataLayer), 'undefined');
+      await r.close();
     });
     await b.close();
   } finally {

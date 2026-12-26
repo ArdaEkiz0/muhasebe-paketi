@@ -1,0 +1,646 @@
+{
+ "surumler": [
+  {
+   "urun": "Muhasebe Paketi",
+   "surum": "3.2.31",
+   "tarih": "2026-12-25",
+   "konu": "",
+   "bolumler": [
+    {
+     "tur": "eklendi",
+     "maddeler": [
+      {
+       "baslik": "İş sürerken kapatma uyarısı",
+       "metin": "KDV kontrolü, güncelleme kurulumu, yazdırma, veri çekme, yedek alma/geri yükleme, önceki sürüm indirme ya da sorun raporu sürerken pencere kapatılırsa önce sorulur."
+      },
+      {
+       "baslik": "KDV raporunu tek tıkla yazdırma",
+       "metin": "araç çubuğunda \"Yazdır\" ve Ctrl+P."
+      },
+      {
+       "baslik": "Güvenli güncelleme",
+       "metin": "kurulumdan önce uygulama klasörü yedeklenir; yeni sürüm 3 dk içinde açılmazsa, hemen kapanırsa ya da kurulum hata verirse eski sürüm geri konur ve o sürüm bir daha kendiliğinden indirilmez."
+      },
+      {
+       "baslik": "Beklenmedik kapanmayı fark etme",
+       "metin": "modül ya da paket çökerse şerit ve \"Sorun raporu hazırla\"; çökme izi sorun raporuna girer."
+      },
+      {
+       "baslik": "\"BAŞKA MÜKELLEFTE DE VAR\"",
+       "metin": "fatura başka bir mükellefin muavinine de kaydedildiyse uyarı, özet kartı, Excel ve PDF raporunda."
+      },
+      {
+       "baslik": "Tema ▾",
+       "metin": "Açık / Koyu / Saate göre (güneşe göre)."
+      },
+      {
+       "baslik": "Pencere boyu ve yeri hatırlanır; ekran dışında kalan pencere ekrana alınır",
+       "metin": ""
+      },
+      {
+       "baslik": "Logolu açılış kartı; uzun KDV kontrolü, güncelleme indirme ve yedek bitince Windows bildirimi",
+       "metin": ""
+      },
+      {
+       "baslik": "F1 kısayollar penceresi (paket ve KDV), paket penceresinde Ctrl+1…5",
+       "metin": ""
+      },
+      {
+       "baslik": "Hatalarda sade açıklama ve \"Düzelt\" düğmesi; internet yokken \"Çevrimdışı\" işareti",
+       "metin": ""
+      }
+     ]
+    },
+    {
+     "tur": "duzeltildi",
+     "maddeler": [
+      {
+       "baslik": "Büyük panoda logo sığmayınca gizlenmiyor, küçülüyor (Luca ve Radar ilk açılışta logosuzdu)",
+       "metin": ""
+      }
+     ]
+    }
+   ],
+   "kimlik": "paket-3-2-31"
+  },
+  {
+   "urun": "Muhasebe Paketi",
+   "surum": "3.2.30",
+   "tarih": "2026-12-23",
+   "konu": "",
+   "bolumler": [
+    {
+     "tur": "eklendi",
+     "maddeler": [
+      {
+       "baslik": "KDV kontrolünde \"Önceki ayda da var\" uyarısı",
+       "metin": "aynı fatura (satıcı VKN + belge no) başka bir ayın muavininde de kayıtlıysa satır işaretlenir, KDV iki kez indirilmiş olabilir. Görülen muavin kayıtları veri tabanında 3 yıl saklanır; aynı ay yeniden kontrol edilince o ayın kaydı yenilenir."
+      },
+      {
+       "baslik": "Kayıt dönemi uyarıları",
+       "metin": "faturanın ayından önceki bir aya kayıt (\"Faturadan önce kayıt\"), izleyen yıl sonundan sonra alış indirimi (\"İndirim süresi geçmiş\") ve bilgi olarak \"Geç kayıt\". Tek ay seçiliyken \"Muavinde yok\" / \"Faturada yok\" satırının karşılığı başka aydaysa hangi ay olduğu yazılır. Ay ay kontrolde, önceki ayın kontrolünde \"Muavinde yok\" çıkmış fatura sonraki ayın muavinine girince \"Geç kayıt\" olarak açıklanır."
+      },
+      {
+       "baslik": "Her sorunlu satıra sade dille \"Olası neden\" (KDV oranı yanlış, virgül kayması, rakamlar yer değiştirmiş, KDV dahil tutar matrah girilmiş, kuruş farkı...): seçim açıklamasında, detay penceresinde, Excel raporunda yeni sütunda ve PDF'te",
+       "metin": ""
+      },
+      {
+       "baslik": "\"Bu satıcı için hatırla\" (sağ tık)",
+       "metin": "satıcıya özgü tevkifat oranı ya da muavinde farklı yazılmış VKN onaylanınca kurallara yazılır, sonraki kontrollerde kendiliğinden uygulanır. Kurallar penceresinde \"[Öğrenildi]\" diye görünür."
+      },
+      {
+       "baslik": "Ofis adı ve logosu",
+       "metin": "Lisans > Ofis bilgileri; karşılama ekranında ve KDV PDF/Excel raporlarında görünür."
+      },
+      {
+       "baslik": "KDV penceresinde gizlilik perdesi",
+       "metin": "Gizle düğmesi ve Ctrl+G."
+      },
+      {
+       "baslik": "Güncel bilgiler internetten",
+       "metin": "resmî tatil, süre uzatması, KDV oranları imzalı dosyadan güncellenir; ulaşılamazsa paketteki dosya kullanılır."
+      },
+      {
+       "baslik": "Kilitli modülde \"Satın al\" fayda penceresi; Satın al yanında ve Lisans sayfasında 14 gün koşulsuz iade",
+       "metin": ""
+      },
+      {
+       "baslik": "Veri sağlık kontrolü",
+       "metin": "ayda bir kendiliğinden, Yardım'da \"Verileri denetle\"."
+      },
+      {
+       "baslik": "Yardım",
+       "metin": "önceki sürüme dön."
+      },
+      {
+       "baslik": "Kabuk kaldığınız sayfadan açılır",
+       "metin": ""
+      },
+      {
+       "baslik": "Yazı boyutu",
+       "metin": "Ctrl + / Ctrl − / Ctrl 0."
+      },
+      {
+       "baslik": "Küçük canlılıklar",
+       "metin": "kart parıltısı, başarı tiki, boş arama çizimi."
+      },
+      {
+       "baslik": "Ana ekranda beyanname takvimi ay görünümü",
+       "metin": ""
+      },
+      {
+       "baslik": "Güncelleme sonrası Yenilikler kartı",
+       "metin": ""
+      },
+      {
+       "baslik": "Yardım",
+       "metin": "tek tıkla sorun raporu (Sorun bildir)."
+      }
+     ]
+    },
+    {
+     "tur": "iyilestirildi",
+     "maddeler": [
+      {
+       "baslik": "Mükellef araması 1000 kayıtta 5 sn'den 0,2 sn'ye indi",
+       "metin": ""
+      },
+      {
+       "baslik": "Açılışta cihaz kimliği için disk serisi arka planda önceden okunur",
+       "metin": ""
+      }
+     ]
+    },
+    {
+     "tur": "duzeltildi",
+     "maddeler": [
+      {
+       "baslik": "\"Önceki ayda da var\" uyarısı Luca 191 muavininde (VKN sütunu olmayan muavin) hiç çıkmıyordu; artık VKN yoksa e-fatura numarasıyla (16 hane) eşleşir. Ters kayıt (191'de alacak) satırı iki kez indirim ya da geç kayıt sayılmaz",
+       "metin": ""
+      },
+      {
+       "baslik": "Tek ay seçiliyken kayıt dönemi uyarıları (\"Faturadan önce kayıt\", \"İndirim süresi geçmiş\", \"Geç kayıt\") \"Tümü\" ile aynı çıkıyor; sonraki ayın faturası için \"önceki bir ayın faturası\" yazılmıyor. İki ayın muavini birlikte yüklüyken iki kez indirim de yakalanıyor",
+       "metin": ""
+      },
+      {
+       "baslik": "Ekim'de yanlışlıkla eksik muavinle yapılıp sonra düzeltilen kontrol, Kasım'da yanlış \"Geç kayıt\" bilgisi üretmiyor",
+       "metin": ""
+      },
+      {
+       "baslik": "Olası neden",
+       "metin": "%20'lik faturanın KDV'si muavine %10'dan işlenince (muavinde matrah yok) \"tevkifatlı olabilir\" yerine \"KDV oranı yanlış\" yazıyor; tevkifat yalnız tevkifatlı (ya da tipi bilinmeyen) faturada söyleniyor. \"%50'i\" gibi ek hataları düzeldi (\"%50'si\"). PDF'teki fark tablosunda da olası neden görünüyor."
+      }
+     ]
+    }
+   ],
+   "kimlik": "paket-3-2-30"
+  },
+  {
+   "urun": "Muhasebe Paketi",
+   "surum": "3.2.29",
+   "tarih": "2026-12-22",
+   "konu": "",
+   "bolumler": [
+    {
+     "tur": "eklendi",
+     "maddeler": [
+      {
+       "baslik": "İlk açılışta beş adımlık kısa tur (ana ekran, ürün anahtarı, modüller, örnek mükellef, yardım)",
+       "metin": "Yalnız ilk kurulumda, tanışma ekranından sonra kendiliğinden açılır; her adımda atlanabilir. Yardım > Başlangıç'taki \"Turu göster\" ile yeniden açılır."
+      },
+      {
+       "baslik": "Örnek mükellef",
+       "metin": "turda ya da Yardım'dan tek tıkla eklenir, \"Örnek mükellefi sil\" ile kalkar. Kayıt işaretlidir; silme yalnız onu kaldırır, gerçek mükelleflere ve bozuk bir mükellef dosyasına dokunulmaz."
+      },
+      {
+       "baslik": "Yardım sekmesi",
+       "metin": "arama kutusu, destek bilgisini tek tıkla kopyalama, gerçek başlangıç adımları."
+      },
+      {
+       "baslik": "Hesaplayıcı sekmesi",
+       "metin": "tıklanır özellik kartları ve ipuçları."
+      },
+      {
+       "baslik": "Lisans sekmesi",
+       "metin": "süre çubuğu, bitişe yakın uyarı, anahtar yapıştırma."
+      },
+      {
+       "baslik": "Modüller sekmesi",
+       "metin": "özet satırı ve klasör bağlantısı."
+      }
+     ]
+    },
+    {
+     "tur": "duzeltildi",
+     "maddeler": [
+      {
+       "baslik": "Büyük panoda simge normal pencerede görünmüyordu",
+       "metin": ""
+      },
+      {
+       "baslik": "Sekme geçişi akıcı",
+       "metin": "başlık çubuğu her geçişte yeniden çizilmiyor."
+      },
+      {
+       "baslik": "Modüller sekmesinde içerik alta taşıyordu",
+       "metin": ""
+      }
+     ]
+    }
+   ],
+   "kimlik": "paket-3-2-29"
+  },
+  {
+   "urun": "Muhasebe Paketi",
+   "surum": "3.2.28",
+   "tarih": "2026-12-22",
+   "konu": "",
+   "bolumler": [
+    {
+     "tur": "eklendi",
+     "maddeler": [
+      {
+       "baslik": "Ana ekranda yaklaşan beyannameler satırı; geçici vergi 4. dönem (17 Şubat) dahil",
+       "metin": ""
+      },
+      {
+       "baslik": "Yardım sayfasına \"Yedek ve taşıma\"",
+       "metin": "tek tıkla mükellef listesi, kontrol geçmişi ve satır notları, ayarlar ve eşleştirme kuralları zip olarak yedeklenir ve geri yüklenir. Lisans dosyaları ve parolalar yedeğe girmez; geri yüklemeden önce mevcut veri ayrıca saklanır ve onay istenir."
+      }
+     ]
+    },
+    {
+     "tur": "duzeltildi",
+     "maddeler": [
+      {
+       "baslik": "Pencere taşınırken arayüz gereksiz yere yeniden çizilip kasıyordu",
+       "metin": ""
+      },
+      {
+       "baslik": "Küçük pencerede büyük kart adı lisans kutusunun altında kalıyordu",
+       "metin": ""
+      },
+      {
+       "baslik": "Luca girişi zaman aşımına uğrayınca anlaşılır Türkçe hata gösterilir",
+       "metin": ""
+      }
+     ]
+    }
+   ],
+   "kimlik": "paket-3-2-28"
+  },
+  {
+   "urun": "Mevzuat Radarı",
+   "surum": "0.26.0",
+   "tarih": "2026-12-22",
+   "konu": "müşteriye hazır bilgi notu",
+   "bolumler": [
+    {
+     "tur": "eklendi",
+     "maddeler": [
+      {
+       "baslik": "Müşteriler penceresinde her müşteri için Bilgi notu düğmesi",
+       "metin": "o müşteriyi etkileyen en önemli maddeleri ve yaklaşan vadelerini, e-postaya yapıştırılacak hazır bir metin olarak panoya kopyalar."
+      }
+     ]
+    }
+   ],
+   "kimlik": "radar-0-26-0"
+  },
+  {
+   "urun": "Mevzuat Radarı",
+   "surum": "0.23.3",
+   "tarih": "2026-12-18",
+   "konu": "yeni sürüm daha çabuk fark ediliyor",
+   "bolumler": [
+    {
+     "tur": "duzeltildi",
+     "maddeler": [
+      {
+       "baslik": "Güncelleme denetimi 6 saatte bir yerine saatte bir yapılıyor, Tazeleye basınca da denetleniyor ve pencere tepsideyken de çalışıyor. Önceden yeni sürüm çıktıktan saatler sonra görünebiliyordu",
+       "metin": ""
+      }
+     ]
+    }
+   ],
+   "kimlik": "radar-0-23-3"
+  },
+  {
+   "urun": "Mevzuat Radarı",
+   "surum": "0.23.2",
+   "tarih": "2026-12-18",
+   "konu": "güncelleme indirmesi ağ kesintisine dayanıklı",
+   "bolumler": [
+    {
+     "tur": "duzeltildi",
+     "maddeler": [
+      {
+       "baslik": "İnternet ya da DNS bir an koptuğunda güncelleme \"Dns Failed\" gibi ham hata göstermiyor",
+       "metin": "indirme 4 kez dener, olmazsa anlaşılır bir cümle yazar."
+      }
+     ]
+    }
+   ],
+   "kimlik": "radar-0-23-2"
+  },
+  {
+   "urun": "Mevzuat Radarı",
+   "surum": "0.23.1",
+   "tarih": "2026-12-18",
+   "konu": "bildirim yazısı ve tıklaması",
+   "bolumler": [
+    {
+     "tur": "duzeltildi",
+     "maddeler": [
+      {
+       "baslik": "Günlük özet bildirimine tıklayınca uygulama açılıyor",
+       "metin": "Önceden tıklamak hiçbir şey yapmıyordu."
+      },
+      {
+       "baslik": "Birden çok yeni haberde tıklama listeyi açıyor",
+       "metin": "Önceden \"5 yeni madde\" bildirimine tıklayınca rastgele ilk haberin sayfası açılıyordu; artık yalnız tek haberlik bildirim o habere gider, çoklu bildirim uygulamayı öne getirir."
+      },
+      {
+       "baslik": "Windows bildirim yazısı iki satır",
+       "metin": "\"3 yeni madde · Başlık\" tek uzun satır yerine özet ve ayrıntı ayrı satırda görünür."
+      }
+     ]
+    }
+   ],
+   "kimlik": "radar-0-23-1"
+  },
+  {
+   "urun": "Muhasebe Paketi",
+   "surum": "3.2.21",
+   "tarih": "2026-12-13",
+   "konu": "",
+   "bolumler": [
+    {
+     "tur": "duzeltildi",
+     "maddeler": [
+      {
+       "baslik": "PDF raporunda renksiz tablo satırları iki kat büyük basılıyordu",
+       "metin": "Eksik faturalar, farklar ve satıcı özeti tablolarında renk almayan satırlar bir önceki başlığın fontunu (11-15 pt) kullanıyor, belge numarası ve tarih ikiye bölünüyordu. Artık her tablo kendi yazı boyutuyla basılır; örnek bir dönemde rapor 10 sayfadan 8'e indi."
+      },
+      {
+       "baslik": "PDF satıcı özetinde tutar farkı olan belge \"Muavinde Yok\" ve \"Eksik KDV\" sayılıyordu",
+       "metin": "Artık yalnız muavinde gerçekten kaydı olmayan belge eksik sayılır; tutar farkı ve uyarılı belgeler yeni \"Farklı / Uyarılı\" sütununda görünür (Excel'deki satıcı özeti zaten doğruydu)."
+      },
+      {
+       "baslik": "PDF sonuçlar tablosunda VKN uyarısı olan eşleşmiş satır düz yeşil \"Eşleşti\" görünüyordu; artık \"Eşleşti · VKN Kontrol\" yazar ve sarı boyanır (uygulama ve Excel zaten gösteriyordu)",
+       "metin": ""
+      },
+      {
+       "baslik": "Excel ve PDF raporlarında KDV oranı \"%20%\" yazılıyordu; artık \"%20\"",
+       "metin": ""
+      },
+      {
+       "baslik": "PDF farklar tablosundaki açıklama 80 karakterde kesiliyordu (\"Muavin:\" diye yarıda kalıyordu); artık tam görünür",
+       "metin": ""
+      },
+      {
+       "baslik": "Rapor kaydedildi kutusunun başlığı \"Basarili\" yerine \"Başarılı\"; PDF raporunun dosya adı da Excel'deki gibi mükellef ve dönemi içerir",
+       "metin": ""
+      }
+     ]
+    }
+   ],
+   "kimlik": "paket-3-2-21"
+  },
+  {
+   "urun": "Muhasebe Paketi",
+   "surum": "3.2.19",
+   "tarih": "2026-12-13",
+   "konu": "",
+   "bolumler": [
+    {
+     "tur": "duzeltildi",
+     "maddeler": [
+      {
+       "baslik": "Kalabalık Mükellefler listesi yavaş açılıyordu",
+       "metin": "Her yenilemede bütün unvanlar tek tek ölçülüp kırpılıyordu (600 mükellefte ~13.000 ölçüm). Artık yalnız görünen satırlar kırpılır, ölçümler hatırlanır; liste kaydırıldıkça yeni görünen satırlar kırpılır."
+      },
+      {
+       "baslik": "Mükellefler penceresi",
+       "metin": "uzun unvanlı listede sol bölme formu sıkıştırmıyor; Entegratör / Luca firması kutuları ve Ekim-Kasım-Aralık dönem kareleri artık kesilmiyor (1366x768'de görülüyordu)."
+      },
+      {
+       "baslik": "Mükellefler penceresi yüksekliği görev çubuğunu hesaba katıyor; 1366x768 Windows 11'de Kaydet/Kapat satırı görev çubuğunun altına kaçmıyor",
+       "metin": ""
+      },
+      {
+       "baslik": "Kısa ekranlarda (1366x768, 1920x1080 %150) başlık ve özet şeridi sıkışık düzene geçiyor; Luca bölümü kaydırmadan görünüyor. Yüksek DPI'da pencere ve liste genişliği ölçekle büyüyor",
+       "metin": ""
+      },
+      {
+       "baslik": "\"Kayıtlı Luca listesinden ekle\"",
+       "metin": "arama değişince önceki seçimler artık kaybolmuyor; seçili sayısı, zaten mükellef olan firmalar, Vazgeç düğmesi ve tema renkleri eklendi."
+      },
+      {
+       "baslik": "Boş listede gereksiz kaydırma çubuğu gizlendi; Sil ile Yeni düğmesi arasına boşluk eklendi",
+       "metin": ""
+      },
+      {
+       "baslik": "Mükellefler penceresi en küçük boyuta indirilince listede unvanlar kayboluyor, VKN soldan kırpılıyordu",
+       "metin": "En küçük genişlik artık liste ve formun birlikte sığacağı kadar; dar listede VKN sütunu gizlenir, unvan \"…\" ile kısalır ama okunur kalır."
+      },
+      {
+       "baslik": "Mükellefler penceresi tam ekrandan dönünce düğme satırı görev çubuğunun altında kalıyordu",
+       "metin": "Pencere artık tam ekran öncesindeki yerine ve boyutuna döner; ilk açılışta da görev çubuğu düşülmüş alana sığar."
+      },
+      {
+       "baslik": "İki ekranlı kurulumda Mükellefler penceresi öbür ekrana atlıyordu",
+       "metin": "Pencere ana pencerenin bulunduğu ekranda açılır, tam ekran da o ekranda olur."
+      },
+      {
+       "baslik": "Dar pencerede Mükellefler arama kutusu birkaç harflik genişliğe eziliyordu",
+       "metin": "Sığmadığında arama düğmelerin altındaki satıra iner."
+      }
+     ]
+    }
+   ],
+   "kimlik": "paket-3-2-19"
+  },
+  {
+   "urun": "Muhasebe Paketi",
+   "surum": "3.2.18",
+   "tarih": "2026-12-12",
+   "konu": "",
+   "bolumler": [
+    {
+     "tur": "duzeltildi",
+     "maddeler": [
+      {
+       "baslik": "Yalnız açılış (Nakli Yekün) satırı olan muavin tüm çekimi durduruyordu",
+       "metin": "Bu dönem fiş girilmemiş mükellefte 191/391 iki kez denenip \"muavin dökümü indirilemedi\" hatası veriliyor, faturalar hiç çekilmiyordu. Artık boş muavin gibi tek denemede bildirilir ve faturalar yine çekilir."
+      },
+      {
+       "baslik": "Veri olmayan dönemde yanıltıcı uyarı",
+       "metin": "Luca ne muavin ne e-belge döndürünce \"Önce fatura ve/veya muavin dosyalarını seçin\" uyarısı çıkıyordu; artık \"bu dönem için veri yok\" yazılır. Kontrol başlamadığında açık kalan \"geçmişe yazma\" bayrağı da indirilir."
+      },
+      {
+       "baslik": "Boş e-Arşiv listesinde 3 dakika bekleme",
+       "metin": "Luca panosu hiç hareket etmiyor ve liste boşsa 60 sn sonra liste yeniden sorgulanır (mükellef başına ~2 dk kazanç)."
+      },
+      {
+       "baslik": "Çekim hata penceresinin başlığı \"GİB Çekim Hatası\" yerine \"Çekim Hatası\"",
+       "metin": ""
+      }
+     ]
+    }
+   ],
+   "kimlik": "paket-3-2-18"
+  },
+  {
+   "urun": "Muhasebe Paketi",
+   "surum": "3.2.17",
+   "tarih": "2026-12-12",
+   "konu": "",
+   "bolumler": [
+    {
+     "tur": "duzeltildi",
+     "maddeler": [
+      {
+       "baslik": "\"GİB'e bağlanılıyor...\" takılması",
+       "metin": "Luca tanımlı mükellefte \"Faturaları Çek ve Kontrol Et\" önce GİB sunucusuna bağlantı denetimi yapıyor ve ekranda \"GİB'e bağlanılıyor\" yazıyordu; GİB yavaş ya da kapalıyken Luca çekimi hiç başlamıyordu. Artık Luca'lı mükellefte GİB'e hiç dokunulmaz: denetim Luca sunucusuna yapılır, ekranda \"Luca'ya bağlanılıyor...\" yazar ve GİB'in \"son 2 ay\" uyarısı sorulmaz."
+      },
+      {
+       "baslik": "Kontrol geçmişi kaydedilmiyordu",
+       "metin": "Bilgisayardaki kontrol geçmişi dosyası bozulduğunda (liste yerine tek bir metin) her kontrol sonunda \"'str' object has no attribute 'get'\" hatası çıkıyor; kontrol geçmişi (Dashboard) kaydı ve geçmişle karşılaştırma hiç yapılmıyordu. Bozuk içerik artık yok sayılır."
+      },
+      {
+       "baslik": "Muavinsiz çekim kontrol geçmişine yazılmaz",
+       "metin": "Luca boş muavin döndürdüğünde faturalar yalnız listelenir; \"hepsi muavinde yok\" sonucu Dashboard'a kontrol olarak düşmez. Uyarı metni de \"kutuyu işaretleyin\" yerine nedeni söyler."
+      }
+     ]
+    }
+   ],
+   "kimlik": "paket-3-2-17"
+  },
+  {
+   "urun": "Muhasebe Paketi",
+   "surum": "3.2.16",
+   "tarih": "2026-12-12",
+   "konu": "",
+   "bolumler": [
+    {
+     "tur": "eklendi",
+     "maddeler": [
+      {
+       "baslik": "Görüş bildir",
+       "metin": "Yardım sekmesindeki Destek kutusuna \"Görüş bildir\" düğmesi eklendi. Kısa anket varsayılan tarayıcıda açılır; internet yoksa ya da tarayıcı açılamazsa anket adresi uyarıda gösterilir."
+      }
+     ]
+    }
+   ],
+   "kimlik": "paket-3-2-16"
+  },
+  {
+   "urun": "Muhasebe Paketi",
+   "surum": "3.2.15",
+   "tarih": "2026-12-12",
+   "konu": "",
+   "bolumler": [
+    {
+     "tur": "duzeltildi",
+     "maddeler": [
+      {
+       "baslik": "Muavin yokken sahte \"N fark\"",
+       "metin": "\"Muavini çek\" kapalıyken ya da muavin gelmediğinde bütün faturalar \"deftere işlenmemiş\" sayılıp mükellef listesine fark yazılıyordu. Artık kapalıyken o dönemin kayıtlı muavini kullanılır; yoksa \"karşılaştırma yapılamaz\" uyarısı verilir ve fark yazılmaz."
+      },
+      {
+       "baslik": "Luca boş muavin döndürünce",
+       "metin": "Fişler girilmemiş bir dönemde uygulama boşuna iki kez deniyor ve \"aralık hatalı\" diyordu. Artık tek denemede \"Luca bu dönem için kayıt döndürmedi\" bildirilir; faturalar yine çekilir."
+      },
+      {
+       "baslik": "Mükellef listesinde kesilen adlar",
+       "metin": "Boş VKN sütunu daraltıldı, liste genişliği ekran ölçeğine (%125/%150) göre hesaplanır, arama kutusu genişletildi."
+      },
+      {
+       "baslik": "Kontrol geçmişi",
+       "metin": "Kayda alınmama ya da kayıt hatasının nedeni artık günlükte yazılır."
+      }
+     ]
+    }
+   ],
+   "kimlik": "paket-3-2-15"
+  },
+  {
+   "urun": "Muhasebe Paketi",
+   "surum": "3.2.14",
+   "tarih": "2026-12-11",
+   "konu": "",
+   "bolumler": [
+    {
+     "tur": "duzeltildi",
+     "maddeler": [
+      {
+       "baslik": "Luca'dan muavin çekme",
+       "metin": "Luca 30 Kasım güncellemesinden beri muavin \"Rapor\" düğmesi sol menü çerçevesindeki bir yardımcı işleve bağlı çalışıyor; muavin ekranı yüklenirken menü çerçevesi de değiştirildiği için Rapor'a basınca Luca sayfasında cache is not a function hatası çıkıyor ve dosya inmiyordu. Muavin ekranı artık yalnız içerik çerçevesine yükleniyor."
+      }
+     ]
+    }
+   ],
+   "kimlik": "paket-3-2-14"
+  },
+  {
+   "urun": "Muhasebe Paketi",
+   "surum": "3.2.13",
+   "tarih": "2026-12-11",
+   "konu": "",
+   "bolumler": [
+    {
+     "tur": "duzeltildi",
+     "maddeler": [
+      {
+       "baslik": "\"Faturaları Çek ve Kontrol Et\" hiç başlamıyordu",
+       "metin": "Onay verince \"İşlem beklenmedik bir hatayla durdu\" hatası çıkıyordu: düğme yeni tasarımda ttk düğmesine çevrilmiş ama eski renk ayarı kalmıştı. Renk ayarı kaldırıldı; düğme işlem sırasında zaten soluklaşır."
+      }
+     ]
+    }
+   ],
+   "kimlik": "paket-3-2-13"
+  },
+  {
+   "urun": "Mevzuat Radarı",
+   "surum": "0.22.3",
+   "tarih": "2026-12-08",
+   "konu": "arşiv aramasında vurgu ve tarih aralığı, özeti hemen gönderme",
+   "bolumler": [
+    {
+     "tur": "eklendi",
+     "maddeler": [
+      {
+       "baslik": "Arşivde eşleşen sözcük vurgulanır",
+       "metin": "Sonuç başlığında aranan kelime renkli görünür (e-Fatura yazınca e-Fatura işaretlenir); satır tıklanabilir kalır."
+      },
+      {
+       "baslik": "Arşivde tarih aralığı",
+       "metin": "İki kutu aramayı daraltır; boş kutu sınır koymaz. Okunamayan tarih ya da ters aralıkta arama yapılmaz, pencere nedenini yazar. Aralık dışındaki günler hiç okunmaz."
+      },
+      {
+       "baslik": "\"Şimdi gönder\" (Özet penceresi)",
+       "metin": "Günlük özeti saatini beklemeden bildirim olarak gönderir ve günü işaretler; aynı gün ikinci kez gönderilmez."
+      }
+     ]
+    },
+    {
+     "tur": "duzeltildi",
+     "maddeler": [
+      {
+       "baslik": "Kısayollar metin kutusunda yazarken tetiklenmiyor",
+       "metin": "Arşiv/tarih kutusuna yazarken a, g, t, ? harfleri pencere açıp kapatıyordu (ör. arşivde \"a\" yazınca pencere kapanıyordu). Artık kutu odaktayken yalnız Esc çalışır."
+      }
+     ]
+    }
+   ],
+   "kimlik": "radar-0-22-3"
+  },
+  {
+   "urun": "Mevzuat Radarı",
+   "surum": "0.22.2",
+   "tarih": "2026-12-08",
+   "konu": "arşiv arama ve günün özeti arayüzde",
+   "bolumler": [
+    {
+     "tur": "eklendi",
+     "maddeler": [
+      {
+       "baslik": "Arşiv düğmesi",
+       "metin": "Üst çubuktaki \"Arşiv\" penceresi indirilmiş Resmî Gazete günlerinde başlık ve metin arar (Türkçe harf duyarsız). Arama yalnız \"Ara\" ya da Enter ile başlar; sonuç satırına tıklamak o güne götürür. Kapsam notu pencerede yazar: yalnız indirilmiş günler aranır, ağa çıkılmaz."
+      },
+      {
+       "baslik": "Günün özeti düğmesi",
+       "metin": "\"Özet\" penceresi bugünün madde sayısını, ilk başlığı ve en yakın beyanname vadesini gösterir; günlük özet bildiriminin saati (0–23) buradan ayarlanır ve gunluk-ozet.jsona yazılır. Son bildirim günü de pencerede görünür."
+      },
+      {
+       "baslik": "Kısayollar",
+       "metin": "a arşiv arama, g günün özeti; Esc bu pencereleri de kapatır. Yardım tablosuna eklendi."
+      }
+     ]
+    }
+   ],
+   "kimlik": "radar-0-22-2"
+  }
+ ]
+}
