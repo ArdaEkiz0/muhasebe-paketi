@@ -53,11 +53,59 @@
     a.insertBefore(r, a.firstChild);
   });
 
+  /* ---------- ilk ekran: altı uygulama sırayla; simgeye dokununca ya da kaydırınca kişi seçer, sıra durur ---------- */
+  var SIRA = ['kdv', 'luca', 'ekesinti', 'kasa', 'radar', 'fh'];
+  var sahne = document.querySelector('.m-sahne');
+  if (sahne) {
+    var slayt = hepsi('.m-slayt', sahne), secici = document.createElement('div');
+    var simdi = 0, saat = 0, oto = !sakin, gorunur = true;
+    secici.className = 'm-sekme m-sahne__sec';
+    secici.setAttribute('role', 'group');
+    secici.setAttribute('aria-label', en ? 'Six apps' : 'Altı uygulama');
+    slayt.forEach(function (s, i) {
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.setAttribute('aria-label', s.querySelector('.m-slayt__soz b').textContent);
+      b.innerHTML = '<img src="/ikon/' + SIRA[i] + '.png" alt="" width="42" height="42">';
+      b.addEventListener('click', function () { elle(i); });
+      secici.appendChild(b);
+    });
+    sahne.insertBefore(secici, slayt[0]);
+    var kur = function () {
+      clearTimeout(saat);
+      var calis = oto && gorunur && !document.hidden;
+      var sure = simdi ? 4000 : 5600; /* ilk sahnede büyütecin gezmesi daha uzun */
+      secici.classList.toggle('is-oto', calis);
+      secici.style.setProperty('--sure', sure + 'ms');
+      if (calis) saat = setTimeout(function () { goster(simdi + 1); }, sure);
+    };
+    var goster = function (n) {
+      simdi = (n + slayt.length) % slayt.length;
+      slayt.forEach(function (s, i) { s.classList.toggle('is-acik', i === simdi); });
+      hepsi('button', secici).forEach(function (b, i) { b.setAttribute('aria-current', String(i === simdi)); });
+      kur();
+    };
+    var elle = function (n) { oto = false; goster(n); };
+    var x0 = 0, y0 = 0;
+    sahne.addEventListener('touchstart', function (e) { x0 = e.touches[0].clientX; y0 = e.touches[0].clientY; }, { passive: true });
+    sahne.addEventListener('touchend', function (e) {
+      var dx = e.changedTouches[0].clientX - x0, dy = e.changedTouches[0].clientY - y0;
+      if (Math.abs(dx) > 40 && Math.abs(dx) > 1.5 * Math.abs(dy)) elle(simdi + (dx < 0 ? 1 : -1));
+    }, { passive: true });
+    document.addEventListener('visibilitychange', kur);
+    if ('IntersectionObserver' in window) {
+      new IntersectionObserver(function (k) {
+        var g = k[k.length - 1].isIntersecting;
+        if (g !== gorunur) { gorunur = g; kur(); }
+      }, { threshold: 0.2 }).observe(sahne);
+    }
+    goster(0);
+  }
+
   /* ---------- kart destesi: simge sekmeleri ---------- */
   var deste = document.querySelector('.h-bento');
   if (deste) {
     var kartlar = hepsi('.h-tile', deste), sekme = document.createElement('div');
-    var SIRA = ['kdv', 'luca', 'ekesinti', 'kasa', 'radar', 'fh'];
     sekme.className = 'm-sekme';
     sekme.setAttribute('role', 'group');
     sekme.setAttribute('aria-label', en ? 'Choose an app' : 'Uygulama seçin');

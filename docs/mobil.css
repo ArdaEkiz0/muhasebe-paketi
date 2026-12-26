@@ -80,8 +80,14 @@ body { font-size: 1.0625rem; }
    ANA SAYFA
    ===================================================================== */
 
-/* ---------- ilk ekran: faturalar açılır, büyüteç eksik olanı bulur ---------- */
-.h-hero { padding-top: 0.9rem; background: radial-gradient(120% 60% at 50% 47%, #1c49d8 0%, #12307f 36%, rgba(8, 18, 58, 0) 74%), var(--gece); }
+/* ---------- ilk ekran: altı uygulama sırayla sahneye çıkar, zemin rengi de onlarla değişir ---------- */
+@property --isik { syntax: "<color>"; inherits: true; initial-value: #1c49d8; }
+.h-hero { padding-top: 0.9rem; --isik: #1c49d8; background: radial-gradient(120% 60% at 50% 47%, var(--isik) 0%, color-mix(in srgb, var(--isik) 50%, #08123a) 38%, rgba(8, 18, 58, 0) 74%), var(--gece); transition: --isik 900ms ease; }
+.h-hero:has(.m-slayt--mizan.is-acik) { --isik: #0f73b8; }
+.h-hero:has(.m-slayt--sgk.is-acik) { --isik: #0f7f5d; }
+.h-hero:has(.m-slayt--kasa.is-acik) { --isik: #a86f0c; }
+.h-hero:has(.m-slayt--radar.is-acik) { --isik: #4038c4; }
+.h-hero:has(.m-slayt--fh.is-acik) { --isik: #2f62e8; }
 .h-hero::before, .h-hero__glow { display: none; }
 .h-hero__grid { display: block; padding-bottom: 6.5rem; }
 .h-hero__copy { display: flex; flex-direction: column; }
@@ -98,23 +104,47 @@ body { font-size: 1.0625rem; }
 .h-demo-link { margin-top: 0.9rem; text-align: center; }
 .h-demo-link a { color: #cbd7f5; display: inline-flex; align-items: center; min-height: 44px; }
 
-.m-sahne { position: relative; width: min(100% + 1.5rem, 27rem); aspect-ratio: 1 / 0.91; margin: -0.25rem -0.75rem 0; align-self: center; }
-.m-kat { position: absolute; left: 0; right: 0; top: -9%; }
+.m-sahne { display: grid; }
+.m-slayt { grid-area: 2 / 1; min-width: 0; display: flex; flex-direction: column; visibility: hidden; opacity: 0; transition: opacity 260ms ease, visibility 0s 260ms; }
+.m-slayt.is-acik { visibility: visible; opacity: 1; transition: opacity 260ms ease 120ms; }
+.m-slayt__gorsel { position: relative; width: min(100% + 1.5rem, 27rem); aspect-ratio: 1 / 0.86; margin: -1.1rem -0.75rem 0; align-self: center; }
+.m-kat { position: absolute; left: 0; right: 0; top: -10.5%; }
 .m-kat img { width: 100%; height: auto; }
 .m-kat--arka { filter: drop-shadow(0 18px 22px rgba(2, 6, 26, 0.4)); }
-.m-kat--on { filter: drop-shadow(0 20px 22px rgba(2, 6, 26, 0.5)); }
+.m-kat--on, .m-kat--tek { filter: drop-shadow(0 20px 22px rgba(2, 6, 26, 0.5)); }
 .m-kat--buyutec { filter: drop-shadow(0 12px 12px rgba(2, 6, 26, 0.45)); }
 .m-damga {
   position: absolute; left: 3%; top: 53%; padding: 0.5rem 0.85rem; border-radius: 10px;
   background: var(--bugday); color: #1b1300; font-size: 1.02rem; font-weight: 600; letter-spacing: -0.01em; transform: rotate(-7deg);
   box-shadow: 0 12px 24px rgba(2, 6, 26, 0.45);
 }
+.m-slayt--kasa .m-damga { background: #fff; }
+.m-slayt--mizan .m-damga, .m-slayt--radar .m-damga { top: 70%; }
+.m-slayt--sgk .m-damga { top: 76%; }
+.m-slayt--fh .m-damga { top: 16%; }
+.m-slayt__soz { margin: 0; font-size: 1.12rem; line-height: 1.3; color: #dbe5ff; text-wrap: balance; }
+.m-slayt__soz b { display: block; margin-bottom: 0.15rem; color: #fff; font-weight: 600; }
+.m-sahne .m-sahne__sec { grid-area: 1 / 1; margin: 0.9rem 0 0.8rem; }
+.m-sahne .m-sahne__sec button { position: relative; opacity: 0.78; transition: opacity 200ms ease, transform 320ms var(--ease-out); }
+.m-sahne .m-sahne__sec button[aria-current="true"] { opacity: 1; box-shadow: none; }
+/* seçili simgenin altındaki çizgi, sıradaki uygulamaya kalan süreyi doldurur */
+.m-sahne .m-sahne__sec button::after { content: ""; position: absolute; left: 7px; right: 7px; bottom: -5px; height: 3px; border-radius: 2px; background: #fff; transform: scaleX(0); transform-origin: left; }
+.m-sahne .m-sahne__sec button[aria-current="true"]::after { transform: none; }
 @media (prefers-reduced-motion: no-preference) {
-  .m-kat--arka { animation: m-yelpaze 900ms var(--ease-expo) 120ms backwards; }
-  .m-kat--on { animation: m-one 900ms var(--ease-expo) 320ms backwards; }
-  .m-kat--buyutec { animation: m-ara 2600ms cubic-bezier(0.5, 0, 0.2, 1) 700ms backwards, m-soluk 6s ease-in-out 3400ms infinite; }
-  .m-damga { animation: m-bas 420ms cubic-bezier(0.2, 1.4, 0.4, 1) 3150ms backwards; }
+  .is-acik .m-kat--arka { animation: m-yelpaze 900ms var(--ease-expo) 120ms backwards; }
+  .is-acik .m-kat--on { animation: m-one 900ms var(--ease-expo) 320ms backwards; }
+  .is-acik .m-kat--buyutec { animation: m-ara 2600ms cubic-bezier(0.5, 0, 0.2, 1) 700ms backwards, m-soluk 6s ease-in-out 3400ms infinite; }
+  .is-acik .m-damga { animation: m-bas 420ms cubic-bezier(0.2, 1.4, 0.4, 1) 1250ms backwards; }
+  .m-slayt--kdv.is-acik .m-damga { animation-delay: 3150ms; }
+  .is-acik .m-kat--tek { animation: m-one 900ms var(--ease-expo) 120ms backwards; }
+  .m-slayt--mizan.is-acik .m-kat--tek { transform-origin: 50% 78%; animation: m-denge 1900ms ease-out 80ms backwards; }
+  .m-slayt--kasa.is-acik .m-kat--tek { animation: m-kapi 1000ms var(--ease-expo) 120ms backwards; }
+  .m-slayt--radar.is-acik .m-kat--tek { animation: m-yelpaze 1000ms var(--ease-expo) 120ms backwards; }
+  .m-sahne__sec.is-oto button[aria-current="true"]::after { animation: m-dolum var(--sure, 4s) linear backwards; }
 }
+@keyframes m-denge { 0% { opacity: 0; transform: translateY(14%) rotate(-7deg); } 30% { opacity: 1; transform: rotate(5deg); } 55% { transform: rotate(-3deg); } 78% { transform: rotate(1.4deg); } }
+@keyframes m-kapi { from { opacity: 0; transform: perspective(900px) translateX(18%) rotateY(-38deg); } }
+@keyframes m-dolum { from { transform: scaleX(0); } }
 @keyframes m-yelpaze { from { opacity: 0; transform: translateY(26%) scale(0.72); } }
 @keyframes m-one { from { opacity: 0; transform: translateY(34%) rotate(7deg); } }
 /* büyüteç sırayla dört faturaya bakar, sonra eksik olanın KDV'sinde durur */
@@ -151,7 +181,7 @@ body { font-size: 1.0625rem; }
 /* ---------- uygulama destesi: yana kayan tam boy kartlar ---------- */
 #moduller { overflow: clip; }
 .m-sekme { display: flex; justify-content: space-between; gap: 4px; margin-bottom: 1rem; }
-.m-sekme button { display: grid; place-items: center; width: 52px; height: 52px; border-radius: 17px; transition: transform 320ms var(--ease-out), box-shadow 200ms ease; }
+.m-sekme button { display: grid; place-items: center; flex: 0 1 52px; min-width: 0; height: 52px; border-radius: 17px; transition: transform 320ms var(--ease-out), box-shadow 200ms ease; }
 .m-sekme img { width: 42px; height: 42px; border-radius: 12px; }
 .m-sekme button[aria-current="true"] { box-shadow: 0 0 0 2.5px var(--kobalt); transform: translateY(-3px); }
 .h-bento {

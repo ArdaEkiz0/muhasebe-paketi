@@ -327,11 +327,18 @@ test('tarayıcı', { skip: !pw && 'playwright yok' }, async (t) => {
         // çizgi film çizimlerin yerini 3B görseller aldı
         for (const c of ['.cuzdan', '.paket', '.h-title .imza']) assert.ok(await p.locator(c).first().isHidden(), c);
         await p.waitForFunction(() => [...document.querySelectorAll('.m-kat img')].every((i) => i.naturalWidth > 100 && i.currentSrc.endsWith('.webp')));
-        assert.equal(await p.locator('.m-kat img').count(), 3);
+        // ilk ekran altı uygulamayı sırayla gösterir; simgeye dokununca seçilen gelir ve sıra durur
+        assert.equal(await p.locator('.m-slayt').count(), 6);
+        assert.equal(await p.locator('.m-sahne__sec.is-oto button').count(), 6);
+        await p.waitForFunction(() => document.querySelector('.m-slayt--mizan').classList.contains('is-acik'));
+        await p.locator('.m-sahne__sec button').nth(4).tap();
+        assert.equal(await p.locator('.m-slayt.is-acik').getAttribute('class'), 'm-slayt m-slayt--radar is-acik');
+        assert.equal(await p.locator('.m-sahne__sec.is-oto').count(), 0);
+        await p.waitForFunction(() => [...document.querySelectorAll('.m-slayt')].filter((e) => getComputedStyle(e).visibility === 'visible').length === 1);
         // sekmeye dokununca deste o karta gider
-        assert.equal(await p.locator('.m-sekme button').count(), 6);
-        await p.locator('.m-sekme button').nth(3).tap();
-        await p.waitForFunction(() => document.querySelectorAll('.m-sekme button')[3].getAttribute('aria-current') === 'true' && Math.abs(document.querySelector('.h-tile--kasa').getBoundingClientRect().left - 20) < 3);
+        assert.equal(await p.locator('#moduller .m-sekme button').count(), 6);
+        await p.locator('#moduller .m-sekme button').nth(3).tap();
+        await p.waitForFunction(() => document.querySelectorAll('#moduller .m-sekme button')[3].getAttribute('aria-current') === 'true' && Math.abs(document.querySelector('.h-tile--kasa').getBoundingClientRect().left - 20) < 3);
         // alt gezinme: beş hedef, WhatsApp metni sayfaya özel kalır
         assert.equal(await p.locator('.alt-bar a').count(), 5);
         assert.match(await p.locator('.alt-bar__wa').getAttribute('href'), /^https:\/\/wa\.me\/905462083854\?text=/);
