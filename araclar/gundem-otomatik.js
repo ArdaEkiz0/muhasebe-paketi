@@ -1,13 +1,13 @@
 #!/usr/bin/env node
 // Mevzuat gündemini kendiliğinden günceller: son N günün Resmî Gazete
 // fihristini indirir, Mevzuat Radarı'nın komut satırı çekirdeğiyle
-// (`mevzuat-radari ayristir`) puanlar, sayfayı + açık veriyi + RSS akışlarını
+// (araclar/gundem-suz, `ayristir`) puanlar, sayfayı + açık veriyi + RSS akışlarını
 // yeniden yazar. GitHub Actions'ta her sabah çalışır
 // (.github/workflows/mevzuat-gundemi.yml); elle de çalıştırılabilir.
 //
 // Kullanım:
-//   node araclar/gundem-otomatik.js --radar <mevzuat-radari yolu> [--gun 7] [--bugun YYYY-AA-GG]
-//   node araclar/gundem-otomatik.js --klasor <indirilmiş .htm klasörü> --radar <yol>   (ağsız)
+//   node araclar/gundem-otomatik.js [--gun 7] [--bugun YYYY-AA-GG]
+//   node araclar/gundem-otomatik.js --klasor <indirilmiş .htm klasörü>   (ağsız)
 //
 // Çıkış kodu: 0 = en az bir gün işlendi; 2 = hiçbir gün indirilemedi/ayrıştırılamadı
 // (iş akışı kırmızı yanar, sayfa bozulmaz).
@@ -67,7 +67,7 @@ function ayristir(radar, htm, t, klasor) {
 }
 
 function main() {
-  const radar = arg('radar', process.env.MEVZUAT_RADARI || 'mevzuat-radari');
+  const radar = arg('radar', process.env.MEVZUAT_RADARI || path.join(__dirname, 'gundem-suz', 'gundem-suz'));
   const bugun = arg('bugun', istanbulBugun());
   const n = Math.max(1, Math.min(30, parseInt(arg('gun', '7'), 10)));
   const yerel = arg('klasor', null);
