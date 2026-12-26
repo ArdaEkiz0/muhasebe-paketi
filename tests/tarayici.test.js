@@ -316,24 +316,54 @@ test('tarayıcı', { skip: !pw && 'playwright yok' }, async (t) => {
       }
       await b.close();
     });
-    await t.test('telefon: bölümler arasında akış şeritleri, fiyat/SSS/rehber çizimleri görünür, geri gelince sahne yeniden oynar', async () => {
+    await t.test('telefon: akış şeritleri, 3B görseller, kart sekmeleri, alt gezinme, açılır alt bilgi', async () => {
       const b = await baglam({ viewport: { width: 360, height: 664 }, hasTouch: true, isMobile: true });
       const p = await b.newPage();
-      await p.goto(kok + 'index.html');
-      await p.waitForSelector('.akis-serit', { state: 'attached' });
-      assert.ok(await p.locator('.akis-serit').count() >= 3);
-      for (const s of ['.cuzdan', '.soru', '.kitap']) assert.ok(await p.locator(s).isVisible(), s);
-      assert.ok(await p.evaluate(() => document.documentElement.scrollWidth) <= 360, 'yatay taşma');
-      const git = (s) => p.locator(s).first().evaluate((e) => e.scrollIntoView({ block: 'center', behavior: 'instant' }));
-      await git('.akis-serit');
-      await p.waitForSelector('.akis-serit > .akis', { state: 'attached' });
-      await git('.cuzdan');
-      await p.waitForSelector('.cuzdan.oyna');
-      await git('.kitap');
-      await p.waitForSelector('.cuzdan.hazir:not(.oyna)', { state: 'attached' });
-      await git('.cuzdan');
-      await p.waitForSelector('.cuzdan.oyna');
+      for (const s of ['index.html', 'index-en.html']) {
+        await p.goto(kok + s);
+        await p.waitForSelector('.akis-serit', { state: 'attached' });
+        assert.ok(await p.locator('.akis-serit').count() >= 3);
+        assert.ok(await p.evaluate(() => document.documentElement.scrollWidth) <= 360, 'yatay taşma');
+        // çizgi film çizimlerin yerini 3B görseller aldı
+        for (const c of ['.cuzdan', '.paket', '.h-title .imza']) assert.ok(await p.locator(c).first().isHidden(), c);
+        await p.waitForFunction(() => [...document.querySelectorAll('.m-kat img')].every((i) => i.naturalWidth > 100 && i.currentSrc.endsWith('.webp')));
+        // ilk ekran altı uygulamayı sırayla gösterir; simgeye dokununca seçilen gelir ve sıra durur
+        assert.equal(await p.locator('.m-slayt').count(), 6);
+        assert.equal(await p.locator('.m-sahne__sec.is-oto button').count(), 6);
+        await p.waitForFunction(() => document.querySelector('.m-slayt--mizan').classList.contains('is-acik'));
+        await p.locator('.m-sahne__sec button').nth(4).tap();
+        assert.equal(await p.locator('.m-slayt.is-acik').getAttribute('class'), 'm-slayt m-slayt--radar is-acik');
+        assert.equal(await p.locator('.m-sahne__sec.is-oto').count(), 0);
+        await p.waitForFunction(() => [...document.querySelectorAll('.m-slayt')].filter((e) => getComputedStyle(e).visibility === 'visible').length === 1);
+        // sekmeye dokununca deste o karta gider
+        assert.equal(await p.locator('#moduller .m-sekme button').count(), 6);
+        await p.locator('#moduller .m-sekme button').nth(3).tap();
+        await p.waitForFunction(() => document.querySelectorAll('#moduller .m-sekme button')[3].getAttribute('aria-current') === 'true' && Math.abs(document.querySelector('.h-tile--kasa').getBoundingClientRect().left - 20) < 3);
+        // alt gezinme: beş hedef, WhatsApp metni sayfaya özel kalır
+        assert.equal(await p.locator('.alt-bar a').count(), 5);
+        assert.match(await p.locator('.alt-bar__wa').getAttribute('href'), /^https:\/\/wa\.me\/905462083854\?text=/);
+        // alt bilgi başlığa dokununca açılır
+        const ac = p.locator('.foot__ac').first();
+        assert.equal(await p.locator('.foot__sutun ul').first().isVisible(), false);
+        await ac.tap();
+        assert.equal(await ac.getAttribute('aria-expanded'), 'true');
+        assert.equal(await p.locator('.foot__sutun ul').first().isVisible(), true);
+      }
+      await p.goto(kok + 'kdv.html');
+      const devam = p.locator('.runin .m-devam').first();
+      await devam.tap();
+      assert.equal(await devam.getAttribute('aria-expanded'), 'true');
       await b.close();
+      // masaüstü: telefon parçaları görünmez, telefon görselleri inmez
+      const m = await baglam({ viewport: { width: 1280, height: 800 } });
+      const pm = await m.newPage();
+      const inen = [];
+      pm.on('request', (r) => { if (/\/mobil\//.test(r.url())) inen.push(r.url()); });
+      await pm.goto(kok + 'index.html');
+      assert.equal(await pm.locator('.m-var:visible, .m-sekme:visible').count(), 0);
+      assert.ok(await pm.locator('.h-title').isVisible());
+      assert.deepEqual(inen, []);
+      await m.close();
     });
     await t.test('ses: izin varsa açılışta, yoksa ilk tıklamada başlar; kapatma düğmesi yok; hareket azaltılmışsa ses de yok', async () => {
       const kanca = () => { const A = window.AudioContext; window.AudioContext = class extends A { constructor() { super(); window.sesCtx = this; } }; };

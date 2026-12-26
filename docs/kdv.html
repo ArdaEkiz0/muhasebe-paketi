@@ -35,8 +35,9 @@
 <link rel="preload" href="vendor/fonts/ClashGrotesk-600.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css?v=20261211b">
 <link rel="stylesheet" href="driver-hints.1.14.0.css">
-<link rel="stylesheet" href="ortak.css?v=20261224b">
+<link rel="stylesheet" href="ortak.css?v=20261226m">
 <link rel="stylesheet" href="canli.css?v=20261226h">
+<link rel="stylesheet" href="mobil.css?v=20261226m" media="(max-width: 47.99em)">
 <style>
 /* Fiyat bölümünde iki kart var (modül + altı uygulama birlikte); varsayılan
    3 sütun grid üçüncü sütunu boş bırakıyordu. */
@@ -233,6 +234,7 @@
           <span class="line"><span data-line style="--i:1">KDV’de</span></span>
           <span class="line"><span data-line style="--i:2">fark kalmasın.</span></span>
         </h1>
+        <picture class="m-var m-gorsel m-gorsel--kdv"><source media="(max-width: 47.99em)" type="image/webp" srcset="mobil/kdv.webp"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="Büyüteç altında bir fatura" width="880" height="880" decoding="async"></picture>
         <p class="lead" data-rise style="--i:4">Satış faturalarınızı (e-Fatura, MAHSUP fişi, Excel) muavin defterinizle karşılaştırır; eksik, hatalı ve mükerrer KDV kayıtlarını listeler. Muavinde eksik bir kayıt, eksik bir beyan demektir; düzeltilmezse vergi, ceza ve faiz olarak geri döner.</p>
         <div class="hero__actions" data-rise style="--i:5">
           <a class="button wa yalniz-tel" href="https://wa.me/905462083854?text=Merhaba%2C%20Muhasebe%20Paketi%20i%C3%A7in%20canl%C4%B1%20demo%20istiyorum." rel="noopener">Canlı demo iste / WhatsApp</a>
@@ -704,6 +706,7 @@
 <script src="scene.js" defer></script>
 <script src="app.js?v=20261212a" defer></script>
 <script src="ortak.js?v=20261225a" defer></script>
+<script src="mobil.js?v=20261226m" defer></script>
 <script src="canli.js?v=20261226h" defer></script>
 <script src="canli-ses.js?v=20261226h" defer></script>
 <script src="canli-akis.js?v=20261226h" defer></script>

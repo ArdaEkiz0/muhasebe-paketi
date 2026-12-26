@@ -144,6 +144,8 @@ Merkez sütun yok: her bölüm kendi yerleşimini kurar ama hepsi aynı 12 sütu
 - **Tablet (48–64em):** hero yığın düzenine döner; sahne relative olur, `height: 34rem`.
 - **Telefon (<48em):** her şey tek sütun; hero sahne `height: 62svh`; showace isimleri yatay saran isim dizisi; runin kareleri 2 sütun + son kare tam genişlik.
 
+**Telefon (26 Ara 2026):** telefon tasarımı ayrı katmandır: `docs/mobil.css` (yalnız < 48em yüklenir, en son gelir) ve `docs/mobil.js`. Telefon düzeltmesi oraya yazılır, masaüstü dosyalarına değil. `.m-var` yalnız telefonda görünür, `.m-yok` telefonda gizlenir. 3B görseller `docs/mobil/*.webp`; kaynak `araclar/mobil-gorsel/uret.py` (Blender, `pip install bpy`). Telefonda uygulama kartlarının renkleri görsellerin malzemelerinden gelir (kobalt, açık mavi, nane, buğday sarısı, lacivert). Yeni sayfaya ortak.* ile birlikte `mobil.css` (`media="(max-width: 47.99em)"`) ve `mobil.js` eklenir.
+
 Sayfa yatay taşmayı `overflow-x: clip` ile kapatır; ui fragman tablosu kendi içinde `overflow-x: auto` kayar.
 
 ## Elevation & Depth
