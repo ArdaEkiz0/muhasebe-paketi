@@ -25,7 +25,7 @@
   var ad = window.location.pathname.split('/').pop().replace(/\.html$/, '').replace(/-en$/, '');
   var konu = /takvim/.test(ad) ? 'takvim' : /hesap/.test(ad) ? 'hesap' : /radar|gundem/.test(ad) ? 'radar'
     : /mizan|luca/.test(ad) ? 'mizan' : /sgk|tarim/.test(ad) ? 'sgk' : /kasa|sifre|guvenlik/.test(ad) ? 'kasa' : 'tutar';
-  var kayitlar = KAYIT[konu].split(' ').map(function (s) { return s.replace('|', ' '); });
+  var kayitlar = KAYIT[konu].split(' ').map(function (s) { return s.replace(/\|/g, ' '); });
   var ses = function (s, i, guc) { document.dispatchEvent(new CustomEvent('sahne-ses', { detail: { ad: s, i: i, guc: guc } })); };
   var yumusa = function (p) { return p < 0 ? 0 : p > 1 ? 1 : 1 - Math.pow(1 - p, 3); };
 
