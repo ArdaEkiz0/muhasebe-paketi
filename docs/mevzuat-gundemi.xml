@@ -6,8 +6,16 @@
 <atom:link href="https://muhasebepaketi.com.tr/mevzuat-gundemi.xml" rel="self" type="application/rss+xml"/>
 <description>Resmî Gazete'den vergi, SGK, beyanname, e-belge ve muhasebeyle ilgili maddeler. Mevzuat Radarı her gün süzer.</description>
 <language>tr</language>
-<lastBuildDate>Fri, 25 Dec 2026 06:00:00 +0300</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 06:00:00 +0300</lastBuildDate>
 <ttl>720</ttl>
+<item>
+<title>2027 Yılı Bilirkişilik Asgari Ücret Tarifesi</title>
+<link>https://www.resmigazete.gov.tr/eskiler/2026/12/20261226-6.htm</link>
+<guid isPermaLink="true">https://www.resmigazete.gov.tr/eskiler/2026/12/20261226-6.htm</guid>
+<pubDate>Sat, 26 Dec 2026 06:00:00 +0300</pubDate>
+<category>Çalışma / Asgari Ücret</category>
+<description>26 Aralık 2026 tarihli Resmî Gazete. Çalışma / Asgari Ücret.</description>
+</item>
 <item>
 <title>Asgari Ücret Tespit Komisyonu Kararı</title>
 <link>https://www.resmigazete.gov.tr/eskiler/2026/12/20261225-6-1.pdf</link>
