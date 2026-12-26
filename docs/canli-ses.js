@@ -101,6 +101,11 @@
       case 'c-kay':
         if (ust('.fh-son')) return [['esles', ust('.fh-son--top') ? 5 : 3]];
         return ust('.sahne__son') ? [['bitti']] : [];
+      case 'fy-para': return [['para', i, 470]];
+      case 'fy-dus': return i === 5 ? [['bitti', 0, 460]] : [['esles', i, 450]];
+      case 'fy-gez': return [['metal', 0, 400], ['metal', 2, 1200], ['metal', 4, 2000]];
+      case 'fy-ekran': return [['ac']];
+      case 'fy-tik': return [['tik']];
       default: return [];
     }
   }
@@ -158,6 +163,7 @@
       var calar = acik && c && c.state === 'running';
       d.classList.toggle('is-acik', !!calar);
       yazi.textContent = calar ? (en ? 'Turn sound off' : 'Sesi kapat') : (en ? 'Turn sound on' : 'Sesi aç');
+      d.title = yazi.textContent;
     };
     d.addEventListener('click', function () {
       acik = !(acik && c && c.state === 'running');
@@ -172,6 +178,19 @@
     if (acik) hazirla(); /* tarayıcı izin veriyorsa ses açılışta başlar */
     goster();
     document.body.appendChild(d);
+    /* altına satın alma/indirme düğmesi gelince kenara çekilir */
+    var sira = false;
+    var cekil = function () {
+      sira = false;
+      var x = window.innerWidth - d.offsetWidth - 26, y = d.getBoundingClientRect();
+      d.classList.toggle('is-kenarda', Array.prototype.some.call(document.querySelectorAll('main .h-btn, main .button'), function (b) {
+        var r = b.getBoundingClientRect();
+        return r.width > 0 && r.right > x && r.bottom > y.top - 4 && r.top < y.bottom + 4;
+      }));
+    };
+    window.addEventListener('scroll', function () { if (!sira) { sira = true; requestAnimationFrame(cekil); } }, { passive: true });
+    window.addEventListener('resize', cekil);
+    cekil();
     /* tarayıcı, sayfada bir dokunuş olmadan ses çaldırmaz; tercih açıksa ilk dokunuşta başlar */
     ['mousedown', 'pointerup', 'keydown'].forEach(function (o) {
       document.addEventListener(o, function (e) {
