@@ -23,6 +23,17 @@
     });
   }
 
+  /* ---------- video kapakları: ekrana yaklaşınca iner ---------- */
+  var kapaklar = Array.prototype.slice.call(document.querySelectorAll('video[data-poster]'));
+  var kapak = function (v) { v.poster = v.getAttribute('data-poster'); };
+  if (!('IntersectionObserver' in window)) kapaklar.forEach(kapak);
+  else {
+    var kio = new IntersectionObserver(function (g) {
+      g.forEach(function (e) { if (e.isIntersecting) { kio.unobserve(e.target); kapak(e.target); } });
+    }, { rootMargin: '800px 0px' });
+    kapaklar.forEach(function (v) { kio.observe(v); });
+  }
+
   /* ---------- masaüstü: köşedeki yardım düğmesi ----------
      Telefonda alt çubuk (WhatsApp + Ara) var; masaüstünde aynı bağlantılar
      köşedeki "Yardım" düğmesinin panelinde. WhatsApp metni sayfanın alt

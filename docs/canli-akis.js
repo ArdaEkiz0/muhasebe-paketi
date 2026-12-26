@@ -9,7 +9,8 @@
   if (!ilkBolum || !window.HTMLCanvasElement || !('IntersectionObserver' in window)) return;
   var en = (document.documentElement.lang || '').indexOf('en') === 0;
   var dar = window.innerWidth < 768;
-  var oran = Math.min(window.devicePixelRatio || 1, 2);
+  /* telefonda tuval daha küçük ve akış saniyede 30 kare: eski telefonda kaydırma takılmasın, pil gitmesin */
+  var oran = Math.min(window.devicePixelRatio || 1, dar ? 1.5 : 2), aralik = dar ? 30 : 12;
 
   /* sayfa konusu → çizgilerde taşınan kayıtlar */
   var tutar = en ? '1,250.00 480.00 2,000.00 360.00 4,250.00 720.00 95.00 850.00' : '1.250,00 480,00 2.000,00 360,00 4.250,00 720,00 95,00 850,00';
@@ -127,6 +128,7 @@
     var gorunur = false, calisiyor = false, once = 0, zaman = 0, sonraki = 0.5;
     function kare(simdi) {
       if (!gorunur || document.hidden) { calisiyor = false; return; }
+      if (simdi - once < aralik) { requestAnimationFrame(kare); return; }
       zaman += Math.min(0.05, (simdi - once) / 1000); once = simdi;
       fare.g += (fare.hedef - fare.g) * 0.08;
       k.setTransform(oran, 0, 0, oran, 0, 0);
