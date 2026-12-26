@@ -302,6 +302,16 @@ test('tarayıcı', { skip: !pw && 'playwright yok' }, async (t) => {
         assert.deepEqual(sonuc, { baslik: false, kart: [], resim: 0 }, s);
         await p.locator('.h-office .h-btn').evaluate((e) => window.scrollTo({ top: e.getBoundingClientRect().top + window.scrollY - 700, behavior: 'instant' }));
         await p.waitForSelector('.ses-dugme.is-kenarda');
+        // kapanış bölümü: cisimler ancak görününce düşer; üç soruluk sahne son hâline gelir
+        assert.equal(await p.locator('.cisimler').count(), 1);
+        await p.locator('.h-final').scrollIntoViewIfNeeded();
+        await p.waitForSelector('.h-final > .cisimler', { state: 'attached' });
+        await p.locator('.bul').evaluate((e) => e.scrollIntoView({ block: 'center', behavior: 'instant' }));
+        await p.waitForFunction(() => document.querySelector('.bul').classList.contains('oyna') && !document.querySelector('.bul').getAnimations({ subtree: true }).length);
+        assert.equal(await p.evaluate(() => {
+          const k = document.querySelector('.bul__son').getBoundingClientRect(), r = document.querySelector('.bul__son img:last-child').getBoundingClientRect();
+          return Math.abs(k.top - r.top) < 1;
+        }), true, 'makara son uygulamada durmadı');
         await p.close();
       }
       await b.close();

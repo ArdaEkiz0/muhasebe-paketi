@@ -100,7 +100,8 @@
 
   var ses = function (ad, i, guc) { document.dispatchEvent(new CustomEvent('sahne-ses', { detail: { ad: ad, i: i || 0, guc: guc } })); };
 
-  function kur() {
+  /* bir bölüme cisim yığını kurar: her sayfada ilk bölüm, ana sayfada ayrıca kapanış */
+  function kur(alan, takim) {
     var M = window.Matter;
     if (!M) return;
     var B = M.Bodies, motor = M.Engine.create({ enableSleeping: true });
@@ -113,6 +114,7 @@
     var k = tuval.getContext('2d');
     var W = 0, H = 0, zemin = 0, oran = Math.min(window.devicePixelRatio || 1, 2);
     var sabit = [], basamak = [];
+    var kenar = alan.classList.contains('h-final') ? 22 : 0; /* yuvarlak köşe kesmesin */
     var kayanYazi = alan.querySelector('.h-marquee');
 
     /* başlık satırları ve kartlar geçici/kalıcı basamak olur: cisimler sayfaya çarpar */
@@ -124,8 +126,8 @@
       M.Composite.remove(motor.world, sabit);
       sabit = [
         B.rectangle(W / 2, zemin + 60, W + 800, 120, { isStatic: true, friction: 0.7 }),
-        B.rectangle(-60, H / 2 - 1000, 120, H + 3000, { isStatic: true }),
-        B.rectangle(W + 60, H / 2 - 1000, 120, H + 3000, { isStatic: true })
+        B.rectangle(kenar - 60, H / 2 - 1000, 120, H + 3000, { isStatic: true }),
+        B.rectangle(W - kenar + 60, H / 2 - 1000, 120, H + 3000, { isStatic: true })
       ];
       Array.prototype.forEach.call(alan.querySelectorAll('.h-window, .sahne, .hero__stage, .hero--indir .hero__aside'), function (el) {
         var r = el.getBoundingClientRect();
@@ -137,7 +139,7 @@
       return a;
     }
     function basliklar(a) {
-      var h = alan.querySelector('h1');
+      var h = alan.querySelector('h1, h2');
       if (!h) return;
       var ar = document.createRange(); ar.selectNodeContents(h);
       var satir = {};
@@ -156,7 +158,7 @@
     basliklar(yerlestir());
 
     /* ---------- cisimler ---------- */
-    var liste = TAKIM[konu].split(' ');
+    var liste = TAKIM[takim].split(' ');
     if (dar) liste = liste.slice(0, 9);
     var boy = dar ? 0.8 : W > 1500 ? 1.2 : 1.05;
     var cisimler = [];
@@ -313,7 +315,17 @@
   var basla = function () {
     var s = document.createElement('script');
     s.src = KOK + 'vendor/matter.min.js?v=0.20.0';
-    s.onload = kur;
+    s.onload = function () {
+      kur(alan, konu);
+      var son = document.querySelector('.h-final');
+      if (!son) return;
+      var g = new IntersectionObserver(function (e) {
+        if (!e[0].isIntersecting) return;
+        g.disconnect();
+        kur(son, 'ana');
+      }, { threshold: 0.3 });
+      g.observe(son);
+    };
     document.head.appendChild(s);
   };
   if (document.readyState === 'complete') basla(); else window.addEventListener('load', basla);
