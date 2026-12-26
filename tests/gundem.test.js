@@ -50,3 +50,12 @@ test('gündem: yalnız Resmî Gazete https bağlantısı kabul edilir', () => {
     assert.ok(!baglantiGuvenli(kotu), 'kabul edilmemeli: ' + kotu);
   }
 });
+
+test('süzme programı: kayıtlı Resmî Gazete sayfasından puanlı madde çıkarır, başka komut tanımaz', { skip: process.platform !== 'linux' || process.arch !== 'x64' }, () => {
+  const { execFileSync } = require('child_process');
+  const suz = path.join(__dirname, '../araclar/gundem-suz/gundem-suz');
+  const d = JSON.parse(execFileSync(suz, ['ayristir', path.join(__dirname, 'ornek/rg-2026-12-26.htm'), '--tarih', '2026-12-26'], { encoding: 'utf8' }));
+  assert.equal(d.maddeler.length, 11);
+  assert.ok(d.maddeler.every((x) => x.baslik && x.baglanti && Number.isInteger(x.puan) && Array.isArray(x.kategoriler)));
+  assert.throws(() => execFileSync(suz, ['topla', '2026-12-26', 'x', 'y'], { stdio: 'pipe' }));
+});
