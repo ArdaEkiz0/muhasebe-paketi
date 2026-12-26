@@ -33,7 +33,9 @@ const SAYFALAR = ['index.html', 'index-en.html', 'satin-al.html', 'kdv.html', 'h
   'maas-hesaplama.html', 'isveren-maliyeti-hesaplama.html', 'gelir-vergisi-hesaplama.html', 'vergi-takvimi.html', 'kdv-hesaplama.html',
   'destek.html', 'destek-en.html', 'guvenlik.html', 'guvenlik-en.html', 'mevzuat-gundemi.html', 'excelden-gecis.html',
   'luca-kullanan-ofisler.html', 'tarim-bolgesi-muhasebe-ofisleri.html',
-  'bayilik.html', 'bayilik-en.html', 'egitim.html', 'egitim-en.html'];
+  'bayilik.html', 'bayilik-en.html', 'egitim.html', 'egitim-en.html',
+  'mizan.html', 'mizan-en.html', 'sgk.html', 'sgk-en.html', 'kasa.html', 'kasa-en.html', 'radar.html', 'radar-en.html',
+  'finansal-hesaplayici.html', 'finansal-hesaplayici-en.html', 'kdv-en.html'];
 
 test('tarayıcı', { skip: !pw && 'playwright yok' }, async (t) => {
   const srv = await sunucu();
@@ -229,6 +231,83 @@ test('tarayıcı', { skip: !pw && 'playwright yok' }, async (t) => {
       assert.ok(hrefler.every((h) => h.startsWith('https://www.resmigazete.gov.tr/eskiler/')), hrefler.join(' '));
       assert.match(await p.locator('[data-gundem-tarih]').innerText(), /\d+ [A-ZÇĞİÖŞÜ][a-zçğıöşü]+ \d{4}/);
       await b.close();
+    });
+    await t.test('eşleşme sahnesi: kaydırma bitince 7 eşleşir, 1 muavinde yok; hareket azaltılmışsa hazır durur', async () => {
+      const olcum = (p) => p.evaluate(() => ({
+        es: document.querySelectorAll('.es__sat.is-es').length,
+        sayi: document.querySelector('[data-es-sayi]').textContent,
+        kayik: [...document.querySelectorAll('.es__fis')].filter((f) => getComputedStyle(f).transform !== 'none').length,
+      }));
+      const git = (p, oran) => p.evaluate((o) => {
+        const r = document.querySelector('.es'), ic = r.querySelector('.es__in');
+        window.scrollTo({ top: r.offsetTop - 72 + o * (r.offsetHeight - ic.offsetHeight), behavior: 'instant' });
+      }, oran);
+      for (const viewport of [{ width: 1280, height: 800 }, { width: 360, height: 640 }]) {
+        const b = await baglam({ viewport });
+        const p = await b.newPage();
+        await p.goto(kok + 'index.html');
+        await git(p, 0); await p.waitForTimeout(150);
+        assert.deepEqual(await olcum(p), { es: 0, sayi: '0', kayik: 8 });
+        await git(p, 1); await p.waitForTimeout(150);
+        assert.deepEqual(await olcum(p), { es: 8, sayi: '7', kayik: 0 });
+        const alt = await p.locator('.es__alt').boundingBox();
+        assert.ok(alt.y + alt.height <= viewport.height, 'sahnenin altı ekrana sığmıyor');
+        await b.close();
+      }
+      const b = await baglam({ viewport: { width: 1280, height: 800 }, reducedMotion: 'reduce' });
+      const p = await b.newPage();
+      await p.goto(kok + 'index.html');
+      assert.deepEqual(await olcum(p), { es: 8, sayi: '7', kayik: 0 });
+      assert.equal(await p.locator('.hazir, .kv-demo').count(), 0);
+      await b.close();
+    });
+    await t.test('ana sayfa penceresi: gösteri çalışır, ziyaretçi dokununca çekilir', async () => {
+      const b = await baglam({ viewport: { width: 1280, height: 800 } });
+      const p = await b.newPage();
+      await p.goto(kok + 'index.html');
+      await p.waitForSelector('.kv-demo.is-acik', { timeout: 6000 });
+      await p.locator('.kabuk__navit[data-sayfa="moduller"]').click();
+      assert.equal(await p.locator('.kv-demo.is-acik').count(), 0);
+      assert.equal(await p.locator('[data-pane="moduller"]').isVisible(), true);
+      await b.close();
+    });
+    await t.test('açılış cisimleri: her sayfada düşer, çarpınca ses olayı yayar, tıklamayı engellemez', async () => {
+      const b = await baglam({ viewport: { width: 1280, height: 800 } });
+      await b.addInitScript(() => { window.sesler = 0; document.addEventListener('sahne-ses', (e) => { if (e.detail.guc) window.sesler++; }); });
+      await Promise.all(['index.html', 'rehber.html', 'kvkk.html', 'indir/', 'satin-al.html', 'mizan-en.html'].map(async (s) => {
+        const p = await b.newPage();
+        await p.goto(kok + s);
+        await p.waitForSelector('.cisim-alani > .cisimler', { state: 'attached' });
+        await p.waitForFunction(() => window.sesler > 5, null, { timeout: 15000 });
+        assert.equal(await p.evaluate(() => getComputedStyle(document.querySelector('.cisimler')).pointerEvents), 'none', s);
+      }));
+      await b.close();
+    });
+    await t.test('ses: tarayıcı izin verince başlar, düğmeyle kapanır, kapatma tercihi sonraki sayfada durur; hareket azaltılmışsa yok', async () => {
+      const b = await baglam({ viewport: { width: 1280, height: 800 } });
+      await b.addInitScript(() => { const A = window.AudioContext; window.AudioContext = class extends A { constructor() { super(); window.sesCtx = this; } }; });
+      const p = await b.newPage();
+      await p.goto(kok + 'mizan.html');
+      assert.equal(await p.locator('.ses-dugme').innerText(), 'Sesi aç');
+      await p.locator('h1').click(); // sayfaya ilk tıklama yeter
+      await p.waitForFunction(() => window.sesCtx && window.sesCtx.state === 'running');
+      assert.equal(await p.locator('.ses-dugme').innerText(), 'Sesi kapat');
+      await p.goto(kok + 'sgk.html');
+      await p.locator('h1').click();
+      await p.waitForFunction(() => window.sesCtx && window.sesCtx.state === 'running');
+      await p.locator('.ses-dugme').click();
+      await p.waitForFunction(() => window.sesCtx.state === 'suspended');
+      assert.equal(await p.locator('.ses-dugme').innerText(), 'Sesi aç');
+      await p.goto(kok + 'kasa.html');
+      await p.locator('h1').click();
+      await p.waitForTimeout(150);
+      assert.equal(await p.evaluate(() => typeof window.sesCtx), 'undefined', 'kapatılan ses kendiliğinden açıldı');
+      await b.close();
+      const b2 = await baglam({ reducedMotion: 'reduce' });
+      const p2 = await b2.newPage();
+      await p2.goto(kok + 'mizan.html');
+      assert.equal(await p2.locator('.ses-dugme, .cisimler').count(), 0);
+      await b2.close();
     });
     await b.close();
   } finally {

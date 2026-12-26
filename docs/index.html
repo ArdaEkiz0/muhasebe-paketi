@@ -34,6 +34,7 @@
 <link rel="stylesheet" href="style.css?v=20261211a">
 <link rel="stylesheet" href="home.css?v=20261224a">
 <link rel="stylesheet" href="ortak.css?v=20261224b">
+<link rel="stylesheet" href="canli.css?v=20261226c">
 <script src="js-baslat.js"></script>
 <script type="application/ld+json">
 {
@@ -266,7 +267,7 @@
       <div class="h-hero__copy">
         <h1 class="h-h1">
           <span class="h-eyebrow" data-rise style="--i:0"><span class="h-dot" aria-hidden="true"></span>Mali müşavir ofisleri için kontrol programları</span>
-          <span class="h-title" data-rise style="--i:1">Kontrolü program yapsın.<br><span class="h-grad">Siz rahat imzalayın.</span></span>
+          <span class="h-title" data-rise style="--i:1">Kontrolü program yapsın.<br><span class="h-grad">Siz rahat imzalayın.</span><svg class="imza" data-oyna viewBox="0 0 340 46" aria-hidden="true"><path pathLength="1" d="M6 30C22 4 40 0 38 14 36 30 14 42 18 30 23 16 50 12 56 22 60 30 48 36 52 28 57 18 70 18 72 25 74 32 84 30 92 22 96 32 106 28 114 20 116 32 130 26 140 22 190 6 262 10 334 16 270 16 200 22 150 36"/></svg></span>
         </h1>
         <p class="h-sub" data-rise style="--i:2">KDV, mizan, SGK, şifreler, mevzuat ve hediye hesaplayıcı. <b>6 uygulama, tek paket.</b></p>
         <div class="h-actions" data-rise style="--i:3">
@@ -411,11 +412,40 @@
     <div class="h-fact" data-reveal><b class="nums">0</b><span>bulut, veri dışarı çıkmaz</span></div>
   </section>
 
+  <!-- ================= EŞLEŞME (kaydırmayla) ================= -->
+  <section class="es" aria-label="Eksik fatura nasıl bulunur">
+    <div class="es__in wrap">
+      <div>
+        <h2 class="es__baslik">Eksik fatura nasıl bulunur?</h2>
+        <ol class="es__adim">
+          <li>Ay sonu. Bir yığın fatura.</li>
+          <li>Program her birini muavinde arar.</li>
+          <li class="is-on">Biri yok. Beyandan önce gördünüz.</li>
+        </ol>
+        <a class="es__link" href="kdv.html">KDV Çapraz Kontrol'ü inceleyin</a>
+      </div>
+      <div class="es__sahne" role="img" aria-label="Canlandırma: sekiz örnek satış faturasının yedisi muavin kaydıyla eşleşir, biri muavinde yoktur">
+        <div class="es__kafa"><span>Satış faturaları</span><span>Muavin</span></div>
+        <div class="es__satlar">
+          <div class="es__sat is-es"><div class="es__fis"><span>GFE20260141</span><b>400,00</b></div><div class="es__bag"><i>✓</i></div><div class="es__muv"><span>GFE20260141</span><b>400,00</b></div></div>
+          <div class="es__sat is-es"><div class="es__fis"><span>GFE20260142</span><b>96,00</b></div><div class="es__bag"><i>✓</i></div><div class="es__muv"><span>GFE20260142</span><b>96,00</b></div></div>
+          <div class="es__sat is-es"><div class="es__fis"><span>GFE20260143</span><b>250,00</b></div><div class="es__bag"><i>✓</i></div><div class="es__muv"><span>GFE20260143</span><b>250,00</b></div></div>
+          <div class="es__sat is-es"><div class="es__fis"><span>GFE20260144</span><b>72,00</b></div><div class="es__bag"><i>✓</i></div><div class="es__muv"><span>GFE20260144</span><b>72,00</b></div></div>
+          <div class="es__sat es__sat--yok is-es"><div class="es__fis"><span>GFE20260145</span><b>850,00</b></div><div class="es__bag"><i>!</i></div><div class="es__muv"><span>Muavinde yok</span></div></div>
+          <div class="es__sat is-es"><div class="es__fis"><span>GFE20260146</span><b>144,00</b></div><div class="es__bag"><i>✓</i></div><div class="es__muv"><span>GFE20260146</span><b>144,00</b></div></div>
+          <div class="es__sat is-es"><div class="es__fis"><span>GFE20260147</span><b>310,00</b></div><div class="es__bag"><i>✓</i></div><div class="es__muv"><span>GFE20260147</span><b>310,00</b></div></div>
+          <div class="es__sat is-es"><div class="es__fis"><span>GFE20260148</span><b>58,00</b></div><div class="es__bag"><i>✓</i></div><div class="es__muv"><span>GFE20260148</span><b>58,00</b></div></div>
+        </div>
+        <div class="es__alt"><span><b data-es-sayi>7</b> eşleşti<span data-es-yok>, 1 muavinde yok</span></span><span>Örnek veri, KDV tutarları TL</span></div>
+      </div>
+    </div>
+  </section>
+
   <!-- ================= 30 SANİYELİK ÖZET VİDEO ================= -->
   <section class="h-sec wrap h-ozet" id="tanitim" aria-label="Muhasebe Paketi: 30 saniyelik tanıtım videosu">
     <div class="h-head">
       <p class="h-kicker">30 saniyede</p>
-      <h2 class="h-h2">Altı uygulama,<br><span class="h-under">tek pakette</span>.</h2>
+      <h2 class="h-h2">Altı uygulama,<br><span class="h-under" data-oyna>tek pakette</span>.</h2>
     </div>
     <figure class="pvideo__fig h-ozet__fig" data-reveal>
       <video controls playsinline preload="none" width="1280" height="720" poster="video/ozet-kapak.webp?v=20261220d" aria-label="Muhasebe Paketi: altı uygulamadan kısa kesitlerle 27 saniyelik sesli tanıtım videosu">
@@ -430,11 +460,11 @@
   <section class="h-sec wrap" id="moduller">
     <div class="h-head">
       <p class="h-kicker">Ne yapar?</p>
-      <h2 class="h-h2">Her biri tek bir işi<br><span class="h-under">çok iyi</span> yapar.</h2>
+      <h2 class="h-h2">Her biri tek bir işi<br><span class="h-under" data-oyna>çok iyi</span> yapar.</h2>
     </div>
 
     <div class="h-bento">
-      <a class="h-tile h-tile--big h-tile--kdv" href="kdv.html" data-reveal>
+      <a class="h-tile h-tile--big h-tile--kdv" href="kdv.html" data-reveal data-oyna="tekrar">
         <div class="h-tile__top">
           <span class="h-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4M10 12l2 2 4-4M10 17h5"/></svg></span>
         </div>
@@ -447,9 +477,9 @@
         </div>
       </a>
 
-      <a class="h-tile h-tile--mizan" href="mizan.html" data-reveal>
+      <a class="h-tile h-tile--mizan" href="mizan.html" data-reveal data-oyna="tekrar">
         <div class="h-tile__top">
-          <span class="h-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v16M5 8h14M5 8l-2.5 6a3 3 0 0 0 5 0L5 8Zm14 0-2.5 6a3 3 0 0 0 5 0L19 8ZM8 20h8"/></svg></span>
+          <span class="h-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v16M8 20h8"/><path class="k-kefe" d="M5 8h14M5 8l-2.5 6a3 3 0 0 0 5 0L5 8Zm14 0-2.5 6a3 3 0 0 0 5 0L19 8Z"/></svg></span>
         </div>
         <h3>Luca Mizan Kontrol</h3>
         <p>Mizanı 12 kuralla test eder, raporu hazırlar.</p>
@@ -460,9 +490,9 @@
         </div>
       </a>
 
-      <a class="h-tile h-tile--sgk" href="sgk.html" data-reveal>
+      <a class="h-tile h-tile--sgk" href="sgk.html" data-reveal data-oyna="tekrar">
         <div class="h-tile__top">
-          <span class="h-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21c-4-2-7-6-7-11V5l7-2 7 2v5c0 5-3 9-7 11Z"/><path d="m9 12 2 2 4-4"/></svg></span>
+          <span class="h-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21c-4-2-7-6-7-11V5l7-2 7 2v5c0 5-3 9-7 11Z"/><path class="k-tik" pathLength="1" d="m9 12 2 2 4-4"/></svg></span>
         </div>
         <h3>SGK E-Kesinti</h3>
         <p>Excel'i okur, doğrular, TAKEP'e toplu girer.</p>
@@ -473,7 +503,7 @@
         </div>
       </a>
 
-      <a class="h-tile h-tile--dark h-tile--kasa" href="kasa.html" data-reveal>
+      <a class="h-tile h-tile--dark h-tile--kasa" href="kasa.html" data-reveal data-oyna="tekrar">
         <div class="h-tile__top">
           <span class="h-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3M12 14v3"/></svg></span>
         </div>
@@ -521,21 +551,24 @@
         <p class="h-kicker">Nasıl başlarım?</p>
         <h2 class="h-h2">Üç adım. <span class="h-grad">Bu kadar.</span></h2>
       </div>
-      <ol class="h-steps">
+      <ol class="h-steps" data-oyna>
         <li data-reveal>
           <span class="h-step__n">1</span>
           <h3>İndirin</h3>
           <p>Kurulum dosyası ücretsiz.</p>
+          <div class="adim-g adim-g--in" aria-hidden="true"><span class="adim-g__cubuk"><i></i></span><span class="adim-g__tik">✓</span></div>
         </li>
         <li data-reveal>
           <span class="h-step__n">2</span>
           <h3>Bize yazın</h3>
           <p>WhatsApp veya e-posta. İsterseniz önce <a class="link" href="gorusme.html">canlı demo planlayın</a>.</p>
+          <div class="adim-g" aria-hidden="true"><span class="adim-g__balon"><span class="adim-g__yaz"><i></i><i></i><i></i></span><span>MP-XXXX-XXXX-XXXX-XXXX</span></span></div>
         </li>
         <li data-reveal>
           <span class="h-step__n">3</span>
           <h3>Kullanmaya başlayın</h3>
           <p>Anahtarı açılış ekranına yapıştırın, modüller açılır.</p>
+          <div class="adim-g adim-g--ac" aria-hidden="true"><img src="ikon/kdv.png" alt="" width="40" height="40" loading="lazy" style="--i:0"><img src="ikon/luca.png" alt="" width="40" height="40" loading="lazy" style="--i:1"><img src="ikon/ekesinti.png" alt="" width="40" height="40" loading="lazy" style="--i:2"><img src="ikon/kasa.png" alt="" width="40" height="40" loading="lazy" style="--i:3"><img src="ikon/radar.png" alt="" width="40" height="40" loading="lazy" style="--i:4"><img src="ikon/fh.png" alt="" width="40" height="40" loading="lazy" style="--i:5"></div>
         </li>
       </ol>
       <div class="h-center">
@@ -548,7 +581,7 @@
   <section class="h-sec wrap" id="fiyatlar">
     <div class="h-head">
       <p class="h-kicker">Fiyatlar</p>
-      <h2 class="h-h2">Hepsini birden alın,<br><span class="h-under">13.600 TL</span> cebinizde kalsın.</h2>
+      <h2 class="h-h2">Hepsini birden alın,<br><span class="h-under" data-oyna>13.600 TL</span> cebinizde kalsın.</h2>
     </div>
 
     <div class="h-pricing">
@@ -695,7 +728,7 @@
   <section class="h-sec wrap" id="rehberler">
     <div class="h-head">
       <p class="h-kicker">Rehberler</p>
-      <h2 class="h-h2">Elle nasıl yapılır,<br><span class="h-under">adım adım</span>.</h2>
+      <h2 class="h-h2">Elle nasıl yapılır,<br><span class="h-under" data-oyna>adım adım</span>.</h2>
     </div>
     <div class="h-rehber">
       <a class="h-tile" href="rehber-kdv-capraz-kontrol.html" data-reveal>
@@ -852,6 +885,9 @@
 
 <script src="app.js?v=20261212a" defer></script>
 <script src="ortak.js?v=20261225a" defer></script>
+<script src="canli.js?v=20261226c" defer></script>
+<script src="canli-ses.js?v=20261226c" defer></script>
+<script src="canli-cisim.js?v=20261226c" defer></script>
 <script src="takvim.js?v=20261224a" defer></script>
 <script src="/cerez.js?v=20261213a" defer></script>
 </body>

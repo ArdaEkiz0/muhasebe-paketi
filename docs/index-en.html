@@ -32,6 +32,7 @@
 <link rel="stylesheet" href="style.css?v=20261211a">
 <link rel="stylesheet" href="home.css?v=20261224a">
 <link rel="stylesheet" href="ortak.css?v=20261224b">
+<link rel="stylesheet" href="canli.css?v=20261226c">
 <script src="js-baslat.js"></script>
 <script type="application/ld+json">
 {
@@ -224,7 +225,7 @@
     <div class="h-hero__grid wrap">
       <div class="h-hero__copy">
         <p class="h-eyebrow" data-rise style="--i:0"><span class="h-dot" aria-hidden="true"></span>For accounting offices</p>
-        <h1 class="h-title" data-rise style="--i:1">Let the software check.<br><span class="h-grad">You sign with confidence.</span></h1>
+        <h1 class="h-title" data-rise style="--i:1">Let the software check.<br><span class="h-grad">You sign with confidence.</span><svg class="imza" data-oyna viewBox="0 0 340 46" aria-hidden="true"><path pathLength="1" d="M6 30C22 4 40 0 38 14 36 30 14 42 18 30 23 16 50 12 56 22 60 30 48 36 52 28 57 18 70 18 72 25 74 32 84 30 92 22 96 32 106 28 114 20 116 32 130 26 140 22 190 6 262 10 334 16 270 16 200 22 150 36"/></svg></h1>
         <p class="h-sub" data-rise style="--i:2">VAT, trial balance, SGK, passwords, regulations and a gift calculator. <b>6 apps, one bundle.</b></p>
         <div class="h-actions" data-rise style="--i:3">
           <a class="h-btn h-btn--main dl" href="https://indir.muhasebepaketi.com.tr/Muhasebe-Paketi-kurulum.exe" data-press>
@@ -367,15 +368,44 @@
     <div class="h-fact" data-reveal><b class="nums">0</b><span>cloud, data never leaves</span></div>
   </section>
 
+  <!-- ================= EŞLEŞME (kaydırmayla) ================= -->
+  <section class="es" aria-label="How a missing invoice is found">
+    <div class="es__in wrap">
+      <div>
+        <h2 class="es__baslik">How is a missing invoice found?</h2>
+        <ol class="es__adim">
+          <li>Month end. A pile of invoices.</li>
+          <li>The software looks each one up in the ledger.</li>
+          <li class="is-on">One is not there. You saw it before filing.</li>
+        </ol>
+        <a class="es__link" href="kdv-en.html">See KDV Çapraz Kontrol</a>
+      </div>
+      <div class="es__sahne" role="img" aria-label="Illustration: seven of eight example sales invoices match a ledger entry, one is not in the ledger">
+        <div class="es__kafa"><span>Sales invoices</span><span>Ledger</span></div>
+        <div class="es__satlar">
+          <div class="es__sat is-es"><div class="es__fis"><span>GFE20260141</span><b>400.00</b></div><div class="es__bag"><i>✓</i></div><div class="es__muv"><span>GFE20260141</span><b>400.00</b></div></div>
+          <div class="es__sat is-es"><div class="es__fis"><span>GFE20260142</span><b>96.00</b></div><div class="es__bag"><i>✓</i></div><div class="es__muv"><span>GFE20260142</span><b>96.00</b></div></div>
+          <div class="es__sat is-es"><div class="es__fis"><span>GFE20260143</span><b>250.00</b></div><div class="es__bag"><i>✓</i></div><div class="es__muv"><span>GFE20260143</span><b>250.00</b></div></div>
+          <div class="es__sat is-es"><div class="es__fis"><span>GFE20260144</span><b>72.00</b></div><div class="es__bag"><i>✓</i></div><div class="es__muv"><span>GFE20260144</span><b>72.00</b></div></div>
+          <div class="es__sat es__sat--yok is-es"><div class="es__fis"><span>GFE20260145</span><b>850.00</b></div><div class="es__bag"><i>!</i></div><div class="es__muv"><span>Not in ledger</span></div></div>
+          <div class="es__sat is-es"><div class="es__fis"><span>GFE20260146</span><b>144.00</b></div><div class="es__bag"><i>✓</i></div><div class="es__muv"><span>GFE20260146</span><b>144.00</b></div></div>
+          <div class="es__sat is-es"><div class="es__fis"><span>GFE20260147</span><b>310.00</b></div><div class="es__bag"><i>✓</i></div><div class="es__muv"><span>GFE20260147</span><b>310.00</b></div></div>
+          <div class="es__sat is-es"><div class="es__fis"><span>GFE20260148</span><b>58.00</b></div><div class="es__bag"><i>✓</i></div><div class="es__muv"><span>GFE20260148</span><b>58.00</b></div></div>
+        </div>
+        <div class="es__alt"><span><b data-es-sayi>7</b> matched<span data-es-yok>, 1 not in ledger</span></span><span>Example data, VAT amounts in TL</span></div>
+      </div>
+    </div>
+  </section>
+
   <!-- ================= MODÜLLER (bento) ================= -->
   <section class="h-sec wrap" id="moduller">
     <div class="h-head">
       <p class="h-kicker">What does it do?</p>
-      <h2 class="h-h2">Each one does one job<br><span class="h-under">really well</span>.</h2>
+      <h2 class="h-h2">Each one does one job<br><span class="h-under" data-oyna>really well</span>.</h2>
     </div>
 
     <div class="h-bento">
-      <a class="h-tile h-tile--big h-tile--kdv" href="kdv-en.html" data-reveal>
+      <a class="h-tile h-tile--big h-tile--kdv" href="kdv-en.html" data-reveal data-oyna="tekrar">
         <div class="h-tile__top">
           <span class="h-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4M10 12l2 2 4-4M10 17h5"/></svg></span>
         </div>
@@ -388,9 +418,9 @@
         </div>
       </a>
 
-      <a class="h-tile h-tile--mizan" href="mizan-en.html" data-reveal>
+      <a class="h-tile h-tile--mizan" href="mizan-en.html" data-reveal data-oyna="tekrar">
         <div class="h-tile__top">
-          <span class="h-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v16M5 8h14M5 8l-2.5 6a3 3 0 0 0 5 0L5 8Zm14 0-2.5 6a3 3 0 0 0 5 0L19 8ZM8 20h8"/></svg></span>
+          <span class="h-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v16M8 20h8"/><path class="k-kefe" d="M5 8h14M5 8l-2.5 6a3 3 0 0 0 5 0L5 8Zm14 0-2.5 6a3 3 0 0 0 5 0L19 8Z"/></svg></span>
         </div>
         <h3>Luca Trial Balance Check</h3>
         <p>Tests the trial balance against 12 rules, prepares the report.</p>
@@ -401,9 +431,9 @@
         </div>
       </a>
 
-      <a class="h-tile h-tile--sgk" href="sgk-en.html" data-reveal>
+      <a class="h-tile h-tile--sgk" href="sgk-en.html" data-reveal data-oyna="tekrar">
         <div class="h-tile__top">
-          <span class="h-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21c-4-2-7-6-7-11V5l7-2 7 2v5c0 5-3 9-7 11Z"/><path d="m9 12 2 2 4-4"/></svg></span>
+          <span class="h-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21c-4-2-7-6-7-11V5l7-2 7 2v5c0 5-3 9-7 11Z"/><path class="k-tik" pathLength="1" d="m9 12 2 2 4-4"/></svg></span>
         </div>
         <h3>SGK Withholding</h3>
         <p>Reads the Excel, validates it, bulk-enters into TAKEP.</p>
@@ -414,7 +444,7 @@
         </div>
       </a>
 
-      <a class="h-tile h-tile--dark h-tile--kasa" href="kasa-en.html" data-reveal>
+      <a class="h-tile h-tile--dark h-tile--kasa" href="kasa-en.html" data-reveal data-oyna="tekrar">
         <div class="h-tile__top">
           <span class="h-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3M12 14v3"/></svg></span>
         </div>
@@ -462,21 +492,24 @@
         <p class="h-kicker">How do I start?</p>
         <h2 class="h-h2">Three steps. <span class="h-grad">That's it.</span></h2>
       </div>
-      <ol class="h-steps">
+      <ol class="h-steps" data-oyna>
         <li data-reveal>
           <span class="h-step__n">1</span>
           <h3>Download</h3>
           <p>The installer is free.</p>
+          <div class="adim-g adim-g--in" aria-hidden="true"><span class="adim-g__cubuk"><i></i></span><span class="adim-g__tik">✓</span></div>
         </li>
         <li data-reveal>
           <span class="h-step__n">2</span>
           <h3>Write to us</h3>
           <p>WhatsApp or e-mail. A live demo first, if you like.</p>
+          <div class="adim-g" aria-hidden="true"><span class="adim-g__balon"><span class="adim-g__yaz"><i></i><i></i><i></i></span><span>MP-XXXX-XXXX-XXXX-XXXX</span></span></div>
         </li>
         <li data-reveal>
           <span class="h-step__n">3</span>
           <h3>Start using it</h3>
           <p>Paste the key on the start screen and the modules unlock.</p>
+          <div class="adim-g adim-g--ac" aria-hidden="true"><img src="ikon/kdv.png" alt="" width="40" height="40" loading="lazy" style="--i:0"><img src="ikon/luca.png" alt="" width="40" height="40" loading="lazy" style="--i:1"><img src="ikon/ekesinti.png" alt="" width="40" height="40" loading="lazy" style="--i:2"><img src="ikon/kasa.png" alt="" width="40" height="40" loading="lazy" style="--i:3"><img src="ikon/radar.png" alt="" width="40" height="40" loading="lazy" style="--i:4"><img src="ikon/fh.png" alt="" width="40" height="40" loading="lazy" style="--i:5"></div>
         </li>
       </ol>
       <div class="h-center">
@@ -489,7 +522,7 @@
   <section class="h-sec wrap" id="fiyatlar">
     <div class="h-head">
       <p class="h-kicker">Prices</p>
-      <h2 class="h-h2">Take them all,<br>save <span class="h-under">13,600 TL</span>.</h2>
+      <h2 class="h-h2">Take them all,<br>save <span class="h-under" data-oyna>13,600 TL</span>.</h2>
     </div>
 
     <div class="h-pricing">
@@ -734,6 +767,9 @@
 
 <script src="app.js?v=20261212a" defer></script>
 <script src="ortak.js?v=20261225a" defer></script>
+<script src="canli.js?v=20261226c" defer></script>
+<script src="canli-ses.js?v=20261226c" defer></script>
+<script src="canli-cisim.js?v=20261226c" defer></script>
 <script src="takvim.js?v=20261224a" defer></script>
 <script src="/cerez.js?v=20261213a" defer></script>
 </body>

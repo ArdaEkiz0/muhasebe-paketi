@@ -202,6 +202,7 @@ Marka mavisi bandın üzerinde beyaz "yardımcı defter" (6px, yalnız kendi gö
 - **Do** sayıları `tabular-nums` ile diz — tutar, KDV ve sürüm her zaman sütun-hizalı.
 - **Do** mavi sahnelerde üst-sol köşe kesmesini (72px, mobil 56px) signature imza olarak kullan.
 - **Do** ürün durumlarını (eşleşti/fark/eksik) yalnız ui fragmanları içindeki chip üçlüsüyle göster.
+- **Do** ana sayfa ve uygulama sayfalarındaki canlı sahneleri `canli.css` + `canli.js` ile kur: işaretleme her zaman son kareyi taşır, `data-oyna` sahneyi görününce bir kez oynatır (`tekrar` değeri üstüne gelince yeniden). Açılış cisimleri `canli-cisim.js`'tedir; yeni sayfanın konusu oradaki `TAKIM` ve `konu` listesine eklenir. Fiyat rakamını oynatma.
 - **Do** hareketi yalnız GSAP/ScrollTrigger katmanına bağla; `prefers-reduced-motion` açıksa her şey statik ve içerik hep görünür.
 
 ### Don't:
