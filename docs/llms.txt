@@ -42,7 +42,7 @@ Veriler müşterinin kendi bilgisayarında işlenir. İletişim: WhatsApp ve tel
 
 ## İletişim
 - [Görüşme planlama](https://muhasebepaketi.com.tr/gorusme.html): gün ve saat seçilir, istek WhatsApp veya e-postayla iletilir; 3 soruluk uygulama önerisi testi.
-- [Etkileşimli KDV demosu](https://muhasebepaketi.com.tr/demo.html): kurulumsuz, 8 adım.
+- [Oynanabilir KDV demosu](https://muhasebepaketi.com.tr/demo.html): örnek faturaları muavin kayıtlarıyla eşleyip eksik faturayı bulma ve programın 8 adımlık tanıtımı; kurulumsuz.
 - [Destek merkezi](https://muhasebepaketi.com.tr/destek.html): kurulum adımları, Windows uyarısı, lisans ve bilgisayar değişimi, kullanım videoları, rehberler.
 - [Online eğitim](https://muhasebepaketi.com.tr/egitim.html): her ay bir akşam ücretsiz canlı eğitim (Google Meet), kayıt WhatsApp’tan.
 - [Bayilik](https://muhasebepaketi.com.tr/bayilik.html): yazılım bayileri, eğitim firmaları ve oda temsilcileri için satış başına komisyonlu iş ortaklığı.

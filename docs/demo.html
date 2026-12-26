@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://*.google-analytics.com https://*.googletagmanager.com; font-src 'self'; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; media-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'"><meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Etkileşimli Demo: KDV Kontrolü 8 Adımda · Muhasebe Paketi</title>
-<meta name="description" content="KDV Çapraz Kontrol’ü kurulum ve kayıt olmadan 8 adımda görün: klasör seçimi, eşleşme, fark türleri, rapor ve ofisinize göre süre karşılaştırması.">
+<title>Oynanabilir Demo: Eksik Faturayı Siz Bulun · Muhasebe Paketi</title>
+<meta name="description" content="Yedi örnek faturayı muavin kayıtlarıyla kendiniz eşleyin, deftere işlenmemiş olanı bulun. Kurulum ve kayıt yok; sonunda sürenizi programla karşılaştırın.">
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -14,8 +14,8 @@
 <meta property="og:site_name" content="Muhasebe Paketi">
 <meta property="og:locale" content="tr_TR">
 <meta property="og:url" content="https://muhasebepaketi.com.tr/demo.html">
-<meta property="og:title" content="Etkileşimli Demo: KDV Kontrolü 8 Adımda · Muhasebe Paketi">
-<meta property="og:description" content="KDV Çapraz Kontrol’ü kurulum ve kayıt olmadan 8 adımda görün: klasör seçimi, eşleşme, fark türleri, rapor ve ofisinize göre süre karşılaştırması.">
+<meta property="og:title" content="Oynanabilir Demo: Eksik Faturayı Siz Bulun · Muhasebe Paketi">
+<meta property="og:description" content="Yedi örnek faturayı muavin kayıtlarıyla kendiniz eşleyin, deftere işlenmemiş olanı bulun. Kurulum ve kayıt yok; sonunda sürenizi programla karşılaştırın.">
 <meta property="og:image" content="https://muhasebepaketi.com.tr/og-kdv.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#2563eb">
@@ -24,7 +24,8 @@
 <link rel="stylesheet" href="style.css?v=20261117c">
 <link rel="stylesheet" href="ortak.css?v=20261226p">
 <link rel="stylesheet" href="canli.css?v=20261226h">
-<link rel="stylesheet" href="sayfalar.css?v=20261225b">
+<link rel="stylesheet" href="sayfalar.css?v=20261226b">
+<link rel="stylesheet" href="esle.css?v=20261226a">
 <link rel="stylesheet" href="mobil.css?v=20261226p" media="(max-width: 47.99em)">
 <script src="js-baslat.js"></script>
 <script type="application/ld+json">
@@ -32,7 +33,7 @@
  "@context": "https://schema.org",
  "@type": "WebPage",
  "url": "https://muhasebepaketi.com.tr/demo.html",
- "name": "KDV Çapraz Kontrol etkileşimli demo",
+ "name": "KDV Çapraz Kontrol oynanabilir demo",
  "inLanguage": "tr",
  "about": {
   "@type": "SoftwareApplication",
@@ -56,7 +57,7 @@
   {
    "@type": "ListItem",
    "position": 2,
-   "name": "Etkileşimli Demo",
+   "name": "Oynanabilir Demo",
    "item": "https://muhasebepaketi.com.tr/demo.html"
   }
  ]
@@ -90,21 +91,71 @@
 
 <main id="ust">
 
-  <section class="sy-hero sy-hero--kisa">
-    <div class="wrap sy-hero__ic">
-      <p class="sy-kicker">Etkileşimli demo · kurulum ve kayıt gerekmez</p>
-      <h1 class="sy-h1">KDV kontrolü,<br><em>8 adımda, 2 dakikada.</em></h1>
-      <p class="sy-lead">Ofisinize en yakın tipi seçin; örnek bir ayın kontrolünü adım adım izleyin. Son adımda programla ve elle kontrolün sizin ofisinizdeki süresini yan yana görün.</p>
+  <section class="sy-hero eo-bolum is-bekliyor" id="oyna" data-eo>
+    <div class="wrap eo">
+      <div class="eo__sol">
+        <p class="sy-kicker">Oynanabilir demo · KDV kontrolü</p>
+        <h1 class="sy-h1">Eksik faturayı <em>bulabilir misiniz?</em></h1>
+        <p class="sy-lead">Yedi faturayı defterdeki kaydıyla eşleyin. Biri deftere hiç işlenmemiş.</p>
+
+        <div class="eo__deste" data-eo-deste>
+          <p class="eo__durum"><span data-eo-sayac>Fatura 1 / 7</span><span data-eo-saat>0:00</span></p>
+          <div class="eo__yigin">
+            <div class="eo-kart" data-eo-kart>
+              <div class="eo-kart__ust"><b data-eo-alici>Akın Lokanta</b><span>Satış faturası</span></div>
+              <div><small data-eo-tarih>08.07.2026</small><span class="eo-no">GFE20260000<b>0004</b></span></div>
+              <div class="eo-deger"><small>Matrah</small><span data-eo-matrah>2.400,00</span></div>
+              <div class="eo-deger"><small>KDV</small><span data-eo-kdv>480,00</span></div>
+            </div>
+            <div class="eo__basla"><button type="button" class="button" data-eo-basla data-press>İlk faturayı açın</button></div>
+          </div>
+          <p class="eo__mesaj" data-eo-mesaj aria-live="polite"></p>
+          <p class="eo__gizli" data-eo-duyuru aria-live="polite"></p>
+          <button type="button" class="eo__birak m-yok" data-eo-program>Programa yaptırın</button>
+        </div>
+
+        <div class="eo__sonuc" data-eo-sonuc tabindex="-1" hidden>
+          <h2 data-eo-baslik>Eksik faturayı buldunuz.</h2>
+          <p data-eo-ozet></p>
+          <p>Bu fatura atlansaydı <b>200,00 TL KDV</b> eksik beyan edilecekti.</p>
+          <div class="eo__tipler" role="group" aria-label="Ofisinizdeki mükellef sayısı">
+            <button type="button" data-eo-mk="15" aria-pressed="false">15 mükellef</button>
+            <button type="button" data-eo-mk="40" aria-pressed="true">40 mükellef</button>
+            <button type="button" data-eo-mk="120" aria-pressed="false">120 mükellef</button>
+          </div>
+          <dl class="eo__cubuklar">
+            <div><dt data-eo-kim>Sizin hızınızla</dt><dd data-eo-elle></dd><i data-eo-cubuk-elle aria-hidden="true"></i></div>
+            <div><dt>Programla</dt><dd data-eo-prog></dd><i data-eo-cubuk-prog aria-hidden="true"></i></div>
+          </dl>
+          <p class="eo__not">Ayda <span data-eo-kayit>2.400</span> fatura için. <span data-eo-varsayim></span></p>
+          <div class="eo__git">
+            <a class="button" href="gorusme.html?konu=Canl%C4%B1%20demo%3A%20KDV%20%C3%87apraz%20Kontrol#randevu" data-press>Kendi faturalarınızla görün</a>
+            <button type="button" class="eo__birak" data-eo-program data-eo-program-son>Aynı işi program yapsın</button>
+            <button type="button" class="eo__birak" data-eo-basla>Yeniden oynayın</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="eo__defter">
+        <div class="eo__defter-ust"><h2>Muavin defteri</h2><span>Deniz Gıda Ltd. · Temmuz 2026 satışları</span></div>
+        <div class="eo__sutun" aria-hidden="true"><span>Tarih</span><span>Belge no</span><span>Matrah</span><span>KDV</span><span></span></div>
+        <div data-eo-liste>
+          <button type="button" class="eo-sat eo-sat--yok" data-eo-yok><span class="eo-tarih"></span><span class="eo-no">Bu fatura defterde yok</span><span class="eo-tutar"></span><span class="eo-tutar eo-kdv"></span><span class="eo-durum"></span></button>
+        </div>
+      </div>
     </div>
   </section>
 
   <section class="section wrap demo" data-demo>
+    <div class="demo__giris">
+      <h2 class="sy-h2">Programın içini 8 adımda görün</h2>
+      <p>Klasör seçiminden rapora, örnek bir ayın kontrolü. Sayılar seçtiğiniz ofise göre değişir.</p>
+    </div>
     <div class="demo__ilerleme" aria-hidden="true"><span data-demo-cubuk></span></div>
     <p class="demo__sayac" data-demo-sayac>Hazırlık: ofisinizi seçin</p>
 
     <section class="demo__adim" data-adim>
-      <h2 class="head">Ofisinizi seçin</h2>
-      <p class="muted">Ekranlardaki sayılar seçtiğiniz ofise göre değişir.</p>
+      <h3 class="head">Ofisinizi seçin</h3>
       <div class="demo__tipler" role="radiogroup" aria-label="Ofis tipi">
         <button type="button" role="radio" aria-checked="false" data-tip="15"><b>Serbest muhasebeci</b><span>Yaklaşık 15 mükellef, tek bilgisayar</span></button>
         <button type="button" role="radio" aria-checked="true" data-tip="40"><b>Küçük ofis</b><span>Yaklaşık 40 mükellef, 1-2 kişi</span></button>
@@ -114,13 +165,13 @@
     </section>
 
     <section class="demo__adim" data-adim hidden>
-      <h2 class="head">1. Fatura ve muavin klasörünü seçin</h2>
+      <h3 class="head">1. Fatura ve muavin klasörünü seçin</h3>
       <p>e-Fatura XML'leri, MAHSUP fişleri ya da Excel; yanına muavin dökümü. Alt klasörler dahil taranır. <b data-demo-ofis>Örnek Mali Müşavirlik</b> için örnek mükellef: <b>Deniz Gıda Ltd.</b>, Temmuz dönemi.</p>
       <figure class="demo__ekran"><picture><source media="(max-width: 47.99em)" type="image/webp" srcset="ekran-uygulama-tel.webp"><source type="image/webp" srcset="ekran-uygulama.webp"><img src="ekran-uygulama.png" alt="KDV Çapraz Kontrol penceresi: dosya seçimi ve sonuç tablosu" width="1800" height="1000" loading="lazy" data-buyut></picture></figure>
     </section>
 
     <section class="demo__adim" data-adim hidden>
-      <h2 class="head">2. Program kayıtları belge numarasıyla eşler</h2>
+      <h3 class="head">2. Program kayıtları belge numarasıyla eşler</h3>
       <p>Her satış faturası muavindeki kaydıyla belge numarası üzerinden eşlenir; sonra matrah, KDV ve VKN karşılaştırılır.</p>
       <div class="demo__eslesme">
         <div><b class="nums">10</b><span>fatura</span></div>
@@ -132,7 +183,7 @@
     </section>
 
     <section class="demo__adim" data-adim hidden>
-      <h2 class="head">3. Farklar türüyle listelenir</h2>
+      <h3 class="head">3. Farklar türüyle listelenir</h3>
       <p>Eşleşmeyen her belge kendi durumuyla işaretlenir: tutar farkı, VKN farkı, muavinde yok, faturalarda yok, mükerrer.</p>
       <div class="tablo-kap">
         <table class="demo__tablo">
@@ -150,13 +201,13 @@
     </section>
 
     <section class="demo__adim" data-adim hidden>
-      <h2 class="head">4. Satıra çift tıklayın, belgenin tamamı açılır</h2>
+      <h3 class="head">4. Satıra çift tıklayın, belgenin tamamı açılır</h3>
       <p>Faturanın satırları, muavindeki karşılığı ve farkın hangi alanda olduğu ayrı pencerede görünür. Düzeltmeyi Luca'da yapar, kontrolü yeniden çalıştırırsınız.</p>
       <figure class="demo__ekran"><picture><source type="image/webp" srcset="ekran-tablo.webp"><img src="ekran-tablo.png" alt="Sonuç tablosu: her satırın durumu, belgesi ve tutarları" width="1749" height="355" loading="lazy" data-buyut></picture></figure>
     </section>
 
     <section class="demo__adim" data-adim hidden>
-      <h2 class="head">5. Rapor tek tıkla hazır</h2>
+      <h3 class="head">5. Rapor tek tıkla hazır</h3>
       <p>Excel ve PDF raporu, satıcı bazında özet ve muhasebeci paketi. Aşağıdakiler gerçek çıktının anonim örnekleridir.</p>
       <div class="demo__dosyalar">
         <a href="indir/ornek/KDV_Kontrol_Rapor_ORNEK.xlsx"><b>Excel raporu</b><span>.xlsx · örnek</span></a>
@@ -165,22 +216,22 @@
     </section>
 
     <section class="demo__adim" data-adim hidden>
-      <h2 class="head">6. Ertesi ay, program neyin değiştiğini söyler</h2>
+      <h3 class="head">6. Ertesi ay, program neyin değiştiğini söyler</h3>
       <p>Her kontrol bir öncekiyle karşılaştırılır. Yeni çıkan eksik ve çözülen belgeler özet şeridinde ayrıca işaretlenir; geçen ay düzelttiğinizi bir daha aramazsınız.</p>
       <figure class="demo__ekran demo__ekran--dar"><picture><source type="image/webp" srcset="ekran-karsilastirma.webp"><img src="ekran-karsilastirma.png" alt="Karşılaştırma kartları: yeni eksik 1, çözüldü 2" width="826" height="92" loading="lazy" data-buyut></picture></figure>
     </section>
 
     <section class="demo__adim" data-adim hidden>
-      <h2 class="head">7. <span data-demo-ofis>Örnek Mali Müşavirlik</span> için bir ay</h2>
+      <h3 class="head">7. <span data-demo-ofis>Örnek Mali Müşavirlik</span> için bir ay</h3>
       <p class="muted">Varsayım: mükellef başına ayda <span data-demo-fatura-mk>60</span> satış faturası; elle kontrolde kayıt başına 30 saniye, programda 100 kayıt yaklaşık 1 dakika.</p>
       <div class="demo__karsi">
         <div class="demo__karsi-kol demo__karsi-kol--elle">
-          <h3>Elle (Excel ile)</h3>
+          <h4>Elle (Excel ile)</h4>
           <p class="demo__buyuk nums" data-demo-elle>20 saat</p>
           <p><span class="nums" data-demo-kayit>2.400</span> kayıt tek tek aranır; mükerrer ve tutar farkı gözden kaçabilir.</p>
         </div>
         <div class="demo__karsi-kol demo__karsi-kol--prog">
-          <h3>KDV Çapraz Kontrol ile</h3>
+          <h4>KDV Çapraz Kontrol ile</h4>
           <p class="demo__buyuk nums" data-demo-prog>24 dakika</p>
           <p>Aynı kayıtlar kurala göre eşlenir; her fark satır satır listelenir ve rapora geçer.</p>
         </div>
@@ -189,7 +240,7 @@
     </section>
 
     <section class="demo__adim" data-adim hidden>
-      <h2 class="head">Kendi verinizle görmek ister misiniz?</h2>
+      <h3 class="head">Kendi verinizle görmek ister misiniz?</h3>
       <p>30 dakikalık görüşmede programı ekran paylaşımıyla kendi mükellefinizin bir ayı üzerinden çalıştırırız.</p>
       <div class="hero__actions">
         <a class="button" href="gorusme.html?konu=Canl%C4%B1%20demo%3A%20KDV%20%C3%87apraz%20Kontrol#randevu" data-press>Görüşme planlayın</a>
@@ -295,7 +346,8 @@
 <script src="mobil.js?v=20261226p" defer></script>
 <script src="canli.js?v=20261226h" defer></script>
 <script src="canli-ses.js?v=20261226h" defer></script>
-<script src="canli-akis.js?v=20261226p" defer></script>
+<script src="canli-akis.js?v=20261226q" defer></script>
+<script src="esle.js?v=20261226a" defer></script>
 <script src="demo.js?v=20261224a" defer></script>
 <script src="/cerez.js?v=20261225a" defer></script>
 </body>
