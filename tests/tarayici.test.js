@@ -283,6 +283,29 @@ test('tarayıcı', { skip: !pw && 'playwright yok' }, async (t) => {
       }));
       await b.close();
     });
+    await t.test('fiyat bölümü: çizimler metni ve düğmeleri örtmez, rakamlar oynamaz, ses düğmesi kenara çekilir', async () => {
+      const b = await baglam({ viewport: { width: 1102, height: 817 } });
+      for (const s of ['index.html', 'index-en.html']) {
+        const p = await b.newPage();
+        await p.goto(kok + s);
+        const sonuc = await p.evaluate(() => {
+          const kes = (a, b) => a.left < b.right && b.left < a.right && a.top < b.bottom && b.top < a.bottom;
+          const yazi = (el) => { const r = document.createRange(); r.selectNodeContents(el); return Array.from(r.getClientRects()); };
+          const c = document.querySelector('.cuzdan').getBoundingClientRect();
+          const k = document.querySelector('.paket').getBoundingClientRect();
+          return {
+            baslik: yazi(document.querySelector('#fiyatlar h2')).some((r) => kes(r, c)),
+            kart: Array.from(document.querySelectorAll('.h-deal h3, .h-deal p, .h-deal li, .h-deal a')).filter((e) => yazi(e).some((r) => kes(r, k))).map((e) => e.textContent),
+            resim: document.querySelectorAll('.h-deal__price .hazir, .h-office__price .hazir').length,
+          };
+        });
+        assert.deepEqual(sonuc, { baslik: false, kart: [], resim: 0 }, s);
+        await p.locator('.h-office .h-btn').evaluate((e) => window.scrollTo({ top: e.getBoundingClientRect().top + window.scrollY - 700, behavior: 'instant' }));
+        await p.waitForSelector('.ses-dugme.is-kenarda');
+        await p.close();
+      }
+      await b.close();
+    });
     await t.test('ses: tarayıcı izin verince başlar, düğmeyle kapanır, kapatma tercihi sonraki sayfada durur; hareket azaltılmışsa yok', async () => {
       const b = await baglam({ viewport: { width: 1280, height: 800 } });
       await b.addInitScript(() => { const A = window.AudioContext; window.AudioContext = class extends A { constructor() { super(); window.sesCtx = this; } }; });
