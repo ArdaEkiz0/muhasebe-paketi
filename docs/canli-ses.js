@@ -105,6 +105,15 @@
       case 'fy-dus': return i === 5 ? [['bitti', 0, 460]] : [['esles', i, 450]];
       case 'fy-gez': return [['metal', 0, 400], ['metal', 2, 1200], ['metal', 4, 2000]];
       case 'fy-ekran': return [['ac']];
+      case 'fy-say': return [['esles', Array.prototype.indexOf.call(el.parentNode.parentNode.children, el.parentNode), 385]];
+      case 'fy-soru': return [['balon']];
+      case 'fy-yaprak': case 'fy-mektup': return [['kagit']];
+      case 'fy-cevir': return [['tik', 0, 240]];
+      case 'fy-makara': return [['tikla'], ['tikla', 0, 110], ['tikla', 0, 230], ['tikla', 0, 380], ['tikla', 0, 600]];
+      case 'fy-son': return [['bitti']];
+      case 'fy-cal': return [['sinyal', 0], ['sinyal', 1, 360]];
+      case 'fy-mesaj': return [['balon']];
+      case 'fy-tur': return [['centik']];
       case 'fy-tik': return [['tik']];
       default: return [];
     }
@@ -178,12 +187,12 @@
     if (acik) hazirla(); /* tarayıcı izin veriyorsa ses açılışta başlar */
     goster();
     document.body.appendChild(d);
-    /* altına satın alma/indirme düğmesi gelince kenara çekilir */
+    /* altına düğme ya da iletişim bilgisi gelince kenara çekilir */
     var sira = false;
     var cekil = function () {
       sira = false;
       var x = window.innerWidth - d.offsetWidth - 26, y = d.getBoundingClientRect();
-      d.classList.toggle('is-kenarda', Array.prototype.some.call(document.querySelectorAll('main .h-btn, main .button'), function (b) {
+      d.classList.toggle('is-kenarda', Array.prototype.some.call(document.querySelectorAll('main .h-btn, main .button, .contact__rows dd'), function (b) {
         var r = b.getBoundingClientRect();
         return r.width > 0 && r.right > x && r.bottom > y.top - 4 && r.top < y.bottom + 4;
       }));
