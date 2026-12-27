@@ -7,7 +7,11 @@ name: mevzuat-gundemi
 # Bot yalnız bu dosyalara dokunur; site testleri geçmezse hiçbir şey yazılmaz.
 on:
   schedule:
-    - cron: "20 4 * * *" # her gün 07:20 (Türkiye)
+    # GitHub zamanlanmış işi geciktirebilir ya da atlayabilir; bu yüzden üç deneme.
+    # Aynı gün ikinci çalışma değişiklik bulmazsa hiçbir şey yazmaz.
+    - cron: "20 4 * * *" # 07:20 (Türkiye)
+    - cron: "50 5 * * *" # 08:50
+    - cron: "35 8 * * *" # 11:35
   workflow_dispatch:
   pull_request:
     paths:
