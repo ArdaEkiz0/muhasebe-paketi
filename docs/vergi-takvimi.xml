@@ -6,8 +6,16 @@
 <atom:link href="https://muhasebepaketi.com.tr/vergi-takvimi.xml" rel="self" type="application/rss+xml"/>
 <description>Önümüzdeki 45 günün beyanname ve ödeme son günleri. Resmî tatil ve süre uzatmaları işlenmiştir.</description>
 <language>tr</language>
-<lastBuildDate>Mon, 18 Jan 2027 06:00:00 +0300</lastBuildDate>
+<lastBuildDate>Sun, 31 Jan 2027 06:00:00 +0300</lastBuildDate>
 <ttl>720</ttl>
+<item>
+<title>10 Şubat 2027 · e-Defter beratı (gelir vergisi mükellefi)</title>
+<link>https://muhasebepaketi.com.tr/vergi-takvimi.html</link>
+<guid isPermaLink="false">vergi-takvimi:edefter-gv:2027-02-10</guid>
+<pubDate>Sun, 31 Jan 2027 08:00:00 +0300</pubDate>
+<category>e-defter</category>
+<description>e-Defter beratı (gelir vergisi mükellefi), Ekim 2026 dönemi. Son gün 10 Şubat 2027.</description>
+</item>
 <item>
 <title>28 Ocak 2027 · 3 aylık KDV beyannamesi</title>
 <link>https://muhasebepaketi.com.tr/vergi-takvimi.html</link>
