@@ -107,13 +107,13 @@
       <tbody>
         <tr>
           <td><strong>Licence and device</strong></td>
-          <td>Product key; device code (SHA-256 hash of the Windows machine ID and disk serial number; raw hardware IDs and the network card address are not sent); when the device was linked and last seen; licence type, term and device allowance; app version in the check request</td>
+          <td>Product key; device code (SHA-256 hash of the Windows machine ID and disk serial number; raw hardware IDs and the network card address are not sent); when the device was linked and last seen; licence type, term and device allowance; app version in the check request; in older versions of Luca Mizan (1.0.35 and earlier), the computer name (current Luca Mizan does not send it)</td>
           <td>Making the licence work on the purchased devices, preventing use beyond the device allowance, updates and support</td>
           <td>Performance of the contract (Art. 5/2-c); legitimate interest in preventing licence misuse (Art. 5/2-f)</td>
         </tr>
         <tr>
           <td><strong>Luca pull confirmation summary</strong></td>
-          <td>A summary of the confirmation you give in KDV Çapraz Kontrol before pulling data from Luca: device code, the confirmation time and the time it reached the server, type of action, period, number of taxpayers, version and SHA-256 hash of the statement, hash of the record line, app version, version and hash of the agreement accepted at installation. No taxpayer name, tax or ID number, Luca user name or password is sent.</td>
+          <td>A summary of the confirmation you give in KDV Çapraz Kontrol before pulling data from Luca: device code, the confirmation time and the time it reached the server, type of action, period, number of taxpayers, version and SHA-256 hash of the statement, hash of the record line and of the previous line, app version, version and hash of the agreement accepted at installation. No taxpayer name, tax or ID number, Luca user name or password is sent.</td>
           <td>Being able to prove that the confirmation under clause 8 of the licence agreement was given</td>
           <td>Performance of the contract (Art. 5/2-c); establishing, exercising or protecting a right (Art. 5/2-e)</td>
         </tr>
@@ -167,6 +167,7 @@
     <ul class="legal__list">
       <li>Through the automatic, encrypted (HTTPS) request to the licence server when the application starts or a licence is activated</li>
       <li>Through the product key and device code you enter on <a class="link" href="https://lisans.muhasebepaketi.com.tr" rel="noopener">lisans.muhasebepaketi.com.tr</a></li>
+      <li>Through the confirmation summary sent automatically to the licence server when you give the confirmation in KDV Çapraz Kontrol before pulling data from Luca</li>
       <li>Through what you send us by WhatsApp, phone or email</li>
       <li>On this website, through the Google Analytics cookie if you consent</li>
       <li>Through the counters the application sends if you turn on statistics in Settings</li>
@@ -184,7 +185,7 @@
         <tr>
           <td>Cloudflare, Inc. (Workers, D1, KV)</td>
           <td>USA and global data centres</td>
-          <td>Licence and device data, customer name and email, IP address; statistics counters if the switch is on</td>
+          <td>Licence and device data, Luca pull confirmation summary, customer name and email, IP address; in older versions of KDV Çapraz Kontrol (3.1.95 and earlier), the phone number entered in the first-launch form; statistics counters if the switch is on</td>
           <td>Hosting the licence server</td>
         </tr>
         <tr>

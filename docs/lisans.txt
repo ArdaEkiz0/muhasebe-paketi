@@ -62,7 +62,8 @@ etmeden önce bu maddeleri özellikle okuyun.
    ilk açılışta özet olarak gösterilir. Yazılımı kullanmak, kişisel verilerin
    işlenmesine açık rıza vermenize bağlı değildir. Luca çekimi onaylarının
    özeti de (8. madde) cihaz koduyla aynı sunucuya gönderilir; bu özette
-   mükellef bilgisi yoktur.
+   mükellef adı, kimlik veya vergi numarası yoktur, dönem ve mükellef sayısı
+   vardır.
    Tam metin: https://muhasebepaketi.com.tr/kvkk.html
 
 6. GÜNCELLEMELER
@@ -101,10 +102,12 @@ etmeden önce bu maddeleri özellikle okuyun.
        doğan sonuçlardan lisans veren sorumlu değildir.
      - Yazılım her Luca çekiminden önce kullanıcıdan bu sorumluluğu kabul
        ettiğine dair onay alır. Onay tarih ve saatiyle kullanıcının
-       bilgisayarına kaydedilir. Onayın özeti (tarih, beyan sürümü ve özeti,
-       işlem türü, dönem, mükellef sayısı) cihaz koduyla birlikte lisans
-       verenin sunucusuna da gönderilir; bu özette mükellef adı, kimlik veya
-       vergi numarası bulunmaz.
+       bilgisayarına kaydedilir. Onayın özeti (tarih, işlem türü, dönem,
+       mükellef sayısı, beyan sürümü ve özeti, kayıt satırının ve bir önceki
+       satırın özeti, uygulama sürümü, kurulumda kabul edilen sözleşmenin
+       sürümü ve özeti) cihaz koduyla birlikte lisans verenin sunucusuna da
+       gönderilir; bu özette mükellef adı, kimlik veya vergi numarası
+       bulunmaz.
      - Tazmin: Kullanıcının yetkisi olmadan erişmesi ya da mükellefle, üçüncü
        taraf sistemin sağlayıcısıyla yaptığı sözleşmeye veya mevzuata aykırı
        davranması nedeniyle üçüncü kişiler lisans verene bir talep

@@ -108,13 +108,13 @@
       <tbody>
         <tr>
           <td><strong>Lisans ve cihaz</strong></td>
-          <td>Ürün anahtarı; cihaz kodu (Windows makine kimliği ve disk seri numarasının SHA-256 özeti; ham donanım kimliği ve ağ kartı adresi gönderilmez); cihazın bağlandığı ve son görüldüğü zaman; lisans türü, süresi ve cihaz hakkı; doğrulama isteğindeki uygulama sürümü</td>
+          <td>Ürün anahtarı; cihaz kodu (Windows makine kimliği ve disk seri numarasının SHA-256 özeti; ham donanım kimliği ve ağ kartı adresi gönderilmez); cihazın bağlandığı ve son görüldüğü zaman; lisans türü, süresi ve cihaz hakkı; doğrulama isteğindeki uygulama sürümü; Luca Mizan'ın eski sürümlerinde (1.0.35 ve öncesi) bilgisayar adı (güncel Luca Mizan bilgisayar adını göndermez)</td>
           <td>Lisansın satın alınan cihazlarda çalışmasını sağlamak, cihaz hakkının aşılmasını önlemek, güncelleme ve destek</td>
           <td>Sözleşmenin kurulması ve ifası (m.5/2-c); lisansın kötüye kullanımını önlemedeki meşru menfaat (m.5/2-f)</td>
         </tr>
         <tr>
           <td><strong>Luca çekimi onay özeti</strong></td>
-          <td>KDV Çapraz Kontrol'de Luca'dan veri çekmeden önce verdiğiniz onayın özeti: cihaz kodu, onay tarihi ve sunucuya ulaştığı zaman, işlem türü, dönem, mükellef sayısı, beyan metninin sürümü ve SHA-256 özeti, kayıt satırının özeti, uygulama sürümü, kurulumda kabul edilen sözleşmenin sürümü ve özeti. Mükellef adı, vergi veya T.C. kimlik numarası, Luca kullanıcı adı ve şifresi gönderilmez.</td>
+          <td>KDV Çapraz Kontrol'de Luca'dan veri çekmeden önce verdiğiniz onayın özeti: cihaz kodu, onay tarihi ve sunucuya ulaştığı zaman, işlem türü, dönem, mükellef sayısı, beyan metninin sürümü ve SHA-256 özeti, kayıt satırının ve bir önceki satırın özeti, uygulama sürümü, kurulumda kabul edilen sözleşmenin sürümü ve özeti. Mükellef adı, vergi veya T.C. kimlik numarası, Luca kullanıcı adı ve şifresi gönderilmez.</td>
           <td>Lisans sözleşmesinin 8. maddesindeki onayın verildiğini ispat edebilmek</td>
           <td>Sözleşmenin ifası (m.5/2-c); bir hakkın tesisi, kullanılması veya korunması (m.5/2-e)</td>
         </tr>
@@ -168,6 +168,7 @@
     <ul class="legal__list">
       <li>Uygulama açıldığında ve lisans etkinleştirilirken lisans sunucusuna giden otomatik, şifreli (HTTPS) istekle</li>
       <li><a class="link" href="https://lisans.muhasebepaketi.com.tr" rel="noopener">lisans.muhasebepaketi.com.tr</a> sayfasında girdiğiniz ürün anahtarı ve cihaz koduyla</li>
+      <li>KDV Çapraz Kontrol'de Luca'dan veri çekmeden önce onay verdiğinizde lisans sunucusuna otomatik gönderilen onay özetiyle</li>
       <li>WhatsApp, telefon ve e-posta ile bize ilettiğiniz bilgilerle</li>
       <li>Bu sitede, onay vermeniz halinde Google Analytics çereziyle</li>
       <li>Ayarlar'da istatistik anahtarını açmanız halinde uygulamanın gönderdiği sayaçlarla</li>
@@ -185,7 +186,7 @@
         <tr>
           <td>Cloudflare, Inc. (Workers, D1, KV)</td>
           <td>ABD ve küresel veri merkezleri</td>
-          <td>Lisans ve cihaz verileri, müşteri adı ve e-postası, IP adresi; anahtar açıksa istatistik sayaçları</td>
+          <td>Lisans ve cihaz verileri, Luca çekimi onay özeti, müşteri adı ve e-postası, IP adresi; KDV Çapraz Kontrol'ün eski sürümlerinde (3.1.95 ve öncesi) ilk açılış formuna yazılan telefon; anahtar açıksa istatistik sayaçları</td>
           <td>Lisans sunucusunun barındırılması</td>
         </tr>
         <tr>
