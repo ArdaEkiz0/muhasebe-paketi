@@ -1,5 +1,5 @@
 ﻿MUHASEBE PAKETİ - SON KULLANICI LİSANS SÖZLEŞMESİ (EULA)
-Sürüm 1.4 - 13 Aralık 2026
+Sürüm 1.5 - 28 Aralık 2026
 
 Bu sözleşme, Muhasebe Paketi yazılımını kurarken ve kullanırken uymanız gereken
 koşulları belirler. Muhasebe Paketi altı uygulamadan oluşur:
@@ -68,23 +68,49 @@ metni okuduğunuzu ve kabul ettiğinizi beyan etmiş olursunuz.
    doğruluğundan kullanıcı sorumludur; nihai beyan ve bildirimlerin sorumluluğu
    kullanıcıya aittir.
 
-8. SORUMLULUK SINIRI
+8. MALİ MÜŞAVİRİN SORUMLULUĞU VE ÜÇÜNCÜ TARAF SİSTEMLER
+   Yazılım, kullanıcının kendi girdiği kullanıcı adı ve şifrelerle Luca, GİB ve
+   benzeri üçüncü taraf sistemlerden mükellef verilerini (e-belge, muavin, mizan,
+   fiş listesi vb.) kullanıcının bilgisayarına indirir. Bu konuda:
+     - Hangi mükellef adına hangi sisteme erişileceğine kullanıcı karar verir.
+       Erişim yetkisinin bulunması, mükellefin bilgisi ve onayı ile meslek
+       mevzuatına (3568 sayılı Kanun) ve mükellefle yapılan sözleşmeye uygunluk
+       kullanıcının sorumluluğundadır.
+     - Giriş bilgileri kullanıcıya aittir. Yazılım bunları yalnız kullanıcının
+       bilgisayarından ilgili sisteme giriş yapmak için kullanır, lisans verene
+       göndermez.
+     - İndirilen verilerdeki kişisel veriler bakımından veri sorumlusu
+       kullanıcıdır (6698 sayılı KVKK). Bu verilerin saklanması, korunması ve
+       silinmesi kullanıcının sorumluluğundadır; veriler lisans verenin
+       sunucusuna gönderilmez.
+     - Yazılımın indirdiği ve ürettiği sonuçlar (kontrol raporu, eksik belge
+       listesi, aktarım dosyası vb.) yardımcı niteliktedir ve mesleki
+       değerlendirmenin yerini tutmaz. Kayıtlara, beyannamelere ve resmi
+       bildirimlere aktarılmadan önce kullanıcı tarafından kontrol edilmelidir.
+     - Üçüncü taraf sistemlerin erişilemez olması, ekranlarının veya
+       kurallarının değişmesi ya da bu sistemlerin kullanım koşulları nedeniyle
+       doğan sonuçlardan lisans veren sorumlu değildir.
+     - Yazılım her Luca çekiminden önce kullanıcıdan bu sorumluluğu kabul
+       ettiğine dair onay alır ve onayı tarih ve saatiyle kullanıcının
+       bilgisayarına kaydeder.
+
+9. SORUMLULUK SINIRI
    Lisans veren, yazılımın kullanımından doğan dolaylı zararlardan, veri kaybından
    veya kâr kaybından sorumlu tutulamaz. Toplam sorumluluk, ödenen lisans bedeliyle
    sınırlıdır. Tüketici işlemlerinde 6502 sayılı Kanun'dan doğan haklar
    saklıdır.
 
-9. SÜRE VE FESİH
+10. SÜRE VE FESİH
    Lisans, satın alma sırasında belirtilen süre boyunca geçerlidir (yıllık). Bu
    sözleşmenin ihlali hâlinde lisans veren, lisansı bildirimle sona erdirebilir.
    Süre sonunda yazılım çalışmaz; yeni dönem için ayrıca lisans alınması gerekir.
    Bilgisayarınızdaki fatura, muavin ve rapor dosyaları silinmez.
 
-10. UYGULANACAK HUKUK
+11. UYGULANACAK HUKUK
    Bu sözleşmeye Türkiye Cumhuriyeti hukuku uygulanır. Tüketici işlemlerinde Ön
    Bilgilendirme Formu ve Mesafeli Satış Sözleşmesi hükümleri saklıdır.
    Tam metin: https://muhasebepaketi.com.tr/mesafeli-satis.html
 
-11. KABUL
+12. KABUL
    Yazılımı kurarak veya kullanarak bu sözleşmeyi okuduğunuzu ve kabul ettiğinizi
    beyan etmiş olursunuz. Kabul etmiyorsanız yazılımı kurmayınız ve kullanmayınız.
