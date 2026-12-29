@@ -1,7 +1,27 @@
 {
- "guncellendi": "2026-12-26",
- "kontrol": "2026-12-28",
+ "guncellendi": "2026-12-29",
+ "kontrol": "2026-12-29",
  "kayitlar": [
+  {
+   "tarih": "2026-12-29",
+   "puan": 49,
+   "kaynak": "Resmî Gazete",
+   "baslik": "2027 Yılı Arabuluculuk Asgari Ücret Tarifesi",
+   "baglanti": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261229-4.htm",
+   "kategoriler": [
+    "calisma-asgari-ucret"
+   ]
+  },
+  {
+   "tarih": "2026-12-29",
+   "puan": 45,
+   "kaynak": "Resmî Gazete",
+   "baslik": "İthalatta Kota ve Tarife Kontenjanı İdaresine İlişkin Tebliğ (No: 2026/11)",
+   "baglanti": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261229-6.htm",
+   "kategoriler": [
+    "gumruk-dis-ticaret"
+   ]
+  },
   {
    "tarih": "2026-12-26",
    "puan": 42,
@@ -14,7 +34,7 @@
   },
   {
    "tarih": "2026-12-25",
-   "puan": 42,
+   "puan": 39,
    "kaynak": "Resmî Gazete",
    "baslik": "Asgari Ücret Tespit Komisyonu Kararı",
    "baglanti": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261225-6-1.pdf",
@@ -24,7 +44,7 @@
   },
   {
    "tarih": "2026-12-25",
-   "puan": 42,
+   "puan": 39,
    "kaynak": "Resmî Gazete",
    "baslik": "Gümrüksüz Satış Mağazaları Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
    "baglanti": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261225-3.htm",
@@ -34,7 +54,7 @@
   },
   {
    "tarih": "2026-12-25",
-   "puan": 34,
+   "puan": 31,
    "kaynak": "Resmî Gazete",
    "baslik": "4458 Sayılı Gümrük Kanununa Göre Tasfiye Edilecek Bazı Eşyaya Uygulanacak Ek Mali Yükümlülük Esaslarının Düzenlenmesi Hakkında Karar (Karar Sayısı: 12153)",
    "baglanti": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261225-16.pdf",
