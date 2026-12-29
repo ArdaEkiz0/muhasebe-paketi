@@ -60,9 +60,12 @@ html:has(.h-top) { scroll-padding-top: 68px; }
 .alt-bar .alt-bar__wa svg { width: 19px; height: 19px; flex: none; }
 
 /* ---------- çerez bandı: kısa ---------- */
-.cerez { bottom: calc(var(--bar) + 8px); padding: 12px 14px; border-radius: 20px; gap: 10px; }
+.cerez { bottom: calc(var(--bar) + 6px); padding: 10px 12px; border-radius: 20px; gap: 8px; }
 .cerez__yazi { font-size: 0.8rem; line-height: 1.4; }
 .cerez__dugme { min-height: 44px; flex: 1; }
+/* cevap verilene kadar ana düğme başlığın hemen altında: bant ve alt gezinme onu kapatmaz */
+.cerez-bekliyor .h-hero__copy .m-sahne { order: 1; }
+.cerez-bekliyor .h-hero__copy .h-demo-link { order: 2; }
 
 /* ---------- yazı ---------- */
 body { font-size: 1.0625rem; }
@@ -213,7 +216,7 @@ body { font-size: 1.0625rem; }
 .h-tile__gorsel img { width: min(100%, 17.5rem); height: auto; filter: drop-shadow(0 18px 18px rgba(5, 10, 31, 0.24)); }
 .h-bento .h-tile__alt { margin-top: 0.5rem; padding: 0; display: flex; align-items: center; justify-content: space-between; }
 .h-bento .h-price { padding: 0; background: none; box-shadow: none; color: inherit; font-size: 1.35rem; font-weight: 600; letter-spacing: -0.02em; }
-.h-bento .h-price small { color: inherit; opacity: 0.85; font-size: 0.85rem; }
+.h-bento .h-price small { color: inherit; font-size: 0.85rem; }
 .h-bento .h-go { display: inline-flex; align-items: center; min-height: 44px; padding: 0 1.15rem; border-radius: 999px; background: var(--y); color: var(--k); font-weight: 600; font-size: 0.98rem; }
 .h-bento .h-go span { display: none; }
 @supports (animation-timeline: view()) {
@@ -246,7 +249,7 @@ body { font-size: 1.0625rem; }
 
 /* ---------- fiyat ---------- */
 .home .cuzdan, .home .soru, .home .kitap, .home .paket, .home .ofis3, .home .bul { display: none; }
-.h-deal { padding: 1.4rem 1.3rem 1.3rem; border-radius: var(--kose); background: radial-gradient(90% 46% at 50% 20%, #3f78ff, rgba(31, 91, 255, 0) 100%), #1746d1; box-shadow: none; overflow: clip; }
+.h-deal { padding: 1.4rem 1.3rem 1.3rem; border-radius: var(--kose); background: radial-gradient(90% 46% at 50% 20%, #2358e6, rgba(31, 91, 255, 0) 100%), #1746d1; box-shadow: none; overflow: clip; }
 .h-deal::before, .h-deal::after { content: none; }
 .h-deal__gorsel { margin: -0.4rem auto 0; width: min(88%, 18.5rem); }
 .h-deal__gorsel img { width: 100%; height: auto; filter: drop-shadow(0 20px 20px rgba(3, 12, 60, 0.42)); }

@@ -54,7 +54,10 @@
   };
 
   var bant = null;
-  var kapat = function () { if (bant) bant.hidden = true; };
+  var kapat = function () {
+    if (bant) bant.hidden = true;
+    document.documentElement.classList.remove('cerez-bekliyor');
+  };
   var goster = function (odakla) {
     if (!bant) {
       bant = document.createElement('div');
