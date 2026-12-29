@@ -60,10 +60,35 @@ html:has(.h-top) { scroll-padding-top: 68px; }
 .alt-bar .alt-bar__wa svg { width: 19px; height: 19px; flex: none; }
 
 /* ---------- çerez bandı: kısa ---------- */
-.cerez { bottom: calc(var(--bar) + 6px); padding: 10px 12px; border-radius: 20px; gap: 8px; }
-.cerez__yazi { font-size: 0.8rem; line-height: 1.4; }
-.cerez__dugme { min-height: 44px; flex: 1; }
-/* cevap verilene kadar ana düğme başlığın hemen altında: bant ve alt gezinme onu kapatmaz */
+.cerez { bottom: calc(var(--bar) + 6px); padding: 8px 8px 8px 14px; border-radius: 20px; gap: 12px; flex-wrap: nowrap; }
+.cerez__yazi { flex: 1 1 0; font-size: 0.8rem; line-height: 1.32; }
+.cerez__dugmeler { flex: 0 0 5.75rem; flex-direction: column; gap: 6px; }
+.cerez__dugme { min-height: 44px; flex: 1 0 auto; padding: 0 8px; }
+/* Çerez sorusu cevaplanmadan açılan sayfada (.cerez-bekliyor, js-baslat.js) ilk bölüm sıkışır:
+   ana düğme bandın üstünde kalır. Sınıf ziyaret boyunca durur, cevaptan sonra sayfa zıplamaz.
+   Ana sayfada düğme başlığın altına gelir; klavye sırası için mobil.js belgede de taşır. */
+.js.cerez-bekliyor main > section:first-of-type:not(.h-hero) { padding-bottom: 1rem; }
+.cerez-bekliyor main > section:first-of-type:not(.h-hero) .akis { visibility: hidden; } /* yeri daraldı: çizgiler yazının üstüne binmesin */
+.cerez-bekliyor main > section:first-of-type:not(.h-hero) + .section { padding-top: 1.25rem; }
+.cerez-bekliyor .sy-lead { margin-top: 0.75rem; }
+.cerez-bekliyor .sy-hero, .cerez-bekliyor main > .legal-head { padding-top: 1.1rem; }
+.cerez-bekliyor main > .hero > .hero__inner { padding-top: 1.1rem; padding-bottom: 0.5rem; }
+.cerez-bekliyor .m-gorsel { width: min(100%, 20rem, 100svh - 39.5rem); }
+@media (max-height: 44rem) { /* kısa telefon: görsel yok, başlık ve giriş yazısı bir kademe küçük */
+  .cerez-bekliyor .m-gorsel { display: none; }
+  .cerez-bekliyor .sy-h1, .cerez-bekliyor main > .hero .hero__copy h1, .cerez-bekliyor main > .legal-head h1 { font-size: 2rem; }
+  .cerez-bekliyor .sy-lead, .cerez-bekliyor main > .hero .hero__copy .lead, .cerez-bekliyor main > .legal-head .lead { margin-top: 0.6rem; font-size: 0.98rem !important; line-height: 1.35; }
+  .cerez-bekliyor .hero--indir .hero__inner { display: flex; flex-direction: column; }
+  .cerez-bekliyor .hero--indir .hero__copy { display: contents; }
+  .cerez-bekliyor .hero--indir .hero__meta { order: 1; }
+  .cerez-bekliyor .randevu__gunler button { min-width: 0; padding-inline: 0.35rem; font-size: 0.93rem; } /* satıra üç gün sığar */
+  .cerez-bekliyor .geri-sayim--acik { padding-block: 0.4rem; }
+}
+.cerez-bekliyor .hero--indir .hero__aside { display: flex; flex-direction: column; margin-top: 0.5rem; padding-block: 1rem; }
+.cerez-bekliyor .hero--indir .hero__aside h2 { font-size: 1.15rem; }
+.cerez-bekliyor .hero--indir .hero__aside-go { margin-top: 0.75rem; }
+.cerez-bekliyor .hero--indir .hero__aside-note { order: 1; }
+.cerez-bekliyor .hero--indir .hero__aside-alt { order: 2; }
 .cerez-bekliyor .h-hero__copy .m-sahne { order: 1; }
 .cerez-bekliyor .h-hero__copy .h-demo-link { order: 2; }
 

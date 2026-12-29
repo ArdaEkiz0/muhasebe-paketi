@@ -548,6 +548,38 @@ test('tarayıcı', { skip: !pw && 'playwright yok' }, async (t) => {
       await b.close();
     });
 
+    await t.test('telefon: çerez sorusu ana düğmeyi kapatmaz, cevaplanınca sayfa kaymaz, klavye sırası görüntüyle aynı', async () => {
+      const ANA = { 'index.html': '.h-actions .demo-tel', 'index-en.html': '.h-actions .demo-tel', 'indir/': '.hero__aside-go .wa', 'indir-en/': '.hero__aside-go .wa', 'gorusme.html': '[data-gunler] button', 'gorusme-en.html': '[data-gunler] button' };
+      for (const u of ['kdv', 'mizan', 'sgk', 'kasa', 'radar', 'finansal-hesaplayici']) for (const d of ['', '-en']) ANA[u + d + '.html'] = '.hero__actions .wa';
+      for (const [width, height] of [[375, 812], [390, 844], [360, 640]]) {
+        for (const [s, sec] of Object.entries(ANA)) {
+          const b = await baglam({ viewport: { width, height }, hasTouch: true, isMobile: true });
+          let google = 0;
+          await b.route(/google/, (r) => { google++; r.abort(); });
+          const p = await b.newPage();
+          await p.goto(kok + s);
+          await p.waitForSelector('.cerez');
+          const ad = `${s} ${width}x${height}`;
+          const kapali = await p.evaluate((q) => [...document.querySelectorAll(q)].filter((e) => {
+            const k = e.getBoundingClientRect(), bant = document.querySelector('.cerez').getBoundingClientRect();
+            return k.bottom > bant.top;
+          }).length, sec);
+          assert.equal(kapali, 0, ad + ': düğme bandın altında kaldı');
+          const yer = () => p.evaluate(() => [...document.querySelectorAll('main a, main button')].map((e) => Math.round(e.getBoundingClientRect().top + scrollY)));
+          const once = await yer();
+          if (s.startsWith('index')) {
+            const ilk = await p.evaluate(() => [...document.querySelectorAll('.h-hero__copy a, .h-hero__copy button')].find((e) => e.offsetParent).className);
+            assert.match(ilk, /demo-tel/, ad + ': klavyede ilk sırada ana düğme olmalı');
+          }
+          assert.equal(google, 0, ad + ': cevaptan önce Google isteği');
+          await p.locator('.cerez__dugme').first().tap();
+          assert.deepEqual(await yer(), once, ad + ': cevaptan sonra sayfa kaydı');
+          assert.equal(google, 0, ad + ': reddedilince Google isteği');
+          await b.close();
+        }
+      }
+    });
+
     await t.test('ölçüm: izin varsa WhatsApp, indir ve hesaplama olayları gider; izin yoksa hiçbir şey', async () => {
       const olaylar = (p) => p.evaluate(() => (window.dataLayer || []).map((a) => Array.from(a)).filter((a) => a[0] === 'event').map((a) => a[1] + ':' + (a[2].konum || a[2].hesap || a[2].dosya || '')));
       const b = await baglam({ viewport: { width: 1280, height: 900 }, deviceScaleFactor: 1 });
