@@ -1,10 +1,65 @@
 {
- "guncellendi": "2026-12-29",
- "kontrol": "2026-12-29",
+ "guncellendi": "2026-12-30",
+ "kontrol": "2026-12-30",
  "kayitlar": [
   {
+   "tarih": "2026-12-30",
+   "puan": 79,
+   "kaynak": "Resmî Gazete",
+   "baslik": "Gümrük Müşavirliği ve Yetkilendirilmiş Gümrük Müşavirliği Asgari Ücret Tarifesine İlişkin Tebliğde Değişiklik Yapılmasına Dair Tebliğ",
+   "baglanti": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261230-10.htm",
+   "kategoriler": [
+    "gumruk-dis-ticaret",
+    "calisma-asgari-ucret"
+   ]
+  },
+  {
+   "tarih": "2026-12-30",
+   "puan": 72,
+   "kaynak": "Resmî Gazete",
+   "baslik": "Ticari İthalat Maksadı Dışında Yurt Dışından Getirilecek Televizyon, Radyo, Video ve Birleşik Cihazlar ile Görsel ve/veya İşitsel Yayınları Alabilen Diğer Cihazlardan 2027 Yılında Alınacak Maktu Ücretlerin, 23/12/2019 Tarihli ve 1841 Sayılı Cumhurbaşkanı Kararında Yer Aldığı Şekilde Tespit Edilmesi Hakkında Karar (Karar Sayısı: 12171)",
+   "baglanti": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261230-16.pdf",
+   "kategoriler": [
+    "vergi",
+    "gumruk-dis-ticaret",
+    "calisma-asgari-ucret"
+   ]
+  },
+  {
+   "tarih": "2026-12-30",
+   "puan": 70,
+   "kaynak": "Resmî Gazete",
+   "baslik": "2027 Yılı Serbest Muhasebecilik, Serbest Muhasebeci Mali Müşavirlik ve Yeminli Mali Müşavirlik Asgari Ücret Tarifesi",
+   "baglanti": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261230-9.htm",
+   "kategoriler": [
+    "muhasebe",
+    "calisma-asgari-ucret"
+   ]
+  },
+  {
+   "tarih": "2026-12-30",
+   "puan": 43,
+   "kaynak": "Resmî Gazete",
+   "baslik": "Kamu Kurum ve Kuruluşlarının Ürettikleri Bazı Mal ve Hizmetlerden Ücretsiz veya İndirimli Olarak Faydalanacakların Tespitine İlişkin Karar (Karar Sayısı: 12173)",
+   "baglanti": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261230-18.pdf",
+   "kategoriler": [
+    "tesvik-istisna",
+    "calisma-asgari-ucret"
+   ]
+  },
+  {
+   "tarih": "2026-12-30",
+   "puan": 41,
+   "kaynak": "Resmî Gazete",
+   "baslik": "Kamu Gözetimi, Muhasebe ve Denetim Standartları Kurulunun 28/12/2026 Tarihli ve 75935942-050.01.04-[01/48700] Sayılı Kararı",
+   "baglanti": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261230-15.pdf",
+   "kategoriler": [
+    "muhasebe"
+   ]
+  },
+  {
    "tarih": "2026-12-29",
-   "puan": 49,
+   "puan": 45,
    "kaynak": "Resmî Gazete",
    "baslik": "2027 Yılı Arabuluculuk Asgari Ücret Tarifesi",
    "baglanti": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261229-4.htm",
@@ -14,7 +69,7 @@
   },
   {
    "tarih": "2026-12-29",
-   "puan": 45,
+   "puan": 41,
    "kaynak": "Resmî Gazete",
    "baslik": "İthalatta Kota ve Tarife Kontenjanı İdaresine İlişkin Tebliğ (No: 2026/11)",
    "baglanti": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261229-6.htm",
@@ -24,7 +79,7 @@
   },
   {
    "tarih": "2026-12-26",
-   "puan": 42,
+   "puan": 39,
    "kaynak": "Resmî Gazete",
    "baslik": "2027 Yılı Bilirkişilik Asgari Ücret Tarifesi",
    "baglanti": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261226-6.htm",
