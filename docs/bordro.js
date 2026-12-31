@@ -4,10 +4,11 @@
    yarım kuruş yukarı gider. Tarayıcıda window.Bordro, Node'da module.exports.
 
    Parametre kaynakları (yıl eklenirken aynı biçimde yazılır):
+   - Gelir vergisi tarifesi 2027: GVK 337 Seri No.lu Genel Tebliğ (RG
+     31.12.2026, 33477 5. mükerrer). Tebliği çıkmamış yıl tahmini: true ile
+     eklenir; arayüz uyarı gösterir.
    - Gelir vergisi tarifesi 2026: GVK 332 Seri No.lu Genel Tebliğ (RG 31.12.2025).
    - Gelir vergisi tarifesi 2025: GVK 329 Seri No.lu Genel Tebliğ.
-   - Gelir vergisi tarifesi 2027: TAHMİNÎ (tahmini: true). Tebliğ Resmî
-     Gazete'de yayımlanınca tutarlar, kaynak ve tahmini: false yazılır.
    - Asgari ücret 2026: brüt 33.030,00 TL (Asgari Ücret Tespit Komisyonu).
    - Asgari ücret 2027: brüt 42.966,00 TL, net 36.521,10 TL (Komisyon kararı
      22.12.2026).
@@ -40,9 +41,7 @@
       oranlar: [15, 20, 27, 35, 40]
     },
     2027: {
-      /* Tahmin: 2026 sınırları × %27,83 yeniden değerleme, aşağı yuvarlanmış. */
-      tahmini: true,
-      kaynak: 'tahminî tarife, 2027 Genel Tebliği henüz yayımlanmadı',
+      kaynak: 'GVK 337 Seri No.lu Genel Tebliğ (RG 31.12.2026)',
       ucret: [240000, 500000, 1900000, 6700000],
       ucretDisi: [240000, 500000, 1270000, 6700000],
       oranlar: [15, 20, 27, 35, 40]

@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://*.google-analytics.com https://*.googletagmanager.com; font-src 'self'; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; media-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'"><meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Gelir Vergisi Hesaplama: 2026 ve 2025 Tarifesi · Muhasebe Paketi</title>
-<meta name="description" content="Yıllık gelir vergisini 2025 ve 2026 tarifesiyle hesaplayın: ücret ve ücret dışı gelir, dilim dilim döküm, ortalama ve marjinal oran. Tarayıcıda, kayıt gerektirmez.">
+<title>Gelir Vergisi Hesaplama: 2027 ve 2026 Tarifesi · Muhasebe Paketi</title>
+<meta name="description" content="Yıllık gelir vergisini 2025, 2026 ve 2027 tarifesiyle hesaplayın: ücret ve ücret dışı gelir, dilim dilim döküm, ortalama ve marjinal oran. Tarayıcıda, kayıt gerektirmez.">
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -14,8 +14,8 @@
 <meta property="og:site_name" content="Muhasebe Paketi">
 <meta property="og:locale" content="tr_TR">
 <meta property="og:url" content="https://muhasebepaketi.com.tr/gelir-vergisi-hesaplama.html">
-<meta property="og:title" content="Gelir Vergisi Hesaplama: 2026 ve 2025 Tarifesi · Muhasebe Paketi">
-<meta property="og:description" content="Yıllık gelir vergisini 2025 ve 2026 tarifesiyle hesaplayın: ücret ve ücret dışı gelir, dilim dilim döküm, ortalama ve marjinal oran. Tarayıcıda, kayıt gerektirmez.">
+<meta property="og:title" content="Gelir Vergisi Hesaplama: 2027 ve 2026 Tarifesi · Muhasebe Paketi">
+<meta property="og:description" content="Yıllık gelir vergisini 2025, 2026 ve 2027 tarifesiyle hesaplayın: ücret ve ücret dışı gelir, dilim dilim döküm, ortalama ve marjinal oran. Tarayıcıda, kayıt gerektirmez.">
 <meta property="og:image" content="https://muhasebepaketi.com.tr/og-maas.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#2563eb">
@@ -36,7 +36,7 @@
    "@id": "https://muhasebepaketi.com.tr/gelir-vergisi-hesaplama.html#hesap",
    "name": "Gelir Vergisi Hesaplama",
    "url": "https://muhasebepaketi.com.tr/gelir-vergisi-hesaplama.html",
-   "description": "Yıllık gelir vergisini 2025 ve 2026 tarifesiyle hesaplayın: ücret ve ücret dışı gelir, dilim dilim döküm, ortalama ve marjinal oran. Tarayıcıda, kayıt gerektirmez.",
+   "description": "Yıllık gelir vergisini 2025, 2026 ve 2027 tarifesiyle hesaplayın: ücret ve ücret dışı gelir, dilim dilim döküm, ortalama ve marjinal oran. Tarayıcıda, kayıt gerektirmez.",
    "applicationCategory": "FinanceApplication",
    "operatingSystem": "Tarayıcı",
    "inLanguage": "tr",
@@ -59,7 +59,7 @@
      "name": "Ücret ile ücret dışı tarife arasındaki fark ne?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Oranlar aynıdır; ücret gelirlerinde %27'lik üçüncü dilim 2026'da 1.500.000 TL'ye kadar uzanır, ücret dışı gelirlerde 1.000.000 TL'de biter. Bu yüzden aynı matrahta ücretin vergisi daha düşük olabilir."
+      "text": "Oranlar aynıdır; ücret gelirlerinde %27'lik üçüncü dilim 2027'de 1.900.000 TL'ye kadar uzanır, ücret dışı gelirlerde 1.270.000 TL'de biter (2026'da 1.500.000 ve 1.000.000 TL). Bu yüzden aynı matrahta ücretin vergisi daha düşük olabilir."
      }
     },
     {
@@ -141,7 +141,7 @@
     <div class="hero__inner wrap">
       <div class="hero__copy">
         <h1 class="display lines"><span class="line"><span data-line style="--i:0">Gelir vergisi hesaplama</span></span></h1>
-        <p class="lead" data-rise style="--i:2">Yıllık matrahı yazın; 2025 ya da 2026 tarifesiyle vergi, ortalama oran ve dilim dilim döküm anında çıksın.</p>
+        <p class="lead" data-rise style="--i:2">Yıllık matrahı yazın; 2025, 2026 ya da 2027 tarifesiyle vergi, ortalama oran ve dilim dilim döküm anında çıksın.</p>
       </div>
     </div>
   </section>
@@ -150,7 +150,7 @@
     <form class="hesap" data-bordro="gelir" novalidate>
       <div class="hesap__giris">
         <div class="hesap__alan"><label for="tutar">Yıllık vergi matrahı (TL)</label><input type="text" id="tutar" name="tutar" inputmode="decimal" autocomplete="off" placeholder="750.000,00" value="750.000"></div>
-        <div class="hesap__alan"><label for="yil">Gelirin elde edildiği yıl</label><select id="yil" name="yil"><option value="2027">2027 (tarife tahminî)</option><option value="2026" selected>2026 (Mart 2027'de beyan edilir)</option><option value="2025">2025</option></select></div>
+        <div class="hesap__alan"><label for="yil">Gelirin elde edildiği yıl</label><select id="yil" name="yil"><option value="2027">2027</option><option value="2026" selected>2026 (Mart 2027'de beyan edilir)</option><option value="2025">2025</option></select></div>
         <fieldset class="hesap__alan"><legend>Gelir türü</legend><div class="hesap__yon"><label><input type="radio" name="tur" value="ucretDisi" checked> Ücret dışı</label><label><input type="radio" name="tur" value="ucret"> Ücret</label></div></fieldset>
         <p class="hesap__ipucu">Serbest meslek, ticari kazanç ve kira gibi gelirler "ücret dışı" tarifeye tabidir. Ücret tarifesinde üçüncü dilim daha geniştir.</p>
       </div>
@@ -163,10 +163,23 @@
     </form>
     <noscript><p class="hesap__not">Hesaplayıcı için tarayıcınızda JavaScript açık olmalı.</p></noscript>
     <div class="tablo-kap tablo-kap--aylik" data-aylik hidden></div>
-    <p class="hesap__not">Sonuç bilgi amaçlıdır; matraha indirim ve istisnaları siz uygulayın, mahsup edilecek vergiler hesaba katılmaz. Tarifeler: 2026 GVK 332, 2025 GVK 329 Seri No.lu Genel Tebliğ; 2027 tarifesi tebliğ yayımlanana kadar tahminîdir. Hazırlayan: Arda Mehmet Ekiz · Güncelleme: <time datetime="2026-12-24">24 Aralık 2026</time></p>
+    <p class="hesap__not">Sonuç bilgi amaçlıdır; matraha indirim ve istisnaları siz uygulayın, mahsup edilecek vergiler hesaba katılmaz. Tarifeler: 2027 GVK 337 (Resmî Gazete 31.12.2026), 2026 GVK 332, 2025 GVK 329 Seri No.lu Genel Tebliğ. Hazırlayan: Arda Mehmet Ekiz · Güncelleme: <time datetime="2027-01-01">1 Ocak 2027</time></p>
   </section>
 
   <section class="section wrap" id="nasil">
+    <h2 class="head">2027 gelir vergisi tarifesi</h2>
+    <div class="tablo-kap">
+      <table class="aylik aylik--sabit">
+        <thead><tr><th scope="col">Matrah dilimi</th><th scope="col" class="num">Oran</th><th scope="col" class="num">Ücret dışı</th><th scope="col" class="num">Ücret</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">240.000 TL'ye kadar</th><td class="num" data-e="Oran">%15</td><td class="num" data-e="Ücret dışı">0 – 240.000</td><td class="num" data-e="Ücret">0 – 240.000</td></tr>
+          <tr><th scope="row">İkinci dilim</th><td class="num" data-e="Oran">%20</td><td class="num" data-e="Ücret dışı">240.000 – 500.000</td><td class="num" data-e="Ücret">240.000 – 500.000</td></tr>
+          <tr><th scope="row">Üçüncü dilim</th><td class="num" data-e="Oran">%27</td><td class="num" data-e="Ücret dışı">500.000 – 1.270.000</td><td class="num" data-e="Ücret">500.000 – 1.900.000</td></tr>
+          <tr><th scope="row">Dördüncü dilim</th><td class="num" data-e="Oran">%35</td><td class="num" data-e="Ücret dışı">1.270.000 – 6.700.000</td><td class="num" data-e="Ücret">1.900.000 – 6.700.000</td></tr>
+          <tr><th scope="row">6.700.000 TL üzeri</th><td class="num" data-e="Oran">%40</td><td class="num" data-e="Ücret dışı">6.700.000 üzeri</td><td class="num" data-e="Ücret">6.700.000 üzeri</td></tr>
+        </tbody>
+      </table>
+    </div>
     <h2 class="head">2026 gelir vergisi tarifesi</h2>
     <div class="tablo-kap">
       <table class="aylik aylik--sabit">
@@ -194,7 +207,7 @@
       <div class="faq__list">
         <details>
           <summary>Ücret ile ücret dışı tarife arasındaki fark ne?<span class="plus" aria-hidden="true"></span></summary>
-          <div class="answer"><p>Oranlar aynıdır; ücret gelirlerinde %27'lik üçüncü dilim 2026'da 1.500.000 TL'ye kadar uzanır, ücret dışı gelirlerde 1.000.000 TL'de biter. Bu yüzden aynı matrahta ücretin vergisi daha düşük olabilir.</p></div>
+          <div class="answer"><p>Oranlar aynıdır; ücret gelirlerinde %27'lik üçüncü dilim 2027'de 1.900.000 TL'ye kadar uzanır, ücret dışı gelirlerde 1.270.000 TL'de biter (2026'da 1.500.000 ve 1.000.000 TL). Bu yüzden aynı matrahta ücretin vergisi daha düşük olabilir.</p></div>
         </details>
         <details>
           <summary>Mart 2027'de verilecek beyannamede hangi tarife kullanılır?<span class="plus" aria-hidden="true"></span></summary>
@@ -299,7 +312,7 @@
 <script src="canli.js?v=20261226h" defer></script>
 <script src="canli-ses.js?v=20261226h" defer></script>
 <script src="canli-akis.js?v=20261226p" defer></script>
-<script src="bordro.js?v=20261225a" defer></script>
+<script src="bordro.js?v=20270101a" defer></script>
 <script src="bordro-ui.js?v=20261225b" defer></script>
 <script src="/cerez.js?v=20261225a" defer></script>
 </body>
