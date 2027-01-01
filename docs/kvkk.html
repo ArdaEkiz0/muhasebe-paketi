@@ -87,8 +87,8 @@
       <span class="line"><span data-line style="--i:0">Kişisel verileriniz,</span></span>
       <span class="line"><span data-line style="--i:1">açıkça ve sınırlı.</span></span>
     </h1>
-    <p class="lead">Muhasebe Paketi uygulamaları, bu site ve satış süreci için hangi kişisel verileri, hangi amaçla ve hangi hukuki sebeple işlediğimizi burada anlatıyoruz. Faturalarınız, mizanlarınız ve mükellef verileriniz bilgisayarınızdan çıkmaz.</p>
-    <p class="small muted">Son güncelleme: 13 Aralık 2026 · Metin sürümü 2.0</p>
+    <p class="lead">Muhasebe Paketi uygulamaları, bu site ve satış süreci için hangi kişisel verileri, hangi amaçla ve hangi hukuki sebeple işlediğimizi burada anlatıyoruz. Faturalarınız, mizanlarınız ve mükelleflerinizin adı, kimlik ve vergi numaraları sunucumuza gönderilmez; Luca çekimi onay özetinde mükelleflerinize ilişkin yalnız dönem ve mükellef sayısı gider.</p>
+    <p class="small muted">Son güncelleme: 28 Aralık 2026 · Metin sürümü 2.1</p>
   </section>
 
   <section class="wrap legal">
@@ -108,9 +108,15 @@
       <tbody>
         <tr>
           <td><strong>Lisans ve cihaz</strong></td>
-          <td>Ürün anahtarı; cihaz kodu (Windows makine kimliği ve disk seri numarasının SHA-256 özeti; ham donanım kimliği ve ağ kartı adresi gönderilmez); cihazın bağlandığı ve son görüldüğü zaman; lisans türü, süresi ve cihaz hakkı; doğrulama isteğindeki uygulama sürümü</td>
+          <td>Ürün anahtarı; cihaz kodu (Windows makine kimliği ve disk seri numarasının SHA-256 özeti; ham donanım kimliği ve ağ kartı adresi gönderilmez); cihazın bağlandığı ve son görüldüğü zaman; lisans türü, süresi ve cihaz hakkı; doğrulama isteğindeki uygulama sürümü; Luca Mizan'ın eski sürümlerinde (1.0.35 ve öncesi) bilgisayar adı, işletim sistemi sürümü ve çökme özeti (hata türü ve sayısı); güncel Luca Mizan bunları göndermez</td>
           <td>Lisansın satın alınan cihazlarda çalışmasını sağlamak, cihaz hakkının aşılmasını önlemek, güncelleme ve destek</td>
           <td>Sözleşmenin kurulması ve ifası (m.5/2-c); lisansın kötüye kullanımını önlemedeki meşru menfaat (m.5/2-f)</td>
+        </tr>
+        <tr>
+          <td><strong>Luca çekimi onay özeti</strong></td>
+          <td>KDV Çapraz Kontrol'de Luca'dan veri çekmeden önce verdiğiniz onayın özeti: cihaz kodu, onay tarihi ve sunucuya ulaştığı zaman, işlem türü, dönem, mükellef sayısı, beyan metninin sürümü ve SHA-256 özeti, kayıt satırının ve bir önceki satırın özeti, uygulama sürümü, kurulumda kabul edilen sözleşmenin sürümü ve özeti. Mükellef adı, vergi veya T.C. kimlik numarası, Luca kullanıcı adı ve şifresi gönderilmez.</td>
+          <td>Lisans sözleşmesinin 8. maddesindeki onayın verildiğini ispat edebilmek</td>
+          <td>Sözleşmenin ifası (m.5/2-c); bir hakkın tesisi, kullanılması veya korunması (m.5/2-e)</td>
         </tr>
         <tr>
           <td><strong>Ağ bilgisi</strong></td>
@@ -152,7 +158,8 @@
     </table>
 
     <h2>3. Bilgisayarınızda kalan veriler ve rolümüz</h2>
-    <p>Faturalar, muavin defteri kayıtları, mizanlar, SGK dosyaları, kontrol cetvelleri, raporlar ve çökme kayıtları yalnız sizin bilgisayarınızda işlenir ve saklanır; sunucumuza gönderilmez. Bu verilerde yer alan mükelleflerinize ait kişisel veriler bakımından veri sorumlusu sizsiniz.</p>
+    <p>Faturalar, muavin defteri kayıtları, mizanlar, SGK dosyaları, kontrol cetvelleri, raporlar ve çökme kayıtları yalnız sizin bilgisayarınızda işlenir ve saklanır; sunucumuza gönderilmez. Luca Mizan'ın 1.0.35 ve önceki sürümleri çökme kaydının kendisini değil, yalnız özetini (hata türü ve sayısı) gönderiyordu; güncel sürüm bu özeti göndermez. Bu verilerde yer alan mükelleflerinize ait kişisel veriler bakımından veri sorumlusu sizsiniz.</p>
+    <p>Paketin ilk açılış formuna yazdığınız ad, telefon ve e-posta da yalnız bilgisayarınızda tutulur; güncel sürüm bunları sunucumuza göndermez.</p>
     <p>Yerinde kurulum veya uzaktan destek sırasında, yalnız sizin talebiniz ve talimatınızla bu verileri görmemiz gerekirse veri işleyen olarak hareket ederiz: verileri kopyalamayız, saklamayız ve destek amacı dışında kullanmayız.</p>
 
     <h2>4. İsteğe bağlı kullanım istatistiği</h2>
@@ -162,6 +169,7 @@
     <ul class="legal__list">
       <li>Uygulama açıldığında ve lisans etkinleştirilirken lisans sunucusuna giden otomatik, şifreli (HTTPS) istekle</li>
       <li><a class="link" href="https://lisans.muhasebepaketi.com.tr" rel="noopener">lisans.muhasebepaketi.com.tr</a> sayfasında girdiğiniz ürün anahtarı ve cihaz koduyla</li>
+      <li>KDV Çapraz Kontrol'de Luca'dan veri çekmeden önce onay verdiğinizde lisans sunucusuna otomatik gönderilen onay özetiyle</li>
       <li>WhatsApp, telefon ve e-posta ile bize ilettiğiniz bilgilerle</li>
       <li>Bu sitede, onay vermeniz halinde Google Analytics çereziyle</li>
       <li>Ayarlar'da istatistik anahtarını açmanız halinde uygulamanın gönderdiği sayaçlarla</li>
@@ -179,7 +187,7 @@
         <tr>
           <td>Cloudflare, Inc. (Workers, D1, KV)</td>
           <td>ABD ve küresel veri merkezleri</td>
-          <td>Lisans ve cihaz verileri, müşteri adı ve e-postası, IP adresi; anahtar açıksa istatistik sayaçları</td>
+          <td>Lisans ve cihaz verileri, Luca çekimi onay özeti, anahtar kaydına satış sırasında yazdığımız müşteri adı ve e-postası, IP adresi; KDV Çapraz Kontrol'ün eski sürümlerinde (3.1.97 ve öncesi) ilk açılış formuna yazılan ad, telefon ve e-posta (güncel sürüm göndermez); anahtar açıksa istatistik sayaçları</td>
           <td>Lisans sunucusunun barındırılması</td>
         </tr>
         <tr>
@@ -223,6 +231,7 @@
     <h2>8. Saklama süreleri</h2>
     <ul class="legal__list">
       <li><strong>Lisans ve cihaz kayıtları, sunucu işlem kayıtları:</strong> lisans süresi boyunca ve bitiminden sonra 2 yıl.</li>
+      <li><strong>Luca çekimi onay özetleri:</strong> lisans süresi boyunca ve bitiminden sonra 10 yıl (Türk Borçlar Kanunu m.146'daki genel zamanaşımı süresi).</li>
       <li><strong>Güvenlik için kullanılan IP adresi:</strong> güncel lisans sunucusunda yalnız istek sınırlaması için kısa süreli kullanılır ve lisans kaydına yazılmaz. Eski sürümlerin bağlandığı lisans sunucuları IP adresini lisans kaydıyla birlikte, aynı süre boyunca tutar.</li>
       <li><strong>Fatura, sipariş ve ödeme kayıtları:</strong> Vergi Usul Kanunu m.253 gereği, ilgili yılı izleyen yıldan başlayarak 5 yıl.</li>
       <li><strong>Yazışmalar:</strong> yazışmanın sona ermesinden sonra 2 yıl.</li>

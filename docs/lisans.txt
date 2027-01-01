@@ -1,5 +1,5 @@
 ﻿MUHASEBE PAKETİ - SON KULLANICI LİSANS SÖZLEŞMESİ (EULA)
-Sürüm 1.5 - 28 Aralık 2026
+Sürüm 1.6 - 28 Aralık 2026
 
 Bu sözleşme, Muhasebe Paketi yazılımını kurarken ve kullanırken uymanız gereken
 koşulları belirler. Muhasebe Paketi altı uygulamadan oluşur:
@@ -13,6 +13,11 @@ koşulları belirler. Muhasebe Paketi altı uygulamadan oluşur:
 
 Bu sözleşme altı uygulamanın hepsi için geçerlidir. Kuruluma devam ederek bu
 metni okuduğunuzu ve kabul ettiğinizi beyan etmiş olursunuz.
+
+ÖNEMLİ - SORUMLULUK MADDELERİ: 7. (Garanti reddi), 8. (Mali müşavirin
+sorumluluğu ve tazmin) ve 9. (Sorumluluk sınırı) maddeler, yazılımın
+kullanımından doğan sorumluluğun önemli bir kısmını size bırakır. Kabul
+etmeden önce bu maddeleri özellikle okuyun.
 
 1. TARAFLAR
    Lisans veren : Arda Mehmet Ekiz | info@muhasebepaketi.com.tr | 0546 208 38 54
@@ -55,7 +60,10 @@ metni okuduğunuzu ve kabul ettiğinizi beyan etmiş olursunuz.
    Yazılım, lisansı doğrulamak için cihaz kodu ve teknik bilgileri sunucuya
    gönderir. Bu verilerin işlenmesi KVKK Aydınlatma Metni'nde açıklanmıştır ve
    ilk açılışta özet olarak gösterilir. Yazılımı kullanmak, kişisel verilerin
-   işlenmesine açık rıza vermenize bağlı değildir.
+   işlenmesine açık rıza vermenize bağlı değildir. Luca çekimi onaylarının
+   özeti de (8. madde) cihaz koduyla aynı sunucuya gönderilir; bu özette
+   mükellef adı, kimlik veya vergi numarası yoktur, dönem ve mükellef sayısı
+   vardır.
    Tam metin: https://muhasebepaketi.com.tr/kvkk.html
 
 6. GÜNCELLEMELER
@@ -76,6 +84,8 @@ metni okuduğunuzu ve kabul ettiğinizi beyan etmiş olursunuz.
        Erişim yetkisinin bulunması, mükellefin bilgisi ve onayı ile meslek
        mevzuatına (3568 sayılı Kanun) ve mükellefle yapılan sözleşmeye uygunluk
        kullanıcının sorumluluğundadır.
+     - Üçüncü taraf sistemin kullanım koşullarına (ör. kullanıcının Luca ile
+       yaptığı sözleşme) uymak kullanıcının sorumluluğundadır.
      - Giriş bilgileri kullanıcıya aittir. Yazılım bunları yalnız kullanıcının
        bilgisayarından ilgili sisteme giriş yapmak için kullanır, lisans verene
        göndermez.
@@ -91,8 +101,19 @@ metni okuduğunuzu ve kabul ettiğinizi beyan etmiş olursunuz.
        kurallarının değişmesi ya da bu sistemlerin kullanım koşulları nedeniyle
        doğan sonuçlardan lisans veren sorumlu değildir.
      - Yazılım her Luca çekiminden önce kullanıcıdan bu sorumluluğu kabul
-       ettiğine dair onay alır ve onayı tarih ve saatiyle kullanıcının
-       bilgisayarına kaydeder.
+       ettiğine dair onay alır. Onay tarih ve saatiyle kullanıcının
+       bilgisayarına kaydedilir. Onayın özeti (tarih, işlem türü, dönem,
+       mükellef sayısı, beyan sürümü ve özeti, kayıt satırının ve bir önceki
+       satırın özeti, uygulama sürümü, kurulumda kabul edilen sözleşmenin
+       sürümü ve özeti) cihaz koduyla birlikte lisans verenin sunucusuna da
+       gönderilir; bu özette mükellef adı, kimlik veya vergi numarası
+       bulunmaz.
+     - Tazmin: Kullanıcının yetkisi olmadan erişmesi ya da mükellefle, üçüncü
+       taraf sistemin sağlayıcısıyla yaptığı sözleşmeye veya mevzuata aykırı
+       davranması nedeniyle üçüncü kişiler lisans verene bir talep
+       yöneltirse, kullanıcı bu talepten doğan zararı (makul avukatlık ve
+       yargılama giderleri dahil) lisans verene öder. Lisans verenin kastı
+       veya ağır kusuru bulunan hallerde bu yükümlülük doğmaz.
 
 9. SORUMLULUK SINIRI
    Lisans veren, yazılımın kullanımından doğan dolaylı zararlardan, veri kaybından
@@ -114,3 +135,5 @@ metni okuduğunuzu ve kabul ettiğinizi beyan etmiş olursunuz.
 12. KABUL
    Yazılımı kurarak veya kullanarak bu sözleşmeyi okuduğunuzu ve kabul ettiğinizi
    beyan etmiş olursunuz. Kabul etmiyorsanız yazılımı kurmayınız ve kullanmayınız.
+   Kurulumda verdiğiniz kabul, sözleşme sürümüyle birlikte tarih ve saatiyle
+   bilgisayarınıza kaydedilir.
