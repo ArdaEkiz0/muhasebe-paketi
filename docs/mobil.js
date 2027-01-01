@@ -53,6 +53,10 @@
     a.insertBefore(r, a.firstChild);
   });
 
+  /* ---------- çerez sorusu açıkken ana düğme simgelerin üstünde görünür (mobil.css); klavye sırası da öyle olsun ---------- */
+  var ilkDugme = document.querySelector('.cerez-bekliyor .h-hero__copy .h-actions'), ilkSahne = document.querySelector('.h-hero__copy .m-sahne');
+  if (ilkDugme && ilkSahne) ilkSahne.parentNode.insertBefore(ilkDugme, ilkSahne);
+
   /* ---------- ilk ekran: altı uygulama sırayla; simgeye dokununca ya da kaydırınca kişi seçer, sıra durur ---------- */
   var SIRA = ['kdv', 'luca', 'ekesinti', 'kasa', 'radar', 'fh'];
   var sahne = document.querySelector('.m-sahne');

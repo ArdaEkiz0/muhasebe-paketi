@@ -60,9 +60,37 @@ html:has(.h-top) { scroll-padding-top: 68px; }
 .alt-bar .alt-bar__wa svg { width: 19px; height: 19px; flex: none; }
 
 /* ---------- çerez bandı: kısa ---------- */
-.cerez { bottom: calc(var(--bar) + 8px); padding: 12px 14px; border-radius: 20px; gap: 10px; }
-.cerez__yazi { font-size: 0.8rem; line-height: 1.4; }
-.cerez__dugme { min-height: 44px; flex: 1; }
+.cerez { bottom: calc(var(--bar) + 6px); padding: 8px 8px 8px 14px; border-radius: 20px; gap: 12px; flex-wrap: nowrap; }
+.cerez__yazi { flex: 1 1 0; font-size: 0.8rem; line-height: 1.32; }
+.cerez__dugmeler { flex: 0 0 5.75rem; flex-direction: column; gap: 6px; }
+.cerez__dugme { min-height: 44px; flex: 1 0 auto; padding: 0 8px; }
+/* Çerez sorusu cevaplanmadan açılan sayfada (.cerez-bekliyor, js-baslat.js) ilk bölüm sıkışır:
+   ana düğme bandın üstünde kalır. Sınıf ziyaret boyunca durur, cevaptan sonra sayfa zıplamaz.
+   Ana sayfada düğme başlığın altına gelir; klavye sırası için mobil.js belgede de taşır. */
+.js.cerez-bekliyor main > section:first-of-type:not(.h-hero) { padding-bottom: 1rem; }
+.cerez-bekliyor main > section:first-of-type:not(.h-hero) .akis { visibility: hidden; } /* yeri daraldı: çizgiler yazının üstüne binmesin */
+.cerez-bekliyor main > section:first-of-type:not(.h-hero) + .section { padding-top: 1.25rem; }
+.cerez-bekliyor .sy-lead { margin-top: 0.75rem; }
+.cerez-bekliyor .sy-hero, .cerez-bekliyor main > .legal-head { padding-top: 1.1rem; }
+.cerez-bekliyor main > .hero > .hero__inner { padding-top: 1.1rem; padding-bottom: 0.5rem; }
+.cerez-bekliyor .m-gorsel { width: min(100%, 20rem, 100svh - 39.5rem); }
+@media (max-height: 44rem) { /* kısa telefon: görsel yok, başlık ve giriş yazısı bir kademe küçük */
+  .cerez-bekliyor .m-gorsel { display: none; }
+  .cerez-bekliyor .sy-h1, .cerez-bekliyor main > .hero .hero__copy h1, .cerez-bekliyor main > .legal-head h1 { font-size: 2rem; }
+  .cerez-bekliyor .sy-lead, .cerez-bekliyor main > .hero .hero__copy .lead, .cerez-bekliyor main > .legal-head .lead { margin-top: 0.6rem; font-size: 0.98rem !important; line-height: 1.35; }
+  .cerez-bekliyor .hero--indir .hero__inner { display: flex; flex-direction: column; }
+  .cerez-bekliyor .hero--indir .hero__copy { display: contents; }
+  .cerez-bekliyor .hero--indir .hero__meta { order: 1; }
+  .cerez-bekliyor .randevu__gunler button { min-width: 0; padding-inline: 0.35rem; font-size: 0.93rem; } /* satıra üç gün sığar */
+  .cerez-bekliyor .geri-sayim--acik { padding-block: 0.4rem; }
+}
+.cerez-bekliyor .hero--indir .hero__aside { display: flex; flex-direction: column; margin-top: 0.5rem; padding-block: 1rem; }
+.cerez-bekliyor .hero--indir .hero__aside h2 { font-size: 1.15rem; }
+.cerez-bekliyor .hero--indir .hero__aside-go { margin-top: 0.75rem; }
+.cerez-bekliyor .hero--indir .hero__aside-note { order: 1; }
+.cerez-bekliyor .hero--indir .hero__aside-alt { order: 2; }
+.cerez-bekliyor .h-hero__copy .m-sahne { order: 1; }
+.cerez-bekliyor .h-hero__copy .h-demo-link { order: 2; }
 
 /* ---------- yazı ---------- */
 body { font-size: 1.0625rem; }
@@ -213,7 +241,7 @@ body { font-size: 1.0625rem; }
 .h-tile__gorsel img { width: min(100%, 17.5rem); height: auto; filter: drop-shadow(0 18px 18px rgba(5, 10, 31, 0.24)); }
 .h-bento .h-tile__alt { margin-top: 0.5rem; padding: 0; display: flex; align-items: center; justify-content: space-between; }
 .h-bento .h-price { padding: 0; background: none; box-shadow: none; color: inherit; font-size: 1.35rem; font-weight: 600; letter-spacing: -0.02em; }
-.h-bento .h-price small { color: inherit; opacity: 0.85; font-size: 0.85rem; }
+.h-bento .h-price small { color: inherit; font-size: 0.85rem; }
 .h-bento .h-go { display: inline-flex; align-items: center; min-height: 44px; padding: 0 1.15rem; border-radius: 999px; background: var(--y); color: var(--k); font-weight: 600; font-size: 0.98rem; }
 .h-bento .h-go span { display: none; }
 @supports (animation-timeline: view()) {
@@ -246,7 +274,7 @@ body { font-size: 1.0625rem; }
 
 /* ---------- fiyat ---------- */
 .home .cuzdan, .home .soru, .home .kitap, .home .paket, .home .ofis3, .home .bul { display: none; }
-.h-deal { padding: 1.4rem 1.3rem 1.3rem; border-radius: var(--kose); background: radial-gradient(90% 46% at 50% 20%, #3f78ff, rgba(31, 91, 255, 0) 100%), #1746d1; box-shadow: none; overflow: clip; }
+.h-deal { padding: 1.4rem 1.3rem 1.3rem; border-radius: var(--kose); background: radial-gradient(90% 46% at 50% 20%, #2358e6, rgba(31, 91, 255, 0) 100%), #1746d1; box-shadow: none; overflow: clip; }
 .h-deal::before, .h-deal::after { content: none; }
 .h-deal__gorsel { margin: -0.4rem auto 0; width: min(88%, 18.5rem); }
 .h-deal__gorsel img { width: 100%; height: auto; filter: drop-shadow(0 20px 20px rgba(3, 12, 60, 0.42)); }

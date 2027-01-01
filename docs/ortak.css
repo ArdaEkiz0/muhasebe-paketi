@@ -32,7 +32,7 @@ html:has(.h-top) { scroll-padding-top: 80px; }
   .h-top .h-top__wa {
     display: inline-flex; align-items: center; gap: 0.4rem;
     min-height: 44px; padding: 0 1rem; border-radius: 999px;
-    background: #16a34a; color: #fff; font-weight: 500; text-decoration: none;
+    background: #15803d; color: #fff; font-weight: 500; text-decoration: none;
   }
   .h-top .h-top__menu {
     display: inline-flex; align-items: center; justify-content: center;
@@ -72,7 +72,7 @@ html:has(.h-top) { scroll-padding-top: 80px; }
     display: inline-flex; align-items: center; justify-content: center; gap: 0.45rem;
     min-height: 48px; border-radius: 999px; font-weight: 600; text-decoration: none; white-space: nowrap;
   }
-  .alt-bar__wa { background: #16a34a; color: #fff; }
+  .alt-bar__wa { background: #15803d; color: #fff; }
   .alt-bar__ara { background: #0d1530; color: #fff; }
   body { padding-bottom: calc(72px + env(safe-area-inset-bottom)); }
   .home .foot { padding-bottom: 24px; }
@@ -93,7 +93,7 @@ html:has(.h-top) { scroll-padding-top: 80px; }
 .dl-not { display: none; }
 @media (max-width: 47.99em) { .dl-not { display: block; } }
 .button.satin, .h-btn.satin { gap: 0.5rem; }
-.button.wa, .h-btn.wa { background: #16a34a; color: #fff; }
+.button.wa, .h-btn.wa { background: #15803d; color: #fff; }
 
 /* ---------- giriş animasyonları: telefonda kapalı, masaüstünde kısa ---------- */
 @media (max-width: 47.99em) {
@@ -355,6 +355,12 @@ main code { overflow-wrap: anywhere; }
 }
 .cerez__dugme:hover { background: var(--accent-deep, #1d4ed8); }
 .cerez__dugme:focus-visible { outline: 3px solid var(--accent, #2563eb); outline-offset: 2px; }
+@media (min-width: 48em) { /* sağ altta, "Yardım" düğmesinin yanında: soldaki bağlantı ve düğmeler açık kalır */
+  .cerez { left: auto; right: 176px; bottom: 16px; max-width: 520px; padding: 12px 16px; gap: 10px 16px; font-size: clamp(14px, 0.875rem, 15px); line-height: 1.4; }
+  .cerez__yazi { flex-basis: 0; }
+  .cerez__dugme { min-width: 6.25rem; padding: 0 14px; }
+}
+@media (min-width: 48em) and (max-width: 1024px) { .cerez { left: 16px; max-width: none; } } /* tek sütunda düğmeler ortada: geniş ama alçak */
 @media (max-width: 47.99em) {
   .cerez { left: 10px; right: 10px; bottom: calc(76px + env(safe-area-inset-bottom)); padding: 14px 16px; }
   .cerez__dugmeler { flex: 1 1 100%; }
