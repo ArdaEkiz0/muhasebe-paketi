@@ -6,8 +6,16 @@
 <atom:link href="https://muhasebepaketi.com.tr/vergi-takvimi.xml" rel="self" type="application/rss+xml"/>
 <description>Önümüzdeki 45 günün beyanname ve ödeme son günleri. Resmî tatil ve süre uzatmaları işlenmiştir.</description>
 <language>tr</language>
-<lastBuildDate>Sun, 31 Jan 2027 06:00:00 +0300</lastBuildDate>
+<lastBuildDate>Fri, 05 Feb 2027 06:00:00 +0300</lastBuildDate>
 <ttl>720</ttl>
+<item>
+<title>15 Şubat 2027 · e-Defter beratı (diğer mükellefler)</title>
+<link>https://muhasebepaketi.com.tr/vergi-takvimi.html</link>
+<guid isPermaLink="false">vergi-takvimi:edefter-diger:2027-02-15</guid>
+<pubDate>Fri, 05 Feb 2027 08:00:00 +0300</pubDate>
+<category>e-defter</category>
+<description>e-Defter beratı (diğer mükellefler), Ekim 2026 dönemi. Son gün 15 Şubat 2027. Asıl son gün tatile denk geldiği için ilk iş gününe kaydı.</description>
+</item>
 <item>
 <title>10 Şubat 2027 · e-Defter beratı (gelir vergisi mükellefi)</title>
 <link>https://muhasebepaketi.com.tr/vergi-takvimi.html</link>
