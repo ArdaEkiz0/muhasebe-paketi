@@ -100,8 +100,12 @@ test('2027 asgari ücret: brüt 42.966,00 → net 36.521,10, vergi ve damga sıf
   assert.equal(B.BORDRO[2027].sgkTavan, 9 * B.BORDRO[2027].asgariBrut);
 });
 
-test('2027 tarifesi tebliğ yayımlanana kadar tahminî işaretli', () => {
-  // Tebliğ gelince tutarlar, kaynak ve tahmini: false yazılır; bu test de güncellenir.
-  assert.equal(B.TARIFE[2027].tahmini, true);
-  assert.equal(B.TARIFE[2026].tahmini, undefined);
+test('2027 tarifesi: GVK 337 tebliğindeki birikmiş vergiler (RG 31.12.2026, 5. mükerrer)', () => {
+  const T = [[240000, 36000, 36000], [500000, 88000, 88000], [1270000, 295900, 295900],
+    [1900000, 466000, 516400], [6700000, 2146000, 2196400]];
+  for (const [m, ucret, disi] of T) {
+    assert.equal(B.vergi(k(m), 2027, 'ucret'), k(ucret), 'ücret ' + m);
+    assert.equal(B.vergi(k(m), 2027, 'ucretDisi'), k(disi), 'ücret dışı ' + m);
+  }
+  assert.equal(B.TARIFE[2027].tahmini, undefined);
 });
