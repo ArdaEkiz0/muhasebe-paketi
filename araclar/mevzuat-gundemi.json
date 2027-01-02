@@ -1,10 +1,20 @@
 {
- "guncellendi": "2026-12-31",
- "kontrol": "2027-01-01",
+ "guncellendi": "2027-01-02",
+ "kontrol": "2027-01-02",
  "kayitlar": [
   {
+   "tarih": "2027-01-02",
+   "puan": 42,
+   "kaynak": "Resmî Gazete",
+   "baslik": "Mal ve Hizmet Tedarikinde Geç Ödemelerde Uygulanacak Temerrüt Faiz Oranı ve Alacağın Tahsili Masrafları İçin Talep Edilebilecek Asgari Giderim Tutarı Hakkında Tebliğ",
+   "baglanti": "https://www.resmigazete.gov.tr/eskiler/2027/01/20270102-2.pdf",
+   "kategoriler": [
+    "amme-alacagi"
+   ]
+  },
+  {
    "tarih": "2026-12-31",
-   "puan": 78,
+   "puan": 75,
    "kaynak": "Resmî Gazete",
    "baslik": "193 Sayılı Gelir Vergisi Kanununun Geçici 67 nci Maddesinde Yer Alan Tevkifat Oranları Hakkında Karar (Karar Sayısı: 12187)",
    "baglanti": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231-5.pdf",
@@ -14,7 +24,7 @@
   },
   {
    "tarih": "2026-12-31",
-   "puan": 78,
+   "puan": 75,
    "kaynak": "Resmî Gazete",
    "baslik": "Teknoloji Geliştirme Bölgeleri ile Ar-Ge veya Tasarım Merkezlerinde Çalışan Personelin Gelir Vergisi Stopajı Teşvikine Konu Edilmek Üzere Söz Konusu Bölge ve Merkezler Dışında Geçirebilecekleri Süreler Hakkında Karar (Karar Sayısı: 12189)",
    "baglanti": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231-7.pdf",
@@ -25,7 +35,7 @@
   },
   {
    "tarih": "2026-12-31",
-   "puan": 71,
+   "puan": 68,
    "kaynak": "Resmî Gazete",
    "baslik": "5520 Sayılı Kurumlar Vergisi Kanununun 5 inci Maddesinin Birinci Fıkrasının (e) Bendinde Yer Alan İstisna Oranının Değiştirilmesi Hakkında Karar (Karar Sayısı: 12188)",
    "baglanti": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231-6.pdf",
@@ -36,7 +46,7 @@
   },
   {
    "tarih": "2026-12-31",
-   "puan": 63,
+   "puan": 60,
    "kaynak": "Resmî Gazete",
    "baslik": "4760 Sayılı Özel Tüketim Vergisi Kanununa Ekli (I) Sayılı Listede Yer Alan Mallar İçin Belirlenen Maktu Vergi Tutarları Hakkında Aynı Kanunun 12 nci Maddesinin (5) Numaralı Fıkrası Hükmünün 2027 Yılı Ocak-Haziran Döneminde Uygulanmamasına Dair Karar (Karar Sayısı: 12186)",
    "baglanti": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231-4.pdf",
@@ -46,7 +56,7 @@
   },
   {
    "tarih": "2026-12-31",
-   "puan": 63,
+   "puan": 60,
    "kaynak": "Resmî Gazete",
    "baslik": "4760 Sayılı Özel Tüketim Vergisi Kanununa Ekli (III) Sayılı Listenin (B) Cetvelinde Yer Alan Bazı Mallara Uygulanan Özel Tüketim Vergisi Oranları ve Maktu Vergi Tutarlarının Yeniden Belirlenmesi Hakkında Karar (Karar Sayısı: 12185)",
    "baglanti": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231-3.pdf",
@@ -56,7 +66,7 @@
   },
   {
    "tarih": "2026-12-31",
-   "puan": 41,
+   "puan": 38,
    "kaynak": "Resmî Gazete",
    "baslik": "İthalatta Gözetim Uygulanmasına İlişkin Tebliğ (Tebliğ No: 2020/8)’in Yürürlükten Kaldırılmasına Dair Tebliğ",
    "baglanti": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231-20.htm",
@@ -66,7 +76,7 @@
   },
   {
    "tarih": "2026-12-31",
-   "puan": 41,
+   "puan": 38,
    "kaynak": "Resmî Gazete",
    "baslik": "İthalatta Gözetim Uygulanmasına İlişkin Tebliğ (Tebliğ No: 2022/1)’de Değişiklik Yapılmasına Dair Tebliğ",
    "baglanti": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231-21.htm",
@@ -76,7 +86,7 @@
   },
   {
    "tarih": "2026-12-31",
-   "puan": 41,
+   "puan": 38,
    "kaynak": "Resmî Gazete",
    "baslik": "İthalatta Haksız Rekabetin Önlenmesine İlişkin Tebliğ (Tebliğ No: 2026/17)'de Değişiklik Yapılmasına Dair Tebliğ",
    "baglanti": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231-22.htm",
@@ -86,7 +96,7 @@
   },
   {
    "tarih": "2026-12-31",
-   "puan": 40,
+   "puan": 37,
    "kaynak": "Resmî Gazete",
    "baslik": "4458 Sayılı Gümrük Kanununun Bazı Maddelerinin Uygulanması Hakkında Kararda Değişiklik Yapılmasına Dair Karar (Karar Sayısı: 12193)",
    "baglanti": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231-11.pdf",
@@ -151,7 +161,7 @@
   },
   {
    "tarih": "2026-12-29",
-   "puan": 42,
+   "puan": 39,
    "kaynak": "Resmî Gazete",
    "baslik": "2027 Yılı Arabuluculuk Asgari Ücret Tarifesi",
    "baglanti": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261229-4.htm",
@@ -161,7 +171,7 @@
   },
   {
    "tarih": "2026-12-29",
-   "puan": 38,
+   "puan": 35,
    "kaynak": "Resmî Gazete",
    "baslik": "İthalatta Kota ve Tarife Kontenjanı İdaresine İlişkin Tebliğ (No: 2026/11)",
    "baglanti": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261229-6.htm",
