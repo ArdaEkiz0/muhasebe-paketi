@@ -2,6 +2,113 @@
  "surumler": [
   {
    "urun": "Muhasebe Paketi",
+   "surum": "3.2.37",
+   "tarih": "2027-01-02",
+   "konu": "",
+   "bolumler": [
+    {
+     "tur": "eklendi",
+     "maddeler": [
+      {
+       "baslik": "Luca'dan veri çekmeden önce (tekli çekim, toplu çekim, Aktarım Hazırla) mali müşavir onay penceresi: müşavir, mükellefin Luca hesabına erişmeye yetkili olduğunu ve indirilen verilerle sonuçların sorumluluğunun kendisinde olduğunu kutucuğu işaretleyerek kabul eder. Kutucuk işaretlenmeden çekim başlamaz. Her onay tarih, kullanıcı, mükellef, dönem ve beyan metninin özetiyle ~/.kdv_kontrol/luca_onay_kayitlari.jsonl dosyasına eklenir (yalnız bu bilgisayarda)",
+       "metin": ""
+      },
+      {
+       "baslik": "Luca çekiminde \"Geç düşen faturaları da ara\" seçeneği (açık gelir, hatırlanır; tekli, toplu ve Aktarım Hazırla). Ay bittiyse sonraki en çok on beş gün de GİB'den sorgulanır; o ay tarihli olup sonradan düşen faturalar ayın kontrolüne girer. Ek günler onay penceresinde ve onay kaydında tarihleriyle yazar. Başka aylara ait gelen faturalar karışmaz; önceki aylara ait olanların sayısı ve ayı söylenir. Ek arama yapılamazsa ayın faturaları kalır, çekim \"eksik\" görünür",
+       "metin": ""
+      },
+      {
+       "baslik": "Luca'nın GİB'den indiremediği faturaların sayısı çekim sonunda söylenir",
+       "metin": ""
+      },
+      {
+       "baslik": "Luca çekiminde ayın GİB sorgusu hata verirse (\"Servis yanıt vermedi\" gibi) ya da yarıda kalırsa (\"Luca GİB sorgusunu bitirmedi\") çekim \"tamamlandı\" değil \"eksik\" görünür; alınan faturalar kalır. Luca'nın listesi geç yerleşirse beklenir; gelen bir fatura listede bulunamazsa, \"Geç düşen faturaları da ara\" kapalıyken de \"eksik\" sayılır",
+       "metin": ""
+      },
+      {
+       "baslik": "Luca onay penceresi küçük ya da büyütülmüş ekrana sığar",
+       "metin": "metin kaydırılır, düğmeler hep görünür. Ana pencere soldaki ya da üstteki ikinci ekrandaysa onay penceresi de orada açılır."
+      },
+      {
+       "baslik": "Lisans sözleşmesine yeni 8. madde",
+       "metin": "mali müşavirin sorumluluğu ve üçüncü taraf sistemler (Luca, GİB). Paket sözleşmesi 1.5, KDV sözleşmesi 1.4; sonraki maddeler bir numara kaydı."
+      },
+      {
+       "baslik": "Akaryakıt faturaları sonuç listesinde, Excel ve PDF raporunda \"Akaryakıt\" diye belli olur",
+       "metin": "Faturadaki ürün adı okunamıyorsa satıcı ünvanına bakılır ve \"Akaryakıt (ünvana göre)\" yazılır."
+      },
+      {
+       "baslik": "Ayın KDV'si muhasebeye toplu fişle (\"30/11/2026-11-KDV KAYDI\" gibi) işlenmişse muavinde bulunamayan faturalar \"Muavinde yok\" değil \"Karşılaştırılamadı\" görünür. Aynı ayda tek tek işlenmiş faturalar (ör. tevkifatlı satışlar) eskisi gibi eşleşir. Alış ve satış için ayrı ayrı, faturaların KDV toplamı ile toplu fişin toplamı yan yana yazılır; tutmuyorsa fark uyarı olarak görünür; toplam tutup KDV oranları tutmuyorsa o da yazılır. Toplu fişin ters kaydı fişten düşülür. Faturaların çoğu tek tek işlenmişse, toplu fiş faturaların KDV'sinin yarısından azsa ya da yalnız ay sonu tahakkuk fişi varsa faturalar \"Muavinde yok\" kalır",
+       "metin": ""
+      },
+      {
+       "baslik": "Ana ekranda toplu fiş notu tek kısa satırdır, ayrıntısı tıklayınca açılır; küçük ekranda sonuç tablosu kaybolmaz",
+       "metin": ""
+      },
+      {
+       "baslik": "Eksik Belge Bulucu da aynı kuralı kullanır",
+       "metin": "toplu fişle işlenen faturalar \"Karşılaştırılamadı\", KDV'siz faturalar \"KDV'siz fatura\" sekmesinde durur; toplu fiş ve tek tek işlenmiş satış satırları \"BELGESİZ\" sayılmaz. Fark ana ekranla aynı çıksın diye KDV özet tablodan değil faturanın kendisinden alınır."
+      }
+     ]
+    },
+    {
+     "tur": "duzeltildi",
+     "maddeler": [
+      {
+       "baslik": "Aktarım Hazırla",
+       "metin": "açıklamasında \"FİŞ NO\" geçen hareket satırı (ör. kredi kartı tahsilatı) artık yeni fiş başlığı sanılmıyor; satır kaybolmuyor, sonraki satırlar doğru fiş numarası ve tarihte kalıyor."
+      },
+      {
+       "baslik": "Toplu KDV fişinin kendisi artık fatura sanılıp \"Faturada yok\" çıkmıyor",
+       "metin": ""
+      },
+      {
+       "baslik": "Satırları okunan muavin için günlükte \"belge satırı bulunamadı\" yazmıyor; toplu fişte kaç fatura satırı ve ne kadarlık toplu fiş okunduğu yazıyor",
+       "metin": ""
+      },
+      {
+       "baslik": "Dövizli XML faturada kur artık yuvarlanmadan, faturada yazdığı gibi (ör",
+       "metin": "37,684) kullanılıyor. Eskiden iki haneye yuvarlandığı için doğru işlenmiş faturalar \"Tutar farkı\" görünebiliyordu."
+      },
+      {
+       "baslik": "Tevkifatlı faturalar artık yanlışlıkla \"Tutar farkı\" çıkmıyor",
+       "metin": "faturadaki tevkif edilen KDV okunur, muavine kalan tutar (ör. 2/10 tevkifatta KDV'nin %80'i) yazılmışsa satır \"Tevkifatlı\" görünür. Tutar tutmuyorsa fark yine gösterilir."
+      },
+      {
+       "baslik": "Tevkifatlı olduğu faturadan anlaşılmayan kayıtta program artık tahminle \"Tevkifatlı\" demiyor; yanlış girilmiş KDV gizlenmiyor. Eskiden \"Tevkifatlı\" görünen bazı satırlar bu yüzden \"Tutar farkı\" uyarısı verebilir. Tutar gerçek bir tevkifat oranına uyuyorsa Detay'da \"5/10 tevkifat olabilir, faturayı kontrol edin\" gibi yazar. Satıcı gerçekten tevkifatlı çalışıyorsa satıra sağ tıklayıp \"Bu satıcı için hatırla\" deyin (ya da Kurallar penceresinden oranı yazın): o satıcıda o oran bir daha uyarı vermez",
+       "metin": ""
+      },
+      {
+       "baslik": "Satıcı için tanımlanan tevkifat oranı artık yaklaşık değil, kuruşu kuruşuna aranıyor; aynı satıcıda başka bir yanlış tutarı kapatmıyor. Muavinde matrah tam yazılıysa da çalışıyor",
+       "metin": ""
+      },
+      {
+       "baslik": "Tevkifatlı olduğu bilinen ama tevkif edilen tutarı okunamayan faturada yalnız gerçek tevkifat oranları (2/10, 3/10, 4/10, 5/10, 7/10, 9/10) kabul ediliyor. Muavinde KDV 0 ise 10/10 tevkifat olabileceği ya da KDV'nin işlenmemiş olabileceği söyleniyor. Yakın ama yanlış KDV ve faturanın matrahıyla çelişen fazla KDV \"Tutar farkı\" uyarısı veriyor; nedeni Detay'da yazıyor",
+       "metin": ""
+      },
+      {
+       "baslik": "Matrahı okunamayan tevkifatlı faturada muavindeki matrah da faturanın diğer tutarlarıyla karşılaştırılıyor; tevkif edilen tutar okunamasa da, tevkifat muavine iki satırda yazılmış olsa da. Karşılaştıracak tutar yoksa ve muavinde matrah yazılıysa matrahı elle kontrol etmeniz isteniyor",
+       "metin": ""
+      },
+      {
+       "baslik": "İçinde %0 KDV'li kalem olan faturalar doğru okunuyor",
+       "metin": "XML'de KDV yanlışlıkla 0 okunmuyor; oran başına bir satır yazan Excel listesinde fatura kontrolden düşmüyor, tek fatura olarak karşılaştırılıyor; PDF'te oran oran yazılmış matrahlar toplanıyor. Muavinde yalnız KDV'li matrahın yazılması, KDV tutuyorsa fark sayılmıyor ve Detay'da belirtiliyor. Oranlar \"%0, %20\" diye görünüyor. KDV'nin hangi vergi satırı olduğu kesin değilse kayda not düşülüyor."
+      },
+      {
+       "baslik": "Faturanın matrahı okunamadıysa ve muavinde matrah yoksa yalnız KDV karşılaştırılıyor",
+       "metin": "Muavinde matrah varsa faturanın diğer tutarlarıyla (vergi satırları, toplam, KDV oranı) uyuşması aranıyor. İkisi de Detay'da söyleniyor; \"Tutar farkı\" satırının Detay'ı artık boş kalmıyor."
+      },
+      {
+       "baslik": "Tevkifatı muavine iki satırda yazılmış fatura (tevkifat sonrası KDV + tevkif edilen KDV) artık \"Mükerrer\" çıkmıyor. İki tutar eşitse (5/10) yalnız hesap kodları farklıysa kabul ediliyor",
+       "metin": ""
+      }
+     ]
+    }
+   ],
+   "kimlik": "paket-3-2-37"
+  },
+  {
+   "urun": "Muhasebe Paketi",
    "surum": "3.2.36",
    "tarih": "2026-12-26",
    "konu": "",
@@ -613,36 +720,6 @@
     }
    ],
    "kimlik": "paket-3-2-19"
-  },
-  {
-   "urun": "Muhasebe Paketi",
-   "surum": "3.2.18",
-   "tarih": "2026-12-12",
-   "konu": "",
-   "bolumler": [
-    {
-     "tur": "duzeltildi",
-     "maddeler": [
-      {
-       "baslik": "Yalnız açılış (Nakli Yekün) satırı olan muavin tüm çekimi durduruyordu",
-       "metin": "Bu dönem fiş girilmemiş mükellefte 191/391 iki kez denenip \"muavin dökümü indirilemedi\" hatası veriliyor, faturalar hiç çekilmiyordu. Artık boş muavin gibi tek denemede bildirilir ve faturalar yine çekilir."
-      },
-      {
-       "baslik": "Veri olmayan dönemde yanıltıcı uyarı",
-       "metin": "Luca ne muavin ne e-belge döndürünce \"Önce fatura ve/veya muavin dosyalarını seçin\" uyarısı çıkıyordu; artık \"bu dönem için veri yok\" yazılır. Kontrol başlamadığında açık kalan \"geçmişe yazma\" bayrağı da indirilir."
-      },
-      {
-       "baslik": "Boş e-Arşiv listesinde 3 dakika bekleme",
-       "metin": "Luca panosu hiç hareket etmiyor ve liste boşsa 60 sn sonra liste yeniden sorgulanır (mükellef başına ~2 dk kazanç)."
-      },
-      {
-       "baslik": "Çekim hata penceresinin başlığı \"GİB Çekim Hatası\" yerine \"Çekim Hatası\"",
-       "metin": ""
-      }
-     ]
-    }
-   ],
-   "kimlik": "paket-3-2-18"
   },
   {
    "urun": "Mevzuat Radarı",

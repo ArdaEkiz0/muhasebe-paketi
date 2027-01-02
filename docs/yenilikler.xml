@@ -6,8 +6,82 @@
 <atom:link href="https://muhasebepaketi.com.tr/yenilikler.xml" rel="self" type="application/rss+xml"/>
 <description>Muhasebe Paketi ve Mevzuat Radarı'nın her sürümünde eklenen özellikler.</description>
 <language>tr</language>
-<lastBuildDate>Sat, 26 Dec 2026 06:00:00 +0300</lastBuildDate>
+<lastBuildDate>Sat, 02 Jan 2027 06:00:00 +0300</lastBuildDate>
 <ttl>720</ttl>
+<item>
+<title>Muhasebe Paketi 3.2.37: Luca'dan veri çekmeden önce (tekli çekim, toplu çekim, Aktarım Hazırla) mali müşavir onay penceresi: müşavir, mükellefin Luca hesabına erişmeye yetkili olduğunu ve indirilen verilerle sonuçların sorumluluğunun kendisinde olduğunu kutucuğu işaretleyerek kabul eder. Kutucuk işaretlenmeden çekim başlamaz. Her onay tarih, kullanıcı, mükellef, dönem ve beyan metninin özetiyle ~/.kdv_kontrol/luca_onay_kayitlari.jsonl dosyasına eklenir (yalnız bu bilgisayarda)</title>
+<link>https://muhasebepaketi.com.tr/yenilikler.html#paket-3-2-37</link>
+<guid isPermaLink="false">yenilik:paket-3-2-37:eklendi:0</guid>
+<pubDate>Sat, 02 Jan 2027 12:00:00 +0300</pubDate>
+<category>Muhasebe Paketi</category>
+</item>
+<item>
+<title>Muhasebe Paketi 3.2.37: Luca çekiminde &quot;Geç düşen faturaları da ara&quot; seçeneği (açık gelir, hatırlanır; tekli, toplu ve Aktarım Hazırla). Ay bittiyse sonraki en çok on beş gün de GİB'den sorgulanır; o ay tarihli olup sonradan düşen faturalar ayın kontrolüne girer. Ek günler onay penceresinde ve onay kaydında tarihleriyle yazar. Başka aylara ait gelen faturalar karışmaz; önceki aylara ait olanların sayısı ve ayı söylenir. Ek arama yapılamazsa ayın faturaları kalır, çekim &quot;eksik&quot; görünür</title>
+<link>https://muhasebepaketi.com.tr/yenilikler.html#paket-3-2-37</link>
+<guid isPermaLink="false">yenilik:paket-3-2-37:eklendi:1</guid>
+<pubDate>Sat, 02 Jan 2027 12:00:00 +0300</pubDate>
+<category>Muhasebe Paketi</category>
+</item>
+<item>
+<title>Muhasebe Paketi 3.2.37: Luca'nın GİB'den indiremediği faturaların sayısı çekim sonunda söylenir</title>
+<link>https://muhasebepaketi.com.tr/yenilikler.html#paket-3-2-37</link>
+<guid isPermaLink="false">yenilik:paket-3-2-37:eklendi:2</guid>
+<pubDate>Sat, 02 Jan 2027 12:00:00 +0300</pubDate>
+<category>Muhasebe Paketi</category>
+</item>
+<item>
+<title>Muhasebe Paketi 3.2.37: Luca çekiminde ayın GİB sorgusu hata verirse (&quot;Servis yanıt vermedi&quot; gibi) ya da yarıda kalırsa (&quot;Luca GİB sorgusunu bitirmedi&quot;) çekim &quot;tamamlandı&quot; değil &quot;eksik&quot; görünür; alınan faturalar kalır. Luca'nın listesi geç yerleşirse beklenir; gelen bir fatura listede bulunamazsa, &quot;Geç düşen faturaları da ara&quot; kapalıyken de &quot;eksik&quot; sayılır</title>
+<link>https://muhasebepaketi.com.tr/yenilikler.html#paket-3-2-37</link>
+<guid isPermaLink="false">yenilik:paket-3-2-37:eklendi:3</guid>
+<pubDate>Sat, 02 Jan 2027 12:00:00 +0300</pubDate>
+<category>Muhasebe Paketi</category>
+</item>
+<item>
+<title>Muhasebe Paketi 3.2.37: Luca onay penceresi küçük ya da büyütülmüş ekrana sığar</title>
+<link>https://muhasebepaketi.com.tr/yenilikler.html#paket-3-2-37</link>
+<guid isPermaLink="false">yenilik:paket-3-2-37:eklendi:4</guid>
+<pubDate>Sat, 02 Jan 2027 12:00:00 +0300</pubDate>
+<category>Muhasebe Paketi</category>
+<description>metin kaydırılır, düğmeler hep görünür. Ana pencere soldaki ya da üstteki ikinci ekrandaysa onay penceresi de orada açılır.</description>
+</item>
+<item>
+<title>Muhasebe Paketi 3.2.37: Lisans sözleşmesine yeni 8. madde</title>
+<link>https://muhasebepaketi.com.tr/yenilikler.html#paket-3-2-37</link>
+<guid isPermaLink="false">yenilik:paket-3-2-37:eklendi:5</guid>
+<pubDate>Sat, 02 Jan 2027 12:00:00 +0300</pubDate>
+<category>Muhasebe Paketi</category>
+<description>mali müşavirin sorumluluğu ve üçüncü taraf sistemler (Luca, GİB). Paket sözleşmesi 1.5, KDV sözleşmesi 1.4; sonraki maddeler bir numara kaydı.</description>
+</item>
+<item>
+<title>Muhasebe Paketi 3.2.37: Akaryakıt faturaları sonuç listesinde, Excel ve PDF raporunda &quot;Akaryakıt&quot; diye belli olur</title>
+<link>https://muhasebepaketi.com.tr/yenilikler.html#paket-3-2-37</link>
+<guid isPermaLink="false">yenilik:paket-3-2-37:eklendi:6</guid>
+<pubDate>Sat, 02 Jan 2027 12:00:00 +0300</pubDate>
+<category>Muhasebe Paketi</category>
+<description>Faturadaki ürün adı okunamıyorsa satıcı ünvanına bakılır ve &quot;Akaryakıt (ünvana göre)&quot; yazılır.</description>
+</item>
+<item>
+<title>Muhasebe Paketi 3.2.37: Ayın KDV'si muhasebeye toplu fişle (&quot;30/11/2026-11-KDV KAYDI&quot; gibi) işlenmişse muavinde bulunamayan faturalar &quot;Muavinde yok&quot; değil &quot;Karşılaştırılamadı&quot; görünür. Aynı ayda tek tek işlenmiş faturalar (ör. tevkifatlı satışlar) eskisi gibi eşleşir. Alış ve satış için ayrı ayrı, faturaların KDV toplamı ile toplu fişin toplamı yan yana yazılır; tutmuyorsa fark uyarı olarak görünür; toplam tutup KDV oranları tutmuyorsa o da yazılır. Toplu fişin ters kaydı fişten düşülür. Faturaların çoğu tek tek işlenmişse, toplu fiş faturaların KDV'sinin yarısından azsa ya da yalnız ay sonu tahakkuk fişi varsa faturalar &quot;Muavinde yok&quot; kalır</title>
+<link>https://muhasebepaketi.com.tr/yenilikler.html#paket-3-2-37</link>
+<guid isPermaLink="false">yenilik:paket-3-2-37:eklendi:7</guid>
+<pubDate>Sat, 02 Jan 2027 12:00:00 +0300</pubDate>
+<category>Muhasebe Paketi</category>
+</item>
+<item>
+<title>Muhasebe Paketi 3.2.37: Ana ekranda toplu fiş notu tek kısa satırdır, ayrıntısı tıklayınca açılır; küçük ekranda sonuç tablosu kaybolmaz</title>
+<link>https://muhasebepaketi.com.tr/yenilikler.html#paket-3-2-37</link>
+<guid isPermaLink="false">yenilik:paket-3-2-37:eklendi:8</guid>
+<pubDate>Sat, 02 Jan 2027 12:00:00 +0300</pubDate>
+<category>Muhasebe Paketi</category>
+</item>
+<item>
+<title>Muhasebe Paketi 3.2.37: Eksik Belge Bulucu da aynı kuralı kullanır</title>
+<link>https://muhasebepaketi.com.tr/yenilikler.html#paket-3-2-37</link>
+<guid isPermaLink="false">yenilik:paket-3-2-37:eklendi:9</guid>
+<pubDate>Sat, 02 Jan 2027 12:00:00 +0300</pubDate>
+<category>Muhasebe Paketi</category>
+<description>toplu fişle işlenen faturalar &quot;Karşılaştırılamadı&quot;, KDV'siz faturalar &quot;KDV'siz fatura&quot; sekmesinde durur; toplu fiş ve tek tek işlenmiş satış satırları &quot;BELGESİZ&quot; sayılmaz. Fark ana ekranla aynı çıksın diye KDV özet tablodan değil faturanın kendisinden alınır.</description>
+</item>
 <item>
 <title>Muhasebe Paketi 3.2.36: KDV Çapraz Kontrol'e animasyonlar</title>
 <link>https://muhasebepaketi.com.tr/yenilikler.html#paket-3-2-36</link>
@@ -162,82 +236,6 @@
 <pubDate>Wed, 23 Dec 2026 12:00:00 +0300</pubDate>
 <category>Muhasebe Paketi</category>
 <description>Lisans &gt; Ofis bilgileri; karşılama ekranında ve KDV PDF/Excel raporlarında görünür.</description>
-</item>
-<item>
-<title>Muhasebe Paketi 3.2.30: KDV penceresinde gizlilik perdesi</title>
-<link>https://muhasebepaketi.com.tr/yenilikler.html#paket-3-2-30</link>
-<guid isPermaLink="false">yenilik:paket-3-2-30:eklendi:5</guid>
-<pubDate>Wed, 23 Dec 2026 12:00:00 +0300</pubDate>
-<category>Muhasebe Paketi</category>
-<description>Gizle düğmesi ve Ctrl+G.</description>
-</item>
-<item>
-<title>Muhasebe Paketi 3.2.30: Güncel bilgiler internetten</title>
-<link>https://muhasebepaketi.com.tr/yenilikler.html#paket-3-2-30</link>
-<guid isPermaLink="false">yenilik:paket-3-2-30:eklendi:6</guid>
-<pubDate>Wed, 23 Dec 2026 12:00:00 +0300</pubDate>
-<category>Muhasebe Paketi</category>
-<description>resmî tatil, süre uzatması, KDV oranları imzalı dosyadan güncellenir; ulaşılamazsa paketteki dosya kullanılır.</description>
-</item>
-<item>
-<title>Muhasebe Paketi 3.2.30: Kilitli modülde &quot;Satın al&quot; fayda penceresi; Satın al yanında ve Lisans sayfasında 14 gün koşulsuz iade</title>
-<link>https://muhasebepaketi.com.tr/yenilikler.html#paket-3-2-30</link>
-<guid isPermaLink="false">yenilik:paket-3-2-30:eklendi:7</guid>
-<pubDate>Wed, 23 Dec 2026 12:00:00 +0300</pubDate>
-<category>Muhasebe Paketi</category>
-</item>
-<item>
-<title>Muhasebe Paketi 3.2.30: Veri sağlık kontrolü</title>
-<link>https://muhasebepaketi.com.tr/yenilikler.html#paket-3-2-30</link>
-<guid isPermaLink="false">yenilik:paket-3-2-30:eklendi:8</guid>
-<pubDate>Wed, 23 Dec 2026 12:00:00 +0300</pubDate>
-<category>Muhasebe Paketi</category>
-<description>ayda bir kendiliğinden, Yardım'da &quot;Verileri denetle&quot;.</description>
-</item>
-<item>
-<title>Muhasebe Paketi 3.2.30: Yardım</title>
-<link>https://muhasebepaketi.com.tr/yenilikler.html#paket-3-2-30</link>
-<guid isPermaLink="false">yenilik:paket-3-2-30:eklendi:9</guid>
-<pubDate>Wed, 23 Dec 2026 12:00:00 +0300</pubDate>
-<category>Muhasebe Paketi</category>
-<description>önceki sürüme dön.</description>
-</item>
-<item>
-<title>Muhasebe Paketi 3.2.30: Kabuk kaldığınız sayfadan açılır</title>
-<link>https://muhasebepaketi.com.tr/yenilikler.html#paket-3-2-30</link>
-<guid isPermaLink="false">yenilik:paket-3-2-30:eklendi:10</guid>
-<pubDate>Wed, 23 Dec 2026 12:00:00 +0300</pubDate>
-<category>Muhasebe Paketi</category>
-</item>
-<item>
-<title>Muhasebe Paketi 3.2.30: Yazı boyutu</title>
-<link>https://muhasebepaketi.com.tr/yenilikler.html#paket-3-2-30</link>
-<guid isPermaLink="false">yenilik:paket-3-2-30:eklendi:11</guid>
-<pubDate>Wed, 23 Dec 2026 12:00:00 +0300</pubDate>
-<category>Muhasebe Paketi</category>
-<description>Ctrl + / Ctrl − / Ctrl 0.</description>
-</item>
-<item>
-<title>Muhasebe Paketi 3.2.30: Küçük canlılıklar</title>
-<link>https://muhasebepaketi.com.tr/yenilikler.html#paket-3-2-30</link>
-<guid isPermaLink="false">yenilik:paket-3-2-30:eklendi:12</guid>
-<pubDate>Wed, 23 Dec 2026 12:00:00 +0300</pubDate>
-<category>Muhasebe Paketi</category>
-<description>kart parıltısı, başarı tiki, boş arama çizimi.</description>
-</item>
-<item>
-<title>Muhasebe Paketi 3.2.30: Ana ekranda beyanname takvimi ay görünümü</title>
-<link>https://muhasebepaketi.com.tr/yenilikler.html#paket-3-2-30</link>
-<guid isPermaLink="false">yenilik:paket-3-2-30:eklendi:13</guid>
-<pubDate>Wed, 23 Dec 2026 12:00:00 +0300</pubDate>
-<category>Muhasebe Paketi</category>
-</item>
-<item>
-<title>Muhasebe Paketi 3.2.30: Güncelleme sonrası Yenilikler kartı</title>
-<link>https://muhasebepaketi.com.tr/yenilikler.html#paket-3-2-30</link>
-<guid isPermaLink="false">yenilik:paket-3-2-30:eklendi:14</guid>
-<pubDate>Wed, 23 Dec 2026 12:00:00 +0300</pubDate>
-<category>Muhasebe Paketi</category>
 </item>
 </channel>
 </rss>
